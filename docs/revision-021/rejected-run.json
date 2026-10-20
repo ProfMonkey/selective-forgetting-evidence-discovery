@@ -1,0 +1,9 @@
+{
+  "run_directory": "artifacts/revision-021-acceptance/runs/6fcac8bfbdaf4abeb3ebcd8dbda6c9b7",
+  "emitted_and_manifest_task_count": 936,
+  "persisted_task_count": 931,
+  "persisted_task_end_count": 931,
+  "report_error": "RUN_TASK_COUNT",
+  "accepted": false,
+  "root_cause": "Not established; tail persistence/path replacement risk. Do not infer algorithm or data failure from this observation."
+}

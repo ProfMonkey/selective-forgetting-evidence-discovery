@@ -165,7 +165,7 @@ def test_end_to_end_and_recompute(dataset,tmp_path):
     root,_,_=dataset;f=tmp_path/'frozen.json';freeze(ExperimentConfig('x',[1000],[0,2],[123,456]),f)
     out=run_experiment(f,root.parent,tmp_path/'runs');before=read_json(out/'report.json')
     assert before==report(out)
-    assert before['task_count']==16
+    assert before['task_count']==48
     manifest=RunManifest.from_dict(read_json(out/'run_manifest.json'))
     assert manifest.isolation_level=='cooperative_subprocess' and not manifest.security_acceptance
     lines=(out/'tasks.jsonl').read_text().splitlines()

@@ -1,33 +1,51 @@
-# 架构、接口与冻结实验
+# 平台 v0.2.1 接口与运行规则
 
-平台 v0.2.0 的跨层定义仅位于 `src/evidence_platform/contracts/`。方法内部的启发式不受命名限制；进入日志与指标的概念必须用注册表。
+契约唯一来源为 contracts 下的 schema/constants/access_protocol/metric_definitions 与 terminology.md。保留阶段一召回、阶段二独立验证边界。合成三元组直接存在正文中，词汇前缀变化不代表同义改写或自然语言语义检索。
 
-| 模块 | 输入 → 输出/例子 | 修改边界与验证 |
+## 模块与输入输出
+
+| 模块 | 输入 → 输出 | 约束与测试 |
 |---|---|---|
-| generator.py | size,seed,shard_size → dataset_manifest.json；`generate(root,1000)` | 变更须升级 dataset/generator/template/truth；恢复与序列测试 |
-| storage.py | memory_id → MemoryRecord；`store.get(mid)` | 不向方法传此对象；ID查找/流式读取测试 |
-| index.py | query,limit,offset → memory_id,retrieval_score | 固定数据集级索引；禁止读取 truth；篡改与确定性测试 |
-| contracts/access_protocol.py | token,operation,args → 合法正文或拒绝 | 预算与授权唯一实现；方法不可覆盖 |
-| interfaces.py / methods/dummy.py | PublicTaskView,AccessProxy,seed,K → MethodOutput | 新方法正常仅新增方法文件、配置、测试；当前配置只允许 Dummy |
-| worker.py | 公开 task、按运行令牌 → IPC 消息 | spawn 新进程；合作式而非 OS 沙箱 |
-| verifier.py | C 中正文、隐藏目标 → VerificationResult | 候选结束后运行；不额外打开任何正文；穷举小样例验证 |
-| execution.py | 冻结配置、数据根目录 → 唯一 run 目录 | 平台持有数据/索引/真值/日志；禁止方法改结果 |
-| audit.py / reporting.py | JSONL、manifest、schedule → 复算 report.json | 事件与ledger核对、分母/异常规则统一；重复日志拒绝 |
+| generator / dataset_audit | 规模、seed、mode、purpose → 分片、manifest、split_audit | 类型覆盖与实际实体/证据/家族隔离；S1用途限制、人工hop案例 |
+| storage / index | ID→正文；公开query→分页ID/固定分数 | 平台持有；文本索引不读真值；父进程验证索引哈希后，I/O服务只读使用 |
+| methods/registry | 名称、版本、参数→规范化MethodIdentity与工厂 | 显式注册，不接受配置传任意模块路径；未知参数失败 |
+| worker / transport | 公开任务、身份、seed、K、令牌 → 有界JSON消息 | 不用pickle解码方法消息；最大65,536字节；所有读写带同一截止时间 |
+| io_service | 平台请求→磁盘查询/读取结果 | 独立可终止进程，方法不接收服务句柄或数据路径 |
+| contracts/access_protocol | search/open/submit→授权、正文、候选快照 | 预算唯一实现；C只由显式提交变更 |
+| execution | 冻结配置→独立run目录和完整日志 | 调用注册器，核对执行身份；记录实际耗时和阈值 |
+| verifier | 仅C中的正文与统一目标→结构判定与诊断 | 独立于方法；维持旧非单调规则，不自行补证据 |
+| audit / reporting | 日志、排程→核对/复算 | O/C/ledger/身份对账；从归档C正文重新核对判定；不混合规模/预算/难度成主要排名 |
+| replay | run + 相同原始数据/真值→逐任务重放记录 | 绑定版本与manifest；判定输入仅C（完整性校验另扫描全库），拒绝错误判定，即使日志哈希已同步更新 |
 
-契约实例：
+## 方法接口
 
 ```python
-from evidence_platform.contracts.schemas import MethodOutput
-output = MethodOutput(task_id="t_public", candidate_memory_ids=["m_opened"])
-assert MethodOutput.from_dict(output.to_dict()) == output
+class AcceptanceStub:
+    def run(self, task, access, seed, open_budget_count):
+        ids = []
+        for hit in access.search(task.query_text, min(100, max(1, open_budget_count))):
+            access.open(hit['memory_id'])
+            ids.append(hit['memory_id'])
+            access.submit(ids)  # 可选的受审计、替换式阶段性提交
+        return MethodOutput(task.task_id, ids)  # 最终返回也是一次正式提交
 ```
 
-未来方法实现 `run(task, access, seed, open_budget_count)`，通过 `access.search` 分页获取候选，通过 `access.open` 读正文；最终只返回 MethodOutput。注册新方法前需要扩大配置的明确允许列表、更新注册表和 CI 测试；不能反射式加载任意模块路径。Search-only 固定索引，End-to-end 是未来另一个实验类型，本版拒绝该类型，不能混排。
+`submit`只检查字段、task和C⊆O，不调用验证器、不返回成功与否。每次合法提交完整替换C，不是累计并集。没有提交时C为空。方法异常退出时保留最近已合法提交的C；预算拒绝本身不改变C。捕获异常后正常返回的合法输出可以再次替换C。非法最终输出不覆盖之前合法C，原始非法输出另留痕。
 
-冻结配置包括规模、K、种子、划分、索引可见字段、超时、查询安全上限、计分与聚合。canonical JSON（排序键、紧凑分隔、UTF8、末尾换行）SHA256 生成后才能运行；拒绝配置哈希不匹配及未知字段。数据/索引/lookup 哈希先验证，所有组合进入排程。正式输出目录随机 UUID，新建且不覆盖。
+K依旧为本任务首次合法打开数上限。用满但无超额请求=completed；真正正文预算拒绝=budget_exhausted；正常查询调用上限=resource_limit；错令牌/未授权读取/伪造候选=illegal_access。超时/崩溃/非法按冻结规则零计分，仍保留O、C、实际成本与未计分raw_verification；预算/资源耗尽按实际O和C计分。
 
-开发集可调试；验证集可选超参数；留出测试只用于冻结后评价。看过测试结果后改方法/规则必须建立新实验版本。当前 Dummy 测试只验收接口，不形成研究结论。旧实验与新协议不直接比较。
+## 超时边界
 
-每次运行包含 `frozen_config.json`、`task_schedule.json`、`run_manifest.json`、`tasks.jsonl`、`events.jsonl`、`report.json`。日志按任务流式 flush，不宣称支持实验中断恢复；中断 manifest 留在 running，report 拒绝把部分日志作为完整结果。生成恢复是独立功能。
+`timeout_ms`是阶段一共同截止时间：计入I/O服务与方法进程启动、平台检索、正文读取、方法执行、完整JSON消息收发。磁盘操作不在监督父进程同步执行。超时终止方法与I/O服务、关闭连接；后续任务使用新进程。
 
-相同配置可复现数据、公开检索排序和协议行为；不要求 UUID、时间戳、资源耗时逐字相同。OS 物理 I/O 缓存统一允许，不跨任务复用方法正文缓存或语义状态。所有正文读取成本以首次合法打开记账，实际系统调用数不等于 K。
+清理采用每进程250ms grace，必要时kill后再有限等待；独立阶段二验证不包含在阶段一阈值内。日志分别记录phase_one_elapsed_ms、cleanup_elapsed_ms、verification_elapsed_ms；elapsed_ms是全部实际时间，不能用阈值替代。OS调度、日志文件系统故障和不可中断内核I/O不属于硬实时保证；合作式模式不防御恶意派生进程。
+
+## 冻结、日志和实验纪律
+
+配置包含模式用途对应的数据manifest、规模、独立K、seed、split、索引协议、安全上限、计分版本、实际方法版本和参数。正式配置SHA256后才能运行；方法参数先规范化后冻结。每任务新令牌、门与进程，不复用已读正文/语义状态。物理OS I/O缓存统一允许。
+
+日志包含实际MethodIdentity；父进程核对worker终态身份，report再核对config/manifest/task/event身份。数据与日志SHA256是损坏检测，不是计算正确性或防恶意研究者篡改证明。
+
+报告各组保留scale/K/seed；难度和干扰分层也保留这些键。seed重复对确定性桩只作配置独立性检查，不宣称随机鲁棒性。没有把不同桩、规模与预算做总排名。
+
+实验运行恢复仍未实现：中断目录保留，partial/running日志不作为完整结果。生成checkpoint是另一个功能。测试集调参后须新实验版本；旧结果与本版不混排。

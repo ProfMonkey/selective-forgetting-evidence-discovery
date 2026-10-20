@@ -8,7 +8,7 @@ def audit_run(folder):
     count=0
     with (folder/'events.jsonl').open() as events,(folder/'tasks.jsonl').open() as logs:
         for line in logs:
-            task=TaskRunLog.from_dict(json.loads(line));opened=set();counters=dict.fromkeys(('duplicate_open_count','invalid_id_count','unauthorized_id_count','budget_rejection_count','retrieval_call_count','returned_candidate_count'),0)
+            task=TaskRunLog.from_dict(json.loads(line));opened=set();candidates=[];counters=dict.fromkeys(('duplicate_open_count','invalid_id_count','unauthorized_id_count','budget_rejection_count','retrieval_call_count','returned_candidate_count'),0)
             sequence=0
             while True:
                 event_line=events.readline()
@@ -29,9 +29,15 @@ def audit_run(folder):
                 if kind=='budget_rejection':counters['budget_rejection_count']+=1
                 if kind=='retrieval_request':counters['retrieval_call_count']+=1
                 if kind=='retrieval':counters['returned_candidate_count']+=len(ast.literal_eval(event.payload['returned_candidates']))
+                if kind=='candidate_submission':
+                    candidates=ast.literal_eval(event.payload['candidate_memory_ids'])
+                    if not set(candidates)<=opened:raise ProtocolError('SUBMISSION_BEFORE_OPEN')
+                if kind=='task_start':
+                    if ast.literal_eval(event.payload['method_identity'])!=task.method_identity.to_dict():raise ProtocolError('EVENT_METHOD_IDENTITY')
                 if kind=='task_end':
                     if event.payload['status']!=task.status:raise ProtocolError('EVENT_STATUS')
                     break
+            if candidates!=task.candidate_memory_ids:raise ProtocolError('CANDIDATE_RECONCILIATION')
             if opened!=set(task.opened_memory_ids):raise ProtocolError('OPENED_RECONCILIATION')
             for name,v in counters.items():
                 if getattr(task.ledger,name)!=v:raise ProtocolError('LEDGER_RECONCILIATION:'+name)

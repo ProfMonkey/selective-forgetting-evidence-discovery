@@ -39,11 +39,11 @@ def peak_memory_bytes():
     except ImportError: return 0
 
 class DiskRetrievalIndex:
-    def __init__(self,root,protocol=None):
+    def __init__(self,root,protocol=None,*,verify=True):
         self.root=Path(root); self.protocol=protocol or IndexProtocol()
         meta=read_json(self.root/'index_manifest.json')
         if meta['index_version']!=VERSIONS['index'] or meta['protocol']!=self.protocol.to_dict() or meta['dataset_manifest_sha256']!=file_hash(self.root/'dataset_manifest.json'): raise ProtocolError('INDEX_MANIFEST')
-        for field,name in [('retrieval_sha256','retrieval.sqlite'),('lookup_sha256','lookup.sqlite')]:
+        for field,name in ([('retrieval_sha256','retrieval.sqlite'),('lookup_sha256','lookup.sqlite')] if verify else []):
             if file_hash(self.root/name)!=meta[field]: raise ProtocolError('INDEX_HASH')
         self.db=sqlite3.connect(self.root/'retrieval.sqlite');self.db.execute('PRAGMA query_only=ON')
     def search(self,query,limit,offset=0):

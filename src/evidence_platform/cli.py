@@ -12,19 +12,23 @@ def main(argv=None):
     p=argparse.ArgumentParser(description='v0.2 platform acceptance; no formal search methods')
     sub=p.add_subparsers(dest='command',required=True)
     for name in ('generate','plan'):
-        q=sub.add_parser(name);q.add_argument('size',type=int);q.add_argument('--seed',type=int,default=20261020);q.add_argument('--shard-size',type=int,default=257)
+        q=sub.add_parser(name);q.add_argument('size',type=int);q.add_argument('--seed',type=int,default=20261020);q.add_argument('--shard-size',type=int,default=257);q.add_argument('--mode',choices=['throughput','controlled_noise'],default='throughput');q.add_argument('--purpose',choices=['interface_acceptance','method_evaluation'],default='interface_acceptance')
         if name=='generate':q.add_argument('--output',type=Path,required=True);q.add_argument('--stop-after-shards',type=int)
     for name in ('validate','index','report'):
         q=sub.add_parser(name);q.add_argument('folder',type=Path)
+    q=sub.add_parser('replay');q.add_argument('folder',type=Path);q.add_argument('--datasets',type=Path,required=True)
     q=sub.add_parser('freeze');q.add_argument('config',type=Path);q.add_argument('--output',type=Path,required=True)
     q=sub.add_parser('run');q.add_argument('frozen',type=Path);q.add_argument('--datasets',type=Path,required=True);q.add_argument('--output',type=Path,required=True)
     args=p.parse_args(argv)
-    if args.command=='generate':value=generate(args.output,args.size,args.seed,args.shard_size,args.stop_after_shards)
-    elif args.command=='plan':value=plan(args.size,args.seed,args.shard_size)
+    if args.command=='generate':value=generate(args.output,args.size,args.seed,args.shard_size,args.stop_after_shards,args.mode,args.purpose)
+    elif args.command=='plan':value=plan(args.size,args.seed,args.shard_size,args.mode,args.purpose)
     elif args.command=='validate':value=validate(args.folder)
     elif args.command=='index':value=build_index(args.folder)
     elif args.command=='freeze':value=freeze(ExperimentConfig.from_dict(read_json(args.config)),args.output)
     elif args.command=='run':value={'run_directory':str(run_experiment(args.frozen,args.datasets,args.output))}
+    elif args.command=='replay':
+        from .replay import replay_verification
+        value=replay_verification(args.folder,args.datasets)
     else:value=report(args.folder)
     print(json.dumps(value,ensure_ascii=False,sort_keys=True))
     return 0

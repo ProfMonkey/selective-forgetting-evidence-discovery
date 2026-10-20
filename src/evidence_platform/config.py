@@ -18,6 +18,10 @@ class ExperimentConfig(Model):
     aggregation: str = 'task_macro_mean_population_sd_seed_min_max'
     metric_version: str = VERSIONS['metric']
     method_name: str = 'DummySearchMethod'
+    method_version: str = '1.0.0'
+    method_parameters: dict[str,int] = field(default_factory=dict)
+    dataset_purpose: str = 'interface_acceptance'
+    dataset_mode: str = 'throughput'
     index_protocol: IndexProtocol = field(default_factory=IndexProtocol)
     def __post_init__(self):
         super().__post_init__()
@@ -25,7 +29,12 @@ class ExperimentConfig(Model):
         for values in (self.dataset_scales,self.open_budgets,self.seeds):
             if not values or len(values)!=len(set(values)):raise ProtocolError('CONFIG_EMPTY_DUPLICATE')
         if min(self.open_budgets)<0 or self.timeout_ms<=0 or self.query_limit_count<=0:raise ProtocolError('CONFIG_LIMIT')
-        if self.task_split not in ('development','validation','heldout_test') or self.experiment_type!='search_only' or self.method_name!='DummySearchMethod':raise ProtocolError('CONFIG_SCOPE')
+        if self.task_split not in ('development','validation','heldout_test') or self.experiment_type!='search_only':raise ProtocolError('CONFIG_SCOPE')
+        from .methods.registry import resolve
+        identity,_=resolve(self.method_name,self.method_version,self.method_parameters)
+        self.method_parameters=identity.parameters
+        if self.dataset_mode not in ('throughput','controlled_noise'):raise ProtocolError('DATASET_MODE')
+        if self.dataset_purpose not in ('interface_acceptance','method_evaluation'):raise ProtocolError('DATASET_PURPOSE')
         if self.timeout_scoring!='zero' or self.aggregation!='task_macro_mean_population_sd_seed_min_max' or self.metric_version!=VERSIONS['metric']:raise ProtocolError('CONFIG_STATISTICS')
 
 def freeze(config,filename):

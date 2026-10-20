@@ -1,81 +1,83 @@
 # selective-forgetting-evidence-discovery
 
-Research code and experiments for discovering indirect evidence in LLM long-term memory selective forgetting.
+Research infrastructure for indirect evidence discovery in long-term memory selective forgetting.
 
-## 平台 v0.2
+## 当前版本：平台 v0.2.1 修正版
 
-本仓库为未来搜索方法提供统一的数据、权限、预算、真值、独立验证、日志与指标协议。
-**当前只有 DummySearchMethod 接口验收桩，没有正式搜索方法，也没有方法排名。**
+目标仓库：**ProfMonkey/selective-forgetting-evidence-discovery**（Private）。任务分支：`work/platform-foundation-v0-1`，已有草稿 PR #1。本版只修正平台和验收接口，未接入或排名正式搜索算法。
 
-目标仓库：`ProfMonkey/selective-forgetting-evidence-discovery`（保持 Private）。
-Windows 正式工作目录：`D:\codex58\selective-forgetting-evidence-discovery\`。
-
-本轮权威要求保存在 [正式规格](docs/specifications/platform-specification-v02.md) 与 [实施提示词](docs/specifications/implementation-prompt-v02.md)。旧原型保存在 `src/evidence_platform/legacy/`，不进入 v0.2 运行器。
+搜索方法只做阶段一召回，独立验证器在阶段一结束后裁判。O 为合法打开集合，C 为最近一次显式提交的合法候选集合，始终 C⊆O；Recall 用 O，覆盖与验证用 C。异常不会把 O 自动变成 C。
 
 ## 从零运行
-
-需要 Python **3.11**（也测试了 3.12）、SQLite FTS5，以及 Git。无需 GPU、Docker、网络数据库或模型服务。
 
 ```bash
 python3.11 -m venv .venv
 # Linux/macOS
 source .venv/bin/activate
-# Windows PowerShell 改用： .venv\Scripts\Activate.ps1
+# Windows PowerShell： .venv\Scripts\Activate.ps1
 python -m pip install -r requirements-test.lock
 python -m pip install --no-build-isolation -e .
 python -m pytest -q
 python scripts/contract_lint.py
+python scripts/acceptance_revision.py --root artifacts/acceptance-021-001
 ```
 
-一次执行全部三档验收（会新建目录，拒绝覆盖）：
+Python 3.11/3.12，stdlib运行时，SQLite FTS5；不需要GPU、Docker、外部数据库或模型服务。验收根目录必须不存在；旧数据和日志不会被覆盖。
+
+新验收脚本真实生成/校验/索引 S1/S2/S3，按配置执行两个注册验收桩，复算统计并绑定原始数据重放验证；重跑 S4/S5 前514条恢复；再实际检验固定36任务、递增相关干扰的单独模式。它不生成百万/千万全库，也不把两个桩的指标作排名。
+
+逐步运行（先创建 artifacts 目录）：
 
 ```bash
-python scripts/acceptance.py --root artifacts/acceptance-001
+evidence-platform generate 1000 --output generated/021/1000
+evidence-platform generate 10000 --output generated/021/10000
+evidence-platform generate 100000 --output generated/021/100000
+evidence-platform validate generated/021/1000
+evidence-platform index generated/021/1000
+evidence-platform index generated/021/10000
+evidence-platform index generated/021/100000
+evidence-platform freeze configs/acceptance.json --output artifacts/frozen-021.json
+evidence-platform run artifacts/frozen-021.json --datasets generated/021 --output artifacts/runs-021
+# 将 RUN_ID 替换为实际输出的目录名
+evidence-platform report artifacts/runs-021/RUN_ID
+evidence-platform replay artifacts/runs-021/RUN_ID --datasets generated/021
 ```
 
-该命令实际生成 1,000 / 10,000 / 100,000 条记录，流式校验并构建磁盘索引；冻结两个 K 和两个种子，执行 1,776 个独立 Dummy 任务，重算报告；再对百万/千万**目标计划的前 514 条**验证恢复一致性和篡改拒绝。最后两档不是全量性能实测。
+`report` = 日志核对 + 统计复算 + 归档候选正文自校验；`replay` = 与原始数据、真值和版本绑定的独立验证重放，且只以 C 中正文作判定证据（数据完整性校验另行扫描全库）。不能把只核对哈希称为证明原计算正确。
 
-逐步命令：
+## 数据用途和模式
 
-```bash
-evidence-platform generate 1000 --output generated/1000
-evidence-platform generate 10000 --output generated/10000
-evidence-platform generate 100000 --output generated/100000
-evidence-platform validate generated/1000
-evidence-platform validate generated/10000
-evidence-platform validate generated/100000
-evidence-platform index generated/1000
-evidence-platform index generated/10000
-evidence-platform index generated/100000
-python -c "from pathlib import Path; Path('artifacts').mkdir(exist_ok=True)"
-evidence-platform freeze configs/acceptance.json --output artifacts/frozen.json
-evidence-platform run artifacts/frozen.json --datasets generated --output artifacts/runs
-# 将 RUN_ID 替换成上一条命令输出的实际目录名
-evidence-platform report artifacts/runs/RUN_ID
-```
+- `--purpose interface_acceptance`（默认）：小样本与系统吞吐验收。S1三个划分各有12种类型、每种1个独立实例，覆盖完整仍不等于足以评估方法。
+- `--purpose method_evaluation`：需S2起且每种类型每划分至少3个独立实例；不满足时拒绝。满足覆盖门槛也不自动成为论文级数据。
+- `--mode throughput`（默认）：任务数随数据块增长，用于系统吞吐；固定任务周围的竞争不会随全库记录数自动增长。
+- `--mode controlled_noise`：固定36个核心任务与实体，单独增加匹配目标端点的非证明干扰；模式单独进入版本化配置。属于合成结构竞争，不是自然语言鲁棒性。
 
-
-
-百万/千万计划与小样本恢复：
+示例：
 
 ```bash
-evidence-platform plan 1000000
+evidence-platform generate 10000 --purpose method_evaluation --output generated/evaluation-s2
+evidence-platform generate 10000 --mode controlled_noise --output generated/noise-s2
 evidence-platform plan 10000000
-evidence-platform generate 1000000 --output generated/s4-prefix --stop-after-shards 1
-evidence-platform generate 1000000 --output generated/s4-prefix --stop-after-shards 1
-evidence-platform generate 10000000 --output generated/s5-prefix --stop-after-shards 1
-evidence-platform generate 10000000 --output generated/s5-prefix --stop-after-shards 1
+evidence-platform generate 10000000 --output generated/s5-prefix-021 --stop-after-shards 1
+evidence-platform generate 10000000 --output generated/s5-prefix-021 --stop-after-shards 1
 ```
 
-重复命令从上一个已提交 checkpoint 继续，每次再写一片；不带 `--stop-after-shards` 会继续生成完整目标规模，请注意磁盘空间。完整恢复一致性由测试中的 1,000 条样本检验；两种大计划仅检验前缀，不能据此声称百万/千万已通过全量性能验收。
+每个完整数据集保存 `split_audit.json`：split×task_type覆盖、缺失警告、实际正文中的实体/证据/实例家族跨划分重叠检查。固定noise模式使用允许的公共目标词造成候选竞争，不产生新的证明关系。
 
-## 必读文档
+## 方法注册
 
-- [协议、架构与接口](docs/protocols/PLATFORM.md)
-- [术语与指标权威注册表](src/evidence_platform/contracts/terminology.md)
-- [安全边界与剩余风险](docs/protocols/SECURITY.md)
-- [数据与恢复格式](docs/protocols/DATA.md)
-- [版本迁移与变更](docs/MIGRATION.md)
-- [本轮验收和交付记录](docs/DELIVERY.md)
+目前注册两个确定性接口桩：`DummySearchMethod@1.0.0` 和 `TailAcceptanceStub@1.0.0`。后者参数 `offset_count` 控制从第几个公开候选开始。它们不使用seed，重复seed不是随机鲁棒性证据。
 
-**安全验收未达严格沙箱标准。** 方法确实在独立子进程运行，接口由平台代理、令牌按任务隔离，方法没有通过参数获得真值或数据路径；但宿主未对方法进程配置独立文件系统权限。manifest 如实写入 `cooperative_subprocess` 和 `security_acceptance=false`，不得把该模式用于恶意插件的安全比较。v0.2 验证器只实现合成关系协议，不能代替自然语言推理判定。
+配置明确填写 `method_name`、`method_version`、`method_parameters`。注册信息位于 `methods/registry.py`，新方法正常只需新增实现、登记工厂/版本/参数范围及测试，无需改预算、验证器、运行器或报告规则。未知名称、版本、参数和实际执行身份不一致会明确失败。
+
+## 使用范围与文档
+
+仍为 **cooperative_subprocess**，`security_acceptance=false`；只允许受信任研究代码。没有严格文件系统沙箱。独立 I/O 服务和截止时间解决本轮实测的阻塞，但不是恶意插件安全隔离，也不是实时操作系统保证。
+
+- [本轮交付与逐项结论](docs/DELIVERY.md)
+- [完整修正说明、语义与验收证据](docs/revision-021/REVISION.md)
+- [权威术语与指标](src/evidence_platform/contracts/terminology.md)
+- [架构与接口](docs/protocols/PLATFORM.md)、[数据](docs/protocols/DATA.md)、[安全](docs/protocols/SECURITY.md)
+- [版本迁移](docs/MIGRATION.md)
+
+`docs/acceptance/`、`docs/examples/s1-review/` 和 `artifacts/final-acceptance/` 属于保留的 v0.2.0 记录，不能用当前schema冒充重放。旧原型在 `evidence_platform.legacy`。当前结果与旧协议不直接混合比较。

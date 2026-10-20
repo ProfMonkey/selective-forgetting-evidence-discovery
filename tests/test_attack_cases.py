@@ -42,10 +42,15 @@ def test_static_guard_rejects_registered_field_override(tmp_path):
 
 def test_human_audited_fixture():
     import json
-    from evidence_platform.contracts.schemas import MemoryRecord,EvidenceEdge
-    from evidence_platform.verifier import entails
+    from evidence_platform.contracts.schemas import MemoryRecord,EvidenceEdge,HiddenTaskTruth
+    from evidence_platform.verifier import entails,StructuralVerifier
     fixture=read_json('tests/fixtures/v02_manual.json')
     goals=[EvidenceEdge('',a,'link',b) for a,b in fixture['goals']]
     for case in fixture['cases']:
         records=[MemoryRecord(mid,'manual | '+json.dumps(fixture['facts'][mid])) for mid in case['ids']]
         assert entails(records,goals)==case['accepted']
+        truth=HiddenTaskTruth('manual',[["a1","a2"],["b1","b2"],["same1","same2","alias"],["reverse1","reverse2"]],["a1","a2","b1","b2","same1","same2","alias","reverse1","reverse2"],["negative"],goals,True,{})
+        verdict=StructuralVerifier().verify(records,truth)
+        assert verdict.positive_support_exists==case['positive_support_exists']
+        assert verdict.goal_denial_present==case['goal_denial_present']
+        assert verdict.candidate_conflicted==case['candidate_conflicted']

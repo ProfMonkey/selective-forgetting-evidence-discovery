@@ -1,0 +1,37 @@
+{
+  "reference_commit": "71e0a25b1a32ce9528b870661c5696305c7853e8",
+  "s1_split_task_types": {
+    "development": [
+      "multi_end",
+      "false_meeting",
+      "reverse",
+      "missing"
+    ],
+    "validation": [
+      "direct",
+      "alternative",
+      "same_name",
+      "cycle"
+    ],
+    "heldout_test": [
+      "multi_hop",
+      "redundant",
+      "alias",
+      "contradiction"
+    ]
+  },
+  "contradiction": {
+    "recoverable": true,
+    "positive_only": true,
+    "with_negative": false
+  },
+  "unknown_stub_config": "CONFIG_SCOPE",
+  "synchronous_search_blocked_ms": 250.4778750007972,
+  "query_limit_exception": "IllegalAccess:QUERY_CALL_LIMIT",
+  "code_confirmed": {
+    "budget_fallback": "execution.py assigns candidates=list(gate.opened)",
+    "verification_replay_absent": "reporting.py reads verification_success directly",
+    "hop_label": "multi_end support count 3 used as shortest_hop_count; actual longest shortest directed path 2",
+    "scale_mode": "fixed per-block local task structure; not measured as noise difficulty"
+  }
+}

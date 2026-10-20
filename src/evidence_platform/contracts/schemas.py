@@ -60,6 +60,11 @@ class HiddenTaskTruth(Model):
     goal_edges: list[EvidenceEdge]
     recoverable: bool
     tags: dict[str,str]
+    related_memory_ids: list[str] = field(default_factory=list)
+    entity_ids: list[str] = field(default_factory=list)
+    instance_family_id: str = ''
+    related_facts_conflicted: bool = False
+    full_context_recoverable: bool = False
 @dataclass
 class Task(Model):
     public: PublicTaskView
@@ -84,6 +89,9 @@ class DatasetManifest(Model):
     independent_variables: dict[str,str]
     truth_scope: str
     config_sha256: str
+    generation_mode: str = 'throughput'
+    purpose: str = 'interface_acceptance'
+    split_audit_sha256: str = ''
 @dataclass
 class IndexProtocol(Model):
     visible_fields: list[str] = field(default_factory=lambda:['memory_id','retrieval_score'])
@@ -120,6 +128,14 @@ class VerificationResult(Model):
     verification_success: bool
     complete_evidence_coverage: bool
     reason: str
+    positive_support_exists: bool = False
+    candidate_conflicted: bool = False
+    goal_denial_present: bool = False
+@dataclass
+class MethodIdentity(Model):
+    name: str
+    version: str
+    parameters: dict[str,int]
 @dataclass
 class TaskRunLog(Model):
     task_id: str
@@ -139,6 +155,13 @@ class TaskRunLog(Model):
     recoverable: bool
     error_code: str
     hidden_truth: HiddenTaskTruth
+    method_identity: MethodIdentity = field(default_factory=lambda:MethodIdentity('DummySearchMethod','1.0.0',{}))
+    timeout_ms: int = 5000
+    cleanup_elapsed_ms: float = 0.0
+    phase_one_elapsed_ms: float = 0.0
+    verification_elapsed_ms: float = 0.0
+    candidate_evidence: list[MemoryRecord] = field(default_factory=list)
+    raw_verification: VerificationResult = field(default_factory=lambda:VerificationResult(False,False,'uncomputed'))
     def __post_init__(self):
         super().__post_init__()
         if self.status not in {s.value for s in Status}: raise ProtocolError('STATUS')
@@ -162,3 +185,4 @@ class RunManifest(Model):
     security_acceptance: bool
     expected_task_count: int
     actual_task_count: int
+    method_identity: MethodIdentity = field(default_factory=lambda:MethodIdentity('DummySearchMethod','1.0.0',{}))

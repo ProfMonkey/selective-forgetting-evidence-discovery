@@ -20,3 +20,24 @@
 工程选择：Python 3.11；stdlib dataclass递归schema校验；JSONL分片；SQLite B树/FTS5；spawn+IPC合作执行；原子分片生成恢复；不提供实验运行恢复。严格OS隔离未达标如实报告，未以普通子进程替代安全结论。
 
 提交方式：此工作环境的普通 Git HTTPS 没有可用认证，源码经已连接 GitHub API 从已确认目标分支取得；本地初始化了与远端来源对应的快照，再进行可测试修改。远端发布使用原任务分支最新提交为父提交，树/提交API提交并非强推。运行manifest的git_commit是本地工作提交，source_sha256提供源码内容指纹；与最终远端提交的映射见交付记录。没有声称本地快照具有完整远端历史。
+
+# v0.2.0 → v0.2.1（本轮修正）
+
+参考远端71e0a25，开始时重新核对PR #1仍为草稿、未合并，分支无新提交；本地无用户未提交改动。沿用该项目与原PR，不操作echo-trace。
+
+数据/schema/访问/指标/索引/真值/验证器记录统一升到v0.2.1。新增数据模式与用途、实例覆盖/重叠审计、明确hop标签；旧checkpoint不能续接新生成器。旧数据与日志在原目录保留，不重写历史数字。
+
+| 内容 | v0.2.0 | v0.2.1 |
+|---|---|---|
+| S1划分 | 每种只有1实例，各split类型不同 | 每种3独立实例，各split各1；仍是接口样本 |
+| C预算异常 | 自动取全部O | 最近一次显式合法提交；未提交为空 |
+| 查询调用上限 | illegal_access | resource_limit，真实越权另记 |
+| 方法配置 | 只允许Dummy，运行器固定工厂 | 受控注册器：名称/版本/参数/实际身份核对 |
+| 超时 | 父进程同步I/O可拖过deadline | 可终止I/O服务+非阻塞有界JSON；分开记录清理/验证耗时 |
+| 复算 | recall/覆盖重算，成功布尔直接汇总 | 归档C自校验；另用原始数据/真值绑定重放 |
+| 矛盾 | 存在正向子集为recoverable，但全C含否定会拒绝 | 保留此非单调verification语义；新增positive_support_exists、candidate_conflicted、goal_denial_present及全相关事实真值 |
+| 规模解释 | 任务数与文件增长 | throughput明确仅吞吐；controlled_noise固定任务单独增加竞争 |
+
+这不是旧结果的补标标签：数据分配、预算异常C与状态规则改变，不能与旧结果直接合并或横向排名。候选验证的基础关系语义保留；新增诊断不替换verification_success，不临时用“好看”的指标定义成功。
+
+历史docs/acceptance与docs/examples/s1-review属于v0.2.0，当前schema拒绝，若需原样复算应使用参考提交；当前样例位于docs/revision-021/examples。新模式与字段先登记注册表，再由方法使用。

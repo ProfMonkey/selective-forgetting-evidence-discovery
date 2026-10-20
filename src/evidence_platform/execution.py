@@ -31,56 +31,87 @@ def git_commit():
     try:return subprocess.check_output(['git','rev-parse','HEAD'],text=True,stderr=subprocess.DEVNULL).strip()
     except (OSError,subprocess.CalledProcessError):return 'unavailable'
 
-def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_limit_count=100,method_factory=DummySearchMethod):
-    gate=AccessGate(task.task_id,store,index,budget,event_sink,query_limit_count)
-    context=mp.get_context('spawn'); parent,child=context.Pipe()
-    process=context.Process(target=worker_main,args=(child,task.to_dict(),seed,budget,gate.token,method_factory))
-    started=time.perf_counter();status=Status.COMPLETED; raw=[]; candidates=[];error='';peak=0
-    process.start();child.close()
+def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_limit_count=100,
+                 method_factory=None,method_identity=None,backend_factory=None):
+    from .contracts.schemas import MethodIdentity
+    from .contracts.access_protocol import ResourceLimit
+    from .contracts.constants import CLEANUP_GRACE_MS
+    from .methods.registry import resolve
+    from .transport import Channel,FrameLimit
+    from .io_service import IOClient,service_main,open_backends
+    import socket
+    identity=method_identity or (MethodIdentity(method_factory.__name__,'test-only',{}) if method_factory else resolve('DummySearchMethod','1.0.0',{})[0])
+    if method_factory is None:
+        verified,_=resolve(identity.name,identity.version,identity.parameters)
+        if verified!=identity:raise ProtocolError('METHOD_IDENTITY')
+    context=mp.get_context('spawn');started=time.monotonic();deadline=started+timeout_ms/1000
+    parent_socket,child_socket=socket.socketpair();io_parent,io_child=socket.socketpair()
+    parent=Channel(parent_socket,deadline);io_channel=Channel(io_parent,deadline)
+    io=IOClient(io_channel,index.protocol)
+    gate=AccessGate(task.task_id,io,io,budget,event_sink,query_limit_count)
+    process=context.Process(target=worker_main,args=(child_socket,task.to_dict(),seed,budget,gate.token,deadline,identity.to_dict(),method_factory))
+    service=context.Process(target=service_main,args=(io_child,str(store.root),index.protocol.to_dict(),deadline,backend_factory or open_backends))
+    status=Status.COMPLETED;raw=[];error='';peak=0;started_processes=[]
+    gate.event('task_start',method_identity=identity.to_dict(),timeout_ms=timeout_ms)
     try:
+        service.start();started_processes.append(service);io_child.close()
+        process.start();started_processes.append(process);child_socket.close()
+        if io_channel.receive()!={'ready':True}:raise ProtocolError('IO_STARTUP')
         while True:
-            remaining=timeout_ms/1000-(time.perf_counter()-started)
-            if remaining<=0:status=Status.TIMEOUT;error='WALL_TIMEOUT';break
-            if not parent.poll(min(remaining,0.05)):
-                if not process.is_alive():status=Status.CRASH;error='WORKER_EXIT';break
-                continue
-            try:message=parent.recv()
-            except EOFError:status=Status.CRASH;error='WORKER_EOF';break
-            if type(message) is not dict:gate.reject('IPC_MESSAGE')
+            message=parent.receive()
             if 'output' in message:
+                if set(message)!={'output','method_identity','peak_memory_bytes'} or message['method_identity']!=identity.to_dict():gate.reject('EXECUTED_METHOD_IDENTITY')
                 output=MethodOutput.from_dict(message['output']);raw=list(output.candidate_memory_ids)
-                candidates=gate.audit(output);peak=message.get('peak_memory_bytes',0);break
+                gate.audit(output);peak=message['peak_memory_bytes'];break
             if 'worker_status' in message:
-                status=Status.BUDGET if message['worker_status']=='budget_exhausted' and gate.denied else Status.CRASH
-                error=message.get('error_code','');peak=message.get('peak_memory_bytes',0)
-                if status==Status.BUDGET:candidates=list(gate.opened);raw=list(candidates)
+                declared=message['worker_status'];peak=message.get('peak_memory_bytes',0);error=message.get('error_code','')
+                status=Status.BUDGET if declared=='budget_exhausted' and gate.denied else (Status.RESOURCE if declared=='resource_limit' else Status.CRASH)
                 break
             if set(message)!={'token','operation','args'} or type(message['args']) is not dict:gate.reject('IPC_FIELDS')
-            try:value=gate.request(message['token'],message['operation'],message['args']);parent.send({'value':value})
-            except (BudgetExceeded,IllegalAccess,KeyError) as e:parent.send({'error':type(e).__name__})
+            try:
+                value=gate.request(message['token'],message['operation'],message['args']);parent.send({'value':value})
+            except (BudgetExceeded,ResourceLimit,IllegalAccess,KeyError) as e:parent.send({'error':type(e).__name__})
+    except TimeoutError:status=Status.TIMEOUT;error='PHASE_ONE_DEADLINE'
+    except FrameLimit:status=Status.RESOURCE;error='IPC_FRAME_LIMIT';gate.event('resource_limit',error_code=error)
+    except ResourceLimit as e:status=Status.RESOURCE;error=str(e);gate.event('resource_limit',error_code=error)
     except IllegalAccess as e:status=Status.ILLEGAL;error=str(e)
     except ProtocolError as e:status=Status.ILLEGAL;error=str(e);gate.illegal=True;gate.event('illegal_access',error_code=error)
     except (OSError,EOFError) as e:status=Status.CRASH;error=type(e).__name__
     finally:
-        if process.is_alive():process.terminate()
-        process.join(timeout=2)
-        if process.is_alive():process.kill();process.join()
-        parent.close()
+        phase_one_elapsed=(time.monotonic()-started)*1000;cleanup_start=time.monotonic()
+        for p in started_processes:
+            if p.is_alive():p.terminate()
+        for p in started_processes:
+            p.join(timeout=CLEANUP_GRACE_MS/1000)
+            if p.is_alive():p.kill();p.join(timeout=CLEANUP_GRACE_MS/1000)
+        parent.close();io_channel.close();child_socket.close();io_child.close()
+        cleanup_elapsed=(time.monotonic()-cleanup_start)*1000
     if gate.illegal:status=Status.ILLEGAL
-    elif gate.denied:status=Status.BUDGET if status==Status.COMPLETED else status
-    verification=StructuralVerifier().verify([gate.opened[x] for x in candidates],truth)
-    verification=scored_verification(verification,status)
+    elif status==Status.COMPLETED:
+        if gate.resource_limited:status=Status.RESOURCE
+        elif gate.denied:status=Status.BUDGET
+    candidates=list(gate.candidates)
+    if not raw:raw=list(gate.raw_candidates)
+    verification_start=time.monotonic();records=[gate.opened[x] for x in candidates]
+    raw_verification=StructuralVerifier().verify(records,truth)
+    verification=scored_verification(raw_verification,status)
+    verification_elapsed=(time.monotonic()-verification_start)*1000
     log=TaskRunLog(task.task_id,store.manifest.memory_count,seed,budget,str(status),list(gate.opened),candidates,raw,
-        evidence_recall(gate.opened,truth,status),verification,gate.ledger,(time.perf_counter()-started)*1000,
-        peak,truth.tags,truth.recoverable,error,truth)
+        evidence_recall(gate.opened,truth,status),verification,gate.ledger,(time.monotonic()-started)*1000,
+        peak,truth.tags,truth.recoverable,error,truth,identity,timeout_ms,cleanup_elapsed,phase_one_elapsed,verification_elapsed,records,raw_verification)
     gate.event('task_end',status=str(status),verification=verification.to_dict(),elapsed_ms=log.elapsed_ms)
     return log
 
 def run_experiment(frozen_file,datasets_root,output_root):
     config,cfg=load_frozen(frozen_file);root=Path(datasets_root);indexes={};stores={};hashes={};costs={}
+    from .methods.registry import resolve
+    identity,_=resolve(config.method_name,config.method_version,config.method_parameters)
     try:
         for scale in config.dataset_scales:
             folder=root/str(scale);validate(folder)
+            dataset_info=read_json(folder/'dataset_manifest.json')
+            if dataset_info['purpose']!=config.dataset_purpose:raise ProtocolError('DATASET_PURPOSE_MISMATCH')
+            if dataset_info['generation_mode']!=config.dataset_mode:raise ProtocolError('DATASET_MODE_MISMATCH')
             indexes[scale]=DiskRetrievalIndex(folder,config.index_protocol);stores[scale]=ShardedMemoryStore(folder)
             hashes[str(scale)]=file_hash(folder/'dataset_manifest.json');costs[str(scale)]=json.dumps(read_json(folder/'index_manifest.json'),sort_keys=True)
         run_id=uuid.uuid4().hex;out=Path(output_root)/run_id;out.mkdir(parents=True,exist_ok=False)
@@ -90,8 +121,8 @@ def run_experiment(frozen_file,datasets_root,output_root):
         expected=sum(len(stores[s].manifest.task_splits[config.task_split])*len(config.open_budgets)*len(config.seeds) for s in config.dataset_scales)
         manifest=RunManifest(run_id,cfg,dict(VERSIONS),git_commit(),source_hash(),
             {'python':platform.python_version(),'os':platform.platform(),'machine':platform.machine(),'cpu_count':str(os.cpu_count()),'sqlite':sqlite3.sqlite_version,
-             'dependency_versions':'stdlib runtime; pytest 8.3.5 test only','determinism':'per-record SHA256 and local seeded RNG; FTS stable ID tie break','physical_io_cache':'OS cache allowed uniformly; no method body/state reuse'},
-            hashes,costs,utc(),'','running','cooperative_subprocess',False,expected,0)
+             'dependency_versions':'stdlib runtime; pytest 8.3.5 test only','determinism':'per-record SHA256 and local seeded RNG; FTS stable ID tie break','physical_io_cache':'OS cache allowed uniformly; no method body/state reuse','seed_use':'Both acceptance stubs deterministic; seeds do not establish stochastic robustness','timeout_scope':'Phase 1 includes startup, platform I/O and bounded IPC; cleanup grace and independent verification are measured separately'},
+            hashes,costs,utc(),'','running','cooperative_subprocess',False,expected,0,identity)
         atomic_json(out/'run_manifest.json',manifest.to_dict())
         with (out/'tasks.jsonl').open('xb') as logs,(out/'events.jsonl').open('xb') as events:
             def sink(e):events.write(canonical(e));events.flush()
@@ -102,12 +133,23 @@ def run_experiment(frozen_file,datasets_root,output_root):
                             # Each task creates an entirely new gate and process.
                             truth=stores[scale].truth(task.task_id)
                             log=execute_task(task,truth,stores[scale],indexes[scale],budget,seed,config.timeout_ms,
-                                lambda e:sink({**e,'dataset_scale_count':scale,'open_budget_count':budget,'seed':seed}),config.query_limit_count)
+                                lambda e:sink({**e,'dataset_scale_count':scale,'open_budget_count':budget,'seed':seed}),config.query_limit_count,method_identity=identity)
                             logs.write(canonical(log.to_dict()));logs.flush();manifest.actual_task_count+=1
+            logs.flush();events.flush();os.fsync(logs.fileno());os.fsync(events.fileno())
+            if os.fstat(logs.fileno()).st_ino!=(out/'tasks.jsonl').stat().st_ino or os.fstat(events.fileno()).st_ino!=(out/'events.jsonl').stat().st_ino:
+                manifest.environment['log_commit_error']='LOG_FILE_REPLACED'
         manifest.environment['task_schedule_sha256']=file_hash(out/'task_schedule.json')
         manifest.environment['tasks_sha256']=file_hash(out/'tasks.jsonl')
         manifest.environment['events_sha256']=file_hash(out/'events.jsonl')
-        manifest.ended_utc=utc();manifest.status='completed' if manifest.actual_task_count==expected else 'incomplete'
+        manifest.environment['emitted_task_count']=str(manifest.actual_task_count)
+        with (out/'tasks.jsonl').open() as persisted:
+            persisted_count=sum(1 for _ in persisted)
+        manifest.actual_task_count=persisted_count
+        from .audit import audit_run
+        try:
+            if audit_run(out)!=persisted_count:manifest.environment['log_commit_error']='AUDIT_TASK_COUNT'
+        except (ProtocolError,ValueError,KeyError) as exc:manifest.environment['log_commit_error']=str(exc)
+        manifest.ended_utc=utc();manifest.status='completed' if persisted_count==expected and 'log_commit_error' not in manifest.environment else 'incomplete'
         atomic_json(out/'run_manifest.json',manifest.to_dict())
         from .reporting import report
         report(out)

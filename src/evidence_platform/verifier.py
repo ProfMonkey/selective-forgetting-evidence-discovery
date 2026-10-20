@@ -11,7 +11,7 @@ def parse_facts(records):
         except (ValueError,IndexError): pass
     return facts
 
-def entails(records, goals):
+def entails(records, goals, *, ignore_contradiction=False):
     facts=parse_facts(records)
     # Explicit identity evidence only; equal display labels do not imply identity.
     parent={}
@@ -35,11 +35,19 @@ def entails(records, goals):
                 seen.add(x); stack.extend(y for z,y in edges if z==x and y not in seen)
         return False
     contradiction=any(r=='not_link' and any(find(a)==find(g.subject) and find(b)==find(g.object) for g in goals) for a,r,b in facts)
-    return all(reachable(g.subject,g.object) for g in goals) and not contradiction
+    return all(reachable(g.subject,g.object) for g in goals) and (ignore_contradiction or not contradiction)
 
 class StructuralVerifier:
     def verify(self,candidates,truth:HiddenTaskTruth):
         ids={x.memory_id for x in candidates}
         covered=any(set(s)<=ids for s in truth.supports)
         success=entails(candidates,truth.goal_edges)
-        return VerificationResult(success,covered,'directed_conjunction_satisfied' if success else 'missing_or_contradictory_evidence')
+        positive=entails(candidates,truth.goal_edges,ignore_contradiction=True)
+        # Probe goal links only to isolate explicit denials, including alias equivalence.
+        # Probe records are internal logic inputs, never external evidence or additional reads.
+        probe=list(candidates)
+        import json
+        from .contracts.schemas import MemoryRecord
+        probe += [MemoryRecord('__probe_'+str(i),'probe | '+json.dumps([g.subject,'link',g.object])) for i,g in enumerate(truth.goal_edges)]
+        conflicted=not entails(probe,truth.goal_edges)
+        return VerificationResult(success,covered,'directed_conjunction_satisfied' if success else 'missing_or_contradictory_evidence',positive,positive and conflicted,conflicted)
