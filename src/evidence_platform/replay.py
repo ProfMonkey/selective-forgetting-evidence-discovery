@@ -24,7 +24,7 @@ def replay_verification(folder,datasets_root):
             meta=read_json(root/'index_manifest.json')
             if file_hash(root/'lookup.sqlite')!=json.loads(manifest.index_costs[scale])['lookup_sha256']:raise ProtocolError('REPLAY_LOOKUP_HASH')
             stores[int(scale)]=ShardedMemoryStore(root)
-        with (folder/'tasks.jsonl').open() as f:
+        with (folder/'tasks.jsonl').open(encoding='utf-8') as f:
             for line in f:
                 log=TaskRunLog.from_dict(json.loads(line));store=stores[log.dataset_scale_count]
                 truth=store.truth(log.task_id)
