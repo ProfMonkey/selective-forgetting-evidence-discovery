@@ -1,0 +1,9 @@
+Using Python 3.11.17 environment at: /workspace/scratch/21b6407fe524/.venv311
+Resolved 1 package in 2ms
+   Building selective-forgetting-evidence-platform @ file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery
+      Built selective-forgetting-evidence-platform @ file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery
+Prepared 1 package in 187ms
+Uninstalled 1 package in 0.37ms
+Installed 1 package in 1ms
+ - selective-forgetting-evidence-platform==0.2.1 (from file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery)
+ + selective-forgetting-evidence-platform==0.2.2 (from file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery)

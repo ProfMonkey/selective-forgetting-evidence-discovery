@@ -49,3 +49,9 @@ K依旧为本任务首次合法打开数上限。用满但无超额请求=comple
 报告各组保留scale/K/seed；难度和干扰分层也保留这些键。seed重复对确定性桩只作配置独立性检查，不宣称随机鲁棒性。没有把不同桩、规模与预算做总排名。
 
 实验运行恢复仍未实现：中断目录保留，partial/running日志不作为完整结果。生成checkpoint是另一个功能。测试集调参后须新实验版本；旧结果与本版不混排。
+
+## v0.2.2 报告与失败诊断补充
+
+既有数据、验证器、预算与schema协议仍为0.2.1。report_v0.2.2同时汇总`positive_support_exists_rate`与`raw_positive_support_exists_rate`，以及显式目标否定/正向支持与目标否定并存的原始、计分比率。所有这些比率以组内全部排程任务为分母；计分结果继续将crash/timeout/illegal_access记false。候选冲突检查仅覆盖alias规范化后的目标not_link，不能据此宣称整个关系集合一致。方法可提交全部O，无须先筛矛盾；阶段二不补读C外证据。公式、人工预期与版本比较见[修正记录](../revision-022/REVISION.md)。
+
+运行setup、执行或持久化异常会在独立尝试目录保存failure.json；有manifest时标incomplete，report拒绝。SQLite构建必须关闭连接、通过完整性与文件身份检查再发布；失败临时库和唯一诊断保留，不自动清除后重试。报告SQL失败亦保留临时库与诊断，后续明确拒绝复用。整盘不可写或SIGKILL无法保证诊断落盘，未完成manifest仍拒绝；不承诺掉电/多写者耐久性。历史两次异常的根因仍未确认。

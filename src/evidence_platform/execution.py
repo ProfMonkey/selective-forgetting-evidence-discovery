@@ -106,6 +106,8 @@ def run_experiment(frozen_file,datasets_root,output_root):
     config,cfg=load_frozen(frozen_file);root=Path(datasets_root);indexes={};stores={};hashes={};costs={}
     from .methods.registry import resolve
     identity,_=resolve(config.method_name,config.method_version,config.method_parameters)
+    run_id=uuid.uuid4().hex;out=Path(output_root)/run_id;out.mkdir(parents=True,exist_ok=False)
+    manifest=None
     try:
         for scale in config.dataset_scales:
             folder=root/str(scale);validate(folder)
@@ -114,7 +116,6 @@ def run_experiment(frozen_file,datasets_root,output_root):
             if dataset_info['generation_mode']!=config.dataset_mode:raise ProtocolError('DATASET_MODE_MISMATCH')
             indexes[scale]=DiskRetrievalIndex(folder,config.index_protocol);stores[scale]=ShardedMemoryStore(folder)
             hashes[str(scale)]=file_hash(folder/'dataset_manifest.json');costs[str(scale)]=json.dumps(read_json(folder/'index_manifest.json'),sort_keys=True)
-        run_id=uuid.uuid4().hex;out=Path(output_root)/run_id;out.mkdir(parents=True,exist_ok=False)
         atomic_json(out/'frozen_config.json',read_json(frozen_file))
         schedule={str(s):stores[s].manifest.task_splits[config.task_split] for s in config.dataset_scales}
         atomic_json(out/'task_schedule.json',schedule)
@@ -154,6 +155,15 @@ def run_experiment(frozen_file,datasets_root,output_root):
         from .reporting import report
         report(out)
         return out
+    except BaseException as exc:
+        from .persistence import save_failure
+        save_failure(out,'run',exc,[out/'tasks.jsonl',out/'events.jsonl'])
+        if manifest is not None:
+            manifest.status='incomplete';manifest.ended_utc=utc()
+            manifest.environment['failure_diagnostic']='failure.json'
+            try:atomic_json(out/'run_manifest.json',manifest.to_dict())
+            except OSError as diagnostic_error:exc.add_note('Manifest failure status could not be persisted: '+repr(diagnostic_error))
+        raise
     finally:
         for x in indexes.values():x.close()
         for x in stores.values():x.close()

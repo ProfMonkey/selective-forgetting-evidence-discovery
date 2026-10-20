@@ -2,11 +2,15 @@
 
 Research infrastructure for indirect evidence discovery in long-term memory selective forgetting.
 
-## 当前版本：平台 v0.2.1 修正版
+## 当前版本：平台 v0.2.2（报告与持久化补强）
 
 目标仓库：**ProfMonkey/selective-forgetting-evidence-discovery**（Private）。任务分支：`work/platform-foundation-v0-1`，已有草稿 PR #1。本版只修正平台和验收接口，未接入或排名正式搜索算法。
 
 搜索方法只做阶段一召回，独立验证器在阶段一结束后裁判。O 为合法打开集合，C 为最近一次显式提交的合法候选集合，始终 C⊆O；Recall 用 O，覆盖与验证用 C。异常不会把 O 自动变成 C。
+
+本轮变化、独立人工预期、两次历史故障调查与可比性：[v0.2.2 修正记录](docs/revision-022/REVISION.md)。数据、验证器及预算协议仍为0.2.1；报告格式显式标记0.2.2。
+
+`positive_support_exists`报告C内正向支持子集；`goal_denial_present`仅检测显式目标否定；`candidate_conflicted`为两者并存，不代表全局关系冲突检查。报告分别汇总原始诊断和异常零计分结果，旧`verification_success`不改义。
 
 ## 从零运行
 
@@ -19,7 +23,7 @@ python -m pip install -r requirements-test.lock
 python -m pip install --no-build-isolation -e .
 python -m pytest -q
 python scripts/contract_lint.py
-python scripts/acceptance_revision.py --root artifacts/acceptance-021-001
+python scripts/acceptance_revision.py --root artifacts/acceptance-022-001
 ```
 
 Python 3.11/3.12，stdlib运行时，SQLite FTS5；不需要GPU、Docker、外部数据库或模型服务。验收根目录必须不存在；旧数据和日志不会被覆盖。

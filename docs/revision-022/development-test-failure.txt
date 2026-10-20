@@ -1,0 +1,39 @@
+...............F                                                         [100%]
+=================================== FAILURES ===================================
+____________ test_report_has_raw_and_scored_positive_metrics[True] _____________
+
+ready = (PosixPath('/tmp/pytest-of-root/pytest-26/test_report_has_raw_and_scored1/datasets/1000'), PosixPath('/tmp/pytest-of-r...ort_has_raw_and_scored1/frozen.json'), PosixPath('/tmp/pytest-of-root/pytest-26/test_report_has_raw_and_scored1/runs'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fa7d6bc7410>
+crash = True
+
+    @pytest.mark.parametrize('crash',[False,True])
+    def test_report_has_raw_and_scored_positive_metrics(ready,monkeypatch,crash):
+        import evidence_platform.execution as execution
+        root,frozen,runs=ready
+        if crash:
+>           freeze(ExperimentConfig('raw-vs-scored',[1000],[10],[1]),frozen)
+
+tests/test_revision_022.py:124:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src/evidence_platform/config.py:42: in freeze
+    with Path(filename).open('xb') as f:f.write(canonical(envelope))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = PosixPath('/tmp/pytest-of-root/pytest-26/test_report_has_raw_and_scored1/frozen.json')
+mode = 'xb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileExistsError: [Errno 17] File exists: '/tmp/pytest-of-root/pytest-26/test_report_has_raw_and_scored1/frozen.json'
+
+/root/.local/share/uv/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/pathlib.py:1044: FileExistsError
+=========================== short test summary info ============================
+FAILED tests/test_revision_022.py::test_report_has_raw_and_scored_positive_metrics[True]
+1 failed, 15 passed in 5.67s

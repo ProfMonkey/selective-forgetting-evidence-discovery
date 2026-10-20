@@ -24,9 +24,9 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install -r requirements-test.lock
       - run: python -m pip install --no-build-isolation -e .
-      - run: python scripts/acceptance_revision.py --root artifacts/ci-acceptance-021
+      - run: python scripts/acceptance_revision.py --root artifacts/ci-acceptance-022
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: platform-acceptance
-          path: artifacts/ci-acceptance-021
+          path: artifacts/ci-acceptance-022

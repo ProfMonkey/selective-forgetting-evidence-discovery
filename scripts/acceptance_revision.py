@@ -1,4 +1,4 @@
-"""v0.2.1 real acceptance, kept separate from historical v0.2.0 runs."""
+"""v0.2.2 report/persistence acceptance, kept separate from historical v0.2.0 runs."""
 import argparse
 import json
 import time
@@ -26,7 +26,7 @@ def main():
     run_records=[];trajectories=[]
     for name in ('DummySearchMethod','TailAcceptanceStub'):
         frozen=a.root/(name+'-frozen.json')
-        config=ExperimentConfig('v021_interface_acceptance',[1000,10000,100000],[2,10],[20261020],method_name=name)
+        config=ExperimentConfig('v022_interface_acceptance',[1000,10000,100000],[2,10],[20261020],method_name=name)
         freeze(config,frozen);out=run_experiment(frozen,datasets,a.root/'runs')
         first=read_json(out/'report.json');assert first==report(out)
         replay=replay_verification(out,datasets)

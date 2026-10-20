@@ -3,6 +3,7 @@ import json
 import sqlite3
 import time
 from pathlib import Path
+from .persistence import diagnose_build
 from .generator import validate
 from .contracts.schemas import MemoryRecord, DatasetManifest, PublicTaskView, HiddenTaskTruth
 from .contracts.constants import VERSIONS, ProtocolError
@@ -27,21 +28,28 @@ class ShardedMemoryStore:
         return HiddenTaskTruth.from_dict(json.loads(row[0]))
     def close(self): self.db.close()
 
+@diagnose_build
 def build_lookup(root):
     root=Path(root); validate(root); temp=root/'lookup.sqlite.tmp'
-    if temp.exists(): temp.unlink()
+    if temp.exists(): raise ProtocolError('PARTIAL_LOOKUP_EXISTS')
     db=sqlite3.connect(temp)
-    db.executescript('CREATE TABLE locations(memory_id TEXT PRIMARY KEY,shard TEXT,offset_bytes INTEGER,length_bytes INTEGER); CREATE TABLE tasks(task_id TEXT PRIMARY KEY,split TEXT,public_json TEXT,truth_json TEXT);')
-    m=DatasetManifest.from_dict(read_json(root/'dataset_manifest.json'))
-    for s in m.shards:
-        with (root/s.filename).open('rb') as f:
-            while True:
-                offset=f.tell(); line=f.readline()
-                if not line: break
-                row=MemoryRecord.from_dict(json.loads(line))
-                db.execute('INSERT INTO locations VALUES(?,?,?,?)',(row.memory_id,s.filename,offset,len(line)))
+    initial_identity=(temp.stat().st_dev,temp.stat().st_ino)
+    try:
+        db.executescript('CREATE TABLE locations(memory_id TEXT PRIMARY KEY,shard TEXT,offset_bytes INTEGER,length_bytes INTEGER); CREATE TABLE tasks(task_id TEXT PRIMARY KEY,split TEXT,public_json TEXT,truth_json TEXT);')
+        m=DatasetManifest.from_dict(read_json(root/'dataset_manifest.json'))
+        for s in m.shards:
+            with (root/s.filename).open('rb') as f:
+                while True:
+                    offset=f.tell(); line=f.readline()
+                    if not line: break
+                    row=MemoryRecord.from_dict(json.loads(line))
+                    db.execute('INSERT INTO locations VALUES(?,?,?,?)',(row.memory_id,s.filename,offset,len(line)))
+            db.commit()
+        with (root/'tasks.jsonl').open() as p,(root/'truth.jsonl').open() as h:
+            for pub,truth in zip(p,h):
+                v=json.loads(pub); db.execute('INSERT INTO tasks VALUES(?,?,?,?)',(v['public']['task_id'],v['split'],json.dumps(v['public']),truth))
         db.commit()
-    with (root/'tasks.jsonl').open() as p,(root/'truth.jsonl').open() as h:
-        for pub,truth in zip(p,h):
-            v=json.loads(pub); db.execute('INSERT INTO tasks VALUES(?,?,?,?)',(v['public']['task_id'],v['split'],json.dumps(v['public']),truth))
-    db.commit(); db.close(); temp.replace(root/'lookup.sqlite')
+        if db.execute('PRAGMA integrity_check').fetchone()[0]!='ok':raise ProtocolError('SQLITE_INTEGRITY')
+    finally:db.close()
+    if (temp.stat().st_dev,temp.stat().st_ino)!=initial_identity:raise ProtocolError('SQLITE_FILE_REPLACED')
+    temp.replace(root/'lookup.sqlite')

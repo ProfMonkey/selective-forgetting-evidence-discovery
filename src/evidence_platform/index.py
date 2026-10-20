@@ -4,25 +4,32 @@ import re
 import sqlite3
 import time
 from pathlib import Path
+from .persistence import diagnose_build
 from .contracts.schemas import IndexProtocol,DatasetManifest,MemoryRecord
 from .contracts.constants import VERSIONS, ProtocolError
 from .util import file_hash,read_json,atomic_json,digest
 from .storage import build_lookup
 
+@diagnose_build
 def build_index(root,protocol=None):
     root=Path(root); protocol=protocol or IndexProtocol(); start=time.perf_counter()
-    build_lookup(root)
     filename=root/'retrieval.sqlite.tmp'
-    if filename.exists(): filename.unlink()
+    if filename.exists(): raise ProtocolError('PARTIAL_INDEX_EXISTS')
+    build_lookup(root)
     db=sqlite3.connect(filename)
-    db.execute('CREATE VIRTUAL TABLE docs USING fts5(memory_id UNINDEXED,text,tokenize="unicode61")')
-    manifest=DatasetManifest.from_dict(read_json(root/'dataset_manifest.json'))
-    for s in manifest.shards:
-        with (root/s.filename).open() as f:
-            for line in f:
-                row=MemoryRecord.from_dict(json.loads(line)); db.execute('INSERT INTO docs(memory_id,text) VALUES(?,?)',(row.memory_id,row.text))
-        db.commit()
-    db.close(); filename.replace(root/'retrieval.sqlite')
+    initial_identity=(filename.stat().st_dev,filename.stat().st_ino)
+    try:
+        db.execute('CREATE VIRTUAL TABLE docs USING fts5(memory_id UNINDEXED,text,tokenize="unicode61")')
+        manifest=DatasetManifest.from_dict(read_json(root/'dataset_manifest.json'))
+        for s in manifest.shards:
+            with (root/s.filename).open() as f:
+                for line in f:
+                    row=MemoryRecord.from_dict(json.loads(line)); db.execute('INSERT INTO docs(memory_id,text) VALUES(?,?)',(row.memory_id,row.text))
+            db.commit()
+        if db.execute('PRAGMA integrity_check').fetchone()[0]!='ok':raise ProtocolError('SQLITE_INTEGRITY')
+    finally:db.close()
+    if (filename.stat().st_dev,filename.stat().st_ino)!=initial_identity:raise ProtocolError('SQLITE_FILE_REPLACED')
+    filename.replace(root/'retrieval.sqlite')
     meta={'index_version':VERSIONS['index'],'dataset_manifest_sha256':file_hash(root/'dataset_manifest.json'),
           'protocol':protocol.to_dict(),'build_elapsed_ms':(time.perf_counter()-start)*1000,
           'index_disk_bytes':(root/'retrieval.sqlite').stat().st_size,

@@ -77,3 +77,7 @@ S1各split类型覆盖但每型仅1实例，interface_acceptance；正式method_
 1. 哈希/排程/事件/ledger核对：发现损坏、重复、缺失和不一致，不能证明原计算正确。
 2. report：由日志重新算统计，并用归档C正文/归档真值重新核对raw和计分判定；这是自校验。
 3. replay：绑定原始dataset_manifest、lookup与独立读取的真值；仅把原C作为判定证据；重新判定并比较。数据完整性校验会流式扫描全库其它记录，不用于补足证明。replay的candidate_record_read_count统计送入重放判定的C记录总次数；supplemental_memory_read_count统计额外补充给验证器的记录数，不是包含完整性校验在内的所有物理I/O。缺少原始数据时只能做前两层，不能宣称独立原始数据重放。同步修改哈希仍不能让错误判定通过重放。
+
+### v0.2.2 报告澄清（原验证定义保持）
+
+positive_support_exists仅指C内存在支持全部目标的结构化正向子集，不断言现实目标为真；goal_denial_present仅检测alias规范化后的显式目标not_link。candidate_conflicted=positive_support_exists AND goal_denial_present，不代表整个集合所有关系冲突。旧verification_success仍要求正向支持且无目标否定。方法不负责提前筛除矛盾。report_v0.2.2分别汇总raw与异常计分结果，分母是组内全部任务数；crash/timeout/illegal_access计分为false，原始诊断不取消失败计分。详见docs/revision-022/REVISION.md。

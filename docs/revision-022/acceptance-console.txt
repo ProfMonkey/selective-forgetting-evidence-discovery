@@ -1,0 +1,6 @@
+{"scale": 1000, "generated_and_indexed": true, "task_count": 36}
+{"scale": 10000, "generated_and_indexed": true, "task_count": 144}
+{"scale": 100000, "generated_and_indexed": true, "task_count": 1224}
+{"method_name": "DummySearchMethod", "run_directory": "/tmp/evidence-v022-acceptance/runs/8c74f3410c9c48e78526299c3567d349", "task_count": 936, "statistics_recomputed_equal": true, "verification_replay": {"verification_replay": "original_bound_dataset_and_truth", "task_count": 936, "candidate_record_read_count": 3432, "all_matched": true, "verifier_version": "verifier_v0.2.1", "supplemental_memory_read_count": 0}}
+{"method_name": "TailAcceptanceStub", "run_directory": "/tmp/evidence-v022-acceptance/runs/239cada4d6c84d69ac1d7b0c331e1df7", "task_count": 936, "statistics_recomputed_equal": true, "verification_replay": {"verification_replay": "original_bound_dataset_and_truth", "task_count": 936, "candidate_record_read_count": 2964, "all_matched": true, "verifier_version": "verifier_v0.2.1", "supplemental_memory_read_count": 0}}
+{"completed": true, "task_run_count": 1872, "record": "/tmp/evidence-v022-acceptance/acceptance_record.json"}

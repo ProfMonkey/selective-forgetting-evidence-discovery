@@ -9,7 +9,9 @@ from .config import load_frozen
 from .util import read_json,atomic_json,digest,file_hash
 
 def report(folder):
-    folder=Path(folder);m=RunManifest.from_dict(read_json(folder/'run_manifest.json'))
+    folder=Path(folder)
+    if (folder/'failure.json').exists():raise ProtocolError('INCOMPLETE_RUN')
+    m=RunManifest.from_dict(read_json(folder/'run_manifest.json'))
     config,cfg=load_frozen(folder/'frozen_config.json')
     from .methods.registry import resolve
     expected_identity,_=resolve(config.method_name,config.method_version,config.method_parameters)
@@ -20,9 +22,10 @@ def report(folder):
     if file_hash(folder/'task_schedule.json')!=m.environment.get('task_schedule_sha256'):raise ProtocolError('SCHEDULE_HASH')
     from .audit import audit_run
     if audit_run(folder)!=m.actual_task_count:raise ProtocolError('AUDIT_TASK_COUNT')
-    db=sqlite3.connect(folder/'report.sqlite.tmp')
+    if (folder/'report.sqlite.tmp').exists():raise ProtocolError('PARTIAL_REPORT_EXISTS')
+    db=sqlite3.connect(folder/'report.sqlite.tmp');finished=False
     try:
-        db.executescript('DROP TABLE IF EXISTS rows; CREATE TABLE rows(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,status TEXT,recall REAL,success INTEGER,coverage INTEGER,opened INTEGER,candidates INTEGER,calls INTEGER,elapsed REAL,recoverable INTEGER,difficulty TEXT,interference TEXT,peak INTEGER,PRIMARY KEY(scale,k,seed,task));')
+        db.executescript('DROP TABLE IF EXISTS rows; CREATE TABLE rows(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,status TEXT,recall REAL,success INTEGER,coverage INTEGER,opened INTEGER,candidates INTEGER,calls INTEGER,elapsed REAL,recoverable INTEGER,difficulty TEXT,interference TEXT,peak INTEGER,positive INTEGER,raw_positive INTEGER,denial INTEGER,raw_denial INTEGER,conflicted INTEGER,raw_conflicted INTEGER,PRIMARY KEY(scale,k,seed,task));')
         db.execute('CREATE TEMP TABLE expected(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,PRIMARY KEY(scale,k,seed,task))')
         schedule=read_json(folder/'task_schedule.json')
         for scale in config.dataset_scales:
@@ -43,7 +46,7 @@ def report(folder):
                 expected_coverage=any(set(s)<=set(row.candidate_memory_ids) for s in row.hidden_truth.supports) and row.status not in ('crash','timeout','illegal_access')
                 if row.verification.complete_evidence_coverage!=expected_coverage:raise ProtocolError('COVERAGE_RECOMPUTE')
                 if row.dataset_scale_count not in config.dataset_scales or row.open_budget_count not in config.open_budgets or row.seed not in config.seeds:raise ProtocolError('UNDECLARED_COMBINATION')
-                db.execute('INSERT INTO rows VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(row.dataset_scale_count,row.open_budget_count,row.seed,row.task_id,row.status,row.evidence_recall_at_k,int(row.verification.verification_success),int(row.verification.complete_evidence_coverage),row.ledger.opened_unique_count,len(row.candidate_memory_ids),row.ledger.retrieval_call_count,row.elapsed_ms,int(row.recoverable),row.tags['difficulty'],row.tags['interference'],row.worker_peak_memory_bytes))
+                db.execute('INSERT INTO rows VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(row.dataset_scale_count,row.open_budget_count,row.seed,row.task_id,row.status,row.evidence_recall_at_k,int(row.verification.verification_success),int(row.verification.complete_evidence_coverage),row.ledger.opened_unique_count,len(row.candidate_memory_ids),row.ledger.retrieval_call_count,row.elapsed_ms,int(row.recoverable),row.tags['difficulty'],row.tags['interference'],row.worker_peak_memory_bytes,int(row.verification.positive_support_exists),int(row.raw_verification.positive_support_exists),int(row.verification.goal_denial_present),int(row.raw_verification.goal_denial_present),int(row.verification.candidate_conflicted),int(row.raw_verification.candidate_conflicted)))
         db.commit()
         if count!=m.expected_task_count or count!=m.actual_task_count:raise ProtocolError('RUN_TASK_COUNT')
         missing=db.execute('SELECT scale,k,seed,task FROM expected EXCEPT SELECT scale,k,seed,task FROM rows').fetchone()
@@ -61,7 +64,8 @@ def report(folder):
                     return db.execute(f'SELECT {field} FROM rows WHERE {where} ORDER BY {field} LIMIT 1 OFFSET ?',(*params,ix)).fetchone()[0]
                 rates={s.value+'_rate':db.execute(f'SELECT COUNT(*) FROM rows WHERE {where} AND status=?',(*params,s.value)).fetchone()[0]/v[0] for s in (Status.TIMEOUT,Status.CRASH,Status.BUDGET,Status.RESOURCE,Status.ILLEGAL)}
                 neg=db.execute(f"SELECT COUNT(*),COALESCE(SUM(success),0),COALESCE(SUM(CASE WHEN success=0 AND status IN ('completed','budget_exhausted','resource_limit') THEN 1 ELSE 0 END),0) FROM rows WHERE {where} AND recoverable=0",params).fetchone()
-                groups.append({'group':dict(zip(keys,params)),'task_count':v[0],'recall_denominator_count':v[1],
+                diagnostics=dict(zip(('positive_support_exists_rate','raw_positive_support_exists_rate','goal_denial_present_rate','raw_goal_denial_present_rate','candidate_conflicted_rate','raw_candidate_conflicted_rate'),db.execute(f'SELECT AVG(positive),AVG(raw_positive),AVG(denial),AVG(raw_denial),AVG(conflicted),AVG(raw_conflicted) FROM rows WHERE {where}',params).fetchone()))
+                groups.append({'group':dict(zip(keys,params)),'task_count':v[0],'diagnostic_denominator_count':v[0],**diagnostics,'recall_denominator_count':v[1],
                     'evidence_recall_at_k':v[2],'verification_success_rate':v[3],'complete_evidence_coverage_rate':v[4],
                     'opened_unique_count_mean':v[5],'candidate_memory_count_mean':v[6],'retrieval_call_count_mean':v[7],
                     'elapsed_ms_mean':v[8],'elapsed_ms_p50':percentile('elapsed',.5),'elapsed_ms_p95':percentile('elapsed',.95),
@@ -73,8 +77,14 @@ def report(folder):
             values=[r[0] for r in db.execute('SELECT AVG(success) FROM rows WHERE scale=? AND k=? GROUP BY seed',(scale,k))]
             avg=sum(values)/len(values)
             seeds.append({'dataset_scale_count':scale,'open_budget_count':k,'seed_count':len(values),'verification_success_rate_mean':avg,'population_sd':math.sqrt(sum((x-avg)**2 for x in values)/len(values)),'seed_min':min(values),'seed_max':max(values)})
-        value={'label':'INTERFACE ACCEPTANCE ONLY — NOT A FORMAL COMPARISON','method_identity':expected_identity.to_dict(),'verification_check_scope':'Archived candidate evidence self-check; use replay with dataset root for independently bound original data','seed_interpretation':'Deterministic stubs; repetitions are not stochastic robustness evidence','config_sha256':cfg,'task_count':count,'groups':groups,'seed_variability':seeds}
-        atomic_json(folder/'report.json',value);return value
-    except sqlite3.IntegrityError as e:raise ProtocolError('DUPLICATE_TASK_LOG') from e
+        value={'label':'INTERFACE ACCEPTANCE ONLY — NOT A FORMAL COMPARISON','report_version':'report_v0.2.2','diagnostic_scope':'positive: structured supporting subset in C; denial: explicit goal not_link after alias normalization; conflicted: positive AND denial, not whole-set consistency; raw retains failed-run diagnostics; unprefixed scores crash/timeout/illegal_access as false; denominator all scheduled tasks in group','method_identity':expected_identity.to_dict(),'verification_check_scope':'Archived candidate evidence self-check; use replay with dataset root for independently bound original data','seed_interpretation':'Deterministic stubs; repetitions are not stochastic robustness evidence','config_sha256':cfg,'task_count':count,'groups':groups,'seed_variability':seeds}
+        atomic_json(folder/'report.json',value);finished=True;return value
+    except BaseException as exc:
+        from .persistence import save_failure
+        import uuid
+        save_failure(folder,'report',exc,[folder/'report.sqlite.tmp'],f'report-failure-{uuid.uuid4().hex}.json')
+        if isinstance(exc,sqlite3.IntegrityError):raise ProtocolError('DUPLICATE_TASK_LOG') from exc
+        raise
     finally:
-        db.close();(folder/'report.sqlite.tmp').unlink(missing_ok=True)
+        db.close()
+        if finished:(folder/'report.sqlite.tmp').unlink(missing_ok=True)
