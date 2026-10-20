@@ -7,11 +7,12 @@ from .transport import Channel,FrameLimit
 class RemoteProxy:
     def __init__(self,channel,token):self.channel=channel;self.token=token
     def call(self,operation,**args):
-        self.channel.send({'token':self.token,'operation':operation,'args':args});answer=self.channel.receive()
+        self.channel.send({'token':self.token,'operation':operation,'args':args,'peak_memory_bytes':peak_memory_bytes()});answer=self.channel.receive()
         if 'error' in answer:
             errors={'BudgetExceeded':BudgetExceeded,'KeyError':KeyError,'ResourceLimit':ResourceLimit,'IllegalAccess':IllegalAccess}
             raise errors.get(answer['error'],IllegalAccess)(answer['error'])
         return answer['value']
+    def trace(self,**values):return self.call('trace',**values)
     def search(self,query,limit,offset=0):return self.call('search',query=query,limit=limit,offset=offset)
     def open(self,memory_id):return MemoryRecord.from_dict(self.call('open',memory_id=memory_id))
     def submit(self,candidate_memory_ids):return self.call('submit',candidate_memory_ids=candidate_memory_ids)

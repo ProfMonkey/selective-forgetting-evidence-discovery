@@ -7,6 +7,7 @@ from .tail_stub import TailAcceptanceStub
 from .direct_retrieval import DirectRetrievalBaseline
 from .association_expansion import AssociationExpansionBaseline
 from .recursive_association import RecursiveAssociationSearch
+from .spindle import SpindleSearch
 
 @dataclass(frozen=True)
 class Registration:
@@ -16,6 +17,12 @@ class Registration:
     ranges: dict[str,tuple[int,int]]
 
 REGISTRY = {
+    'SpindleSearch': Registration(SpindleSearch,'0.1.0',
+        {'bridge_priority':1,'directional':1,'fairness_interval':4,'page_size':20,
+         'max_queries':1000,'max_depth':32,'max_offset':1000,'blocked_open_ordinal':0},
+        {'bridge_priority':(0,1),'directional':(0,1),'fairness_interval':(1,100),
+         'page_size':(1,100),'max_queries':(1,1000),'max_depth':(0,100),
+         'max_offset':(0,1000000),'blocked_open_ordinal':(0,10000)}),
     'RecursiveAssociationSearch': Registration(RecursiveAssociationSearch,'0.1.0',
         {'recursive':1,'relation_filter':1,'seed_count':2,'page_size':20,
          'max_queries':200,'max_depth':32,'max_offset':1000},

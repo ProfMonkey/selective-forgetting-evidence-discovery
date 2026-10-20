@@ -1,8 +1,13 @@
 from __future__ import annotations
+from functools import lru_cache
 from dataclasses import dataclass, field, fields, asdict
 from typing import get_type_hints, get_origin, get_args, Union
 from types import UnionType
 from .constants import VERSIONS, Status, ProtocolError
+
+@lru_cache(maxsize=None)
+def _hints(cls):
+    return get_type_hints(cls)
 
 def _check(value, hint):
     origin, args = get_origin(hint), get_args(hint)
@@ -18,7 +23,7 @@ class Model:
     schema_version: str = VERSIONS['schema']
     def __post_init__(self):
         if self.schema_version != VERSIONS['schema']: raise ProtocolError('SCHEMA_VERSION')
-        for name,hint in get_type_hints(type(self)).items():
+        for name,hint in _hints(type(self)).items():
             if not _check(getattr(self,name),hint): raise ProtocolError(f'SCHEMA_TYPE:{name}')
             if name.endswith(('_count','_ms','_bytes')) and getattr(self,name) < 0: raise ProtocolError(f'NEGATIVE:{name}')
     def to_dict(self): return asdict(self)
@@ -26,7 +31,7 @@ class Model:
     def from_dict(cls, data):
         if type(data) is not dict or set(data)-{f.name for f in fields(cls)}: raise ProtocolError('SCHEMA_FIELDS')
         values = dict(data)
-        for name,hint in get_type_hints(cls).items():
+        for name,hint in _hints(cls).items():
             if name in values and isinstance(hint,type) and issubclass(hint,Model): values[name]=hint.from_dict(values[name])
             if name in values and get_origin(hint) is list:
                 h=get_args(hint)[0]
