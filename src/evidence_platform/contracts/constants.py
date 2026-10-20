@@ -1,5 +1,5 @@
 from enum import StrEnum
-VERSION = '0.2.3'
+VERSION = '0.2.4'
 VERSIONS = {name: f'{name}_v{VERSION}' for name in (
     'schema', 'dataset', 'generator', 'template', 'truth', 'access', 'index', 'metric', 'verifier')}
 SCALES = (1000, 10000, 100000, 1000000, 10000000)
