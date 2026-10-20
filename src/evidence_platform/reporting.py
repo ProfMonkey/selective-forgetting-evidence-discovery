@@ -21,8 +21,9 @@ def report(folder):
     for name in ('tasks','events'):
         if file_hash(folder/(name+'.jsonl'))!=m.environment.get(name+'_sha256'):raise ProtocolError('LOG_HASH')
     if file_hash(folder/'task_schedule.json')!=m.environment.get('task_schedule_sha256'):raise ProtocolError('SCHEDULE_HASH')
-    from .audit import audit_run
+    from .audit import audit_run,audit_log_checkpoint
     if audit_run(folder)!=m.actual_task_count:raise ProtocolError('AUDIT_TASK_COUNT')
+    if audit_log_checkpoint(folder)['task_count']!=m.actual_task_count:raise ProtocolError('LOG_CHECKPOINT_TASK_COUNT')
     if (folder/'report.sqlite.tmp').exists():raise ProtocolError('PARTIAL_REPORT_EXISTS')
     db=sqlite3.connect(folder/'report.sqlite.tmp');finished=False
     try:
