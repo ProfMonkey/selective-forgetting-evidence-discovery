@@ -3,7 +3,8 @@ import json
 from pathlib import Path
 from .contracts.constants import VERSIONS,ProtocolError
 from .contracts.schemas import RunManifest,TaskRunLog
-from .contracts.metric_definitions import scored_verification
+from .contracts.metric_definitions import (scored_verification, evidence_recall,
+    submitted_candidate_recall, submitted_candidate_precision, complete_support_set_recall)
 from .generator import validate
 from .storage import ShardedMemoryStore
 from .verifier import StructuralVerifier
@@ -45,8 +46,18 @@ def replay_verification(folder,datasets_root):
                     raise ProtocolError('REPLAY_EVIDENCE_BINDING')
                 actual=StructuralVerifier().verify(candidates,truth)
                 if actual!=log.raw_verification or scored_verification(actual,log.status)!=log.verification:raise ProtocolError('REPLAY_VERIFICATION_MISMATCH')
+                metrics = {
+                    'evidence_recall_at_k': evidence_recall(log.opened_memory_ids,truth,log.status),
+                    'submitted_candidate_recall': submitted_candidate_recall(log.candidate_memory_ids,truth,log.status),
+                    'submitted_candidate_precision': submitted_candidate_precision(log.candidate_memory_ids,truth,log.status),
+                    'complete_support_set_recall': complete_support_set_recall(log.candidate_memory_ids,truth,log.status),
+                }
+                for name,value in metrics.items():
+                    if getattr(log,name)!=value:raise ProtocolError('REPLAY_METRIC_MISMATCH:'+name)
                 count+=1
         if count!=manifest.expected_task_count:raise ProtocolError('REPLAY_TASK_COUNT')
+        from .audit import audit_run
+        if audit_run(folder)!=count:raise ProtocolError('REPLAY_EVENT_TASK_COUNT')
         result={'verification_replay':'original_bound_dataset_and_truth','task_count':count,'candidate_record_read_count':opened_count,
                 'all_matched':True,'verifier_version':VERSIONS['verifier'],'supplemental_memory_read_count':0}
         atomic_json(folder/'verification_replay.json',result);return result
