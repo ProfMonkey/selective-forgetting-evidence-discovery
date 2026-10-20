@@ -6,7 +6,7 @@ Research infrastructure for indirect evidence discovery in long-term memory sele
 
 目标仓库：**ProfMonkey/selective-forgetting-evidence-discovery**（Private）。任务分支：`work/platform-foundation-v0-1`，已有草稿 PR #1。本版只修正平台和验收接口，未接入或排名正式搜索算法。
 
-搜索方法只做阶段一召回，独立验证器在阶段一结束后裁判。O 为合法打开集合，C 为最近一次显式提交的合法候选集合，始终 C⊆O；Recall 用 O，覆盖与验证用 C。异常不会把 O 自动变成 C。
+搜索方法只做阶段一召回，独立验证器在阶段一结束后裁判。O 为合法打开集合，C 为最近一次显式提交的合法候选集合，始终 C⊆O；冻结字段 evidence_recall_at_k 用 O，覆盖与验证用 C。后续研究主指标使用 C 的新口径，尚未接入冻结评估；见 [统一契约 v1.0](docs/research/UNIFIED_CONTRACT_v1.md)。异常不会把 O 自动变成 C。
 
 v0.2.4 进一步修复了可由公开 seed 枚举的实体 ID，并改为私有密钥派生；同时将日志改为任务级耐久提交和报告端检查点链复核。生成 v0.2.4 数据时，若要在另一目录精确重建，必须保存私有 `--identifier-key-file`，不得把它交给方法或放入公开数据包。详见 [v0.2.4 修正记录](docs/revision-024/REVISION.md)。v0.2.3 记录保留在 [revision-023](docs/revision-023/REVISION.md)。
 

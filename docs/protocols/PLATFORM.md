@@ -1,5 +1,7 @@
 # 平台 v0.2.1 接口与运行规则
 
+> 后续研究语义和新指标登记见 [统一契约 v1.0](../research/UNIFIED_CONTRACT_v1.md)。本页描述冻结运行行为；新增 C 召回、precision、支持组合召回尚未接入，不改变旧 O 召回字段。
+
 契约唯一来源为 contracts 下的 schema/constants/access_protocol/metric_definitions 与 terminology.md。保留阶段一召回、阶段二独立验证边界。合成三元组直接存在正文中，词汇前缀变化不代表同义改写或自然语言语义检索。
 
 ## 模块与输入输出
