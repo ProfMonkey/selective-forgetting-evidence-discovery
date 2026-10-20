@@ -7,7 +7,7 @@ from evidence_platform.contracts.schemas import *
 from evidence_platform.contracts.constants import ProtocolError,VERSIONS,Status
 from evidence_platform.contracts.access_protocol import AccessGate,BudgetExceeded,IllegalAccess
 from evidence_platform.contracts.metric_definitions import evidence_recall
-from evidence_platform.generator import generate,validate,task_block,plan
+from evidence_platform.generator import generate,validate,task_block,plan,entity_id
 from evidence_platform.storage import ShardedMemoryStore
 from evidence_platform.index import build_index,DiskRetrievalIndex
 from evidence_platform.verifier import StructuralVerifier,entails
@@ -49,7 +49,7 @@ def test_schema_rejects(payload):
     with pytest.raises(ProtocolError):MemoryRecord.from_dict(payload)
 
 def test_models_roundtrip():
-    _,tasks=task_block(0,123)
+    _,tasks=task_block(0,123,'test-key-for-task-block-12345678901234567890')
     for task in tasks:assert Task.from_dict(task.to_dict())==task
     assert set(PublicTaskView('a','b').to_dict())=={'schema_version','task_id','query_text'}
     with pytest.raises(ProtocolError):BudgetLedger(-1)
@@ -83,7 +83,7 @@ def test_capability_run_scope_and_query_limits(dataset):
     assert index.search(task.query_text,10)==index.search(task.query_text,10)
 
 def test_recall_is_opened_not_submitted():
-    _,tasks=task_block(0,123);t=tasks[0].hidden
+    _,tasks=task_block(0,123,'test-key-for-task-block-12345678901234567890');t=tasks[0].hidden
     assert evidence_recall(t.gold_memory_ids,t,'completed')==1
     assert not StructuralVerifier().verify([],t).verification_success
     assert evidence_recall([],tasks[5].hidden,'completed') is None
@@ -91,7 +91,7 @@ def test_recall_is_opened_not_submitted():
 
 @pytest.mark.parametrize('kind',list(range(12)))
 def test_exhaustive_small_template_truth(kind):
-    rows,tasks=task_block(0,123);t=tasks[kind].hidden
+    rows,tasks=task_block(0,123,'test-key-for-task-block-12345678901234567890');t=tasks[kind].hidden
     # Enumerate every subset of that task's gold, blockers and local distractors.
     local=[r for r in rows.values() if r.memory_id in t.related_memory_ids]
     actual=[]
@@ -110,7 +110,7 @@ def test_exhaustive_small_template_truth(kind):
         assert verdict.complete_evidence_coverage and not verdict.verification_success
 
 def test_public_entity_ids_do_not_reveal_hidden_family_or_role():
-    rows,tasks=task_block(0,123)
+    rows,tasks=task_block(0,123,'test-key-for-task-block-12345678901234567890')
     alias=next(t for t in tasks if t.hidden.tags['interference']=='alias')
     endpoints={e for goal in alias.hidden.goal_edges for e in (goal.subject,goal.object)}
     bridge=next(r for r in rows.values() if r.memory_id in alias.hidden.related_memory_ids and '"alias"' in r.text)
@@ -121,22 +121,39 @@ def test_public_entity_ids_do_not_reveal_hidden_family_or_role():
     assert alias.hidden.instance_family_id not in alias.public.query_text
     assert not any(endpoint in bridge.text for endpoint in endpoints)
 
+def test_public_seed_cannot_reconstruct_private_keyed_entity_ids(tmp_path):
+    key='private-reproduction-key-123456789012345678901234567890'
+    root=tmp_path/'dataset';generate(root,1000,seed=73,identifier_key=key)
+    public=json.loads((root/'tasks.jsonl').read_text().splitlines()[0])['public']['query_text']
+    endpoint=next(token for token in public.split() if token.startswith('e_'))
+    # The old v0.2.3 construction let this exact enumeration recover the role.
+    assert endpoint not in {entity_id(str(73),task,role) for task in range(36) for role in range(5)}
+    manifest=read_json(root/'dataset_manifest.json')
+    assert key not in json.dumps(manifest)
+    assert manifest['independent_variables']['private_identifier_key_commitment'] != key
+    same=tmp_path/'same';generate(same,1000,seed=73,identifier_key=key)
+    assert file_hash(root/'dataset_manifest.json')==file_hash(same/'dataset_manifest.json')
+    different=tmp_path/'different';generate(different,1000,seed=73,identifier_key='other-private-key-123456789012345678901234567890')
+    assert file_hash(root/'tasks.jsonl')!=file_hash(different/'tasks.jsonl')
+
 @pytest.mark.parametrize('target',[1000000,10000000])
 def test_resume_at_s4_s5_plan_size(tmp_path,target):
     # Actual target plan, first 2 shards only; compare with uninterrupted identical prefix.
     a=tmp_path/'a';b=tmp_path/'b'
-    generate(a,target,stop_after_shards=1);generate(a,target,stop_after_shards=1)
-    generate(b,target,stop_after_shards=2)
+    key='test-key-for-prefix-123456789012345678901234567890'
+    generate(a,target,stop_after_shards=1,identifier_key=key);generate(a,target,stop_after_shards=1,identifier_key=key)
+    generate(b,target,stop_after_shards=2,identifier_key=key)
     assert read_json(a/'checkpoint.json')==read_json(b/'checkpoint.json')
     for name in ('mem-000000.jsonl','mem-000001.jsonl'):assert file_hash(a/name)==file_hash(b/name)
     assert plan(target)['memory_count']==target
 
 def test_complete_resume_no_gaps_and_nesting(tmp_path):
     a=tmp_path/'a';b=tmp_path/'b';c=tmp_path/'c'
-    generate(a,1000,stop_after_shards=2);generate(a,1000);generate(b,1000)
+    key='test-key-for-nesting-123456789012345678901234567890'
+    generate(a,1000,stop_after_shards=2,identifier_key=key);generate(a,1000,identifier_key=key);generate(b,1000,identifier_key=key)
     assert validate(a)==validate(b)
     assert file_hash(a/'dataset_manifest.json')==file_hash(b/'dataset_manifest.json')
-    generate(c,10000)
+    generate(c,10000,identifier_key=key)
     assert (a/'mem-000000.jsonl').read_bytes()==(c/'mem-000000.jsonl').read_bytes()
     with pytest.raises(ProtocolError):generate(a,1000,seed=1)
     state=read_json(a/'checkpoint.json');state['versions']['generator']='old'
