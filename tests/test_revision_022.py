@@ -178,7 +178,7 @@ def test_readonly_report_preserves_diagnostic_and_partial(ready,monkeypatch):
 def test_package_release_version_matches_installed_metadata():
     from importlib.metadata import version
     from evidence_platform import __version__
-    assert __version__==version("selective-forgetting-evidence-platform")=="0.2.3"
+    assert __version__==version("selective-forgetting-evidence-platform")=="0.2.4"
 
 def test_validation_rejects_empty_recovery_goals(tmp_path):
     root=tmp_path/'data';generate(root,1000)
