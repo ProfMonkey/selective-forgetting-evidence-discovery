@@ -39,8 +39,11 @@ def audit_run(folder):
                     break
             if candidates!=task.candidate_memory_ids:raise ProtocolError('CANDIDATE_RECONCILIATION')
             if opened!=set(task.opened_memory_ids):raise ProtocolError('OPENED_RECONCILIATION')
+            if task.ledger.open_budget_count!=task.open_budget_count:raise ProtocolError('LEDGER_BUDGET')
+            if len(opened)>task.open_budget_count:raise ProtocolError('OPEN_BUDGET_EXCEEDED')
             for name,v in counters.items():
                 if getattr(task.ledger,name)!=v:raise ProtocolError('LEDGER_RECONCILIATION:'+name)
             count+=1
         if events.readline():raise ProtocolError('EXTRA_EVENTS')
     return count
+
