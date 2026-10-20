@@ -30,7 +30,7 @@ def audit_run(folder):
     count=0
     with (folder/'events.jsonl').open(encoding='utf-8') as events,(folder/'tasks.jsonl').open(encoding='utf-8') as logs:
         for line in logs:
-            task=TaskRunLog.from_dict(json.loads(line));opened=set();candidates=[];counters=dict.fromkeys(('duplicate_open_count','invalid_id_count','unauthorized_id_count','budget_rejection_count','retrieval_call_count','returned_candidate_count'),0)
+            task=TaskRunLog.from_dict(json.loads(line));opened=set();retrieved=[];retrieved_set=set();candidates=[];counters=dict.fromkeys(('duplicate_open_count','invalid_id_count','unauthorized_id_count','budget_rejection_count','retrieval_call_count','returned_candidate_count'),0)
             sequence=0
             while True:
                 event_line=events.readline()
@@ -44,13 +44,20 @@ def audit_run(folder):
                 if kind=='legal_open':
                     mid=event.payload['memory_id']
                     if mid in opened:raise ProtocolError('DOUBLE_CHARGE')
+                    if mid not in retrieved_set:raise ProtocolError('OPEN_BEFORE_RETRIEVAL')
                     opened.add(mid)
                 if kind=='duplicate_open':counters['duplicate_open_count']+=1
                 if kind=='invalid_id':counters['invalid_id_count']+=1
                 if kind=='illegal_access' and event.payload['error_code']=='UNAUTHORIZED_ID':counters['unauthorized_id_count']+=1
                 if kind=='budget_rejection':counters['budget_rejection_count']+=1
                 if kind=='retrieval_request':counters['retrieval_call_count']+=1
-                if kind=='retrieval':counters['returned_candidate_count']+=len(ast.literal_eval(event.payload['returned_candidates']))
+                if kind=='retrieval':
+                    hits=ast.literal_eval(event.payload['returned_candidates'])
+                    counters['returned_candidate_count']+=len(hits)
+                    for hit in hits:
+                        mid=hit['memory_id']
+                        if mid not in retrieved_set:
+                            retrieved_set.add(mid);retrieved.append(mid)
                 if kind=='candidate_submission':
                     candidates=ast.literal_eval(event.payload['candidate_memory_ids'])
                     if not set(candidates)<=opened:raise ProtocolError('SUBMISSION_BEFORE_OPEN')
@@ -59,6 +66,7 @@ def audit_run(folder):
                 if kind=='task_end':
                     if event.payload['status']!=task.status:raise ProtocolError('EVENT_STATUS')
                     break
+            if task.retrieved_memory_ids is not None and retrieved!=task.retrieved_memory_ids:raise ProtocolError('RETRIEVED_RECONCILIATION')
             if candidates!=task.candidate_memory_ids:raise ProtocolError('CANDIDATE_RECONCILIATION')
             if opened!=set(task.opened_memory_ids):raise ProtocolError('OPENED_RECONCILIATION')
             if task.ledger.open_budget_count!=task.open_budget_count:raise ProtocolError('LEDGER_BUDGET')
