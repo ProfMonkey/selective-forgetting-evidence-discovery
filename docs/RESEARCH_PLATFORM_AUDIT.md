@@ -38,8 +38,15 @@ Direct 在同一开发数据上从头运行两次，比较确定性的访问 ID�
 链接：https://github.com/ProfMonkey/selective-forgetting-evidence-discovery/actions/runs/39419775083
 
 本地测试通过不能替代 GitHub CI 通过。新 PR 的远程状态需要单独查看。
-同样，历史日志消失和 SQLite 只读异常的原始根因没有在本次得到证实；
-本次日志审计、注入测试和复算通过，仅证明这些当前路径通过检查，不能改写历史根因。
+本次最终复查也复现了“初次验收后日志比检查点短”：首轮 selection/all_relations
+和修订版 compression/no_recursion 各一处。原文件已隔离至各轮 quarantined_runs，
+INTEGRITY_INVALID.json 保存实际与期望哈希，不能作为有效结果使用。
+两处按原冻结配置分别重跑12和36条任务，所有确定性指标与原完整报告完全一致；
+新 run_index 指向替代运行，最终 archive_integrity.json 对全部有效运行重新检查并绑定原数据复算。
+
+这次定位到了“归档在初次检查以后失配”的检测缺口，已补全最终全局复核；
+但没有证据识别导致变短的写入者或底层原因，也没有证明能阻止所有未来外部损坏。
+历史 SQLite 只读异常的原始根因同样未确认。
 
 ## 结论使用边界
 

@@ -27,6 +27,9 @@ python -m scripts.research_cycle --root artifacts/research-cycle-002
 4. 验证：先保存代码哈希与选型文件，再生成新 seed 的 10k 数据；固定方法完成独立测试。
 
 `gates.json` 记录实际通过的批次；只有全部完成才产生 `completion.json`。
+结束前会再次检查所有此前运行的文件哈希、日志检查点并从绑定数据复算，
+以发现初次验收后发生的归档变化；任一失配会中止最终验收，不改写期望哈希。
+本次两轮交付还包含 archive_integrity.json 和 reconciliation.json，记录最终检查及异常重跑。
 没有远程 CI 通过状态时，本地测试通过不能表述为 GitHub CI 通过。
 
 ## 优先查看哪些文件
@@ -42,6 +45,7 @@ python -m scripts.research_cycle --root artifacts/research-cycle-002
 | `run_index.json` | 自动记录每次运行目录，避免手工抄运行 ID |
 | `*-preprocessing.json` | 生成、统一索引的时间与存储成本 |
 | `results_manifest.json` | 汇总文件的哈希绑定 |
+| `archive_integrity.json`、`reconciliation.json` | 所有有效运行的最终复核、原始异常与替代运行 |
 
 每个运行目录还包含 `summary.md`、`metrics.csv`、`cases.csv`、`trace.csv`、
 `export_manifest.json`，以及原平台的完整 `events.jsonl`、`tasks.jsonl`、

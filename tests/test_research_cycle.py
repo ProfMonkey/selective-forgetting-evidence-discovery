@@ -109,3 +109,10 @@ def test_full_scan_and_end_to_end_export_replay(tmp_path):
     assert all(r['status']=='completed' for r in cases)
     negative=[r for r in cases if r['kind'] in ('missing','same_name','false_meeting')]
     assert all(r['recall']=='' for r in negative)
+    from scripts.research_cycle import verify_archives
+    records=[{'run':str(run.relative_to(tmp_path)),
+              'dataset_root':str(datasets.relative_to(tmp_path))}]
+    assert verify_archives(tmp_path,records)['all_matched']
+    with (run/'events.jsonl').open('ab') as stream:stream.write(b'{}\n')
+    with pytest.raises(RuntimeError,match='RESULT_ARCHIVE_HASH'):
+        verify_archives(tmp_path,records)

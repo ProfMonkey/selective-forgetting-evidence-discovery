@@ -19,6 +19,29 @@ from evidence_platform.research_reporting import export_run,write_csv
 from evidence_platform.replay import replay_verification
 from evidence_platform.util import atomic_json,read_json,file_hash,digest
 
+
+def verify_archives(root,records):
+    """Recheck every earlier run immediately before final acceptance.
+
+    Per-run checks cannot detect later truncation. Never update old expected
+    hashes to make a damaged archive appear valid.
+    """
+    from evidence_platform.audit import audit_run,audit_log_checkpoint
+    checked=[]
+    for record in records:
+        run=Path(root)/record['run'];metadata=read_json(run/'export_manifest.json')
+        for section in ('source','exports'):
+            for name,expected in metadata[section].items():
+                if file_hash(run/name)!=expected:raise RuntimeError('RESULT_ARCHIVE_HASH:'+str(run/name))
+        checkpoint=audit_log_checkpoint(run)
+        if audit_run(run)!=checkpoint['task_count']:raise RuntimeError('RESULT_ARCHIVE_TASK_COUNT')
+        replay=replay_verification(run,Path(root)/record['dataset_root'])
+        checked.append({'run':record['run'],'task_count':checkpoint['task_count'],
+                        'replay_all_matched':replay['all_matched']})
+    value={'all_matched':True,'runs':checked,'task_count':sum(r['task_count'] for r in checked)}
+    atomic_json(Path(root)/'archive_integrity.json',value)
+    return value
+
 BASELINE_SHA='7c77dce73f9d440eace8e7618123bfd38f51fbdd'
 VARIANTS={
     'direct':('DirectRetrievalBaseline','1.0.0',{}),
@@ -127,6 +150,7 @@ def run_cycle(root,skip_tests=False,seed_base=20261021):
         if source_hash()!=frozen_source:raise RuntimeError('FROZEN_SOURCE_CHANGED')
         gate('4_independent_test',{'new_dataset_seed':seed_base+2,'source_unchanged':True,
                                  'all_runs_bound_replayed':True,'no_test_based_selection':True})
+        verify_archives(root,records)
         aggregate(root,records)
         atomic_json(root/'completion.json',{'status':'completed','gates':gates,
                     'elapsed_seconds':time.time()-started,'run_count':len(records)})
