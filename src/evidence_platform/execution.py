@@ -94,7 +94,10 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
         elif gate.denied:status=Status.BUDGET
     candidates=list(gate.candidates)
     if not raw:raw=list(gate.raw_candidates)
-    # The trusted parent binds archived candidate evidence to the canonical store.\n    # This leaves method access unchanged while ensuring replay compares identical\n    # source records after the worker and I/O service have exited.\n    verification_start=time.monotonic();records=[store.get(x) for x in candidates]
+    # The trusted parent binds archived candidate evidence to the canonical store.
+    # This leaves method access unchanged while ensuring replay compares identical
+    # source records after the worker and I/O service have exited.
+    verification_start=time.monotonic();records=[store.get(x) for x in candidates]
     raw_verification=StructuralVerifier().verify(records,truth)
     verification=scored_verification(raw_verification,status)
     verification_elapsed=(time.monotonic()-verification_start)*1000
