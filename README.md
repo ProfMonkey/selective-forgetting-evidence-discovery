@@ -2,13 +2,13 @@
 
 Research infrastructure for indirect evidence discovery in long-term memory selective forgetting.
 
-## 当前版本：平台 v0.2.3（证据与报告不变量补强）
+## 当前版本：平台 v0.2.4（私有实体 ID 与耐久日志）
 
 目标仓库：**ProfMonkey/selective-forgetting-evidence-discovery**（Private）。任务分支：`work/platform-foundation-v0-1`，已有草稿 PR #1。本版只修正平台和验收接口，未接入或排名正式搜索算法。
 
 搜索方法只做阶段一召回，独立验证器在阶段一结束后裁判。O 为合法打开集合，C 为最近一次显式提交的合法候选集合，始终 C⊆O；Recall 用 O，覆盖与验证用 C。异常不会把 O 自动变成 C。
 
-v0.2.3 修复实体 ID 的任务家族泄漏、空恢复目标的真值漏洞，以及离线报告的版本/预算账本交叉校验；这要求重新生成 v0.2.3 数据，旧数据会被版本门拒绝。详见 [v0.2.3 修正记录](docs/revision-023/REVISION.md)。此前报告和持久化调查记录保留在 [v0.2.2 修正记录](docs/revision-022/REVISION.md)。
+v0.2.4 进一步修复了可由公开 seed 枚举的实体 ID，并改为私有密钥派生；同时将日志改为任务级耐久提交和报告端检查点链复核。生成 v0.2.4 数据时，若要在另一目录精确重建，必须保存私有 `--identifier-key-file`，不得把它交给方法或放入公开数据包。详见 [v0.2.4 修正记录](docs/revision-024/REVISION.md)。v0.2.3 记录保留在 [revision-023](docs/revision-023/REVISION.md)。
 
 `positive_support_exists`报告C内正向支持子集；`goal_denial_present`仅检测显式目标否定；`candidate_conflicted`为两者并存，不代表全局关系冲突检查。报告分别汇总原始诊断和异常零计分结果，旧`verification_success`不改义。
 
@@ -79,6 +79,7 @@ evidence-platform generate 10000000 --output generated/s5-prefix-021 --stop-afte
 仍为 **cooperative_subprocess**，`security_acceptance=false`；只允许受信任研究代码。没有严格文件系统沙箱。独立 I/O 服务和截止时间解决本轮实测的阻塞，但不是恶意插件安全隔离，也不是实时操作系统保证。
 
 - [本轮交付与逐项结论](docs/DELIVERY.md)
+- [v0.2.4 实体 ID 与耐久日志修复](docs/revision-024/REVISION.md)
 - [v0.2.3 已确认协议修复](docs/revision-023/REVISION.md)
 - [完整修正说明、语义与验收证据](docs/revision-021/REVISION.md)
 - [权威术语与指标](src/evidence_platform/contracts/terminology.md)
