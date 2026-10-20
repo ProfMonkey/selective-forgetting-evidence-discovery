@@ -62,7 +62,7 @@ def build_lookup(root):
                     row=MemoryRecord.from_dict(json.loads(line))
                     db.execute('INSERT INTO locations VALUES(?,?,?,?)',(row.memory_id,s.filename,offset,len(line)))
             db.commit()
-        with (root/'tasks.jsonl').open() as p,(root/'truth.jsonl').open() as h:
+        with (root/'tasks.jsonl').open(encoding='utf-8') as p,(root/'truth.jsonl').open(encoding='utf-8') as h:
             for pub,truth in zip(p,h):
                 v=json.loads(pub); db.execute('INSERT INTO tasks VALUES(?,?,?,?)',(v['public']['task_id'],v['split'],json.dumps(v['public']),truth))
         db.commit()
