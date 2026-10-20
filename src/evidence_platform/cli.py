@@ -13,14 +13,18 @@ def main(argv=None):
     sub=p.add_subparsers(dest='command',required=True)
     for name in ('generate','plan'):
         q=sub.add_parser(name);q.add_argument('size',type=int);q.add_argument('--seed',type=int,default=20261020);q.add_argument('--shard-size',type=int,default=257);q.add_argument('--mode',choices=['throughput','controlled_noise'],default='throughput');q.add_argument('--purpose',choices=['interface_acceptance','method_evaluation'],default='interface_acceptance')
-        if name=='generate':q.add_argument('--output',type=Path,required=True);q.add_argument('--stop-after-shards',type=int)
+        if name=='generate':
+            q.add_argument('--output',type=Path,required=True);q.add_argument('--stop-after-shards',type=int)
+            q.add_argument('--identifier-key-file',type=Path,help='private key file for exact regeneration; never include it in a public dataset bundle')
     for name in ('validate','index','report'):
         q=sub.add_parser(name);q.add_argument('folder',type=Path)
     q=sub.add_parser('replay');q.add_argument('folder',type=Path);q.add_argument('--datasets',type=Path,required=True)
     q=sub.add_parser('freeze');q.add_argument('config',type=Path);q.add_argument('--output',type=Path,required=True)
     q=sub.add_parser('run');q.add_argument('frozen',type=Path);q.add_argument('--datasets',type=Path,required=True);q.add_argument('--output',type=Path,required=True)
     args=p.parse_args(argv)
-    if args.command=='generate':value=generate(args.output,args.size,args.seed,args.shard_size,args.stop_after_shards,args.mode,args.purpose)
+    if args.command=='generate':
+        key=args.identifier_key_file.read_text().strip() if args.identifier_key_file else None
+        value=generate(args.output,args.size,args.seed,args.shard_size,args.stop_after_shards,args.mode,args.purpose,key)
     elif args.command=='plan':value=plan(args.size,args.seed,args.shard_size,args.mode,args.purpose)
     elif args.command=='validate':value=validate(args.folder)
     elif args.command=='index':value=build_index(args.folder)
@@ -33,3 +37,4 @@ def main(argv=None):
     print(json.dumps(value,ensure_ascii=False,sort_keys=True))
     return 0
 if __name__=='__main__':raise SystemExit(main())
+
