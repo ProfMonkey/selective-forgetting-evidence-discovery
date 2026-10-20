@@ -9,7 +9,7 @@ def audit_log_checkpoint(folder):
     """Verify the durable per-line chain and byte counts before reporting."""
     checkpoint_path=folder/'log_checkpoint.json'
     if not checkpoint_path.exists(): raise ProtocolError('MISSING_LOG_CHECKPOINT')
-    checkpoint=json.loads(checkpoint_path.read_text())
+    checkpoint=json.loads(checkpoint_path.read_text(encoding='utf-8'))
     expected_fields={'committed_task_count','tasks_bytes','events_bytes',
                      'tasks_chain_sha256','events_chain_sha256','last_task_id'}
     if set(checkpoint)!=expected_fields: raise ProtocolError('LOG_CHECKPOINT_FIELDS')
@@ -28,7 +28,7 @@ def audit_log_checkpoint(folder):
 
 def audit_run(folder):
     count=0
-    with (folder/'events.jsonl').open() as events,(folder/'tasks.jsonl').open() as logs:
+    with (folder/'events.jsonl').open(encoding='utf-8') as events,(folder/'tasks.jsonl').open(encoding='utf-8') as logs:
         for line in logs:
             task=TaskRunLog.from_dict(json.loads(line));opened=set();candidates=[];counters=dict.fromkeys(('duplicate_open_count','invalid_id_count','unauthorized_id_count','budget_rejection_count','retrieval_call_count','returned_candidate_count'),0)
             sequence=0
