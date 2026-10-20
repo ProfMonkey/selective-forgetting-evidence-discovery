@@ -6,8 +6,13 @@ legally opened bodies it reads only the explicitly serialized triple after
 first-observed order. It has no truth, verifier, or adaptive-feedback access.
 """
 import json
+import re
 from .direct_retrieval import _ranked_ids
 from ..contracts.schemas import MethodOutput
+
+
+def _public_endpoints(query_text):
+    return {entity for pair in re.findall(r"(\\S+) reaches (\\S+)", query_text) for entity in pair}
 
 
 def _triple_entities(record_text):
@@ -34,11 +39,12 @@ class AssociationExpansionBaseline:
         candidates = []
         cues = []
         seen_cues = set()
+        public_endpoints = _public_endpoints(task.query_text)
         for memory_id in _ranked_ids(access, task.query_text, seed_count):
             record = access.open(memory_id)
             candidates.append(memory_id)
             for entity in _triple_entities(record.text):
-                if entity not in seen_cues:
+                if entity not in public_endpoints and entity not in seen_cues:
                     seen_cues.add(entity)
                     cues.append(entity)
         seen_ids = set(candidates)
