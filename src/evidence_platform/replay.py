@@ -31,7 +31,15 @@ def replay_verification(folder,datasets_root):
                 if truth!=log.hidden_truth:raise ProtocolError('REPLAY_TRUTH_BINDING')
                 # This is the only body access in replay. Never supplement C with O or gold.
                 candidates=store.bind_candidate_evidence(log.candidate_memory_ids);opened_count+=len(candidates)
-                if candidates!=log.candidate_evidence:raise ProtocolError('REPLAY_EVIDENCE_BINDING')
+                # Evidence binding is about the submitted ID sequence and the
+                # corresponding corpus text.  Dataclass implementation details
+                # are checked when the log is decoded, not treated as evidence.
+                logged=log.candidate_evidence
+                if (len(logged)!=len(candidates)
+                        or [record.memory_id for record in logged]!=log.candidate_memory_ids
+                        or [record.memory_id for record in candidates]!=log.candidate_memory_ids
+                        or [record.text for record in logged]!=[record.text for record in candidates]):
+                    raise ProtocolError('REPLAY_EVIDENCE_BINDING')
                 actual=StructuralVerifier().verify(candidates,truth)
                 if actual!=log.raw_verification or scored_verification(actual,log.status)!=log.verification:raise ProtocolError('REPLAY_VERIFICATION_MISMATCH')
                 count+=1
