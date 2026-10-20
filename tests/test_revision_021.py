@@ -130,14 +130,14 @@ def test_config_really_selects_different_stub_and_replay(ready,tmp_path):
     rows[0]['raw_verification']['verification_success']=not rows[0]['raw_verification']['verification_success']
     (out/'tasks.jsonl').write_text(''.join(json.dumps(x)+'\n' for x in rows))
     m=read_json(out/'run_manifest.json');m['environment']['tasks_sha256']=file_hash(out/'tasks.jsonl');atomic_json(out/'run_manifest.json',m)
-    with pytest.raises(ProtocolError,match='VERIFICATION_RECOMPUTE'):report(out)
+    with pytest.raises(ProtocolError,match='LOG_CHECKPOINT_MISMATCH'):report(out)
     with pytest.raises(ProtocolError,match='REPLAY_VERIFICATION_MISMATCH'):replay_verification(out,root.parent)
 
 def test_split_coverage_hops_and_nonmonotonic_meanings(ready):
     root,_,_=ready;a=read_json(root/'split_audit.json')
     assert all(set(c.values())=={1} for c in a['split_by_task_type'].values())
     assert not a['overlap_count'] and not a['evaluation_eligible'] and a['warnings']
-    rows,tasks=task_block(0,20261020)
+    rows,tasks=task_block(0,20261020,'test-key-for-task-block-20261020-1234567890')
     for kind,hops,support,alias in [('multi_end',2,3,0),('alias',2,3,1),('reverse',2,2,0)]:
         truth=next(t.hidden for t in tasks if t.hidden.tags['interference']==kind)
         assert truth.tags['shortest_hop_count']==str(hops)
@@ -212,11 +212,12 @@ def test_run_finalization_rejects_lost_persisted_tail(ready,tmp_path,monkeypatch
                 p.write_bytes(b''.join(lines[:-1]));damaged=True;return
     monkeypatch.setattr(execution.os,'fsync',fsync_then_truncate)
     root,_,_=ready;frozen=tmp_path/'f.json';freeze(ExperimentConfig('commit',[1000],[1],[1]),frozen)
-    with pytest.raises(ProtocolError,match='INCOMPLETE_RUN'):run_experiment(frozen,root.parent,tmp_path/'runs')
+    with pytest.raises(ProtocolError,match='LOG_COMMIT_SIZE'):run_experiment(frozen,root.parent,tmp_path/'runs')
     manifest=read_json(next((tmp_path/'runs').glob('*/run_manifest.json')))
-    assert manifest['status']=='incomplete' and manifest['actual_task_count']<manifest['expected_task_count']
+    assert manifest['status']=='incomplete' and manifest['actual_task_count']<manifest['expected_task_count'] and manifest['environment']['log_commit_error']=='LOG_COMMIT_SIZE'
 
 def test_frozen_mode_cannot_silently_switch_dataset(ready,tmp_path):
     root,_,_=ready;frozen=tmp_path/'wrong-mode.json'
     freeze(ExperimentConfig('mode',[1000],[1],[1],dataset_mode='controlled_noise'),frozen)
     with pytest.raises(ProtocolError,match='DATASET_MODE_MISMATCH'):run_experiment(frozen,root.parent,tmp_path/'runs')
+
