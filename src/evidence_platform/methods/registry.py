@@ -4,6 +4,8 @@ from ..contracts.constants import ProtocolError
 from ..contracts.schemas import MethodIdentity
 from .dummy import DummySearchMethod
 from .tail_stub import TailAcceptanceStub
+from .direct_retrieval import DirectRetrievalBaseline
+from .association_expansion import AssociationExpansionBaseline
 
 @dataclass(frozen=True)
 class Registration:
@@ -15,6 +17,8 @@ class Registration:
 REGISTRY = {
     'DummySearchMethod': Registration(DummySearchMethod,'1.0.0',{},{}),
     'TailAcceptanceStub': Registration(TailAcceptanceStub,'1.0.0',{'offset_count':1},{'offset_count':(0,1000)}),
+    'DirectRetrievalBaseline': Registration(DirectRetrievalBaseline,'1.0.0',{},{}),
+    'AssociationExpansionBaseline': Registration(AssociationExpansionBaseline,'1.0.0',{},{}),
 }
 
 def resolve(name,version,parameters):
