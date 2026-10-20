@@ -13,6 +13,7 @@ BLOCK=1000
 
 def opaque(seed,kind,index): return hashlib.sha256(f"{VERSIONS['generator']}:{seed}:{kind}:{index}".encode()).hexdigest()[:24]
 def memory_id(seed,index): return 'm_'+opaque(seed,'memory',index)
+def entity_id(seed,task_index,role_index): return 'e_'+opaque(seed,'entity',task_index*5+role_index)
 def config_for(size,seed,shard_size,generation_mode="throughput",purpose="interface_acceptance"):
     if type(size) is not int or size<1000 or size%1000 or type(seed) is not int or type(shard_size) is not int or shard_size<1: raise ProtocolError('GENERATOR_CONFIG')
     if generation_mode not in ('throughput','controlled_noise') or purpose not in ('interface_acceptance','method_evaluation'):raise ProtocolError('GENERATION_MODE_PURPOSE')
@@ -28,8 +29,11 @@ def task_block(block,seed):
     for ordinal,(k,variant) in enumerate((k,v) for v in range(replicas) for k in range(len(KINDS))):
         kind=KINDS[k]
         split=('development','validation','heldout_test')[variant if block==0 else (k+block+seed)%3]
-        token=opaque(seed,'entity',block*36+ordinal)
-        a,b,x,y,z=[f'e_{token}_{s}' for s in 'abxyz']
+        task_index=block*36+ordinal
+        # Each public/hidden entity is independently opaque.  In particular there
+        # is no shared task-family stem or role suffix that can be stripped from a
+        # public endpoint to retrieve hidden bridge entities.
+        a,b,x,y,z=[entity_id(seed,task_index,role) for role in range(5)]
         facts=[(a,'link',b)]
         supports=[[0]]; goals=[(a,b)]
         if kind in ('multi_hop','cycle'): facts=[(a,'link',x),(x,'link',b)]; supports=[[0,1]]
@@ -51,7 +55,7 @@ def task_block(block,seed):
             rows[ix]=MemoryRecord(mid,prose+' | '+json.dumps(fact,separators=(',',':')))
         support_ids=[[ids[j] for j in s] for s in supports]
         gold=sorted(set(v for s in support_ids for v in s))
-        tid='t_'+opaque(seed,'task',block*36+ordinal)
+        tid='t_'+opaque(seed,'task',task_index)
         truth=HiddenTaskTruth(tid,support_ids,gold,[ids[1]] if kind=='contradiction' else [],
             [EvidenceEdge('',u,'link',v) for u,v in goals],bool(supports),
             {'difficulty':str(max(map(len,supports),default=0)),'interference':kind,
@@ -64,7 +68,7 @@ def task_block(block,seed):
         public=PublicTaskView(tid,'Check directed recovery: '+' AND '.join(u+' reaches '+v for u,v in goals))
         truth.related_memory_ids=ids
         truth.entity_ids=sorted({e for a,r,b in facts for e in (a,b)})
-        truth.instance_family_id=token
+        truth.instance_family_id=opaque(seed,'instance_family',task_index)
         truth.related_facts_conflicted=kind=='contradiction'
         truth.full_context_recoverable=bool(supports) and kind!='contradiction'
         tasks.append(Task(public,truth,split))
@@ -170,3 +174,4 @@ def validate(root):
     if audit['overlap_count']:raise ProtocolError('SPLIT_LEAKAGE')
     if m.purpose=='method_evaluation' and not audit['evaluation_eligible']:raise ProtocolError('EVALUATION_COVERAGE')
     return {'memory_count':count,'task_count':len(tids),'validation':'full_streaming_hash_schema_sequence'}
+
