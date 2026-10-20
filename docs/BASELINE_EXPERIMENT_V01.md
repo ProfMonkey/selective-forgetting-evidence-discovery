@@ -32,3 +32,48 @@
 3. 先读失败分层和具体样例，写出“失败条件—机制假设”，不改方法。
 4. 对 B 的两份配置执行同样的 freeze → run → report → replay。
 5. 只有出现跨任务、跨 K 稳定的失败模式，才提出一个针对性的候选改进；届时新增方法、预注册配置和消融，而不是修改本基线。
+
+## 本地执行命令
+
+先在仓库根目录安装当前分支：
+
+```powershell
+python -m pip install --no-build-isolation -e .
+```
+
+### A. controlled-noise 机制诊断
+
+```powershell
+evidence-platform generate 1000 --mode controlled_noise --purpose interface_acceptance --output artifacts/baseline-v01/datasets-controlled/1000
+evidence-platform generate 10000 --mode controlled_noise --purpose interface_acceptance --output artifacts/baseline-v01/datasets-controlled/10000
+evidence-platform index artifacts/baseline-v01/datasets-controlled/1000
+evidence-platform index artifacts/baseline-v01/datasets-controlled/10000
+```
+
+两条基线必须各自冻结、运行：
+
+```powershell
+evidence-platform freeze configs/baseline_direct_controlled_noise_diagnostic.json --output artifacts/baseline-v01/direct-controlled-frozen.json
+evidence-platform run artifacts/baseline-v01/direct-controlled-frozen.json --datasets artifacts/baseline-v01/datasets-controlled --output artifacts/baseline-v01/runs-direct-controlled
+
+evidence-platform freeze configs/baseline_association_controlled_noise_diagnostic.json --output artifacts/baseline-v01/association-controlled-frozen.json
+evidence-platform run artifacts/baseline-v01/association-controlled-frozen.json --datasets artifacts/baseline-v01/datasets-controlled --output artifacts/baseline-v01/runs-association-controlled
+```
+
+每条 run 命令会输出 run_directory。对每个实际目录分别执行 report 和 replay：
+
+```powershell
+evidence-platform report artifacts/baseline-v01/runs-direct-controlled/RUN_ID
+evidence-platform replay artifacts/baseline-v01/runs-direct-controlled/RUN_ID --datasets artifacts/baseline-v01/datasets-controlled
+```
+
+### B. S2 throughput 正式初评
+
+```powershell
+evidence-platform generate 10000 --mode throughput --purpose method_evaluation --output artifacts/baseline-v01/datasets-evaluation/10000
+evidence-platform index artifacts/baseline-v01/datasets-evaluation/10000
+evidence-platform freeze configs/baseline_direct_s2_throughput_evaluation.json --output artifacts/baseline-v01/direct-s2-frozen.json
+evidence-platform run artifacts/baseline-v01/direct-s2-frozen.json --datasets artifacts/baseline-v01/datasets-evaluation --output artifacts/baseline-v01/runs-direct-s2
+```
+
+AssociationExpansionBaseline uses the matching association config and a distinct frozen/run output path. Never reuse a run directory, and do not overwrite any completed artifact.
