@@ -16,7 +16,7 @@ def audit_splits(root):
         db.execute('CREATE TABLE observed(task_id TEXT,entity TEXT,split TEXT)')
         db.execute('CREATE TABLE declared(task_id TEXT,entity TEXT)')
         coverage={s:{k:0 for k in KINDS} for s in manifest['task_splits']}
-        with (root/'truth.jsonl').open() as f:
+        with (root/'truth.jsonl').open(encoding='utf-8') as f:
             for line in f:
                 t=HiddenTaskTruth.from_dict(json.loads(line));split=split_by_id[t.task_id]
                 coverage[split][t.tags['interference']]+=1
@@ -30,7 +30,7 @@ def audit_splits(root):
         from .verifier import parse_facts
         seen_core_count=0
         for shard in manifest['shards']:
-            with (root/shard['filename']).open() as f:
+            with (root/shard['filename']).open(encoding='utf-8') as f:
                 for line in f:
                     row=MemoryRecord.from_dict(json.loads(line));facts=parse_facts([row])
                     if not facts:continue
