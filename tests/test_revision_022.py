@@ -201,3 +201,19 @@ def test_report_rejects_manifest_version_and_ledger_budget_tampering(ready):
     clean_manifest['environment']['tasks_sha256']=file_hash(task_path);(clean/'run_manifest.json').write_text(json.dumps(clean_manifest,separators=(',',':')))
     with pytest.raises(ProtocolError,match='LEDGER_BUDGET'):report(clean)
 
+
+
+def test_report_checks_complete_checkpoint_including_last_task_id(ready):
+    from evidence_platform.util import atomic_json
+    root,frozen,runs=ready
+    out=run_experiment(frozen,root.parent,runs)
+    checkpoint_file=out/'log_checkpoint.json'
+    original=read_json(checkpoint_file)
+    assert report(out)['task_count'] == original['committed_task_count']
+    modified={**original,'last_task_id':'fabricated_task_id'}
+    atomic_json(checkpoint_file,modified)
+    with pytest.raises(ProtocolError,match='LOG_CHECKPOINT_MISMATCH'):
+        report(out)
+    atomic_json(checkpoint_file,{**original,'unknown_field':True})
+    with pytest.raises(ProtocolError,match='LOG_CHECKPOINT_FIELDS'):
+        report(out)

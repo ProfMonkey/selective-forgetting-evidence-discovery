@@ -104,7 +104,11 @@ def test_query_limit_is_resource_not_illegal(ready,factory):
 
 @pytest.mark.parametrize('factory,status',[(PartialFrameStub,'timeout'),(OversizeFrameStub,'resource_limit'),(OversizeOutputStub,'resource_limit'),(BadJSONStub,'illegal_access')])
 def test_partial_large_and_bad_ipc_are_bounded(ready,factory,status):
-    log=call(ready,method_factory=factory,timeout_ms=500)
+    # A malformed frame must be classified by the transport, not mislabeled as
+    # a timeout while a slower interpreter is still spawning its child. Keep
+    # the short deadline only for the deliberately incomplete frame case.
+    timeout_ms = 500 if factory is PartialFrameStub else 3000
+    log=call(ready,method_factory=factory,timeout_ms=timeout_ms)
     assert log.status==status and log.elapsed_ms<1500
 
 @pytest.mark.parametrize('kwargs,code',[({'method_name':'unknown'},'UNKNOWN_METHOD'),({'method_version':'bad'},'METHOD_VERSION'),({'method_parameters':{'bad':1}},'METHOD_PARAMETERS'),({'method_name':'TailAcceptanceStub','method_parameters':{'offset_count':True}},'SCHEMA_TYPE'),({'method_name':'TailAcceptanceStub','method_parameters':{'offset_count':1001}},'METHOD_PARAMETER_RANGE')])

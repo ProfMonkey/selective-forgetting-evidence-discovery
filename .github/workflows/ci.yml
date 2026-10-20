@@ -1,5 +1,13 @@
 name: platform-contracts
-on: [push, pull_request]
+# Run the PR once per head update, rather than duplicating every PR push.
+# The same branch's older checks are obsolete after a new commit.
+on:
+  push:
+    branches: [main]
+  pull_request:
+concurrency:
+  group: platform-contracts-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
 jobs:
   unit:
     runs-on: ubuntu-latest

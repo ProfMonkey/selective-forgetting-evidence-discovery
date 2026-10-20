@@ -10,15 +10,20 @@ def audit_log_checkpoint(folder):
     checkpoint_path=folder/'log_checkpoint.json'
     if not checkpoint_path.exists(): raise ProtocolError('MISSING_LOG_CHECKPOINT')
     checkpoint=json.loads(checkpoint_path.read_text())
+    expected_fields={'committed_task_count','tasks_bytes','events_bytes',
+                     'tasks_chain_sha256','events_chain_sha256','last_task_id'}
+    if set(checkpoint)!=expected_fields: raise ProtocolError('LOG_CHECKPOINT_FIELDS')
     def chain(name):
-        value='';count=0
+        value='';count=0;last_line=None
         with (folder/name).open('rb') as stream:
             for line in stream:
-                value=hashlib.sha256((value+hashlib.sha256(line).hexdigest()).encode()).hexdigest();count+=1
-        return count,(folder/name).stat().st_size,value
-    task_count,task_bytes,task_chain=chain('tasks.jsonl')
-    event_count,event_bytes,event_chain=chain('events.jsonl')
-    if checkpoint.get('committed_task_count')!=task_count or checkpoint.get('tasks_bytes')!=task_bytes or checkpoint.get('events_bytes')!=event_bytes or checkpoint.get('tasks_chain_sha256')!=task_chain or checkpoint.get('events_chain_sha256')!=event_chain:raise ProtocolError('LOG_CHECKPOINT_MISMATCH')
+                value=hashlib.sha256((value+hashlib.sha256(line).hexdigest()).encode()).hexdigest()
+                count+=1;last_line=line
+        return count,(folder/name).stat().st_size,value,last_line
+    task_count,task_bytes,task_chain,last_task_line=chain('tasks.jsonl')
+    event_count,event_bytes,event_chain,_=chain('events.jsonl')
+    last_task_id=json.loads(last_task_line)['task_id'] if last_task_line is not None else None
+    if checkpoint.get('committed_task_count')!=task_count or checkpoint.get('tasks_bytes')!=task_bytes or checkpoint.get('events_bytes')!=event_bytes or checkpoint.get('tasks_chain_sha256')!=task_chain or checkpoint.get('events_chain_sha256')!=event_chain or checkpoint.get('last_task_id')!=last_task_id:raise ProtocolError('LOG_CHECKPOINT_MISMATCH')
     return {'task_count':task_count,'event_count':event_count}
 
 def audit_run(folder):
