@@ -3,6 +3,7 @@ import hashlib
 import math
 import random
 import json
+import secrets
 from pathlib import Path
 from .contracts.constants import VERSIONS, ProtocolError
 from .contracts.schemas import MemoryRecord, EvidenceEdge, PublicTaskView, HiddenTaskTruth, Task, Shard, DatasetManifest
@@ -13,7 +14,12 @@ BLOCK=1000
 
 def opaque(seed,kind,index): return hashlib.sha256(f"{VERSIONS['generator']}:{seed}:{kind}:{index}".encode()).hexdigest()[:24]
 def memory_id(seed,index): return 'm_'+opaque(seed,'memory',index)
-def entity_id(seed,task_index,role_index): return 'e_'+opaque(seed,'entity',task_index*5+role_index)
+def private_opaque(identifier_key,kind,index): return hashlib.sha256(f"{identifier_key}:{VERSIONS['generator']}:{kind}:{index}".encode()).hexdigest()[:24]
+def entity_id(identifier_key,task_index,role_index): return 'e_'+private_opaque(identifier_key,'entity',task_index*5+role_index)
+def identifier_key_commitment(identifier_key): return hashlib.sha256(identifier_key.encode()).hexdigest()
+def checked_identifier_key(identifier_key):
+    if type(identifier_key) is not str or len(identifier_key)<32: raise ProtocolError('IDENTIFIER_KEY')
+    return identifier_key
 def config_for(size,seed,shard_size,generation_mode="throughput",purpose="interface_acceptance"):
     if type(size) is not int or size<1000 or size%1000 or type(seed) is not int or type(shard_size) is not int or shard_size<1: raise ProtocolError('GENERATOR_CONFIG')
     if generation_mode not in ('throughput','controlled_noise') or purpose not in ('interface_acceptance','method_evaluation'):raise ProtocolError('GENERATION_MODE_PURPOSE')
@@ -22,7 +28,7 @@ def config_for(size,seed,shard_size,generation_mode="throughput",purpose="interf
 def plan(size,seed=20261020,shard_size=257,generation_mode="throughput",purpose="interface_acceptance"):
     return {**config_for(size,seed,shard_size,generation_mode,purpose),'shard_count':math.ceil(size/shard_size),'task_count':len(KINDS)*(size//BLOCK+2) if generation_mode=='throughput' else 36,'format':'canonical_jsonl','full_generation_required':size<=100000}
 
-def task_block(block,seed):
+def task_block(block,seed,identifier_key):
     rows={}; tasks=[]
     replicas=3 if block==0 else 1
     rng=random.Random(opaque(seed,'placement',block)); slots=rng.sample(range(BLOCK),len(KINDS)*12*replicas)
@@ -33,7 +39,7 @@ def task_block(block,seed):
         # Each public/hidden entity is independently opaque.  In particular there
         # is no shared task-family stem or role suffix that can be stripped from a
         # public endpoint to retrieve hidden bridge entities.
-        a,b,x,y,z=[entity_id(seed,task_index,role) for role in range(5)]
+        a,b,x,y,z=[entity_id(identifier_key,task_index,role) for role in range(5)]
         facts=[(a,'link',b)]
         supports=[[0]]; goals=[(a,b)]
         if kind in ('multi_hop','cycle'): facts=[(a,'link',x),(x,'link',b)]; supports=[[0,1]]
@@ -68,18 +74,21 @@ def task_block(block,seed):
         public=PublicTaskView(tid,'Check directed recovery: '+' AND '.join(u+' reaches '+v for u,v in goals))
         truth.related_memory_ids=ids
         truth.entity_ids=sorted({e for a,r,b in facts for e in (a,b)})
-        truth.instance_family_id=opaque(seed,'instance_family',task_index)
+        truth.instance_family_id=private_opaque(identifier_key,'instance_family',task_index)
         truth.related_facts_conflicted=kind=='contradiction'
         truth.full_context_recoverable=bool(supports) and kind!='contradiction'
         tasks.append(Task(public,truth,split))
     return rows,tasks
 
-def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,generation_mode="throughput",purpose="interface_acceptance"):
+def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,generation_mode="throughput",purpose="interface_acceptance",identifier_key=None):
     root=Path(root); root.mkdir(parents=True,exist_ok=True)
     config=config_for(size,seed,shard_size,generation_mode,purpose); cfg=digest(config); checkpoint=root/'checkpoint.json'
     if checkpoint.exists():
         state=read_json(checkpoint)
         if state.get('config_sha256')!=cfg or state.get('versions')!=VERSIONS: raise ProtocolError('CHECKPOINT_CONFIG')
+        stored_key=checked_identifier_key(state.get('private_identifier_key'))
+        if identifier_key is not None and identifier_key!=stored_key: raise ProtocolError('IDENTIFIER_KEY_MISMATCH')
+        identifier_key=stored_key
         for s in state['shards']:
             if file_hash(safe_file(root,s['filename']))!=s['sha256']: raise ProtocolError('CHECKPOINT_SHARD_HASH')
         expected=[]
@@ -89,9 +98,10 @@ def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,gener
         if sum(s['memory_count'] for s in expected)>size: raise ProtocolError('CHECKPOINT_COUNT')
     else:
         if any(root.iterdir()): raise ProtocolError('NONEMPTY_DATASET')
-        state={'config_sha256':cfg,'versions':VERSIONS,'shards':[]}
+        identifier_key=checked_identifier_key(identifier_key) if identifier_key is not None else secrets.token_hex(32)
+        state={'config_sha256':cfg,'versions':VERSIONS,'private_identifier_key':identifier_key,'private_identifier_key_commitment':identifier_key_commitment(identifier_key),'shards':[]}
         atomic_json(checkpoint,state)
-    _,fixed_tasks=task_block(0,seed) if generation_mode=='controlled_noise' else ({},[])
+    _,fixed_tasks=task_block(0,seed,identifier_key) if generation_mode=='controlled_noise' else ({},[])
     start=len(state['shards']); total=math.ceil(size/shard_size); cached_block=-1; cached_rows={}
     for shard_ix in range(start,total):
         begin=shard_ix*shard_size; end=min(size,begin+shard_size); name=f'mem-{shard_ix:06d}.jsonl'
@@ -100,7 +110,7 @@ def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,gener
             for index in range(begin,end):
                 b=index//BLOCK
                 if b!=cached_block:
-                    cached_rows,_=task_block(b,seed) if generation_mode=='throughput' or b==0 else ({},[])
+                    cached_rows,_=task_block(b,seed,identifier_key) if generation_mode=='throughput' or b==0 else ({},[])
                     cached_block=b
                 row=cached_rows.get(index)
                 if row is None:
@@ -118,7 +128,7 @@ def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,gener
     splits={s:[] for s in ('development','validation','heldout_test')}
     with (root/'tasks.jsonl.tmp').open('wb') as public, (root/'truth.jsonl.tmp').open('wb') as hidden:
         for b in range(size//BLOCK if generation_mode=='throughput' else 1):
-            _,tasks=task_block(b,seed)
+            _,tasks=task_block(b,seed,identifier_key)
             for t in tasks:
                 splits[t.split].append(t.public.task_id)
                 # Explicit hidden-only cross-shard tag.
@@ -131,7 +141,7 @@ def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,gener
     task_count=sum(len(v) for v in splits.values())
     manifest=DatasetManifest(dict(VERSIONS),size,task_count,seed,shard_size,
         [Shard.from_dict(s) for s in state['shards']],{n:file_hash(root/n) for n in ('tasks.jsonl','truth.jsonl')},splits,
-        {'noise_policy':'fixed local blocks; throughput only' if generation_mode=='throughput' else 'fixed 36 core tasks; growing endpoint-matching nonproof competitors','public_hub_density':'2 noninferential per task, split-specific','nesting':'record prefix with identical seed and mode; task set grows only in throughput'},
+        {'noise_policy':'fixed local blocks; throughput only' if generation_mode=='throughput' else 'fixed 36 core tasks; growing endpoint-matching nonproof competitors','public_hub_density':'2 noninferential per task, split-specific','nesting':'record prefix with identical seed, mode and private identifier key; task set grows only in throughput','entity_identifier_scheme':'private_keyed_sha256','private_identifier_key_commitment':identifier_key_commitment(identifier_key)},
         'recoverable=exists positive support subset; related_facts_conflicted and full_context_recoverable separate; candidate verification remains nonmonotonic.',cfg,generation_mode,purpose)
     atomic_json(root/'dataset_manifest.json',manifest.to_dict())
     from .dataset_audit import audit_splits
