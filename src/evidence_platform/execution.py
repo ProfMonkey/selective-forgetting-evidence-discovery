@@ -97,7 +97,7 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
     # The trusted parent binds archived candidate evidence to the canonical store.
     # This leaves method access unchanged while ensuring replay compares identical
     # source records after the worker and I/O service have exited.
-    verification_start=time.monotonic();records=[store.get(x) for x in candidates]
+    verification_start=time.monotonic();records=store.bind_candidate_evidence(candidates)
     raw_verification=StructuralVerifier().verify(records,truth)
     verification=scored_verification(raw_verification,status)
     verification_elapsed=(time.monotonic()-verification_start)*1000
