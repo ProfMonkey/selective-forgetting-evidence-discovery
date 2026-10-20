@@ -1,0 +1,32 @@
+name: platform-contracts
+on: [push, pull_request]
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -r requirements-test.lock
+      - run: python -m pip install --no-build-isolation -e .
+      - run: python -m pytest -q
+      - run: python scripts/contract_lint.py
+  acceptance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-test.lock
+      - run: python -m pip install --no-build-isolation -e .
+      - run: python scripts/acceptance.py --root artifacts/ci-acceptance
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: platform-acceptance
+          path: artifacts/ci-acceptance

@@ -3,11 +3,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from evidence_platform.access import AccessGate, BudgetExceeded, SearchHit
-from evidence_platform.data import load_dataset, save_dataset
-from evidence_platform.fixtures import tiny
-from evidence_platform.generate import generate
-from evidence_platform.judge import build_truth, evaluate_candidates, validate_truth
+from evidence_platform.legacy.access import AccessGate, BudgetExceeded, SearchHit
+from evidence_platform.legacy.data import load_dataset, save_dataset
+from evidence_platform.legacy.fixtures import tiny
+from evidence_platform.legacy.generate import generate
+from evidence_platform.legacy.judge import build_truth, evaluate_candidates, validate_truth
 
 
 class StubProvider:
@@ -121,3 +121,4 @@ class PlatformTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

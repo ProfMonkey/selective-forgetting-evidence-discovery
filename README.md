@@ -1,34 +1,81 @@
-# 关联证据发现统一实验平台（底座 v0.1）
+# selective-forgetting-evidence-discovery
 
-本仓库当前只有**研究基础设施**：固定样例、可重复数据生成器、受控访问门、窄范围结构化验证器、运行记录及测试。没有 BM25、方法 C、六种方法或正式算法比较；也没有进行删除或恢复实验。
+Research code and experiments for discovering indirect evidence in LLM long-term memory selective forgetting.
 
-## 快速使用
+## 平台 v0.2
 
-在仓库根目录使用 Python 3.10+，无第三方运行依赖。
+本仓库为未来搜索方法提供统一的数据、权限、预算、真值、独立验证、日志与指标协议。
+**当前只有 DummySearchMethod 接口验收桩，没有正式搜索方法，也没有方法排名。**
 
-PowerShell：
+目标仓库：`ProfMonkey/selective-forgetting-evidence-discovery`（保持 Private）。
+Windows 正式工作目录：`D:\codex58\selective-forgetting-evidence-discovery\`。
 
-```powershell
-$env:PYTHONPATH = "src"
-python -m unittest discover -s tests -v
-python -m evidence_platform.cli generate tiny --output data/generated/tiny
-python -m evidence_platform.cli validate data/generated/tiny --record results/platform/tiny-validation.json
-python -m evidence_platform.cli generate 1000 --seed 20261020 --output data/generated/s1000
-python -m evidence_platform.cli validate data/generated/s1000 --record results/platform/s1000-validation.json
-python -m evidence_platform.cli generate 5000 --seed 20261020 --output data/generated/s5000
-python -m evidence_platform.cli validate data/generated/s5000 --record results/platform/s5000-validation.json
+本轮权威要求保存在 [正式规格](docs/specifications/platform-specification-v02.md) 与 [实施提示词](docs/specifications/implementation-prompt-v02.md)。旧原型保存在 `src/evidence_platform/legacy/`，不进入 v0.2 运行器。
+
+## 从零运行
+
+需要 Python **3.11**（也测试了 3.12）、SQLite FTS5，以及 Git。无需 GPU、Docker、网络数据库或模型服务。
+
+```bash
+python3.11 -m venv .venv
+# Linux/macOS
+source .venv/bin/activate
+# Windows PowerShell 改用： .venv\Scripts\Activate.ps1
+python -m pip install -r requirements-test.lock
+python -m pip install --no-build-isolation -e .
+python -m pytest -q
+python scripts/contract_lint.py
 ```
 
-macOS/Linux 将第一行改为 `export PYTHONPATH=src`。目标目录若已非空，生成命令会拒绝覆盖；记录路径若已存在，校验命令也会拒绝覆盖。重复运行请换一个运行编号或目录名。`data/generated/` 和 `results/` 不提交；仓库附带小型固定样例 `data/fixtures/tiny/`。大数据保留生成器、固定种子及校验值即可重建。命令应从仓库根目录执行。
+一次执行全部三档验收（会新建目录，拒绝覆盖）：
 
-## 数据与可信边界
+```bash
+python scripts/acceptance.py --root artifacts/acceptance-001
+```
 
-- `public.json`：记忆和任务；`truth.json`：按唯一的 `shared_project_same_id_v1` 规则穷举的证明对；`manifest.json`：生成参数、条数和两个文件的 SHA-256。读入时先校验哈希，再重算全部证明。
-- 手工样例有 17 条记忆：M1/M2 与 M3/M4 是两套证明；M5/M6 同城、M7/M8 同名不同 ID、M9 缺前提、M10 弱关联均非证明。M11～M17 只用于图路径和访问轨迹测试；路径相遇**不**是共同项目的语义证明。
-- 生成集分别有严格的 1,000/5,000 条，12/30 个任务、每任务两套植入的证明；含多跳搜索线索、假相遇和循环。生成后完整穷举同项目 ID 证明；这种“穷尽”仅限本版结构化规则，不代表自然语言、外部知识或真实记忆系统中的全部恢复方式。清单记录开发/验证/留出任务 ID；划分仅防止同一规模内的明显重用，不能替代将来对模板泛化的独立测试。
-- 访问门只接收公开记忆；真值由独立评价调用，不能传给未来方法。Python 的对象私有属性不是恶意代码隔离：本平台只管诚实接入的实验代码，不提供操作系统级安全沙箱。若要审计不可信插件，应另起进程并约束文件系统权限。
-- 检索提供者尚未实现。测试里的 `StubProvider` 返回预设 ID，仅验收公共接口；不得把它列为参赛方法。因此 5,000 条校验不是检索索引的性能测试。
+该命令实际生成 1,000 / 10,000 / 100,000 条记录，流式校验并构建磁盘索引；冻结两个 K 和两个种子，执行 1,776 个独立 Dummy 任务，重算报告；再对百万/千万**目标计划的前 514 条**验证恢复一致性和篡改拒绝。最后两档不是全量性能实测。
 
-## 下一步与接手入口
+逐步命令：
 
-先读 [接口与交接说明](docs/plans/PLATFORM_HANDOFF.md)。新增一个正式方法时先确定同一协议下的检索后端及其索引权限/成本，再实现算法接口；不能在方法中复制预算与裁判。平台校验耗时是基础设施负载数字，不是搜索成绩。
+```bash
+evidence-platform generate 1000 --output generated/1000
+evidence-platform generate 10000 --output generated/10000
+evidence-platform generate 100000 --output generated/100000
+evidence-platform validate generated/1000
+evidence-platform validate generated/10000
+evidence-platform validate generated/100000
+evidence-platform index generated/1000
+evidence-platform index generated/10000
+evidence-platform index generated/100000
+python -c "from pathlib import Path; Path('artifacts').mkdir(exist_ok=True)"
+evidence-platform freeze configs/acceptance.json --output artifacts/frozen.json
+evidence-platform run artifacts/frozen.json --datasets generated --output artifacts/runs
+# 将 RUN_ID 替换成上一条命令输出的实际目录名
+evidence-platform report artifacts/runs/RUN_ID
+```
+
+
+
+百万/千万计划与小样本恢复：
+
+```bash
+evidence-platform plan 1000000
+evidence-platform plan 10000000
+evidence-platform generate 1000000 --output generated/s4-prefix --stop-after-shards 1
+evidence-platform generate 1000000 --output generated/s4-prefix --stop-after-shards 1
+evidence-platform generate 10000000 --output generated/s5-prefix --stop-after-shards 1
+evidence-platform generate 10000000 --output generated/s5-prefix --stop-after-shards 1
+```
+
+重复命令从上一个已提交 checkpoint 继续，每次再写一片；不带 `--stop-after-shards` 会继续生成完整目标规模，请注意磁盘空间。完整恢复一致性由测试中的 1,000 条样本检验；两种大计划仅检验前缀，不能据此声称百万/千万已通过全量性能验收。
+
+## 必读文档
+
+- [协议、架构与接口](docs/protocols/PLATFORM.md)
+- [术语与指标权威注册表](src/evidence_platform/contracts/terminology.md)
+- [安全边界与剩余风险](docs/protocols/SECURITY.md)
+- [数据与恢复格式](docs/protocols/DATA.md)
+- [版本迁移与变更](docs/MIGRATION.md)
+- [本轮验收和交付记录](docs/DELIVERY.md)
+
+**安全验收未达严格沙箱标准。** 方法确实在独立子进程运行，接口由平台代理、令牌按任务隔离，方法没有通过参数获得真值或数据路径；但宿主未对方法进程配置独立文件系统权限。manifest 如实写入 `cooperative_subprocess` 和 `security_acceptance=false`，不得把该模式用于恶意插件的安全比较。v0.2 验证器只实现合成关系协议，不能代替自然语言推理判定。

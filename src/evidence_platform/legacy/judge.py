@@ -49,3 +49,4 @@ def evaluate_candidates(candidate_ids: list[str] | tuple[str, ...],
             if contributors else None,
             "proof_coverage": found / len(proofs) if proofs else None,
             "candidate_count": len(candidates)}
+

@@ -27,3 +27,4 @@ def tiny() -> tuple[Corpus, dict, dict]:
     corpus = Corpus(rows, (Task("T1", "lin", "chen"),))
     return corpus, build_truth(corpus), {"generator_version": "hand_audited_v1",
                                         "size": len(rows), "purpose": "manual validation"}
+

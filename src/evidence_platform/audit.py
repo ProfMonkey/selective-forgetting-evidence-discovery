@@ -1,0 +1,40 @@
+"""Reconcile streaming event facts against task ledgers, one task at a time."""
+import ast
+import json
+from .contracts.schemas import AccessEvent,TaskRunLog
+from .contracts.constants import ProtocolError
+
+def audit_run(folder):
+    count=0
+    with (folder/'events.jsonl').open() as events,(folder/'tasks.jsonl').open() as logs:
+        for line in logs:
+            task=TaskRunLog.from_dict(json.loads(line));opened=set();counters=dict.fromkeys(('duplicate_open_count','invalid_id_count','unauthorized_id_count','budget_rejection_count','retrieval_call_count','returned_candidate_count'),0)
+            sequence=0
+            while True:
+                event_line=events.readline()
+                if not event_line:raise ProtocolError('MISSING_TASK_EVENTS')
+                value=json.loads(event_line)
+                key=(value.pop('dataset_scale_count'),value.pop('open_budget_count'),value.pop('seed'))
+                if key!=(task.dataset_scale_count,task.open_budget_count,task.seed):raise ProtocolError('EVENT_COMBINATION')
+                event=AccessEvent.from_dict(value);sequence+=1
+                if event.task_id!=task.task_id or event.sequence_count!=sequence:raise ProtocolError('EVENT_SEQUENCE')
+                kind=event.event_type
+                if kind=='legal_open':
+                    mid=event.payload['memory_id']
+                    if mid in opened:raise ProtocolError('DOUBLE_CHARGE')
+                    opened.add(mid)
+                if kind=='duplicate_open':counters['duplicate_open_count']+=1
+                if kind=='invalid_id':counters['invalid_id_count']+=1
+                if kind=='illegal_access' and event.payload['error_code']=='UNAUTHORIZED_ID':counters['unauthorized_id_count']+=1
+                if kind=='budget_rejection':counters['budget_rejection_count']+=1
+                if kind=='retrieval_request':counters['retrieval_call_count']+=1
+                if kind=='retrieval':counters['returned_candidate_count']+=len(ast.literal_eval(event.payload['returned_candidates']))
+                if kind=='task_end':
+                    if event.payload['status']!=task.status:raise ProtocolError('EVENT_STATUS')
+                    break
+            if opened!=set(task.opened_memory_ids):raise ProtocolError('OPENED_RECONCILIATION')
+            for name,v in counters.items():
+                if getattr(task.ledger,name)!=v:raise ProtocolError('LEDGER_RECONCILIATION:'+name)
+            count+=1
+        if events.readline():raise ProtocolError('EXTRA_EVENTS')
+    return count

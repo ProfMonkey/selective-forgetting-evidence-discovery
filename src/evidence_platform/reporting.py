@@ -1,0 +1,72 @@
+"""Streaming SQL aggregation; no all-task/all-event list in RAM."""
+import json
+import sqlite3
+import math
+from pathlib import Path
+from .contracts.schemas import TaskRunLog,RunManifest
+from .contracts.constants import ProtocolError,Status
+from .config import load_frozen
+from .util import read_json,atomic_json,digest,file_hash
+
+def report(folder):
+    folder=Path(folder);m=RunManifest.from_dict(read_json(folder/'run_manifest.json'))
+    config,cfg=load_frozen(folder/'frozen_config.json')
+    if cfg!=m.config_sha256 or m.status!='completed':raise ProtocolError('INCOMPLETE_RUN')
+    for name in ('tasks','events'):
+        if file_hash(folder/(name+'.jsonl'))!=m.environment.get(name+'_sha256'):raise ProtocolError('LOG_HASH')
+    if file_hash(folder/'task_schedule.json')!=m.environment.get('task_schedule_sha256'):raise ProtocolError('SCHEDULE_HASH')
+    from .audit import audit_run
+    if audit_run(folder)!=m.actual_task_count:raise ProtocolError('AUDIT_TASK_COUNT')
+    db=sqlite3.connect(folder/'report.sqlite.tmp')
+    try:
+        db.executescript('DROP TABLE IF EXISTS rows; CREATE TABLE rows(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,status TEXT,recall REAL,success INTEGER,coverage INTEGER,opened INTEGER,candidates INTEGER,calls INTEGER,elapsed REAL,recoverable INTEGER,difficulty TEXT,interference TEXT,peak INTEGER,PRIMARY KEY(scale,k,seed,task));')
+        db.execute('CREATE TEMP TABLE expected(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,PRIMARY KEY(scale,k,seed,task))')
+        schedule=read_json(folder/'task_schedule.json')
+        for scale in config.dataset_scales:
+            for k in config.open_budgets:
+                for seed in config.seeds:
+                    db.executemany('INSERT INTO expected VALUES(?,?,?,?)',((scale,k,seed,t) for t in schedule[str(scale)]))
+        count=0
+        with (folder/'tasks.jsonl').open() as f:
+            for line in f:
+                row=TaskRunLog.from_dict(json.loads(line));count+=1
+                from .contracts.metric_definitions import evidence_recall
+                if row.evidence_recall_at_k!=evidence_recall(row.opened_memory_ids,row.hidden_truth,row.status):raise ProtocolError('RECALL_RECOMPUTE')
+                expected_coverage=any(set(s)<=set(row.candidate_memory_ids) for s in row.hidden_truth.supports) and row.status not in ('crash','timeout','illegal_access')
+                if row.verification.complete_evidence_coverage!=expected_coverage:raise ProtocolError('COVERAGE_RECOMPUTE')
+                if row.dataset_scale_count not in config.dataset_scales or row.open_budget_count not in config.open_budgets or row.seed not in config.seeds:raise ProtocolError('UNDECLARED_COMBINATION')
+                db.execute('INSERT INTO rows VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(row.dataset_scale_count,row.open_budget_count,row.seed,row.task_id,row.status,row.evidence_recall_at_k,int(row.verification.verification_success),int(row.verification.complete_evidence_coverage),row.ledger.opened_unique_count,len(row.candidate_memory_ids),row.ledger.retrieval_call_count,row.elapsed_ms,int(row.recoverable),row.tags['difficulty'],row.tags['interference'],row.worker_peak_memory_bytes))
+        db.commit()
+        if count!=m.expected_task_count or count!=m.actual_task_count:raise ProtocolError('RUN_TASK_COUNT')
+        missing=db.execute('SELECT scale,k,seed,task FROM expected EXCEPT SELECT scale,k,seed,task FROM rows').fetchone()
+        extra=db.execute('SELECT scale,k,seed,task FROM rows EXCEPT SELECT scale,k,seed,task FROM expected').fetchone()
+        if missing or extra:raise ProtocolError('TASK_SCHEDULE_MISMATCH')
+        groups=[]
+        for columns in ('scale,k,seed','scale,k','difficulty','interference',''):
+            select=columns+',' if columns else ''
+            group=' GROUP BY '+columns if columns else ''
+            for row in db.execute(f'SELECT {select}COUNT(*),COUNT(recall),AVG(recall),AVG(success),AVG(coverage),AVG(opened),AVG(candidates),AVG(calls),AVG(elapsed) FROM rows'+group):
+                keys=columns.split(',') if columns else [];n=len(keys);v=row[n:]
+                where=' AND '.join(f'{key}=?' for key in keys) or '1';params=row[:n]
+                def percentile(field,q):
+                    ix=max(0,math.ceil(q*v[0])-1)
+                    return db.execute(f'SELECT {field} FROM rows WHERE {where} ORDER BY {field} LIMIT 1 OFFSET ?',(*params,ix)).fetchone()[0]
+                rates={s.value+'_rate':db.execute(f'SELECT COUNT(*) FROM rows WHERE {where} AND status=?',(*params,s.value)).fetchone()[0]/v[0] for s in (Status.TIMEOUT,Status.CRASH,Status.BUDGET,Status.ILLEGAL)}
+                neg=db.execute(f"SELECT COUNT(*),COALESCE(SUM(success),0),COALESCE(SUM(CASE WHEN success=0 AND status IN ('completed','budget_exhausted') THEN 1 ELSE 0 END),0) FROM rows WHERE {where} AND recoverable=0",params).fetchone()
+                groups.append({'group':dict(zip(keys,params)),'task_count':v[0],'recall_denominator_count':v[1],
+                    'evidence_recall_at_k':v[2],'verification_success_rate':v[3],'complete_evidence_coverage_rate':v[4],
+                    'opened_unique_count_mean':v[5],'candidate_memory_count_mean':v[6],'retrieval_call_count_mean':v[7],
+                    'elapsed_ms_mean':v[8],'elapsed_ms_p50':percentile('elapsed',.5),'elapsed_ms_p95':percentile('elapsed',.95),
+                    'worker_peak_memory_bytes_p95':percentile('peak',.95),'retrieval_call_count_p95':percentile('calls',.95),'opened_unique_count_p95':percentile('opened',.95),'unrecoverable_task_count':neg[0],
+                    'false_acceptance_rate':neg[1]/neg[0] if neg[0] else None,
+                    'correct_rejection_rate':neg[2]/neg[0] if neg[0] else None,**rates})
+        seeds=[]
+        for scale,k in db.execute('SELECT DISTINCT scale,k FROM rows ORDER BY scale,k'):
+            values=[r[0] for r in db.execute('SELECT AVG(success) FROM rows WHERE scale=? AND k=? GROUP BY seed',(scale,k))]
+            avg=sum(values)/len(values)
+            seeds.append({'dataset_scale_count':scale,'open_budget_count':k,'seed_count':len(values),'verification_success_rate_mean':avg,'population_sd':math.sqrt(sum((x-avg)**2 for x in values)/len(values)),'seed_min':min(values),'seed_max':max(values)})
+        value={'label':'INTERFACE ACCEPTANCE ONLY — NOT A FORMAL COMPARISON','config_sha256':cfg,'task_count':count,'groups':groups,'seed_variability':seeds}
+        atomic_json(folder/'report.json',value);return value
+    except sqlite3.IntegrityError as e:raise ProtocolError('DUPLICATE_TASK_LOG') from e
+    finally:
+        db.close();(folder/'report.sqlite.tmp').unlink(missing_ok=True)

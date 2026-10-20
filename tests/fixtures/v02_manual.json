@@ -1,0 +1,34 @@
+{
+  "purpose": "Human-audited acceptance only; excluded from formal statistics",
+  "facts": {
+    "a1": ["A", "link", "X"],
+    "a2": ["X", "link", "B"],
+    "b1": ["A", "link", "Y"],
+    "b2": ["Y", "link", "B"],
+    "false1": ["A", "link", "Z"],
+    "false2": ["B", "link", "Z"],
+    "same1": ["A", "link", "P"],
+    "same2": ["Q", "link", "B"],
+    "label1": ["P", "label", "SameName"],
+    "label2": ["Q", "label", "SameName"],
+    "alias": ["P", "alias", "Q"],
+    "negative": ["A", "not_link", "B"],
+    "cycle": ["X", "link", "A"],
+    "semantic": ["A", "mentions", "B"],
+    "reverse1": ["R", "inverse_link", "A"],
+    "reverse2": ["R", "link", "B"]
+  },
+  "goals": [["A", "B"]],
+  "cases": [
+    {"ids": ["a1", "a2"], "accepted": true},
+    {"ids": ["b1", "b2"], "accepted": true},
+    {"ids": ["a1"], "accepted": false},
+    {"ids": ["false1", "false2"], "accepted": false},
+    {"ids": ["same1", "same2", "label1", "label2"], "accepted": false},
+    {"ids": ["same1", "same2", "alias"], "accepted": true},
+    {"ids": ["a1", "a2", "negative"], "accepted": false},
+    {"ids": ["a1", "cycle"], "accepted": false},
+    {"ids": ["semantic"], "accepted": false},
+    {"ids": ["reverse1", "reverse2"], "accepted": true}
+  ]
+}

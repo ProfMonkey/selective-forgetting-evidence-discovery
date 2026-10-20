@@ -69,3 +69,4 @@ def generate(size: int, seed: int) -> tuple[Corpus, dict, dict]:
               "purpose": "platform validation, not formal method comparison"}
     return corpus, truth, recipe
 
+

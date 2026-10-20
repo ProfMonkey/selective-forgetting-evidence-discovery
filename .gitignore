@@ -222,3 +222,11 @@ __marimo__/
 # Reproducible generated datasets and run outputs
 data/generated/
 results/
+
+
+# v0.2 generated datasets and immutable run outputs
+/generated/
+/artifacts/
+*.sqlite
+*.sqlite.tmp
+*.jsonl.tmp

@@ -106,3 +106,4 @@ class AccessGate:
                 "stop_reason": stop_reason, "outcome": outcome,
                 "trace": list(self.trace)}
 
+
