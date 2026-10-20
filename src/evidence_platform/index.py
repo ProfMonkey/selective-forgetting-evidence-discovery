@@ -16,6 +16,12 @@ def build_index(root,protocol=None):
     filename=root/'retrieval.sqlite.tmp'
     if filename.exists(): raise ProtocolError('PARTIAL_INDEX_EXISTS')
     build_lookup(root)
+    # Exclusive creation closes the race between exists() and sqlite connect().
+    # Keep a partially written database on failure for forensic inspection.
+    try:
+        with filename.open('xb'): pass
+    except FileExistsError as exc:
+        raise ProtocolError('PARTIAL_INDEX_EXISTS') from exc
     db=sqlite3.connect(filename)
     initial_identity=(filename.stat().st_dev,filename.stat().st_ino)
     try:

@@ -106,7 +106,14 @@ def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,gener
     for shard_ix in range(start,total):
         begin=shard_ix*shard_size; end=min(size,begin+shard_size); name=f'mem-{shard_ix:06d}.jsonl'
         temp=root/(name+'.tmp')
-        with temp.open('wb') as out:
+        # If a crash occurred after shard replacement but before the checkpoint,
+        # preserving that uncommitted shard is safer than silently rewriting it.
+        if (root/name).exists():raise ProtocolError('UNCOMMITTED_SHARD_EXISTS')
+        try:
+            out=temp.open('xb')
+        except FileExistsError as exc:
+            raise ProtocolError('PARTIAL_SHARD_EXISTS') from exc
+        with out:
             for index in range(begin,end):
                 b=index//BLOCK
                 if b!=cached_block:

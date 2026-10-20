@@ -217,3 +217,22 @@ def test_report_checks_complete_checkpoint_including_last_task_id(ready):
     atomic_json(checkpoint_file,{**original,'unknown_field':True})
     with pytest.raises(ProtocolError,match='LOG_CHECKPOINT_FIELDS'):
         report(out)
+
+
+def test_report_connect_failure_preserves_failure_diagnostic(ready,monkeypatch):
+    """SQLite may fail before a connection exists; preserve the failure anyway."""
+    root,frozen,runs=ready
+    out=run_experiment(frozen,root.parent,runs)
+    original=(out/'report.json').read_bytes()
+    real_connect=sqlite3.connect
+    def broken_connect(filename,*args,**kwargs):
+        if Path(filename).name=='report.sqlite.tmp':
+            raise sqlite3.OperationalError('injected connect failure')
+        return real_connect(filename,*args,**kwargs)
+    monkeypatch.setattr(sqlite3,'connect',broken_connect)
+    with pytest.raises(sqlite3.OperationalError,match='injected connect failure'):
+        report(out)
+    assert (out/'report.sqlite.tmp').exists()
+    diagnostics=list(out.glob('report-failure-*.json'))
+    assert diagnostics and read_json(diagnostics[0])['exception_type']=='OperationalError'
+    assert (out/'report.json').read_bytes()==original

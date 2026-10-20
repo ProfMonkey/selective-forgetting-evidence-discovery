@@ -18,6 +18,7 @@ def service_main(sock,root,protocol_payload,deadline,backend_factory=open_backen
             request=channel.receive()
             try:
                 if request['operation']=='get':value=store.get(request['args']['memory_id']).to_dict()
+                elif request['operation']=='has':value=store.has(request['args']['memory_id'])
                 elif request['operation']=='search':value=index.search(**request['args'])
                 else:raise ProtocolError('IO_OPERATION')
                 channel.send({'value':value})
@@ -38,5 +39,9 @@ class IOClient:
         if reply.get('error')=='KeyError':raise KeyError()
         if 'error' in reply:raise ProtocolError('IO_REQUEST')
         return reply['value']
+    def has(self,memory_id):
+        result=self.call('has',memory_id=memory_id)
+        if type(result) is not bool: raise ProtocolError('IO_HAS_RESPONSE')
+        return result
     def get(self,memory_id):return MemoryRecord.from_dict(self.call('get',memory_id=memory_id))
     def search(self,**args):return self.call('search',**args)

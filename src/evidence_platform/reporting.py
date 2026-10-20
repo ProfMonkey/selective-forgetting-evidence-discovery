@@ -24,9 +24,15 @@ def report(folder):
     from .audit import audit_run,audit_log_checkpoint
     if audit_run(folder)!=m.actual_task_count:raise ProtocolError('AUDIT_TASK_COUNT')
     if audit_log_checkpoint(folder)['task_count']!=m.actual_task_count:raise ProtocolError('LOG_CHECKPOINT_TASK_COUNT')
-    if (folder/'report.sqlite.tmp').exists():raise ProtocolError('PARTIAL_REPORT_EXISTS')
-    db=sqlite3.connect(folder/'report.sqlite.tmp');finished=False
+    report_temp=folder/'report.sqlite.tmp'
+    if report_temp.exists():raise ProtocolError('PARTIAL_REPORT_EXISTS')
     try:
+        with report_temp.open('xb'): pass
+    except FileExistsError as exc:
+        raise ProtocolError('PARTIAL_REPORT_EXISTS') from exc
+    db=None;finished=False
+    try:
+        db=sqlite3.connect(report_temp)
         db.executescript('DROP TABLE IF EXISTS rows; CREATE TABLE rows(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,status TEXT,recall REAL,success INTEGER,coverage INTEGER,opened INTEGER,candidates INTEGER,calls INTEGER,elapsed REAL,recoverable INTEGER,difficulty TEXT,interference TEXT,peak INTEGER,positive INTEGER,raw_positive INTEGER,denial INTEGER,raw_denial INTEGER,conflicted INTEGER,raw_conflicted INTEGER,PRIMARY KEY(scale,k,seed,task));')
         db.execute('CREATE TEMP TABLE expected(scale INTEGER,k INTEGER,seed INTEGER,task TEXT,PRIMARY KEY(scale,k,seed,task))')
         schedule=read_json(folder/'task_schedule.json')
@@ -88,6 +94,6 @@ def report(folder):
         if isinstance(exc,sqlite3.IntegrityError):raise ProtocolError('DUPLICATE_TASK_LOG') from exc
         raise
     finally:
-        db.close()
+        if db is not None:db.close()
         if finished:(folder/'report.sqlite.tmp').unlink(missing_ok=True)
 

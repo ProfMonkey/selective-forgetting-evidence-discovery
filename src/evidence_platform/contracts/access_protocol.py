@@ -30,15 +30,20 @@ class AccessGate:
         if operation=='open':
             if set(args)!={'memory_id'} or type(args['memory_id']) is not str:self.reject('OPEN_ARGUMENTS')
             mid=args['memory_id']
-            try: row=self.store.get(mid)
-            except KeyError:
-                self.ledger.invalid_id_count+=1;self.event('invalid_id',memory_id=mid);raise KeyError(mid)
+            # Preserve the protocol's nonexistent-ID vs. unauthorized-ID
+            # distinction without reading the body. A rejected or over-budget
+            # request must not trigger the physical get operation.
             if mid not in self.authorized:
+                if not self.store.has(mid):
+                    self.ledger.invalid_id_count+=1;self.event('invalid_id',memory_id=mid);raise KeyError(mid)
                 self.ledger.unauthorized_id_count+=1;self.reject('UNAUTHORIZED_ID')
             if mid in self.opened:
                 self.ledger.duplicate_open_count+=1;self.event('duplicate_open',memory_id=mid);return self.opened[mid].to_dict()
             if self.ledger.opened_unique_count==self.ledger.open_budget_count:
                 self.ledger.budget_rejection_count+=1;self.denied=True;self.event('budget_rejection',memory_id=mid);raise BudgetExceeded()
+            try: row=self.store.get(mid)
+            except KeyError:
+                self.ledger.invalid_id_count+=1;self.event('invalid_id',memory_id=mid);raise KeyError(mid)
             self.opened[mid]=row;self.ledger.opened_unique_count+=1;self.event('legal_open',memory_id=mid)
             return row.to_dict()
         if operation=='submit':

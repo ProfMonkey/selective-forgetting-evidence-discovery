@@ -13,6 +13,9 @@ class ShardedMemoryStore:
     def __init__(self,root):
         self.root=Path(root); self.manifest=DatasetManifest.from_dict(read_json(self.root/'dataset_manifest.json'))
         self.db=sqlite3.connect(self.root/'lookup.sqlite'); self.db.execute('PRAGMA query_only=ON')
+    def has(self,memory_id):
+        """Existence-only check; never retrieve an unopened memory body."""
+        return self.db.execute('SELECT 1 FROM locations WHERE memory_id=?',(memory_id,)).fetchone() is not None
     def get(self,memory_id):
         row=self.db.execute('SELECT shard,offset_bytes,length_bytes FROM locations WHERE memory_id=?',(memory_id,)).fetchone()
         if row is None: raise KeyError(memory_id)
@@ -32,6 +35,10 @@ class ShardedMemoryStore:
 def build_lookup(root):
     root=Path(root); validate(root); temp=root/'lookup.sqlite.tmp'
     if temp.exists(): raise ProtocolError('PARTIAL_LOOKUP_EXISTS')
+    try:
+        with temp.open('xb'): pass
+    except FileExistsError as exc:
+        raise ProtocolError('PARTIAL_LOOKUP_EXISTS') from exc
     db=sqlite3.connect(temp)
     initial_identity=(temp.stat().st_dev,temp.stat().st_ino)
     try:
