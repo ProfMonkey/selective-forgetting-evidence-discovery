@@ -13,6 +13,7 @@ from evidence_platform.contracts.schemas import MemoryRecord,EvidenceEdge,Hidden
 from evidence_platform.contracts.metric_definitions import scored_verification
 from evidence_platform.verifier import StructuralVerifier
 from evidence_platform.util import read_json
+from evidence_platform.generator import validate
 
 @pytest.mark.parametrize('ids,goals,expected',[
     (['a','b'],[('A','B')],(True,True,False,False)),
@@ -177,4 +178,26 @@ def test_readonly_report_preserves_diagnostic_and_partial(ready,monkeypatch):
 def test_package_release_version_matches_installed_metadata():
     from importlib.metadata import version
     from evidence_platform import __version__
-    assert __version__==version("selective-forgetting-evidence-platform")=="0.2.2"
+    assert __version__==version("selective-forgetting-evidence-platform")=="0.2.3"
+
+def test_validation_rejects_empty_recovery_goals(tmp_path):
+    root=tmp_path/'data';generate(root,1000)
+    truth=root/'truth.jsonl'; rows=truth.read_text().splitlines(); first=json.loads(rows[0]);first['goal_edges']=[];rows[0]=json.dumps(first,separators=(',',':'))
+    truth.write_text('\n'.join(rows)+'\n')
+    manifest=read_json(root/'dataset_manifest.json')
+    from evidence_platform.util import file_hash
+    manifest['task_files']['truth.jsonl']=file_hash(truth)
+    (root/'dataset_manifest.json').write_text(json.dumps(manifest,separators=(',',':')))
+    with pytest.raises(ProtocolError,match='EMPTY_GOALS'):validate(root)
+
+def test_report_rejects_manifest_version_and_ledger_budget_tampering(ready):
+    root,frozen,runs=ready;out=run_experiment(frozen,root.parent,runs)
+    manifest_path=out/'run_manifest.json';manifest=read_json(manifest_path);manifest['versions']['verifier']='verifier_v999.0.0';manifest_path.write_text(json.dumps(manifest,separators=(',',':')))
+    with pytest.raises(ProtocolError,match='MANIFEST_VERSIONS'):report(out)
+    # Re-run cleanly to isolate ledger invariants from the manifest rejection.
+    clean=run_experiment(frozen,root.parent,runs)
+    task_path=clean/'tasks.jsonl'; rows=task_path.read_text().splitlines();row=json.loads(rows[0]);row['ledger']['open_budget_count']=0;rows[0]=json.dumps(row,separators=(',',':'));task_path.write_text('\n'.join(rows)+'\n')
+    clean_manifest=read_json(clean/'run_manifest.json');from evidence_platform.util import file_hash
+    clean_manifest['environment']['tasks_sha256']=file_hash(task_path);(clean/'run_manifest.json').write_text(json.dumps(clean_manifest,separators=(',',':')))
+    with pytest.raises(ProtocolError,match='LEDGER_BUDGET'):report(clean)
+
