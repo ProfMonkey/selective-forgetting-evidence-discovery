@@ -131,6 +131,7 @@ class MethodOutput(Model):
     task_id: str
     candidate_memory_ids: list[str]
     method_status: str = 'completed'
+    search_diagnostics: dict[str,str] = field(default_factory=dict)
 @dataclass
 class VerificationResult(Model):
     verification_success: bool
@@ -176,6 +177,7 @@ class TaskRunLog(Model):
     submitted_candidate_recall: float | None = None
     submitted_candidate_precision: float | None = None
     complete_support_set_recall: float | None = None
+    search_diagnostics: dict[str,str] = field(default_factory=dict)
     def __post_init__(self):
         super().__post_init__()
         if self.status not in {s.value for s in Status}: raise ProtocolError('STATUS')

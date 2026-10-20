@@ -53,7 +53,7 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
     gate=AccessGate(task.task_id,io,io,budget,event_sink,query_limit_count)
     process=context.Process(target=worker_main,args=(child_socket,task.to_dict(),seed,budget,gate.token,deadline,identity.to_dict(),method_factory))
     service=context.Process(target=service_main,args=(io_child,str(store.root),index.protocol.to_dict(),deadline,backend_factory or open_backends))
-    status=Status.COMPLETED;raw=[];error='';peak=0;started_processes=[]
+    status=Status.COMPLETED;raw=[];error='';peak=0;started_processes=[];search_diagnostics={}
     gate.event('task_start',method_identity=identity.to_dict(),timeout_ms=timeout_ms)
     try:
         service.start();started_processes.append(service);io_child.close()
@@ -64,6 +64,7 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
             if 'output' in message:
                 if set(message)!={'output','method_identity','peak_memory_bytes'} or message['method_identity']!=identity.to_dict():gate.reject('EXECUTED_METHOD_IDENTITY')
                 output=MethodOutput.from_dict(message['output']);raw=list(output.candidate_memory_ids)
+                search_diagnostics=output.search_diagnostics
                 gate.audit(output);peak=message['peak_memory_bytes'];break
             if 'worker_status' in message:
                 declared=message['worker_status'];peak=message.get('peak_memory_bytes',0);error=message.get('error_code','')
@@ -107,7 +108,8 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
         retrieved_memory_ids=list(gate.retrieved_memory_ids),
         submitted_candidate_recall=submitted_candidate_recall(candidates,truth,status),
         submitted_candidate_precision=submitted_candidate_precision(candidates,truth,status),
-        complete_support_set_recall=complete_support_set_recall(candidates,truth,status))
+        complete_support_set_recall=complete_support_set_recall(candidates,truth,status),
+        search_diagnostics=search_diagnostics)
     gate.event('task_end',status=str(status),verification=verification.to_dict(),elapsed_ms=log.elapsed_ms)
     return log
 
@@ -183,7 +185,9 @@ def run_experiment(frozen_file,datasets_root,output_root):
         manifest.ended_utc=utc();manifest.status='completed' if persisted_count==expected and 'log_commit_error' not in manifest.environment else 'incomplete'
         atomic_json(out/'run_manifest.json',manifest.to_dict())
         from .reporting import report
-        report(out)
+        validated_report=report(out)
+        from .research_reporting import export_run
+        export_run(out,validated_report)
         return out
     except BaseException as exc:
         from .persistence import save_failure

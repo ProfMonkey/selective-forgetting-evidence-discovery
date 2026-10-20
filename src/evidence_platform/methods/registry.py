@@ -6,6 +6,7 @@ from .dummy import DummySearchMethod
 from .tail_stub import TailAcceptanceStub
 from .direct_retrieval import DirectRetrievalBaseline
 from .association_expansion import AssociationExpansionBaseline
+from .recursive_association import RecursiveAssociationSearch
 
 @dataclass(frozen=True)
 class Registration:
@@ -15,6 +16,12 @@ class Registration:
     ranges: dict[str,tuple[int,int]]
 
 REGISTRY = {
+    'RecursiveAssociationSearch': Registration(RecursiveAssociationSearch,'0.1.0',
+        {'recursive':1,'relation_filter':1,'seed_count':2,'page_size':20,
+         'max_queries':200,'max_depth':32,'max_offset':1000},
+        {'recursive':(0,1),'relation_filter':(0,1),'seed_count':(0,100),
+         'page_size':(1,100),'max_queries':(1,1000),'max_depth':(0,100),
+         'max_offset':(0,1000)}),
     'DummySearchMethod': Registration(DummySearchMethod,'1.0.0',{},{}),
     'TailAcceptanceStub': Registration(TailAcceptanceStub,'1.0.0',{'offset_count':1},{'offset_count':(0,1000)}),
     'DirectRetrievalBaseline': Registration(DirectRetrievalBaseline,'1.0.0',{},{}),
