@@ -64,7 +64,7 @@ def test_run_persistence_failure(ready,monkeypatch,fault):
             def stat_with_replacement(path,*args,**kwargs):
                 value=original_stat(path,*args,**kwargs)
                 if damaged and path.name=='tasks.jsonl':
-                    return type('ChangedStat',(),{'st_ino':value.st_ino+1,'st_size':value.st_size})()
+                    return type('ChangedStat',(),{'st_ino':value.st_ino+1,'__getattr__':lambda self,name:getattr(value,name)})()
                 return value
             def replace_after_flush(fd):
                 nonlocal damaged
