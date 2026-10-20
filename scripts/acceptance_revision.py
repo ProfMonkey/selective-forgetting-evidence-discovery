@@ -2,6 +2,7 @@
 import argparse
 import json
 import time
+import secrets
 from pathlib import Path
 from evidence_platform.generator import generate,validate,plan
 from evidence_platform.index import build_index,peak_memory_bytes
@@ -15,10 +16,10 @@ from evidence_platform.contracts.constants import ProtocolError
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--root',type=Path,required=True);a=p.parse_args();a.root.mkdir(parents=True,exist_ok=False)
-    datasets=a.root/'datasets';scales=[];competition=[]
+    datasets=a.root/'datasets';scales=[];competition=[];acceptance_key=secrets.token_hex(32)
     for scale in (1000,10000,100000):
         start=time.perf_counter();folder=datasets/str(scale)
-        generate(folder,scale);valid=validate(folder);meta=build_index(folder)
+        generate(folder,scale,identifier_key=acceptance_key);valid=validate(folder);meta=build_index(folder)
         comp=measure_competition(folder);atomic_json(folder/'competition_audit.json',comp);competition.append(comp)
         record={'dataset_scale_count':scale,**valid,'elapsed_ms':(time.perf_counter()-start)*1000,
                 'dataset_manifest_sha256':file_hash(folder/'dataset_manifest.json'),'index_costs':meta,'split_audit':read_json(folder/'split_audit.json')}
@@ -39,7 +40,8 @@ def main():
     resumes=[]
     for target in (1000000,10000000):
         left=a.root/f'prefix-{target}-resumed';right=a.root/f'prefix-{target}-uninterrupted'
-        generate(left,target,stop_after_shards=1);generate(left,target,stop_after_shards=1);generate(right,target,stop_after_shards=2)
+        key=secrets.token_hex(32)
+        generate(left,target,stop_after_shards=1,identifier_key=key);generate(left,target,stop_after_shards=1,identifier_key=key);generate(right,target,stop_after_shards=2,identifier_key=key)
         assert read_json(left/'checkpoint.json')==read_json(right/'checkpoint.json')
         for name in ('mem-000000.jsonl','mem-000001.jsonl'):assert file_hash(left/name)==file_hash(right/name)
         with (left/'mem-000000.jsonl').open('ab') as f:f.write(b'TAMPER')
@@ -47,9 +49,9 @@ def main():
         except ProtocolError:pass
         else:raise AssertionError('tampered shard accepted')
         resumes.append({'target_plan':plan(target),'prefix_memory_count':514,'resume_hash_equal':True,'tamper_rejected':True,'full_scale_measured':False})
-    controlled=[]
+    controlled=[];controlled_key=secrets.token_hex(32)
     for scale in (1000,10000,100000):
-        folder=a.root/'controlled-noise'/str(scale);generate(folder,scale,generation_mode='controlled_noise');validate(folder);build_index(folder)
+        folder=a.root/'controlled-noise'/str(scale);generate(folder,scale,generation_mode='controlled_noise',identifier_key=controlled_key);validate(folder);build_index(folder)
         measure=measure_competition(folder);atomic_json(folder/'competition_audit.json',measure);controlled.append(measure)
     fixed=controlled[0]['public_endpoint_matching_record_counts']
     for measurement in controlled[1:]:
@@ -66,3 +68,4 @@ def main():
     atomic_json(a.root/'acceptance_record.json',record)
     print(json.dumps({'completed':True,'task_run_count':record['task_run_count'],'record':str(a.root/'acceptance_record.json')}),flush=True)
 if __name__=='__main__':main()
+
