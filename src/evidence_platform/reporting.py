@@ -4,7 +4,7 @@ import sqlite3
 import math
 from pathlib import Path
 from .contracts.schemas import TaskRunLog,RunManifest
-from .contracts.constants import ProtocolError,Status
+from .contracts.constants import ProtocolError,Status,VERSIONS
 from .config import load_frozen
 from .util import read_json,atomic_json,digest,file_hash
 
@@ -12,6 +12,7 @@ def report(folder):
     folder=Path(folder)
     if (folder/'failure.json').exists():raise ProtocolError('INCOMPLETE_RUN')
     m=RunManifest.from_dict(read_json(folder/'run_manifest.json'))
+    if m.versions!=VERSIONS:raise ProtocolError('MANIFEST_VERSIONS')
     config,cfg=load_frozen(folder/'frozen_config.json')
     from .methods.registry import resolve
     expected_identity,_=resolve(config.method_name,config.method_version,config.method_parameters)
@@ -88,3 +89,4 @@ def report(folder):
     finally:
         db.close()
         if finished:(folder/'report.sqlite.tmp').unlink(missing_ok=True)
+
