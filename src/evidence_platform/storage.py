@@ -22,6 +22,16 @@ class ShardedMemoryStore:
         name,offset,length=row
         with (self.root/name).open('rb') as f: f.seek(offset); value=json.loads(f.read(length))
         return MemoryRecord.from_dict(value)
+    def bind_candidate_evidence(self,memory_ids):
+        """Return the canonical, serializable source records for submitted C IDs.
+
+        Both execution and independent replay call this method.  It deliberately
+        rebuilds records from their two public corpus fields, so dataclass or
+        deserialization implementation details cannot make the same source
+        evidence appear unequal across process boundaries.
+        """
+        return [MemoryRecord(record.memory_id, record.text) for record in
+                (self.get(memory_id) for memory_id in memory_ids)]
     def tasks(self,split):
         for row in self.db.execute('SELECT public_json FROM tasks WHERE split=? ORDER BY task_id',(split,)):
             yield PublicTaskView.from_dict(json.loads(row[0]))
@@ -52,7 +62,7 @@ def build_lookup(root):
                     row=MemoryRecord.from_dict(json.loads(line))
                     db.execute('INSERT INTO locations VALUES(?,?,?,?)',(row.memory_id,s.filename,offset,len(line)))
             db.commit()
-        with (root/'tasks.jsonl').open() as p,(root/'truth.jsonl').open() as h:
+        with (root/'tasks.jsonl').open(encoding='utf-8') as p,(root/'truth.jsonl').open(encoding='utf-8') as h:
             for pub,truth in zip(p,h):
                 v=json.loads(pub); db.execute('INSERT INTO tasks VALUES(?,?,?,?)',(v['public']['task_id'],v['split'],json.dumps(v['public']),truth))
         db.commit()

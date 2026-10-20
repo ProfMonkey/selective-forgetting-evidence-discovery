@@ -166,7 +166,7 @@ def validate(root):
     for ix,s in enumerate(m.shards):
         if s.filename!=f'mem-{ix:06d}.jsonl' or file_hash(safe_file(root,s.filename))!=s.sha256: raise ProtocolError('SHARD_HASH')
         n=0
-        with (root/s.filename).open() as f:
+        with (root/s.filename).open(encoding='utf-8') as f:
             for line in f:
                 row=MemoryRecord.from_dict(json.loads(line))
                 if row.memory_id!=memory_id(m.seed,count): raise ProtocolError('MEMORY_SEQUENCE')
@@ -176,7 +176,7 @@ def validate(root):
     for name,h in m.task_files.items():
         if file_hash(safe_file(root,name))!=h: raise ProtocolError('TASK_FILE_HASH')
     tids=[]
-    with (root/'tasks.jsonl').open() as p,(root/'truth.jsonl').open() as h:
+    with (root/'tasks.jsonl').open(encoding='utf-8') as p,(root/'truth.jsonl').open(encoding='utf-8') as h:
         from itertools import zip_longest
         for pub,hid in zip_longest(p,h):
             if pub is None or hid is None: raise ProtocolError('TASK_ALIGNMENT')

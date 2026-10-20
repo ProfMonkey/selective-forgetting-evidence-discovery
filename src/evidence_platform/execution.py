@@ -14,7 +14,8 @@ from pathlib import Path
 from .contracts.schemas import MethodOutput,TaskRunLog,RunManifest,VerificationResult
 from .contracts.constants import VERSIONS,Status,ProtocolError
 from .contracts.access_protocol import AccessGate,BudgetExceeded,IllegalAccess
-from .contracts.metric_definitions import evidence_recall,scored_verification
+from .contracts.metric_definitions import (opened_evidence_recall, submitted_candidate_recall,
+    submitted_candidate_precision, complete_support_set_recall, scored_verification)
 from .config import load_frozen
 from .generator import validate
 from .storage import ShardedMemoryStore
@@ -93,13 +94,20 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
         elif gate.denied:status=Status.BUDGET
     candidates=list(gate.candidates)
     if not raw:raw=list(gate.raw_candidates)
-    verification_start=time.monotonic();records=[gate.opened[x] for x in candidates]
+    # The trusted parent binds archived candidate evidence to the canonical store.
+    # This leaves method access unchanged while ensuring replay compares identical
+    # source records after the worker and I/O service have exited.
+    verification_start=time.monotonic();records=store.bind_candidate_evidence(candidates)
     raw_verification=StructuralVerifier().verify(records,truth)
     verification=scored_verification(raw_verification,status)
     verification_elapsed=(time.monotonic()-verification_start)*1000
     log=TaskRunLog(task.task_id,store.manifest.memory_count,seed,budget,str(status),list(gate.opened),candidates,raw,
-        evidence_recall(gate.opened,truth,status),verification,gate.ledger,(time.monotonic()-started)*1000,
-        peak,truth.tags,truth.recoverable,error,truth,identity,timeout_ms,cleanup_elapsed,phase_one_elapsed,verification_elapsed,records,raw_verification)
+        opened_evidence_recall(gate.opened,truth,status),verification,gate.ledger,(time.monotonic()-started)*1000,
+        peak,truth.tags,truth.recoverable,error,truth,identity,timeout_ms,cleanup_elapsed,phase_one_elapsed,verification_elapsed,records,raw_verification,
+        retrieved_memory_ids=list(gate.retrieved_memory_ids),
+        submitted_candidate_recall=submitted_candidate_recall(candidates,truth,status),
+        submitted_candidate_precision=submitted_candidate_precision(candidates,truth,status),
+        complete_support_set_recall=complete_support_set_recall(candidates,truth,status))
     gate.event('task_end',status=str(status),verification=verification.to_dict(),elapsed_ms=log.elapsed_ms)
     return log
 
@@ -163,7 +171,7 @@ def run_experiment(frozen_file,datasets_root,output_root):
         manifest.environment['tasks_sha256']=file_hash(out/'tasks.jsonl')
         manifest.environment['events_sha256']=file_hash(out/'events.jsonl')
         manifest.environment['emitted_task_count']=str(manifest.actual_task_count)
-        with (out/'tasks.jsonl').open() as persisted:
+        with (out/'tasks.jsonl').open(encoding='utf-8') as persisted:
             persisted_count=sum(1 for _ in persisted)
         checkpoint=read_json(out/'log_checkpoint.json')
         if checkpoint['committed_task_count']!=persisted_count or checkpoint['tasks_bytes']!=(out/'tasks.jsonl').stat().st_size or checkpoint['events_bytes']!=(out/'events.jsonl').stat().st_size: raise ProtocolError('LOG_CHECKPOINT_MISMATCH')
