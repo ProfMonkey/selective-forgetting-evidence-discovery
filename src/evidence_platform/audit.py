@@ -1,8 +1,25 @@
 """Reconcile streaming event facts against task ledgers, one task at a time."""
 import ast
+import hashlib
 import json
 from .contracts.schemas import AccessEvent,TaskRunLog
 from .contracts.constants import ProtocolError
+
+def audit_log_checkpoint(folder):
+    """Verify the durable per-line chain and byte counts before reporting."""
+    checkpoint_path=folder/'log_checkpoint.json'
+    if not checkpoint_path.exists(): raise ProtocolError('MISSING_LOG_CHECKPOINT')
+    checkpoint=json.loads(checkpoint_path.read_text())
+    def chain(name):
+        value='';count=0
+        with (folder/name).open('rb') as stream:
+            for line in stream:
+                value=hashlib.sha256((value+hashlib.sha256(line).hexdigest()).encode()).hexdigest();count+=1
+        return count,(folder/name).stat().st_size,value
+    task_count,task_bytes,task_chain=chain('tasks.jsonl')
+    event_count,event_bytes,event_chain=chain('events.jsonl')
+    if checkpoint.get('committed_task_count')!=task_count or checkpoint.get('tasks_bytes')!=task_bytes or checkpoint.get('events_bytes')!=event_bytes or checkpoint.get('tasks_chain_sha256')!=task_chain or checkpoint.get('events_chain_sha256')!=event_chain:raise ProtocolError('LOG_CHECKPOINT_MISMATCH')
+    return {'task_count':task_count,'event_count':event_count}
 
 def audit_run(folder):
     count=0
