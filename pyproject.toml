@@ -3,7 +3,7 @@ requires = ["setuptools==75.8.0"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "selective-forgetting-evidence-platform"
-version = "0.2.3"
+version = "0.2.4"
 description = "Protocol-governed associative evidence discovery research platform"
 requires-python = ">=3.11"
 dependencies = []
