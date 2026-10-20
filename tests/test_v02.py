@@ -93,8 +93,7 @@ def test_recall_is_opened_not_submitted():
 def test_exhaustive_small_template_truth(kind):
     rows,tasks=task_block(0,123);t=tasks[kind].hidden
     # Enumerate every subset of that task's gold, blockers and local distractors.
-    token=t.goal_edges[0].subject.rsplit('_',1)[0]
-    local=[r for r in rows.values() if token in r.text]
+    local=[r for r in rows.values() if r.memory_id in t.related_memory_ids]
     actual=[]
     for count in range(len(local)+1):
         for subset in itertools.combinations(local,count):
@@ -109,6 +108,18 @@ def test_exhaustive_small_template_truth(kind):
         records=[r for r in rows.values() if r.memory_id in set(t.gold_memory_ids+t.contradiction_memory_ids)]
         verdict=StructuralVerifier().verify(records,t)
         assert verdict.complete_evidence_coverage and not verdict.verification_success
+
+def test_public_entity_ids_do_not_reveal_hidden_family_or_role():
+    rows,tasks=task_block(0,123)
+    alias=next(t for t in tasks if t.hidden.tags['interference']=='alias')
+    endpoints={e for goal in alias.hidden.goal_edges for e in (goal.subject,goal.object)}
+    bridge=next(r for r in rows.values() if r.memory_id in alias.hidden.related_memory_ids and '"alias"' in r.text)
+    # The old format was e_<same-family-token>_<role>.  New IDs have one opaque
+    # component, so stripping after the final underscore yields only the generic
+    # prefix and cannot name a hidden bridge.
+    assert all(entity.count('_')==1 for entity in alias.hidden.entity_ids)
+    assert alias.hidden.instance_family_id not in alias.public.query_text
+    assert not any(endpoint in bridge.text for endpoint in endpoints)
 
 @pytest.mark.parametrize('target',[1000000,10000000])
 def test_resume_at_s4_s5_plan_size(tmp_path,target):
@@ -175,3 +186,4 @@ def test_end_to_end_and_recompute(dataset,tmp_path):
 def test_method_contract_lint():
     from scripts.contract_lint import check
     assert check(Path('src/evidence_platform/methods'))==[]
+
