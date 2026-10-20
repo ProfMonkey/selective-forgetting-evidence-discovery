@@ -30,7 +30,7 @@ def replay_verification(folder,datasets_root):
                 truth=store.truth(log.task_id)
                 if truth!=log.hidden_truth:raise ProtocolError('REPLAY_TRUTH_BINDING')
                 # This is the only body access in replay. Never supplement C with O or gold.
-                candidates=[store.get(mid) for mid in log.candidate_memory_ids];opened_count+=len(candidates)
+                candidates=store.bind_candidate_evidence(log.candidate_memory_ids);opened_count+=len(candidates)
                 if candidates!=log.candidate_evidence:raise ProtocolError('REPLAY_EVIDENCE_BINDING')
                 actual=StructuralVerifier().verify(candidates,truth)
                 if actual!=log.raw_verification or scored_verification(actual,log.status)!=log.verification:raise ProtocolError('REPLAY_VERIFICATION_MISMATCH')
