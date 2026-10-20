@@ -48,7 +48,7 @@ def test_direct_baseline_uses_only_public_query_and_submits_opened_top_k():
 def test_association_baseline_has_one_body_cue_expansion_layer():
     access = FakeAccess()
     output = AssociationExpansionBaseline().run(task(), access, seed=999, open_budget_count=2)
-    assert access.calls == [("public goal", 1, 0), ("endpoint", 1, 0), ("bridge", 1, 0)]
+    assert access.calls == [("public goal", 1, 0), ("bridge", 1, 0)]
     assert output.candidate_memory_ids == ["m_seed", "m_hop"]
     assert access.opened == output.candidate_memory_ids
     assert access.submissions == [output.candidate_memory_ids]
