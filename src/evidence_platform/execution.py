@@ -171,7 +171,7 @@ def run_experiment(frozen_file,datasets_root,output_root):
         manifest.environment['tasks_sha256']=file_hash(out/'tasks.jsonl')
         manifest.environment['events_sha256']=file_hash(out/'events.jsonl')
         manifest.environment['emitted_task_count']=str(manifest.actual_task_count)
-        with (out/'tasks.jsonl').open() as persisted:
+        with (out/'tasks.jsonl').open(encoding='utf-8') as persisted:
             persisted_count=sum(1 for _ in persisted)
         checkpoint=read_json(out/'log_checkpoint.json')
         if checkpoint['committed_task_count']!=persisted_count or checkpoint['tasks_bytes']!=(out/'tasks.jsonl').stat().st_size or checkpoint['events_bytes']!=(out/'events.jsonl').stat().st_size: raise ProtocolError('LOG_CHECKPOINT_MISMATCH')
