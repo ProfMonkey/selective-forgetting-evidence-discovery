@@ -1,6 +1,7 @@
 """Synthetic directed-reachability protocol, not natural-language reasoning."""
 import json
 from .contracts.schemas import EvidenceEdge, HiddenTaskTruth, VerificationResult
+from .contracts.constants import ProtocolError
 
 def parse_facts(records):
     facts=[]
@@ -39,6 +40,8 @@ def entails(records, goals, *, ignore_contradiction=False):
 
 class StructuralVerifier:
     def verify(self,candidates,truth:HiddenTaskTruth):
+        if not truth.goal_edges:
+            raise ProtocolError('EMPTY_GOALS')
         ids={x.memory_id for x in candidates}
         covered=any(set(s)<=ids for s in truth.supports)
         success=entails(candidates,truth.goal_edges)
@@ -51,3 +54,4 @@ class StructuralVerifier:
         probe += [MemoryRecord('__probe_'+str(i),'probe | '+json.dumps([g.subject,'link',g.object])) for i,g in enumerate(truth.goal_edges)]
         conflicted=not entails(probe,truth.goal_edges)
         return VerificationResult(success,covered,'directed_conjunction_satisfied' if success else 'missing_or_contradictory_evidence',positive,positive and conflicted,conflicted)
+
