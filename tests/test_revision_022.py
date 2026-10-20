@@ -56,14 +56,29 @@ def test_run_persistence_failure(ready,monkeypatch,fault):
     root,frozen,runs=ready
     if fault=='replacement':
         original=execution.os.fsync;damaged=False
-        def replace_after_flush(fd):
-            nonlocal damaged
-            original(fd)
-            if damaged:return
-            for path in runs.glob('*/tasks.jsonl'):
-                if path.stat().st_size:
-                    displaced=path.with_suffix('.displaced');path.rename(displaced)
-                    path.write_bytes(displaced.read_bytes());damaged=True;return
+        if execution.os.name=='nt':
+            # Windows does not permit renaming an open file.  Model the same
+            # observable condition (the path no longer identifies the opened
+            # file) without relying on POSIX rename semantics.
+            original_stat=Path.stat
+            def stat_with_replacement(path,*args,**kwargs):
+                value=original_stat(path,*args,**kwargs)
+                if damaged and path.name=='tasks.jsonl':
+                    return type('ChangedStat',(),{'st_ino':value.st_ino+1,'st_size':value.st_size})()
+                return value
+            def replace_after_flush(fd):
+                nonlocal damaged
+                original(fd);damaged=True
+            monkeypatch.setattr(Path,'stat',stat_with_replacement)
+        else:
+            def replace_after_flush(fd):
+                nonlocal damaged
+                original(fd)
+                if damaged:return
+                for path in runs.glob('*/tasks.jsonl'):
+                    if path.stat().st_size:
+                        displaced=path.with_suffix('.displaced');path.rename(displaced)
+                        path.write_bytes(displaced.read_bytes());damaged=True;return
         monkeypatch.setattr(execution.os,'fsync',replace_after_flush)
         error=ProtocolError
     elif fault=='interruption':
@@ -87,7 +102,7 @@ def test_run_persistence_failure(ready,monkeypatch,fault):
     assert diagnostic['exception_type']==error.__name__
     if fault=='replacement':
         assert manifest['environment']['log_commit_error']=='LOG_FILE_REPLACED'
-        assert (out/'tasks.displaced').exists()
+        if execution.os.name!='nt':assert (out/'tasks.displaced').exists()
     with pytest.raises(ProtocolError,match='INCOMPLETE_RUN'):report(out)
     assert not (out/'report.json').exists()
 
