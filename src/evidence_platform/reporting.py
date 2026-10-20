@@ -41,7 +41,7 @@ def report(folder):
                 for seed in config.seeds:
                     db.executemany('INSERT INTO expected VALUES(?,?,?,?)',((scale,k,seed,t) for t in schedule[str(scale)]))
         count=0
-        with (folder/'tasks.jsonl').open() as f:
+        with (folder/'tasks.jsonl').open(encoding='utf-8') as f:
             for line in f:
                 row=TaskRunLog.from_dict(json.loads(line));count+=1
                 from .contracts.metric_definitions import (evidence_recall, submitted_candidate_recall,
