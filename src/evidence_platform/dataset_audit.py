@@ -62,7 +62,7 @@ def measure_competition(root):
     try:
         for split in ('development','validation','heldout_test'):
             for task in store.tasks(split):
-                tokens=sorted(set(re.findall(r'e_[a-f0-9]+_[abxyz]',task.query_text)))
+                tokens=sorted(set(re.findall(r'e_[a-f0-9]{24}',task.query_text)))
                 match=' OR '.join('"'+t+'"' for t in tokens)
                 measurements[task.task_id]=index.db.execute('SELECT COUNT(*) FROM docs WHERE docs MATCH ?',(match,)).fetchone()[0]
         return {'mode':store.manifest.generation_mode,'public_endpoint_matching_record_counts':measurements,
@@ -70,3 +70,4 @@ def measure_competition(root):
                 'maximum_matching_record_count':max(measurements.values()),'exposed_to_method':False,
                 'interpretation':'System throughput only; local difficulty approximately fixed.' if store.manifest.generation_mode=='throughput' else 'Fixed core tasks with growing endpoint-matching nonproof competition; not natural-language robustness.'}
     finally:index.close();store.close()
+
