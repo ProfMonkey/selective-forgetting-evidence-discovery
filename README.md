@@ -87,3 +87,7 @@ evidence-platform generate 10000000 --output generated/s5-prefix-021 --stop-afte
 - [版本迁移](docs/MIGRATION.md)
 
 `docs/acceptance/`、`docs/examples/s1-review/` 和 `artifacts/final-acceptance/` 属于保留的 v0.2.0 记录，不能用当前schema冒充重放。旧原型在 `evidence_platform.legacy`。当前结果与旧协议不直接混合比较。
+
+### 四方法高预算诊断与纺锤体验证
+
+已完成1万、10万、100万条固定核心实验，48个有效运行、3,672条任务记录。定义、复现入口和结果见 [spindle-v01](docs/spindle-v01/README.md)。

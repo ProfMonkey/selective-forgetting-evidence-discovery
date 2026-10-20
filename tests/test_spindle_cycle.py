@@ -83,3 +83,16 @@ def test_controlled_scale_prefix_and_end_to_end_prefix_replay(tmp_path):
     assert any(r['status']=='not_applicable' for r in thresholds)
     assert all(r['first_opens']<=r['stop_opens'] for r in thresholds if r['status']=='reached')
     assert replay_verification(out,datasets)['all_matched']
+
+
+def test_depth_guard_cannot_be_bypassed_by_recomputed_frontier():
+    nodes=['a','x1','x2','x3','x4','x5','x6','b']
+    rows={str(i):row(str(i),u,'link',v) for i,(u,v) in enumerate(zip(nodes,nodes[1:]))}
+    out=SpindleSearch(max_depth=0,page_size=1).run(TASK,Visible(rows),0,50)
+    assert len(out.candidate_memory_ids)==2
+    assert out.search_diagnostics['stop_reason']=='depth_guard'
+    shallow=SpindleSearch(max_depth=1,page_size=1).run(TASK,Visible(rows),0,50)
+    assert len(shallow.candidate_memory_ids)==4
+    assert shallow.search_diagnostics['stop_reason']=='depth_guard'
+    guarded=SpindleSearch(max_queries=1,page_size=1).run(TASK,Visible(rows),0,50)
+    assert guarded.search_diagnostics['stop_reason']=='query_guard'

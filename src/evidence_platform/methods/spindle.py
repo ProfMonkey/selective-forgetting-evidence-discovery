@@ -21,12 +21,14 @@ class SpindleSearch:
     def run(self, task, access, seed, open_budget_count):
         del seed
         goals=re.findall(r'(\S+) reaches (\S+)',task.query_text)
-        cursors={}; opened=[]; seen=set(); skipped=set(); edges=[]; calls=0
+        cursors={}; entity_sources={}; opened=[]; seen=set(); skipped=set(); edges=[]; calls=0
         operation_count=0; selection_count=0; last_side=1; offset_cut=False; depth_cut=False
         trace=getattr(access,'trace',lambda **kw:None)
         def emit(kind,**values):trace(kind=kind,**values)
         def add(q,depth,parent):
             nonlocal depth_cut
+            previous=entity_sources.get(q)
+            if previous is None or depth<previous[0]:entity_sources[q]=(depth,parent)
             if depth>self.max_depth:depth_cut=True;return
             if q not in cursors:
                 cursors[q]={'query':q,'depth':depth,'parent':parent,'offset':0,
@@ -68,7 +70,10 @@ class SpindleSearch:
             left=set();right=set()
             for a,b in goals:
                 left.update(reachable(a));right.update(reachable(b,True))
-            for entity in sorted(left|right):add(entity,1,'') if entity not in cursors else None
+            for entity in sorted(left|right):
+                if entity not in cursors:
+                    depth,parent=entity_sources.get(entity,(self.max_depth+1,''))
+                    add(entity,depth,parent)
             # Observed cross-side meetings are priorities, never truth feedback.
             shared=left&right
             selection_count+=1
@@ -102,6 +107,10 @@ class SpindleSearch:
             u,v=(b,a) if r=='inverse_link' else (a,b)
             edges.append((u,v))
             if r=='alias':edges.append((v,u))
+            for entity in (u,v):
+                depth=c['depth']+1
+                previous=entity_sources.get(entity)
+                if previous is None or depth<previous[0]:entity_sources[entity]=(depth,mid)
             if self.directional:
                 if u in left or v in right or r=='alias':
                     for e in (u,v):add(e,c['depth']+1,mid)

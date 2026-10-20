@@ -1,0 +1,1 @@
+{"contract_lint":"passed","runner_skip_tests_reason":"identical package source fully tested before launch; avoid duplicate testing","source_sha256":"71f32e61c7ca9f0573088c60f4e30c9ed1f9b18f5874eb5b6a4c8042f42463bd","tests":"145 passed in 49.53s","tests_report_sha256":"160d4b5f4cede4d6ae9e440cb2b0f3ee2c9e786c5df7d948363680679b4f21bf","writer_test":"1 passed in 1.34s"}

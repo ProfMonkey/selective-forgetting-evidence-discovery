@@ -15,3 +15,7 @@ python -m scripts.spindle_cycle --root artifacts/spindle-cycle-001
 输出以 summary.md、metrics.csv、group_metrics.csv、threshold_costs.csv、cases.md、manifest.json 为入口。每个 runs 目录保留原始 tasks/events、逐前缀曲线、候选正文、角色分类、停止原因和哈希。内存为 IPC 边界采样的进程峰值，时间含子进程和日志开销，不冒充纯算法微基准。
 
 只承诺本机实际运行的规模，不外推亿级；独立测试结束后不据其结果修改冻结规则。方法定义见 METHOD.md。
+
+研究批次使用 scripts/chunked_execution.py 作为持久化适配器：沿用平台 execute_task 的权限、预算和独立验证，每个任务结束后一次性原子发布不可变 bundle，再在全部完成后原子发布 tasks/events 流。它避免长时间对已发布文件追加写，保留原平台追加式执行器及其检测，不改变三种旧方法。bundle 和标准日志分别哈希、最终复算；额外归档内存及耗时单独记录。
+
+本次实际完成结果见 [研究结论](results/FINDINGS.md) 与 [完整汇总](results/summary.md)，最大规模为100万条。实验包包含完整日志与重建配方，不附大索引二进制。

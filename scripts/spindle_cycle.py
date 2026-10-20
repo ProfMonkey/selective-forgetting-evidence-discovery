@@ -6,6 +6,8 @@ import argparse
 import csv
 import json
 import secrets
+import shutil
+import zipfile
 import statistics
 import subprocess
 import sys
@@ -16,7 +18,8 @@ from evidence_platform.contracts.schemas import IndexProtocol
 from evidence_platform.controlled_generator import generate_controlled,MODE,DEFAULT,core
 from evidence_platform.generator import validate
 from evidence_platform.index import build_index,peak_memory_bytes
-from evidence_platform.execution import run_experiment,source_hash
+from evidence_platform.execution import source_hash
+from scripts.chunked_execution import run_experiment
 from evidence_platform.storage import ShardedMemoryStore
 from evidence_platform.verifier import parse_facts
 from evidence_platform.diagnostics import minimal_supports
@@ -67,11 +70,14 @@ def reference(folder,out):
     finally:store.close()
 
 
-def run(root,skip_tests=False):
+def run(root,skip_tests=False,reuse_datasets=None):
     root=Path(root).resolve();root.mkdir(parents=True,exist_ok=False);started=time.time()
     records=[];all_metrics=[];all_thresholds=[];gates={}
     old={n:file_hash(Path('src/evidence_platform/methods')/n) for n in OLD_FILES}
     frozen_source=source_hash();private_key=secrets.token_hex(32);seed=20261040
+    reuse_datasets=Path(reuse_datasets).resolve() if reuse_datasets else None
+    if reuse_datasets:
+        private_key=read_json(reuse_datasets/'datasets/base/10000/checkpoint.json')['private_identifier_key']
     # Same core across scale; disjoint development/validation/test entities in each.
     atomic_json(root/'plan.json',{'base_remote_commit':'80a472dfcb8414b467ef554e8c11dd1ade70241e',
         'scales':[10000,100000,1000000],'controls':CONTROLS,'seed':seed,
@@ -88,11 +94,21 @@ def run(root,skip_tests=False):
         gates[name]={'passed':True,**details};atomic_json(root/'gates.json',gates);print(name+' passed',flush=True)
     def dataset(label,size,changes):
         base=root/'datasets'/label;folder=base/str(size)
-        begin=time.perf_counter();generate_controlled(folder,size,seed,private_key,changes)
-        validate(folder);index=build_index(folder,PROTOCOL)
+        begin=time.perf_counter()
+        existing=reuse_datasets/'datasets'/label/str(size) if reuse_datasets else None
+        if existing is not None and existing.exists():
+            shutil.copytree(existing,folder)
+            if read_json(folder/'control.json')!={**DEFAULT,**changes}:raise RuntimeError('REUSE_CONTROL_MISMATCH')
+            validate(folder);index=read_json(folder/'index_manifest.json')
+            if index['protocol']!=PROTOCOL.to_dict():raise RuntimeError('REUSE_PROTOCOL_MISMATCH')
+        else:
+            generate_controlled(folder,size,seed,private_key,changes)
+            validate(folder);index=build_index(folder,PROTOCOL)
         ref=reference(folder,root/(label+f'-{size}-reference.json'))
         atomic_json(root/(label+f'-{size}-preprocessing.json'),{'total_elapsed_ms':(time.perf_counter()-begin)*1000,
             'index':index,'peak_memory_bytes':peak_memory_bytes(),'shared_by_all_methods':True,
+            'reused_data_and_index':bool(existing is not None and existing.exists()),
+            'elapsed_scope':'copy plus validation/reference when reused; original generation and index times remain separately recorded' if existing is not None and existing.exists() else 'fresh generation, validation, index, reference',
             'generation_cost':read_json(folder/'generation_cost.json'),'reference_elapsed_ms':ref['elapsed_ms']})
         print(f'dataset {label} {size}: full validation/index/reference passed',flush=True)
         return base
@@ -111,6 +127,12 @@ def run(root,skip_tests=False):
         if unexpected:raise RuntimeError('UNEXPECTED_TASK_STATUS:'+str(unexpected[:1]))
         item={'stage':stage,'variant':label,'run':str(out.relative_to(root)),
               'dataset_root':str(base.relative_to(root)),'config':str(configfile.relative_to(root))}
+        seal=root/'sealed_runs'/(out.name+'.zip');seal.parent.mkdir(exist_ok=True)
+        with zipfile.ZipFile(seal.with_suffix('.tmp'),'x',zipfile.ZIP_DEFLATED) as archive:
+            for path in sorted(out.rglob('*')):
+                if path.is_file():archive.write(path,str(path.relative_to(out)))
+        seal.with_suffix('.tmp').replace(seal)
+        item['sealed_archive']=str(seal.relative_to(root));item['sealed_sha256']=file_hash(seal)
         records.append(item);atomic_json(root/'run_index.json',records)
         for r in rows:all_metrics.append({'stage':stage,'variant':label,'run':item['run'],**r})
         for r in threshold:all_thresholds.append({'stage':stage,'variant':label,'run':item['run'],**r})
@@ -184,6 +206,10 @@ def verify_extra(root,records):
     checked=[]
     for record in records:
         folder=root/record['run'];m=read_json(folder/'prefix_manifest.json')
+        bundles=read_json(folder/'bundle_manifest.json')
+        for name,h in bundles['bundles'].items():
+            if file_hash(folder/'task_bundles'/name)!=h:raise RuntimeError('TASK_BUNDLE_HASH')
+        if record.get('sealed_archive') and file_hash(root/record['sealed_archive'])!=record['sealed_sha256']:raise RuntimeError('SEALED_ARCHIVE_HASH')
         for section in ('source','exports'):
             for name,h in m[section].items():
                 if file_hash(folder/name)!=h:raise RuntimeError('PREFIX_EXPORT_HASH:'+str(folder/name))
@@ -264,6 +290,7 @@ def summarize(root,metrics,thresholds,records):
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--root',type=Path,required=True)
     parser.add_argument('--skip-tests',action='store_true')
-    a=parser.parse_args();print(run(a.root,a.skip_tests))
+    parser.add_argument('--reuse-datasets',type=Path,help='reuse only fully validated data and their original key; never reuse method state')
+    a=parser.parse_args();print(run(a.root,a.skip_tests,a.reuse_datasets))
 
 if __name__=='__main__':main()
