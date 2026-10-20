@@ -1,0 +1,34 @@
+"""Explicit controlled registration. No arbitrary import path from configuration."""
+from dataclasses import dataclass
+from ..contracts.constants import ProtocolError
+from ..contracts.schemas import MethodIdentity
+from .dummy import DummySearchMethod
+from .tail_stub import TailAcceptanceStub
+
+@dataclass(frozen=True)
+class Registration:
+    factory: type
+    version: str
+    defaults: dict[str,int]
+    ranges: dict[str,tuple[int,int]]
+
+REGISTRY = {
+    'DummySearchMethod': Registration(DummySearchMethod,'1.0.0',{},{}),
+    'TailAcceptanceStub': Registration(TailAcceptanceStub,'1.0.0',{'offset_count':1},{'offset_count':(0,1000)}),
+}
+
+def resolve(name,version,parameters):
+    if name not in REGISTRY:raise ProtocolError('UNKNOWN_METHOD')
+    entry=REGISTRY[name]
+    if version!=entry.version:raise ProtocolError('METHOD_VERSION')
+    if type(parameters) is not dict or set(parameters)-set(entry.defaults):raise ProtocolError('METHOD_PARAMETERS')
+    values={**entry.defaults,**parameters}
+    for key,value in values.items():
+        lo,hi=entry.ranges[key]
+        if type(value) is not int or not lo<=value<=hi:raise ProtocolError('METHOD_PARAMETER_RANGE')
+    return MethodIdentity(name,version,values),entry
+
+def instantiate(identity):
+    expected,entry=resolve(identity.name,identity.version,identity.parameters)
+    if expected!=identity:raise ProtocolError('METHOD_IDENTITY')
+    return entry.factory(**identity.parameters)

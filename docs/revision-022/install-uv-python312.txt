@@ -1,0 +1,7 @@
+Using Python 3.12.14 environment at: /workspace/scratch/21b6407fe524/.venv
+Resolved 1 package in 3ms
+   Building selective-forgetting-evidence-platform @ file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery
+      Built selective-forgetting-evidence-platform @ file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery
+Prepared 1 package in 433ms
+Installed 1 package in 2ms
+ + selective-forgetting-evidence-platform==0.2.2 (from file:///workspace/scratch/21b6407fe524/selective-forgetting-evidence-discovery)

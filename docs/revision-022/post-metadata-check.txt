@@ -1,0 +1,1 @@
+{'final_source_sha256': 'a0c89b3e86564486755a8e28d9f447920ff996107466ebc3c29b47a933537a4b', 'verified': [{'method': 'DummySearchMethod', 'task_count': 936, 'report_unchanged': True, 'replay_all_matched': True}, {'method': 'TailAcceptanceStub', 'task_count': 936, 'report_unchanged': True, 'replay_all_matched': True}]}
