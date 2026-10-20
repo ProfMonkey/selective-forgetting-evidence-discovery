@@ -9,7 +9,7 @@ class ResourceLimit(RuntimeError): pass
 class AccessGate:
     def __init__(self,task_id,store,index,open_budget_count,event_sink,query_limit_count=100):
         self.task_id=task_id;self.store=store;self.index=index;self.ledger=BudgetLedger(open_budget_count)
-        self.opened={};self.authorized=set();self.token=secrets.token_hex(32);self.sink=event_sink
+        self.opened={};self.authorized=set();self.retrieved_memory_ids=[];self.token=secrets.token_hex(32);self.sink=event_sink
         self.query_limit_count=query_limit_count;self.sequence_count=0;self.illegal=False;self.denied=False;self.resource_limited=False;self.candidates=[];self.raw_candidates=[]
     def event(self,event_type,**payload):
         self.sequence_count+=1
@@ -24,7 +24,11 @@ class AccessGate:
             self.ledger.retrieval_call_count+=1;self.event('retrieval_request',arguments=args)
             try:hits=self.index.search(**args)
             except (TypeError,ProtocolError):self.reject('QUERY_ARGUMENTS')
-            self.authorized.update(h['memory_id'] for h in hits);self.ledger.returned_candidate_count+=len(hits)
+            for hit in hits:
+                memory_id=hit['memory_id']
+                if memory_id not in self.authorized:
+                    self.authorized.add(memory_id);self.retrieved_memory_ids.append(memory_id)
+            self.ledger.returned_candidate_count+=len(hits)
             self.event('retrieval',arguments=args,returned_candidates=hits,visible_fields=self.index.protocol.visible_fields)
             return hits
         if operation=='open':

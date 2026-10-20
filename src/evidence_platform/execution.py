@@ -14,7 +14,8 @@ from pathlib import Path
 from .contracts.schemas import MethodOutput,TaskRunLog,RunManifest,VerificationResult
 from .contracts.constants import VERSIONS,Status,ProtocolError
 from .contracts.access_protocol import AccessGate,BudgetExceeded,IllegalAccess
-from .contracts.metric_definitions import evidence_recall,scored_verification
+from .contracts.metric_definitions import (opened_evidence_recall, submitted_candidate_recall,
+    submitted_candidate_precision, complete_support_set_recall, scored_verification)
 from .config import load_frozen
 from .generator import validate
 from .storage import ShardedMemoryStore
@@ -98,8 +99,12 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
     verification=scored_verification(raw_verification,status)
     verification_elapsed=(time.monotonic()-verification_start)*1000
     log=TaskRunLog(task.task_id,store.manifest.memory_count,seed,budget,str(status),list(gate.opened),candidates,raw,
-        evidence_recall(gate.opened,truth,status),verification,gate.ledger,(time.monotonic()-started)*1000,
-        peak,truth.tags,truth.recoverable,error,truth,identity,timeout_ms,cleanup_elapsed,phase_one_elapsed,verification_elapsed,records,raw_verification)
+        opened_evidence_recall(gate.opened,truth,status),verification,gate.ledger,(time.monotonic()-started)*1000,
+        peak,truth.tags,truth.recoverable,error,truth,identity,timeout_ms,cleanup_elapsed,phase_one_elapsed,verification_elapsed,records,raw_verification,
+        retrieved_memory_ids=list(gate.retrieved_memory_ids),
+        submitted_candidate_recall=submitted_candidate_recall(candidates,truth,status),
+        submitted_candidate_precision=submitted_candidate_precision(candidates,truth,status),
+        complete_support_set_recall=complete_support_set_recall(candidates,truth,status))
     gate.event('task_end',status=str(status),verification=verification.to_dict(),elapsed_ms=log.elapsed_ms)
     return log
 

@@ -170,6 +170,12 @@ class TaskRunLog(Model):
     verification_elapsed_ms: float = 0.0
     candidate_evidence: list[MemoryRecord] = field(default_factory=list)
     raw_verification: VerificationResult = field(default_factory=lambda:VerificationResult(False,False,'uncomputed'))
+    # P: ordered first occurrence of every memory ID returned by legal search calls.
+    # None is accepted only when reading a legacy v0.2.4 log.
+    retrieved_memory_ids: list[str] | None = None
+    submitted_candidate_recall: float | None = None
+    submitted_candidate_precision: float | None = None
+    complete_support_set_recall: float | None = None
     def __post_init__(self):
         super().__post_init__()
         if self.status not in {s.value for s in Status}: raise ProtocolError('STATUS')
@@ -178,6 +184,9 @@ class TaskRunLog(Model):
         if self.ledger.opened_unique_count > self.open_budget_count: raise ProtocolError('OPEN_BUDGET_EXCEEDED')
         if not set(self.candidate_memory_ids) <= set(self.opened_memory_ids): raise ProtocolError('UNOPENED_CANDIDATE')
         if len(set(self.candidate_memory_ids)) != len(self.candidate_memory_ids): raise ProtocolError('DUPLICATE_CANDIDATE')
+        if self.retrieved_memory_ids is not None:
+            if len(set(self.retrieved_memory_ids)) != len(self.retrieved_memory_ids): raise ProtocolError('DUPLICATE_RETRIEVED')
+            if not set(self.opened_memory_ids) <= set(self.retrieved_memory_ids): raise ProtocolError('OPEN_NOT_RETRIEVED')
 @dataclass
 class RunManifest(Model):
     run_id: str
