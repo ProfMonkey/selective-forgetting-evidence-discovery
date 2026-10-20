@@ -12,7 +12,7 @@ def _ranked_ids(access, query, count):
     seen = set()
     offset = 0
     while len(ordered) < count:
-        page = access.search(query, min(100, count - len(ordered)), offset)
+        page = access.search(query, 100, offset)
         if not page:
             break
         for hit in page:
