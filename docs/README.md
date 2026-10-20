@@ -3,6 +3,10 @@
 > 更新日期：2026-10-20  
 > 用途：帮助研究者和新 ChatGPT 窗口快速找到正确资料，避免混淆当前代码、研究定义、实验记录与历史文件。
 
+## 当前研究规范入口
+
+先读 [统一任务定义与方法接口契约 v1.0](research/UNIFIED_CONTRACT_v1.md)、[阶段一定义 v1.1](research/STAGE_ONE.md)、[六方法接口修订 v0.2](research/SIX_METHODS.md) 和 [对齐核查记录](research/ALIGNMENT_AUDIT_20261020.md)。这些规范明确后续研究口径；新增指标尚未在冻结平台实现，不表示正式比较已经就绪。旧文中的待确认建议如有冲突，以此入口为准。
+
 ## 1. 项目身份与当前基线
 
 - **唯一仓库：** `ProfMonkey/selective-forgetting-evidence-discovery`
@@ -32,7 +36,7 @@
 
 ## 2. GitHub 仓库中的文档从哪里开始看？
 
-本仓库的源代码位于仓库根目录下的 `src/`、`tests/`、`methods/` 等目录。平台工程文档主要放在本 `docs/` 下。
+本仓库的源代码位于仓库根目录下的 `src/`、`tests/`、`src/evidence_platform/methods/` 等目录。平台工程文档主要放在本 `docs/` 下。
 
 | 路径 | 用途 |
 |---|---|
@@ -123,7 +127,7 @@ selective-forgetting-evidence-discovery/
 
 ## 6. 正式算法比较前必须处理的指标口径差异
 
-冻结平台的 `metric_definitions.py` 使用合法打开集合 `O` 计算打开证据召回；阶段一定义文档中的基础 Recall 公式使用最终提交候选集合 `C`。由于 `C ⊆ O)，二者不是同一个指标。
+冻结平台的 `metric_definitions.py` 使用合法打开集合 `O` 计算打开证据召回；阶段一定义文档中的基础 Recall 公式使用最终提交候选集合 `C`。由于 `C ⊆ O`，二者不是同一个指标。
 
 建议明确区分：
 - `opened_evidence_recall = |O ∩ E+| / |E+|`：合法打开的正向证据召回。
