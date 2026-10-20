@@ -1,5 +1,6 @@
 """Parent-owned access, independent subprocess per task, append-only run directory."""
 import json
+import hashlib
 import multiprocessing as mp
 import os
 import platform
@@ -126,16 +127,35 @@ def run_experiment(frozen_file,datasets_root,output_root):
             hashes,costs,utc(),'','running','cooperative_subprocess',False,expected,0,identity)
         atomic_json(out/'run_manifest.json',manifest.to_dict())
         with (out/'tasks.jsonl').open('xb') as logs,(out/'events.jsonl').open('xb') as events:
-            def sink(e):events.write(canonical(e));events.flush()
+            # Commit all events and the corresponding task row as one durable
+            # bundle.  A method event is never left in the durable stream without
+            # its task row; each bundle is size/inode checked before continuing.
+            task_bytes=event_bytes=0;task_chain=event_chain=''
+            def commit_bundle(log,task_events):
+                nonlocal task_bytes,event_bytes,task_chain,event_chain
+                encoded_events=[canonical(e) for e in task_events];encoded_log=canonical(log.to_dict())
+                for value in encoded_events: events.write(value)
+                logs.write(encoded_log);logs.flush();events.flush();os.fsync(logs.fileno());os.fsync(events.fileno())
+                task_bytes+=len(encoded_log);event_bytes+=sum(map(len,encoded_events))
+                log_stat,event_stat=os.fstat(logs.fileno()),os.fstat(events.fileno())
+                if log_stat.st_ino!=(out/'tasks.jsonl').stat().st_ino or event_stat.st_ino!=(out/'events.jsonl').stat().st_ino:
+                    manifest.environment['log_commit_error']='LOG_FILE_REPLACED';raise ProtocolError('LOG_FILE_REPLACED')
+                if log_stat.st_size!=task_bytes or event_stat.st_size!=event_bytes:
+                    manifest.environment['log_commit_error']='LOG_COMMIT_SIZE';raise ProtocolError('LOG_COMMIT_SIZE')
+                task_chain=hashlib.sha256((task_chain+hashlib.sha256(encoded_log).hexdigest()).encode()).hexdigest()
+                for value in encoded_events:
+                    event_chain=hashlib.sha256((event_chain+hashlib.sha256(value).hexdigest()).encode()).hexdigest()
+                atomic_json(out/'log_checkpoint.json',{'committed_task_count':manifest.actual_task_count+1,'tasks_bytes':task_bytes,'events_bytes':event_bytes,'tasks_chain_sha256':task_chain,'events_chain_sha256':event_chain,'last_task_id':log.task_id})
             for scale in config.dataset_scales:
                 for budget in config.open_budgets:
                     for seed in config.seeds:
                         for task in stores[scale].tasks(config.task_split):
                             # Each task creates an entirely new gate and process.
                             truth=stores[scale].truth(task.task_id)
+                            task_events=[]
                             log=execute_task(task,truth,stores[scale],indexes[scale],budget,seed,config.timeout_ms,
-                                lambda e:sink({**e,'dataset_scale_count':scale,'open_budget_count':budget,'seed':seed}),config.query_limit_count,method_identity=identity)
-                            logs.write(canonical(log.to_dict()));logs.flush();manifest.actual_task_count+=1
+                                lambda e:task_events.append({**e,'dataset_scale_count':scale,'open_budget_count':budget,'seed':seed}),config.query_limit_count,method_identity=identity)
+                            commit_bundle(log,task_events);manifest.actual_task_count+=1
             logs.flush();events.flush();os.fsync(logs.fileno());os.fsync(events.fileno())
             if os.fstat(logs.fileno()).st_ino!=(out/'tasks.jsonl').stat().st_ino or os.fstat(events.fileno()).st_ino!=(out/'events.jsonl').stat().st_ino:
                 manifest.environment['log_commit_error']='LOG_FILE_REPLACED'
@@ -145,6 +165,8 @@ def run_experiment(frozen_file,datasets_root,output_root):
         manifest.environment['emitted_task_count']=str(manifest.actual_task_count)
         with (out/'tasks.jsonl').open() as persisted:
             persisted_count=sum(1 for _ in persisted)
+        checkpoint=read_json(out/'log_checkpoint.json')
+        if checkpoint['committed_task_count']!=persisted_count or checkpoint['tasks_bytes']!=(out/'tasks.jsonl').stat().st_size or checkpoint['events_bytes']!=(out/'events.jsonl').stat().st_size: raise ProtocolError('LOG_CHECKPOINT_MISMATCH')
         manifest.actual_task_count=persisted_count
         from .audit import audit_run
         try:
@@ -167,3 +189,4 @@ def run_experiment(frozen_file,datasets_root,output_root):
     finally:
         for x in indexes.values():x.close()
         for x in stores.values():x.close()
+
