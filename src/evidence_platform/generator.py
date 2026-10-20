@@ -22,7 +22,7 @@ def checked_identifier_key(identifier_key):
     return identifier_key
 def config_for(size,seed,shard_size,generation_mode="throughput",purpose="interface_acceptance"):
     if type(size) is not int or size<1000 or size%1000 or type(seed) is not int or type(shard_size) is not int or shard_size<1: raise ProtocolError('GENERATOR_CONFIG')
-    if generation_mode not in ('throughput','controlled_noise') or purpose not in ('interface_acceptance','method_evaluation'):raise ProtocolError('GENERATION_MODE_PURPOSE')
+    if generation_mode not in ('throughput','controlled_noise','mechanism_controlled_v1') or purpose not in ('interface_acceptance','method_evaluation'):raise ProtocolError('GENERATION_MODE_PURPOSE')
     if purpose=='method_evaluation' and (size<10000 or generation_mode!='throughput'):raise ProtocolError('EVALUATION_COVERAGE_LIMIT')
     return dict(memory_count=size,seed=seed,shard_size_count=shard_size,versions=VERSIONS,generation_mode=generation_mode,purpose=purpose)
 def plan(size,seed=20261020,shard_size=257,generation_mode="throughput",purpose="interface_acceptance"):
@@ -81,6 +81,7 @@ def task_block(block,seed,identifier_key):
     return rows,tasks
 
 def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,generation_mode="throughput",purpose="interface_acceptance",identifier_key=None):
+    if generation_mode=='mechanism_controlled_v1':raise ProtocolError('USE_CONTROLLED_GENERATOR')
     root=Path(root); root.mkdir(parents=True,exist_ok=True)
     config=config_for(size,seed,shard_size,generation_mode,purpose); cfg=digest(config); checkpoint=root/'checkpoint.json'
     if checkpoint.exists():
@@ -160,7 +161,11 @@ def generate(root,size,seed=20261020,shard_size=257,stop_after_shards=None,gener
 
 def validate(root):
     root=Path(root); m=DatasetManifest.from_dict(read_json(root/'dataset_manifest.json'))
-    if m.versions!=VERSIONS or m.config_sha256!=digest(config_for(m.memory_count,m.seed,m.shard_size_count,m.generation_mode,m.purpose)): raise ProtocolError('MANIFEST_CONFIG')
+    expected_config=config_for(m.memory_count,m.seed,m.shard_size_count,m.generation_mode,m.purpose)
+    if m.generation_mode=='mechanism_controlled_v1':
+        from .controlled_generator import settings
+        expected_config['control']=settings(read_json(root/'control.json'))
+    if m.versions!=VERSIONS or m.config_sha256!=digest(expected_config): raise ProtocolError('MANIFEST_CONFIG')
     if len(m.shards)!=math.ceil(m.memory_count/m.shard_size_count): raise ProtocolError('MANIFEST_SHARD_COUNT')
     count=0
     for ix,s in enumerate(m.shards):

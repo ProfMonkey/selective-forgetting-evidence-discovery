@@ -33,7 +33,7 @@ class ExperimentConfig(Model):
         from .methods.registry import resolve
         identity,_=resolve(self.method_name,self.method_version,self.method_parameters)
         self.method_parameters=identity.parameters
-        if self.dataset_mode not in ('throughput','controlled_noise'):raise ProtocolError('DATASET_MODE')
+        if self.dataset_mode not in ('throughput','controlled_noise','mechanism_controlled_v1'):raise ProtocolError('DATASET_MODE')
         if self.dataset_purpose not in ('interface_acceptance','method_evaluation'):raise ProtocolError('DATASET_PURPOSE')
         if self.timeout_scoring!='zero' or self.aggregation!='task_macro_mean_population_sd_seed_min_max' or self.metric_version!=VERSIONS['metric']:raise ProtocolError('CONFIG_STATISTICS')
 

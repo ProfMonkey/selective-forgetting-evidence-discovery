@@ -70,7 +70,11 @@ def execute_task(task,truth,store,index,budget,seed,timeout_ms,event_sink,query_
                 declared=message['worker_status'];peak=message.get('peak_memory_bytes',0);error=message.get('error_code','')
                 status=Status.BUDGET if declared=='budget_exhausted' and gate.denied else (Status.RESOURCE if declared=='resource_limit' else Status.CRASH)
                 break
-            if set(message)!={'token','operation','args'} or type(message['args']) is not dict:gate.reject('IPC_FIELDS')
+            if set(message) not in ({'token','operation','args'},{'token','operation','args','peak_memory_bytes'}) or type(message['args']) is not dict:gate.reject('IPC_FIELDS')
+            if 'peak_memory_bytes' in message:
+                sample=message['peak_memory_bytes']
+                if type(sample) is not int or sample<0:gate.reject('IPC_MEMORY_SAMPLE')
+                gate.event('worker_resource_sample',peak_memory_bytes=sample)
             try:
                 value=gate.request(message['token'],message['operation'],message['args']);parent.send({'value':value})
             except (BudgetExceeded,ResourceLimit,IllegalAccess,KeyError) as e:parent.send({'error':type(e).__name__})
