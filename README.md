@@ -87,3 +87,12 @@ evidence-platform generate 10000000 --output generated/s5-prefix-021 --stop-afte
 - [版本迁移](docs/MIGRATION.md)
 
 `docs/acceptance/`、`docs/examples/s1-review/` 和 `artifacts/final-acceptance/` 属于保留的 v0.2.0 记录，不能用当前schema冒充重放。旧原型在 `evidence_platform.legacy`。当前结果与旧协议不直接混合比较。
+
+
+---
+
+## 科研项目文档导航
+
+需要快速了解文档分类、研究进展编号（001、002、003……）、新窗口接手资料和当前未决事项，请先阅读 **[科研项目文档导航](docs/README.md)**。
+
+这份导航补充说明研究资料如何组织；平台技术协议、版本修订与验收材料仍以本仓库 `docs/` 下的对应文件和固定提交为准。个人本地工作区的 `code/`、`docs/` 分类不代表仓库源代码目录结构需要改变。
