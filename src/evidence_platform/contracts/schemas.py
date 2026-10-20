@@ -65,6 +65,14 @@ class HiddenTaskTruth(Model):
     instance_family_id: str = ''
     related_facts_conflicted: bool = False
     full_context_recoverable: bool = False
+    def __post_init__(self):
+        super().__post_init__()
+        # A task without a recovery target makes conjunction checks vacuously true.
+        # Reject it at the shared truth boundary rather than relying on every caller.
+        if not self.goal_edges:
+            raise ProtocolError('EMPTY_GOALS')
+        if any(not edge.subject or not edge.object or edge.relation != 'link' for edge in self.goal_edges):
+            raise ProtocolError('INVALID_GOAL_EDGE')
 @dataclass
 class Task(Model):
     public: PublicTaskView
@@ -166,6 +174,8 @@ class TaskRunLog(Model):
         super().__post_init__()
         if self.status not in {s.value for s in Status}: raise ProtocolError('STATUS')
         if len(set(self.opened_memory_ids)) != self.ledger.opened_unique_count: raise ProtocolError('LEDGER_COUNT')
+        if self.ledger.open_budget_count != self.open_budget_count: raise ProtocolError('LEDGER_BUDGET')
+        if self.ledger.opened_unique_count > self.open_budget_count: raise ProtocolError('OPEN_BUDGET_EXCEEDED')
         if not set(self.candidate_memory_ids) <= set(self.opened_memory_ids): raise ProtocolError('UNOPENED_CANDIDATE')
         if len(set(self.candidate_memory_ids)) != len(self.candidate_memory_ids): raise ProtocolError('DUPLICATE_CANDIDATE')
 @dataclass
@@ -186,3 +196,4 @@ class RunManifest(Model):
     expected_task_count: int
     actual_task_count: int
     method_identity: MethodIdentity = field(default_factory=lambda:MethodIdentity('DummySearchMethod','1.0.0',{}))
+
