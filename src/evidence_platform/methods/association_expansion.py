@@ -12,7 +12,7 @@ from ..contracts.schemas import MethodOutput
 
 
 def _public_endpoints(query_text):
-    return {entity for pair in re.findall(r"(\\S+) reaches (\\S+)", query_text) for entity in pair}
+    return {entity for pair in re.findall(r"(\S+) reaches (\S+)", query_text) for entity in pair}
 
 
 def _triple_entities(record_text):
