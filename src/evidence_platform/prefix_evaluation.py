@@ -42,7 +42,7 @@ def evaluate_run(folder):
                     sr=sum(s<=opened for s in supports)/len(supports) if supports else None
                     row={**key,'open_count':len(opened),'memory_id':mid,'query':last_query,
                          'retrieval_calls':calls,'returned_candidates':returned,'elapsed_ms':ms,
-                         'sampled_worker_peak_bytes':peak,'policy_analysis_operations':ops if key['method']=='SpindleSearch' else None,
+                         'sampled_worker_peak_bytes':peak,'policy_analysis_operations':ops if key['method'] in ('SpindleSearch','AdaptiveSpindleSearch') else None,
                          'evidence_recall':er,'support_set_recall':sr,'event_sequence':event['sequence_count']}
                     task_prefix.append(row)
                 if kind=='task_end':end_ms=ms;break
@@ -56,7 +56,7 @@ def evaluate_run(folder):
                 'retrieval_calls':log['ledger']['retrieval_call_count'],'returned_candidates':returned,
                 'unique_observed_entities':len({v for es in observed_entities.values() for v in es}),
                 'opened_structured_relations':len(observed_entities),'trace_event_count':trace_count,
-                'policy_analysis_operations':ops if key['method']=='SpindleSearch' else None,
+                'policy_analysis_operations':ops if key['method'] in ('SpindleSearch','AdaptiveSpindleSearch') else None,
                 'elapsed_ms':log['phase_one_elapsed_ms'],'worker_peak_bytes':log['worker_peak_memory_bytes'],
                 'miss_never_retrieved':len(gold-retrieved),'miss_retrieved_not_opened':len((gold&retrieved)-opened),
                 'miss_opened_not_submitted':len((gold&opened)-set(log['candidate_memory_ids']))})
@@ -93,5 +93,5 @@ def evaluate_run(folder):
     atomic_json(folder/'prefix_manifest.json',{'source':{n:file_hash(folder/n) for n in ('tasks.jsonl','events.jsonl')},
         'exports':{n:file_hash(folder/n) for n in ('prefix_metrics.csv','prefixes.csv','threshold_costs.csv','access_roles.csv','cases.md')},
         'task_count':len(metrics),'prefix_count':len(prefixes),
-        'interpretation':'Thresholds are per-task retrospective prefixes, not online feedback. Negative cases N/A. Memory is sampled ru_maxrss at IPC boundaries; analysis operations instrumented only for Spindle, not cross-method comparable.'})
+        'interpretation':'Thresholds are per-task retrospective prefixes, not online feedback. Negative cases N/A. Memory is sampled ru_maxrss at IPC boundaries; analysis operations count graph/scoring work for Spindle variants, excluding snapshot/bookkeeping; not a complete compute cost.'})
     return metrics,thresholds
