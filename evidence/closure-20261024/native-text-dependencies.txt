@@ -1,0 +1,12 @@
+Collecting ftfy==6.3.1
+  Downloading ftfy-6.3.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting click==8.1.8
+  Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+Collecting wcwidth (from ftfy==6.3.1)
+  Downloading wcwidth-0.9.3-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (23 kB)
+Downloading ftfy-6.3.1-py3-none-any.whl (44 kB)
+Downloading click-8.1.8-py3-none-any.whl (98 kB)
+Downloading wcwidth-0.9.3-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (770 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 770.0/770.0 kB 9.1 MB/s eta 0:00:00
+Installing collected packages: wcwidth, click, ftfy
+Successfully installed click-8.1.8 ftfy-6.3.1 wcwidth-0.9.3

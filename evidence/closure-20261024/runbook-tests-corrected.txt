@@ -1,0 +1,87 @@
+........FF                                                               [100%]
+=================================== FAILURES ===================================
+____________ test_real_proof_replay_duplicate_and_corruption_retry _____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_real_proof_replay_duplica0')
+
+    def test_real_proof_replay_duplicate_and_corruption_retry(tmp_path):
+        from current_matrix import replay
+        p=plan();p['cells'][0]['K']=1;b=RunBook.create(tmp_path/'runs',p);rid,out,db,ref=real_execution(b)
+>       audit=b.verify(rid,lambda path:replay(path,db,ref,out/'registry.json'))
+
+tests/r3/test_runbook_closure.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/evidence_platform/protocol_r3/runbook.py:161: in verify
+    result = independent_replay(path)
+tests/r3/test_runbook_closure.py:112: in <lambda>
+    audit=b.verify(rid,lambda path:replay(path,db,ref,out/'registry.json'))
+scripts/current_matrix.py:31: in replay
+    assert verify_delivery(report_path)['status']=='VERIFIED_TERMINAL';r=json.loads(report_path.read_text());events=[json.loads(x) for x in report_path.with_suffix('.jsonl').read_text().splitlines()];pin=json.loads(pinpath.read_text());audit=audit_external(events,**r['checkpoints'],trusted_public_key=pin['public_key'],expected_identity=r['identity']);assert audit['terminal_checkpoint_verified'];assert events[-1]['kind']=='run_terminal';gate=ExposureGate(db,r['K']);gate.events=events
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/tmp/pytest-of-root/pytest-2/test_real_proof_replay_duplica0/runs/attempts/cell-a-attempt-c827ad783ddb484995aa0d9cf5109596/report.jsonl')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pytest-of-root/pytest-2/test_real_proof_replay_duplica0/runs/attempts/cell-a-attempt-c827ad783ddb484995aa0d9cf5109596/report.jsonl'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______ test_restart_replays_completed_real_proof_without_rerunning_method ______
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_restart_replays_completed0')
+
+    def test_restart_replays_completed_real_proof_without_rerunning_method(tmp_path):
+        from current_matrix import replay
+        from evidence_platform.protocol_r3.core import Fact
+        from current_benchmark import RULES
+        from evidence_platform.protocol_r3.oracle import minimal_routes
+        from test_followup_rules import gate_for
+        p=plan();p['cells'][0]['K']=1;b=RunBook.create(tmp_path/'runs',p);b.close()
+        script="import sys,os;sys.path.insert(0,'tests/r3');from test_runbook_closure import real_execution;from evidence_platform.protocol_r3.runbook import RunBook;b=RunBook(sys.argv[1],sys.argv[2]);rid,*_=real_execution(b);print(rid,flush=True);os._exit(7)"
+        done=subprocess.run([sys.executable,'-c',script,str(tmp_path/'runs'),digest(p)],capture_output=True,text=True);assert done.returncode==7,done.stderr
+        rid=done.stdout.strip();b=RunBook(tmp_path/'runs',digest(p));a=Fact('A','link','B',start=0,end=1);c=Fact('B','link','C',start=0,end=1);g=Fact('A','link','C',start=0,end=1);gate=gate_for({'m':[a,c]});ref={'records':{'m':[a,c]},'positive':{'routes':minimal_routes([a,c],[g],RULES),'complete':True},'negative':{'routes':[],'complete':True}}
+>       resumed=b.resume_dead(lambda path:replay(path,gate.db,ref,path.parent/'registry.json'))
+
+tests/r3/test_runbook_closure.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/evidence_platform/protocol_r3/runbook.py:236: in resume_dead
+    self.verify(run_id, independent_replay)
+src/evidence_platform/protocol_r3/runbook.py:161: in verify
+    result = independent_replay(path)
+tests/r3/test_runbook_closure.py:132: in <lambda>
+    resumed=b.resume_dead(lambda path:replay(path,gate.db,ref,path.parent/'registry.json'))
+scripts/current_matrix.py:31: in replay
+    assert verify_delivery(report_path)['status']=='VERIFIED_TERMINAL';r=json.loads(report_path.read_text());events=[json.loads(x) for x in report_path.with_suffix('.jsonl').read_text().splitlines()];pin=json.loads(pinpath.read_text());audit=audit_external(events,**r['checkpoints'],trusted_public_key=pin['public_key'],expected_identity=r['identity']);assert audit['terminal_checkpoint_verified'];assert events[-1]['kind']=='run_terminal';gate=ExposureGate(db,r['K']);gate.events=events
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/tmp/pytest-of-root/pytest-2/test_restart_replays_completed0/runs/attempts/cell-a-attempt-63e862cf208b45d282ae0c11951c9f51/report.jsonl')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pytest-of-root/pytest-2/test_restart_replays_completed0/runs/attempts/cell-a-attempt-63e862cf208b45d282ae0c11951c9f51/report.jsonl'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/r3/test_runbook_closure.py::test_real_proof_replay_duplicate_and_corruption_retry
+FAILED tests/r3/test_runbook_closure.py::test_restart_replays_completed_real_proof_without_rerunning_method
+2 failed, 8 passed in 0.66s

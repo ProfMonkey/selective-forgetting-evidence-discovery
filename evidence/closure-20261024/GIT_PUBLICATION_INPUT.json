@@ -1,0 +1,4948 @@
+{
+  "source_commit": "4225bae2da8fa33e5a2cdb0424972f26df3afa2d",
+  "tree": "8debe622142b702d5a52614f97c253fe964907dc",
+  "entries": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a4b3e1e7e98a72c33d4e66f406120f18da3662d",
+      "size": 1321
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e3cd354335e9b8626b557439a33fbaa09b3cde5",
+      "size": 4852
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbd1e173bd5a44f364b5bc45e58ffecd3ae01c8c",
+      "size": 6629
+    },
+    {
+      "path": "configs/acceptance.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3596ea07c5453ad7231c4d6bd9b1c1d3ab4a20cb",
+      "size": 190
+    },
+    {
+      "path": "configs/all-methods-20261024/ALL_METHODS_INVENTORY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f44b49c44ff321960857c05ef5e9a04f0d787b45",
+      "size": 67274
+    },
+    {
+      "path": "configs/all-methods-20261024/DELIVERY_STATUS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "080f6bb523540e551a28fc4755fb45528ee19ce5",
+      "size": 779
+    },
+    {
+      "path": "configs/all-methods-20261024/FORMAL_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02cb67571bdc9f21468e0f8fe6bd249abed507e2",
+      "size": 2365
+    },
+    {
+      "path": "configs/all-methods-20261024/METHOD_CONFIGS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0739dd0401540decb29bac8ac055cfd42bb52828",
+      "size": 34447
+    },
+    {
+      "path": "configs/baseline_association_controlled_noise_diagnostic.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7718070753918058e98bf72c32255b51c9086e4d",
+      "size": 587
+    },
+    {
+      "path": "configs/baseline_association_s2_throughput_evaluation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e51989d80c32c8c956524331929c2edc17c7d01",
+      "size": 565
+    },
+    {
+      "path": "configs/baseline_direct_controlled_noise_diagnostic.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9727662fbbc04e798a021d04cd38d6a94edab327",
+      "size": 582
+    },
+    {
+      "path": "configs/baseline_direct_s2_throughput_evaluation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20e5c07a7eb7b0538c728c176cf391e1ef5742ed",
+      "size": 560
+    },
+    {
+      "path": "configs/controlled-noise-acceptance.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c2183dcddc2664769a522e08a16bc7994bc8003",
+      "size": 365
+    },
+    {
+      "path": "configs/final-execution-20261023/APPROVAL_RECORD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f576c830ac0daf4615bb2e7fff0e478d0de4398e",
+      "size": 920
+    },
+    {
+      "path": "configs/final-execution-20261023/CPU_ENVIRONMENT_LOCK.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "785638709b7f99b426c51b044d871ffdec0ab8ee",
+      "size": 452
+    },
+    {
+      "path": "configs/final-execution-20261023/D01_CONFORMANCE_FINAL.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b255014b25f7d9712491df4ead68d06ee065c9f5",
+      "size": 59606
+    },
+    {
+      "path": "configs/final-execution-20261023/DATA_SPLIT_PLAN.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82211cb3e739fca47fb8113eebd134311a3a378f",
+      "size": 1006
+    },
+    {
+      "path": "configs/final-execution-20261023/FORMAL_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8a3668a24d0bf9c8b78cddda82fc04f078c303f",
+      "size": 3473
+    },
+    {
+      "path": "configs/final-execution-20261023/FORMAL_RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91ef9fc7e9eea8851160b68b710752f4b3925918",
+      "size": 1448
+    },
+    {
+      "path": "configs/final-execution-20261023/METHOD_ADMISSION_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "529cb5691a448fce0bef9fedc8fb60cf8e584475",
+      "size": 8755
+    },
+    {
+      "path": "configs/final-execution-20261023/SOURCE_INDEX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33cb93d33e90687ec9af5d624283925adb881dc9",
+      "size": 1021
+    },
+    {
+      "path": "configs/final-execution-20261023/STATISTICS_PLAN.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc46a7f957e13abeba6383054256f9e52883adb",
+      "size": 1338
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/AI_REVIEW_EVIDENCE_SCHEMA.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e6dcd4ed00d52806e1d765c696554605bf4437d",
+      "size": 3872
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/AI_REVIEW_POLICY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4be0ba7811442a2c2d68468a3bbcd0ca64703abe",
+      "size": 288
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/AI_REVIEW_POLICY_HASH.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb2e1656e0f5829e15bc398138563c81551c6715",
+      "size": 172
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/AI_REVIEW_POLICY_STATUS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e522a4912bf4320f66852347470f0a19053ed64d",
+      "size": 446
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/AI_REVIEW_PROMPT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b3e329ce748434d0c03b90cb7143ab1e99c37f9",
+      "size": 1022
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/AI_REVIEW_READINESS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0873aefdbdcf27d839e5866d32b498c59639fba9",
+      "size": 730
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/DEVELOPMENT_RULE_DICTIONARY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27b6b52abfa7424a628c4d66f5e74503e7f5017b",
+      "size": 7542
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/EVIDENCE_COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "917fe5ad036b48344d892fa567ffe1dda8e98a08",
+      "size": 3677
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/FORMAL_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ead947e79d05c941f554b48ff2a39ec8efc037c",
+      "size": 4514
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/FORMAL_RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "482ec3947b27698d1580150ad68ffdd2a713ec80",
+      "size": 2588
+    },
+    {
+      "path": "configs/final-execution-20261023/ai-review/METHOD_ADMISSION_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e5e73c0ecc299afa0a57c16a8b7ae8e6557dde2",
+      "size": 1387
+    },
+    {
+      "path": "configs/final-execution-20261023/gminus/EVIDENCE_COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2842d829c0fc9b250a40f677fb27f6f80ca95438",
+      "size": 3060
+    },
+    {
+      "path": "configs/final-execution-20261023/gminus/FORMAL_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9ec308c5fba9115a948c8dd68f2e8fc676c7645",
+      "size": 4798
+    },
+    {
+      "path": "configs/final-execution-20261023/gminus/FORMAL_RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f5499cf3a431601e8d7e3c092e6fe1afb15c87a",
+      "size": 1846
+    },
+    {
+      "path": "configs/final-execution-20261023/gminus/GMINUS_CONTRACT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0adb7325b8581029f39f894792d287e5b0da8a8",
+      "size": 669
+    },
+    {
+      "path": "configs/final-execution-20261023/gminus/GMINUS_CONTRACT_HASH.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdc45cca0ca80e27a6bfa349e6f885d73d1770c1",
+      "size": 82
+    },
+    {
+      "path": "configs/final-execution-20261023/gminus/METHOD_ADMISSION_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee6778b9e38b7a48d6abf1cefd293e75086e9a0f",
+      "size": 1092
+    },
+    {
+      "path": "configs/final-execution-20261023/official-one-demonstration.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf8a7b823537272837f774c304e27a86a1e5773",
+      "size": 3065
+    },
+    {
+      "path": "configs/final-execution-20261023/p0-closure/EVIDENCE_COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b501096e5c2601f7542a92ece441374d67f52a73",
+      "size": 1587
+    },
+    {
+      "path": "configs/final-execution-20261023/p0-closure/FORMAL_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b42e31148b123cdf4d8006032d2d062f250bbaa8",
+      "size": 4139
+    },
+    {
+      "path": "configs/final-execution-20261023/p0-closure/FORMAL_RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c88190d2bf9a0bebbc82d3da8dfe426128a1d29",
+      "size": 1697
+    },
+    {
+      "path": "configs/final-execution-20261023/p0-closure/METHOD_ADMISSION_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "935bcab61fd8c1904857953c39fae92c49eefde0",
+      "size": 10442
+    },
+    {
+      "path": "configs/formal-preparation/DATA_SPLIT_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5240f34e3cb127eb21a95e621d28e20ecf76b787",
+      "size": 2121
+    },
+    {
+      "path": "configs/formal-preparation/FORMAL_READINESS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71e228f98614cfcb1616cae5c5bbe750e0d3aaba",
+      "size": 263
+    },
+    {
+      "path": "configs/formal-preparation/METHOD_CONFIGS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e680fd4b9fc98294bd5a8fdfce28f9f5df4bf788",
+      "size": 662
+    },
+    {
+      "path": "configs/formal-preparation/NATIVE_METHOD_CANDIDATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29e753a65fbfc51c373fe514c67c37f4b1e5916c",
+      "size": 7586
+    },
+    {
+      "path": "configs/formal-preparation/RULE_CONFORMANCE_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f32550fca92fa877e8f867e025a112f797ce803",
+      "size": 38647
+    },
+    {
+      "path": "configs/formal-preparation/RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92944cdcfcda8ee2b23489a76acd0c9e24ff36a7",
+      "size": 1611
+    },
+    {
+      "path": "configs/formal-preparation/STATISTICS_CANDIDATE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8695d6c871e8a87bc13a9a2746900c68d5aad3be",
+      "size": 1206
+    },
+    {
+      "path": "configs/formal-preparation/bfs_observed.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c7f1f726dc85177922519cd946da95e38e730f2",
+      "size": 2442
+    },
+    {
+      "path": "configs/formal-preparation/bm25.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56dfb20cb117b883d93100ec46bf56e12e6272c8",
+      "size": 2436
+    },
+    {
+      "path": "configs/formal-preparation/ircot-prompt-candidate.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfb616d2deb2f50535f55bf221e77c312ac975cb",
+      "size": 321
+    },
+    {
+      "path": "configs/formal-preparation/ircot_l_candidate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a64ebefe1ec50677ba6157a90c557d1f5a057b0c",
+      "size": 1965
+    },
+    {
+      "path": "configs/formal-preparation/multisource_bfs.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e50752364191f232de2f5e7e9dce6a51fbc3762",
+      "size": 2445
+    },
+    {
+      "path": "configs/formal-preparation/rank_best.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1d4dc1037a55835c736b125f777950ec6bfe977",
+      "size": 2439
+    },
+    {
+      "path": "configs/formal-preparation/rrf_public.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fae7e1528010112ba3067b57b32358c95e35c8f2",
+      "size": 2440
+    },
+    {
+      "path": "configs/method-diagnosis-20261024/FEASIBILITY_BOUNDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9e1270845588c16e3a976987090c2d583ebc1aa",
+      "size": 982
+    },
+    {
+      "path": "configs/method-diagnosis-20261024/FINAL_STATUS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fab730d132e6ec44cfc90a37d6d1f985f2e54220",
+      "size": 1011
+    },
+    {
+      "path": "configs/method-diagnosis-20261024/FORMAL_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a42200c6d63dc20adceb28bc206c267b4a5b0ef",
+      "size": 3126
+    },
+    {
+      "path": "configs/method-diagnosis-20261024/FORMAL_START_GATE_OUTPUT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "110fae295b38a2f93049466e80fcdeb1708e5425",
+      "size": 203
+    },
+    {
+      "path": "configs/method-diagnosis-20261024/MECHANISM_SPREAD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d538bf23fe91a9525fc6122e282881ab6bea5bc",
+      "size": 2155
+    },
+    {
+      "path": "configs/p0-p1-20261023/11_RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dfd0887c54162f614813fa5b1ca43b031ff799a",
+      "size": 2084
+    },
+    {
+      "path": "configs/p0-p1-20261023/D01_CONFORMANCE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "582d579a26c44dbe387378576a59c138687a1993",
+      "size": 6363
+    },
+    {
+      "path": "configs/p0-p1-20261023/ENVIRONMENT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aabba3cd9bdfc8c969c9554b0641ac2474eb8397",
+      "size": 423
+    },
+    {
+      "path": "configs/p0-p1-20261023/METHOD_BUILD_FINGERPRINT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91114ec5935b3b7666d30cda4c8d1af328bbfacf",
+      "size": 2121
+    },
+    {
+      "path": "configs/p0-p1-20261023/METHOD_CONFIGS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c9ecb6d33ede9782a4cbc7d8a848b7a040e08fa",
+      "size": 712
+    },
+    {
+      "path": "configs/p0-p1-20261023/RULE_CONFORMANCE_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2daf3ac9e174694903b70fe157db25ff6bf83565",
+      "size": 37800
+    },
+    {
+      "path": "configs/p0-p1-20261023/bfs_observed.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09fd9841f3a08fa589d799b4ad754e020b8e750b",
+      "size": 2537
+    },
+    {
+      "path": "configs/p0-p1-20261023/bm25.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff6a5a8560fe15af5ab8ce13727a91dc3de58c9f",
+      "size": 2531
+    },
+    {
+      "path": "configs/p0-p1-20261023/multisource_bfs.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "562d081b271be82de0742f3e237c6cd013d7c841",
+      "size": 2540
+    },
+    {
+      "path": "configs/p0-p1-20261023/rank_best.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a447e9c7cda606688b4b0e3c012631f8dcddb48",
+      "size": 2534
+    },
+    {
+      "path": "configs/p0-p1-20261023/rrf_public.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34b3ddb5718260a19808033c8094344407b83567",
+      "size": 2535
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/BASELINE_RESOURCE_REQUEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63f99789fabf797e92a18c97d29a7412247c7df4",
+      "size": 5578
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/METHOD_INTEGRATION_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f61281d20f1e743bd172121e5ac6e5e598140a8",
+      "size": 7542
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/REMAINING_READINESS_GATES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4fda4694fb5fb8464305d02469a106f9817c3f0",
+      "size": 5011
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/RULE_CODE_TEST_MAPPING.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dd063432d2b21e1710d6d0a97b6472ce4850afd",
+      "size": 3271
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/SOURCE_FINGERPRINTS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "699e39d915da0d9cf7f070491b844cb29f76763b",
+      "size": 2359
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/STATISTICS_DIAGNOSTIC.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26f42a2b1e8708d6669c60298ed1cadd99992f23",
+      "size": 656
+    },
+    {
+      "path": "configs/p0-p1-followup-20261023/STATISTICS_SENSITIVITY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62a4fdbb122c124bb318cb9fb51de63d8fcf8128",
+      "size": 440
+    },
+    {
+      "path": "configs/requirements-recovery-current.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40d86bc0382c0be27bcb45d19102feb3de8398d5",
+      "size": 49
+    },
+    {
+      "path": "configs/scoped-formal-20261023/EXECUTED_ENVIRONMENT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42c36ef74352c4b9de90c9332305b5ebcff99cb6",
+      "size": 257
+    },
+    {
+      "path": "configs/scoped-formal-20261023/FINAL_STATUS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bd5124e5b4129712ad3c0bcc3e3593f1b7e4eb1",
+      "size": 467
+    },
+    {
+      "path": "configs/scoped-formal-20261023/GRAPH_DATA_SPLIT_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "232225268777199eb46ef3706dc9c9dba64d7214",
+      "size": 893
+    },
+    {
+      "path": "configs/scoped-formal-20261023/METHOD_CONFIGS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e85835aca8c4f550c0846c9b6ce7b8444f362629",
+      "size": 1214
+    },
+    {
+      "path": "configs/scoped-formal-20261023/RULE_CONFORMANCE_MATRIX.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36df3a8cebf66f5cc452eae1a0eb3ca86ed9b560",
+      "size": 56288
+    },
+    {
+      "path": "configs/scoped-formal-20261023/RUN_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04bc7d2b3b8393cdde3f581b39851eedb598585e",
+      "size": 1929327
+    },
+    {
+      "path": "configs/scoped-formal-20261023/requirements-r3-executed.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7c2f792a98e219c93a34f469b1b233880bc1a2a",
+      "size": 97
+    },
+    {
+      "path": "docs/all-methods-20261024/ALL_METHODS_COMPARISON_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f7b189e83be9b071ab46b19270e0797fdd100e0",
+      "size": 7305
+    },
+    {
+      "path": "docs/all-methods-20261024/ALL_METHODS_FAIRNESS_AND_ADMISSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ae9434e56ed323bcac447119c956379b2ec1031",
+      "size": 1996
+    },
+    {
+      "path": "docs/all-methods-20261024/ALL_METHODS_INVENTORY_AND_STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a907d4f6c6ea320e1f6aaf601f31f3b91d28f6d",
+      "size": 4430
+    },
+    {
+      "path": "docs/all-methods-20261024/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "216221621101406fbb1bdbfb82816fa55ab353a1",
+      "size": 2775
+    },
+    {
+      "path": "docs/all-methods-20261024/FORMAL_GATE_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b46a9e1869331411b12357b253d709dbfb6cc3c",
+      "size": 1866
+    },
+    {
+      "path": "docs/all-methods-20261024/METHOD_ABLATION_AND_INDEPENDENT_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0be312374da3bda3d55e6ce0415548b2b5418094",
+      "size": 1736
+    },
+    {
+      "path": "docs/all-methods-20261024/MISSING_LOG_FORENSIC_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5f091bc8134ee70c5ddf71a013e29b15ef56311",
+      "size": 1324
+    },
+    {
+      "path": "docs/all-methods-20261024/OLD_RESULTS_PAIRED_DIAGNOSIS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a03490d15c47492fc82b16b0a5362fc408f946c4",
+      "size": 1978
+    },
+    {
+      "path": "docs/all-methods-20261024/PROTOCOL_CONFORMANCE_ADDENDUM.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf7e21c1a1fd326f981e02ad1e7e1b690d206379",
+      "size": 1529
+    },
+    {
+      "path": "docs/all-methods-20261024/STATISTICAL_CALIBRATION_AND_PREREGISTRATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f5b2d3a66392b66a3bf324a9dbfeb963333ef5",
+      "size": 1465
+    },
+    {
+      "path": "docs/all-methods-20261024/STRONG_PAPER_BASELINE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dc7a69f09cc0856d2f207a964aefc2185d76d99",
+      "size": 5237
+    },
+    {
+      "path": "docs/all-methods-20261024/TASK_FAMILY_TRUTH_AND_AI_REVIEW_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a939ece50cd60af4da52e3ff2c98ea4b1536ebb",
+      "size": 1803
+    },
+    {
+      "path": "docs/final-execution-20261023/BASELINE_REPRODUCTION_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b90b46eec06ef31f5a6a2176e417f3e507d51f1",
+      "size": 3597
+    },
+    {
+      "path": "docs/final-execution-20261023/D01_CONFORMANCE_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f5bbcb8c3437d1c3ebb8d9938117ceb0655164c",
+      "size": 11045
+    },
+    {
+      "path": "docs/final-execution-20261023/DATA_TRUTH_SPLIT_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7269534afd34fdd6166ad5976ce5f8e109b2a1b1",
+      "size": 1897
+    },
+    {
+      "path": "docs/final-execution-20261023/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b806af3b1dfb1756052da5f73ca6af8fe88fcf15",
+      "size": 3519
+    },
+    {
+      "path": "docs/final-execution-20261023/FINAL_PROTOCOL_STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21cae97ac6590b241593a6a4a2e6eea3c16925db",
+      "size": 2050
+    },
+    {
+      "path": "docs/final-execution-20261023/FORMAL_EXPERIMENT_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12df84b7807feb5209d84776eb8d6d4e6b3fc833",
+      "size": 378
+    },
+    {
+      "path": "docs/final-execution-20261023/FORMAL_GATE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34088153a4d0877b5b92588e52f9d759ab9f5687",
+      "size": 2851
+    },
+    {
+      "path": "docs/final-execution-20261023/METHOD_ADMISSION_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "194b9a9b710cce9ee9baced3fe297645f60753b3",
+      "size": 1626
+    },
+    {
+      "path": "docs/final-execution-20261023/R12_R13_R16_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e19b165be703203d4e3304adee65f82bd4b6290",
+      "size": 2554
+    },
+    {
+      "path": "docs/final-execution-20261023/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f4374ee1f5fa9f89024718789d7bfab3ec77a1f",
+      "size": 700
+    },
+    {
+      "path": "docs/final-execution-20261023/STATISTICAL_CALIBRATION_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc0792ee0b1b042bde507ca16e79e8b8ec2df72c",
+      "size": 8433
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/AI_ANNOTATION_RISK_AND_BIAS_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9376456aaa643e6d53ae763ae2004679cb614d8f",
+      "size": 2589
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/AI_REVIEW_21_CASES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d6174578192491bce53ab622b442c2244ad1e57",
+      "size": 223063
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/AI_REVIEW_21_CASES_RECONCILED.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b771f30cba56490f9bb627993525dfd3fae85053",
+      "size": 4085
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/BASELINE_ADMISSION_FOLLOWUP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "177f4387966c767978afa1defc5f1dd584c8ca12",
+      "size": 1545
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/DATA_TRUTH_SPLIT_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be464782ccf8593aeba597ab256653e39d062c46",
+      "size": 1643
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6a74c121f4480d5a7086fbacf4cb891aeab421e",
+      "size": 6040
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/FORMAL_EXPERIMENT_STATUS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85a5e257b8bfc85a78d37dbee8ddc6c1588f4ec7",
+      "size": 245
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/FORMAL_GATE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a96a9554a944511ab015c2c22fd7f762d3b282e",
+      "size": 2493
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/PROTOCOL_AMENDMENT_AI_REVIEW_20261023.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29364e7274a5bad9c5294919df10638f85fb85ab",
+      "size": 5022
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/R13_R16_AI_PIPELINE_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd4e6803b23ae66f8f7b4dfc2ae28c997dbad23d",
+      "size": 2330
+    },
+    {
+      "path": "docs/final-execution-20261023/ai-review/STATISTICAL_SCOPE_AND_RESOURCES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ce7402a8e43bb9fc850bfa4b92a950684bd1d78",
+      "size": 1478
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/BASELINE_REPRODUCTION_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f3f74d5e35f30758c6d5812be2184f30ff0d85c",
+      "size": 2973
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/DATA_TRUTH_SPLIT_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0f544f7c045129fb4c364f4dac23fb15b5fabe0",
+      "size": 1617
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd4e297da2ff597a014e644558895decedb27ba3",
+      "size": 6530
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/FORMAL_EXPERIMENT_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0996c0dbae30145765c20cae0c089d730d3a7fe7",
+      "size": 762
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/FORMAL_GATE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2e39e2c909935ddd90ff54ed1d769cb7709e999",
+      "size": 3467
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/INTERVAL_REFUTATION_GMINUS_DECISION_AND_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f14ea2106a657cb49d8e26ebddd95d07f9dac36",
+      "size": 5453
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/METHOD_ADMISSION_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74436ac978b98bc602737dcb2b20df2e350608b0",
+      "size": 1019
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/MULTIFACT_FAILURE_ROOT_CAUSE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c92b456313dcdb90f39f0dcbe6868370eb0708f",
+      "size": 1813
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/R12_R13_R16_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae15fa287cb7ccc4b975342da946dcdd49a7caa7",
+      "size": 1846
+    },
+    {
+      "path": "docs/final-execution-20261023/gminus/STATISTICAL_CALIBRATION_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c25242afd9d2e46585d0309c790e5703f294b75f",
+      "size": 1742
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/BASELINE_REPRODUCTION_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4be0383551894976ef0ca9b89b42bef1e0cdbb6f",
+      "size": 3817
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/DATA_TRUTH_SPLIT_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a8f487bc5500c5513a2c8c99d466caf29fd5040",
+      "size": 2073
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "832cd4db9fa0f0cf5eb8859c51196108695a808a",
+      "size": 4371
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/FINAL_PROTOCOL_STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac5e26ede524f06d54d3a5e892be782212295e2",
+      "size": 1698
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/FORMAL_EXPERIMENT_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd8af7a83822c0f061fc41b48a3082b00aaf34fc",
+      "size": 399
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/FORMAL_GATE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1b8712012591b6c32d75d221b2a3cf99e59d3af",
+      "size": 2963
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/METHOD_ADMISSION_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9140781665a45cb2cf890608abcc274f4dbffc32",
+      "size": 1209
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/MULTIFACT_FAILURE_ROOT_CAUSE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a49099aead76a7417423d27a39b63768b76c7e9f",
+      "size": 3859
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/R12_R13_R16_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15a71933c50d526566a2aee1f0b27a0267141f6a",
+      "size": 5168
+    },
+    {
+      "path": "docs/final-execution-20261023/p0-closure/STATISTICAL_CALIBRATION_FINAL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72e13c3e17e909096f072d50a49b57d4135daf28",
+      "size": 2001
+    },
+    {
+      "path": "docs/formal-preparation/APPROVAL_DECISIONS_CANDIDATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6be274e1cbeb614f84b879b892266733e2c3a795",
+      "size": 2682
+    },
+    {
+      "path": "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9e27eb74a66b148d7f61fb0ee01fc70df5e8462",
+      "size": 9377
+    },
+    {
+      "path": "docs/formal-preparation/DATA_SPLIT_MANIFEST.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7c8b995178fb30b2ccaaaab16a885b2d01cf199",
+      "size": 3417
+    },
+    {
+      "path": "docs/formal-preparation/DELIVERY_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3c72a89bd51464a38bd8fc2e808c1b5f9712ed1",
+      "size": 9003
+    },
+    {
+      "path": "docs/formal-preparation/DEVELOPMENT_PILOT_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8855979b6a20347694ef285514d3c1cfb52d3f01",
+      "size": 4221
+    },
+    {
+      "path": "docs/formal-preparation/FORMAL_EXPERIMENT_READINESS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6db49f7ff2283a23837c7e37a9a272045af7110",
+      "size": 3648
+    },
+    {
+      "path": "docs/formal-preparation/METHOD_CONFIGS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1694622c3a5b67cf5c07271a8b9ef5b7118717e9",
+      "size": 3090
+    },
+    {
+      "path": "docs/formal-preparation/PROTOCOL_SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86cbc6834598060d12c0cfe65fdc777bb9f4b370",
+      "size": 2804
+    },
+    {
+      "path": "docs/formal-preparation/PROVENANCE_RELIABILITY_CONTINUATION_20261023.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8b882ea51d9bdb03188f0c26b4eb791c1e47cee",
+      "size": 6113
+    },
+    {
+      "path": "docs/formal-preparation/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "643b7af40969d8900cdc40ae0e93b3b4371cdc18",
+      "size": 450
+    },
+    {
+      "path": "docs/formal-preparation/RULE_CONFORMANCE_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d95793500ade9b121524ca8fbec1b6efbfe23844",
+      "size": 29416
+    },
+    {
+      "path": "docs/formal-preparation/RUN_MANIFEST.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83bc7102dde2e03b68eaa532c73f62f5428f108a",
+      "size": 2438
+    },
+    {
+      "path": "docs/formal-preparation/STATISTICAL_ANALYSIS_PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f00adc1442f9f55a4d9628d1645465da170df1",
+      "size": 4849
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/20261023/fault-report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0519b7d207d87afa84cca3d28204f8acc4ef8f10",
+      "size": 3495
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/20261023/unit-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c2242a4129bfbe59c51c7b62b6920c8eff5cb5d",
+      "size": 7289
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/CHANGED_FILES.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13c858191879260155b1bfc656e9096745438c6c",
+      "size": 3637
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/bfr-author-toy.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95a64e24444df593cd41924699e8bb7b8d461728",
+      "size": 179
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/delivery-integrity.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c48da1c65996f30c98039990d1600073aff5c542",
+      "size": 245
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/formal-gate-check.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c7c383eca907eb7181e9109da05c1b212641ba2",
+      "size": 125
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/legacy-contract-lint.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/legacy-regression.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c389ec388d749c0c4bb459b700188ff7be9e0be3",
+      "size": 108
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/pilot-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bb165fcd908a4978f309a3e67784aef6aa9e4ab",
+      "size": 939
+    },
+    {
+      "path": "docs/formal-preparation/acceptance-evidence/unit-tests-final.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c536fd0c98e141fd1a4946b445c8817da13c1c3",
+      "size": 4491
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/BASELINE_RESULT_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e66a2c76f656500e9b76442bb11b66cf8341978",
+      "size": 1789
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/DIFFICULTY_DESIGN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fddbd7d8d944a1fcd94747a636a5e89eb9a0bc46",
+      "size": 2669
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/FAILURE_MODE_DIAGNOSIS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a226925211844609e14bf78dbd7a312459c46d9",
+      "size": 2404
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/FAMILY_DEPENDENCY_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4a374bb3198d027f157cd2a27e490ad6ae6ea9e",
+      "size": 1759
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d67c2fee73f1400b0555be040eb228a819696ccc",
+      "size": 5837
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/FORMAL_GATE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fd24c5a713aa5c213f48389dc48d499ed0e9760",
+      "size": 2618
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/GROUND_TRUTH_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f9ea102b5c94de4f79e1df7787ee6dab5d291a1",
+      "size": 2397
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/NEW_EXPERIMENT_RUNS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e3ec9f150d69f6cd6ec7786b3796964340e5f15",
+      "size": 1981
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/PUBLISHED_BASELINES_ADMISSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb3d600e6be805dd32f5d0373914e52d0af33cf9",
+      "size": 2953
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/SPINDLE_ABLATION_AND_STOPPING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0d2d353ee401b125c5bda45b945e8f019d02abe",
+      "size": 2418
+    },
+    {
+      "path": "docs/method-diagnosis-20261024/STATISTICAL_CALIBRATION_AND_FREEZE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23c7ceb98347270baab8fe4af5843595dc56b356",
+      "size": 1551
+    },
+    {
+      "path": "docs/p0-p1-20261023/01_FIX_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "739e640a49a24bc10501830c53e339d91ad9073f",
+      "size": 3309
+    },
+    {
+      "path": "docs/p0-p1-20261023/02_D01_CONFORMANCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fee56650adb8ddfa6cc5fcd052a7059bd354cf6",
+      "size": 2626
+    },
+    {
+      "path": "docs/p0-p1-20261023/03_INTEGRATION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8c423f5e7f79721ed57ce9f249d4fccdf1bedfa",
+      "size": 1728
+    },
+    {
+      "path": "docs/p0-p1-20261023/04_BASELINE_RESEARCH.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c798ff94a0d349b04d0aacb4e35011301985339",
+      "size": 2614
+    },
+    {
+      "path": "docs/p0-p1-20261023/05_BASELINE_REPRODUCTION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8f1b4503aa54c4515380665ddb1f2f7ca43c4e3",
+      "size": 1744
+    },
+    {
+      "path": "docs/p0-p1-20261023/06_FAIRNESS_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d822b97a6d4ef8e76c2e23628c4da3a6de813812",
+      "size": 1482
+    },
+    {
+      "path": "docs/p0-p1-20261023/07_DATA_SPLIT_PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e5ccc05a21600be93db8f8ae93758713bbb2d0c",
+      "size": 1467
+    },
+    {
+      "path": "docs/p0-p1-20261023/08_METHOD_CONFIGS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4458e07eded0500efab776915b333f62cb3b2a65",
+      "size": 1169
+    },
+    {
+      "path": "docs/p0-p1-20261023/09_STATISTICAL_PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b619f1f0a5e0258b10ff3d8807f7c195f2d20e43",
+      "size": 2335
+    },
+    {
+      "path": "docs/p0-p1-20261023/10_RESOURCE_PROFILE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6f6d13810160727417d35a1389a46725a6de02c",
+      "size": 1482
+    },
+    {
+      "path": "docs/p0-p1-20261023/12_FORMAL_READINESS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac41bed420c7d4c4d805a21d6cf8dd77b7fbf76f",
+      "size": 2065
+    },
+    {
+      "path": "docs/p0-p1-20261023/13_FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9e253a28781ccf89deb75d3405f197ce7b07e69",
+      "size": 1974
+    },
+    {
+      "path": "docs/p0-p1-20261023/DEPENDENCIES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15293bac8aaeb922bd3d5ae31568ee8d2da88f13",
+      "size": 419
+    },
+    {
+      "path": "docs/p0-p1-20261023/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "328351f29a7db43855421f6ae1af47bb6a79d621",
+      "size": 398
+    },
+    {
+      "path": "docs/p0-p1-20261023/RULE_CONFORMANCE_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da3b63fc08bd71e819b409dbcfef1a257b0b1689",
+      "size": 15341
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/baseline-preflight.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a7b27d682b6d4e79373c901bf798e6833038476",
+      "size": 8609
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/independent-replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f53fe2f366ba41729c2f426cdba018b68fa31c32",
+      "size": 94
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/integration-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a5c06d34df84c6334995829b1e5b228fa9f9bdc",
+      "size": 731
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/legacy-regression.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbb6acb38e84451f0b67785575784caeb52a963a",
+      "size": 126
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/memory-faults.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3e118f319f6a072a79e9dfdbd0960a39058c516",
+      "size": 3495
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/source-regression.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f6a467cea1cfcf3002041af3d04cfb05a7c32df",
+      "size": 262
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/statistics-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b89088e4e38398cb31b2c62cf08906e7e129dcb0",
+      "size": 1792
+    },
+    {
+      "path": "docs/p0-p1-20261023/acceptance-evidence/unit-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d61de4f94d2b7e0eb828405aed2922138d9aafa",
+      "size": 11252
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/BASELINE_RESOURCE_REQUEST.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23abe160a2a7e7ba183bf6735addf7f3edc4a0f1",
+      "size": 6378
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/D01_REMAINING_RULES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "270c208d3928366bc2724576aa162d9defc4f2cc",
+      "size": 5023
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/DATA_TRUTH_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4da49ffd4519886b7b44c3c2f490da28333116c1",
+      "size": 4104
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06d6e22c6fe4d8cbe3c7a09a94ceadbe568c6f73",
+      "size": 4523
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/METHOD_INTEGRATION_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65df924216c073dd523b54a03ab95f1c0a915ab2",
+      "size": 3140
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/PROMPT_EXECUTION_CHECKLIST.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c221ae1efccca33f505dce58b87aa2d8ab59acef",
+      "size": 5173
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5623713ee312eccc4057a24d1c03fb02e4d27746",
+      "size": 386
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/REMAINING_READINESS_GATES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb684d3527af7aa5a3bccac88634f5d56d7a61a0",
+      "size": 3745
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/STATISTICAL_COVERAGE_DIAGNOSIS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c1114bd87177d3aa158337096839027b59feb34",
+      "size": 6997
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/delivery-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c22f6cf4efb071192a6980e67ca4b07bc844f94b",
+      "size": 2092
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/full-suite.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3dfa19252fc041c3b6dd43f38de258af3cc4225",
+      "size": 272
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/full-suite.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79ad673105bd993254a0bf0d5b6a24abbe37ac24",
+      "size": 341
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/independent-replay.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "595ad8a37d850894002bddb267876945129c733a",
+      "size": 90
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/missing-bounds-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28eb0fee95fbe44d30d88a3f57b0656e904e1bbb",
+      "size": 286
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/prior-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37b15179f2667fd4e62f5209cbe72e1cadeed8f3",
+      "size": 1193
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/selective-pipeline.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d07b4296e4f0d564c4ac5700905f5b3f7dc33536",
+      "size": 289
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/sensitivity-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9180df8773b9774878f2f0b1834f8cdf0bbcaf5",
+      "size": 1528
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/statistics-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e2dbb76a12762158c569e68ed623de1871a48a1",
+      "size": 31548
+    },
+    {
+      "path": "docs/p0-p1-followup-20261023/acceptance-evidence/unit-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e603e162b84f5c691071dbae6bc369d858de6ca0",
+      "size": 14347
+    },
+    {
+      "path": "docs/protocols/DATA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1439090a359aa9a881db52d8a6617ef25a978f82",
+      "size": 4155
+    },
+    {
+      "path": "docs/protocols/PLATFORM.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9601bcca75f59ef81c8e6a7d49a0f40ffaf9b7d7",
+      "size": 6124
+    },
+    {
+      "path": "docs/protocols/SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "788e4bb7c93a04bd6ee8dcc6b5a8e5dd0c0f9bc9",
+      "size": 2542
+    },
+    {
+      "path": "docs/recovery-current-20261024/ALL_METHODS_INVENTORY_AND_FAIRNESS.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbc95ee0df6a3c880aeb385edf4758e39bacd85a",
+      "size": 56066
+    },
+    {
+      "path": "docs/recovery-current-20261024/BENCHMARK_FAMILY_AND_TRUTH_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83838800b4f3bdc4460769c482a97e0cf4c1672f",
+      "size": 1500
+    },
+    {
+      "path": "docs/recovery-current-20261024/CHAIN_BUDGET_0_ROOT_CAUSE_FORENSICS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f521dfd0171cb8f0348358fef81f029ff25f517",
+      "size": 3365
+    },
+    {
+      "path": "docs/recovery-current-20261024/CONTROLLED_RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c0de88350a168d4d90127b0b52e51d0ca9e02cc",
+      "size": 4630
+    },
+    {
+      "path": "docs/recovery-current-20261024/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40d1f954cbba519dee62a095ceb25dd227f329ba",
+      "size": 2979
+    },
+    {
+      "path": "docs/recovery-current-20261024/FORMAL_GATE_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c905dbddca5d3e9144b516845277cf92f267c0a",
+      "size": 1056
+    },
+    {
+      "path": "docs/recovery-current-20261024/LOGGING_FAULT_INJECTION_MATRIX.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1da6ba25783632d06a3325306780f037247fb3f5",
+      "size": 24828
+    },
+    {
+      "path": "docs/recovery-current-20261024/LOGGING_REGRESSION_TESTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28d8a3fa4da282c9793878f5f1701500b544bd7a",
+      "size": 1370
+    },
+    {
+      "path": "docs/recovery-current-20261024/LOGGING_ROOT_CAUSE_FIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a5eb31d50313fbc2af60fc619133898068584ce",
+      "size": 1311
+    },
+    {
+      "path": "docs/recovery-current-20261024/METHOD_ABLATION_AND_SELECTION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1683511b3074abcfb79501119717da605d14bfed",
+      "size": 1744
+    },
+    {
+      "path": "docs/recovery-current-20261024/PROTOCOL_CODE_TEST_TRACEABILITY.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8b35054acd4047541ac963f889bb08cdf9c41bc",
+      "size": 55653
+    },
+    {
+      "path": "docs/recovery-current-20261024/README_REPRODUCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "006ee4ab535c2e97042cecd3b446acc63408bc53",
+      "size": 1925
+    },
+    {
+      "path": "docs/recovery-current-20261024/SEMANTIC_CONTROLS_AND_RECOVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c14d43462b8a8fed72fee5ee76d6cacd922e7fc2",
+      "size": 1582
+    },
+    {
+      "path": "docs/recovery-current-20261024/STATISTICAL_PREREGISTRATION_AND_CALIBRATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdf090e12a93863f919c8aeb3e4bbb6fb2741cec",
+      "size": 1483
+    },
+    {
+      "path": "docs/recovery-current-20261024/STRONG_BASELINE_REPRODUCTION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5c5af848ee0c948e832c40c6453608aa5f47778",
+      "size": 2593
+    },
+    {
+      "path": "docs/restored-execution-20261024/ALL_METHODS_INVENTORY_AND_FAIRNESS.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bd331e06f237e6b99dbf00e7e3759d0ca1889a3",
+      "size": 66133
+    },
+    {
+      "path": "docs/restored-execution-20261024/BENCHMARK_FAMILY_AND_TRUTH_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec7358afb5b7b0cc656f4787f3e1447aba82ffb5",
+      "size": 904
+    },
+    {
+      "path": "docs/restored-execution-20261024/FINAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b201c3a283d01c67689d2ace3501bd01208d1d92",
+      "size": 3000
+    },
+    {
+      "path": "docs/restored-execution-20261024/FINAL_ROOT_CAUSE_AND_FIX_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09cc0c3fe4ec9b95da455d9b93fe3542cb1bac91",
+      "size": 1061
+    },
+    {
+      "path": "docs/restored-execution-20261024/FLAN_T5_BASE_IRCOT_REPRODUCTION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa1941b61b9fef0c4f807809b6f6287d5fa37977",
+      "size": 1538
+    },
+    {
+      "path": "docs/restored-execution-20261024/FORMAL_GATE_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f57a32e9b369bef5068d7089c49f0ef18accf6fe",
+      "size": 1060
+    },
+    {
+      "path": "docs/restored-execution-20261024/LOGGING_FAILURE_INJECTION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae35fa7e362a4d685789ad87cb841ce60f10ca1a",
+      "size": 498
+    },
+    {
+      "path": "docs/restored-execution-20261024/METHOD_ABLATION_AND_SELECTION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a78d2646fcb0a9e3ebb2bda27d32346694065036",
+      "size": 417
+    },
+    {
+      "path": "docs/restored-execution-20261024/NATURAL_LANGUAGE_EVIDENCE_AND_TRUTH_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8384e4085f0b8274a976cda093fdbded63cc48a8",
+      "size": 1101
+    },
+    {
+      "path": "docs/restored-execution-20261024/PROTOCOL_CODE_TEST_TRACEABILITY.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aaf6a198de8ad720e3d8db7b9b2a357475f04fb",
+      "size": 65960
+    },
+    {
+      "path": "docs/restored-execution-20261024/STATISTICAL_PREREGISTRATION_AND_CALIBRATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4454024254153bd62cecd74723a356ff3000552b",
+      "size": 1281
+    },
+    {
+      "path": "docs/restored-execution-20261024/STRONG_BASELINE_REPRODUCTION_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e5e211c2fc9ef94a3f2cd989b287574a825b952",
+      "size": 1449
+    },
+    {
+      "path": "docs/restored-execution-20261024/per_task_results.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9e731f68c7fb9d122659591375ad5a2102b187b",
+      "size": 22815
+    },
+    {
+      "path": "docs/restored-execution-20261024/run_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "450ff5175e741edb4a9cbbc449630b0f7e590a0f",
+      "size": 4225
+    },
+    {
+      "path": "docs/scoped-formal-20261023/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5863edfc2eb4d5b7979d27fe216ae8713c1a9936",
+      "size": 2188
+    },
+    {
+      "path": "docs/scoped-formal-20261023/DATA_TRUTH_AND_AI_REVIEW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "988b1fe45bdd0f585edcaba1a78eea9ccc36682f",
+      "size": 2657
+    },
+    {
+      "path": "docs/scoped-formal-20261023/DELIVERY_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "143b69c265434e7fb1e366699ab6438decf6089b",
+      "size": 7195
+    },
+    {
+      "path": "docs/scoped-formal-20261023/DEVELOPMENT_AND_RESOURCE_REPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d276c8615ec8d136b7775fd8a6e24bb9e202f23e",
+      "size": 1377
+    },
+    {
+      "path": "docs/scoped-formal-20261023/FORMAL_EXPERIMENT_READINESS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44839f773fc9dd28e0881ee9939c3b563be41c32",
+      "size": 1268
+    },
+    {
+      "path": "docs/scoped-formal-20261023/RULE_CONFORMANCE_MATRIX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d3d38f99450697ee49839ec5e6716a472646e0d",
+      "size": 12425
+    },
+    {
+      "path": "docs/scoped-formal-20261023/STATISTICAL_ANALYSIS_PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66668ad2e8701a4204aeb3c63d17273747d5173a",
+      "size": 1664
+    },
+    {
+      "path": "evidence/BASELINE_SOURCE_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "566fee27dad75335fe01b33cfc2f3647c75d3fb4",
+      "size": 294593
+    },
+    {
+      "path": "evidence/BFR_SOURCES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d405804c27f50072d12655ae967eec9e3478e5b",
+      "size": 240038
+    },
+    {
+      "path": "evidence/FOLLOWUP_REMOTE_20261023.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2d6a7fa773c2b0c8be996ce98bf8fdb3f06c190",
+      "size": 2356
+    },
+    {
+      "path": "evidence/FOLLOWUP_SOURCE_READS_20261023.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b1cae9a855f83599b1d4e6e22cdf63a81074fed",
+      "size": 140071
+    },
+    {
+      "path": "evidence/LITERATURE_SOURCES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8597d0471c7bd32e0c39618f165b6364505b4796",
+      "size": 2184
+    },
+    {
+      "path": "evidence/P0_ARCHIVE_COMPARISON.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a7d1db3c165af71ebcf4e8377846c49061b9f13",
+      "size": 796
+    },
+    {
+      "path": "evidence/P0_BASELINE_READS_20261023.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12f30c1d181d0223b1551a86d3be8aea9e0558e0",
+      "size": 141155
+    },
+    {
+      "path": "evidence/P0_EXECUTION_LOG_HASHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "402fea09880a34250aefa1b04169f66012fa756b",
+      "size": 904366
+    },
+    {
+      "path": "evidence/P0_REMOTE_STATE_20261023.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ed78059e03b6adde775c2db5e0b8e33a09c623e",
+      "size": 4561
+    },
+    {
+      "path": "evidence/P0_UPSTREAM_PRESERVATION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "446abb62691a05503a9bbae5e5739bc6397818bd",
+      "size": 187
+    },
+    {
+      "path": "evidence/REMOTE_STATE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f6fc21c22368a66f1eb251f246e3a8a549ac596",
+      "size": 18268
+    },
+    {
+      "path": "evidence/ai-review-20261023/DELIVERY_BINDING_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6308b323a68671d5251bcef1d01fce31fa6e76e0",
+      "size": 6883
+    },
+    {
+      "path": "evidence/ai-review-20261023/EXECUTION_AUTHORIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16cc202bfdec86bf2ced678a3231b84d69ccb011",
+      "size": 20124
+    },
+    {
+      "path": "evidence/ai-review-20261023/IRCOT_LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57bc88a15a0ee8266c259b2667e64608d3f7e292",
+      "size": 11358
+    },
+    {
+      "path": "evidence/ai-review-20261023/IRCOT_README.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36df9faa4d1c35191efa9022d02dd8f39ab74b92",
+      "size": 15625
+    },
+    {
+      "path": "evidence/ai-review-20261023/MDR_README.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2ccedfc2414820d7b5e84dfe9997b02d34ca766",
+      "size": 9887
+    },
+    {
+      "path": "evidence/ai-review-20261023/REMOTE_READ_ONLY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5479d0b91a92359d829c8a0408a173a99d5d508",
+      "size": 2204
+    },
+    {
+      "path": "evidence/ai-review-20261023/SOURCE_FINGERPRINTS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7671b11a9d181242dad27fffb1ff6bb7d2c6741d",
+      "size": 8043
+    },
+    {
+      "path": "\"evidence/ai-review-20261023/\\345\\205\\263\\350\\201\\224\\350\\257\\201\\346\\215\\256\\345\\217\\221\\347\\216\\260_21\\351\\241\\271AI\\351\\200\\220\\351\\241\\271\\345\\256\\241\\346\\240\\270\\347\\273\\223\\346\\236\\234_20261023.json\"",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2488a4ce6f0b44c597a7e3606e54d2c7bc5dd45",
+      "size": 60968
+    },
+    {
+      "path": "\"evidence/ai-review-20261023/\\345\\205\\263\\350\\201\\224\\350\\257\\201\\346\\215\\256\\345\\217\\221\\347\\216\\260_\\345\\205\\250\\351\\203\\25021\\351\\241\\271AI\\345\\256\\241\\346\\240\\270\\346\\200\\273\\346\\212\\245\\345\\221\\212_20261023.md\"",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42ef1deb19ce32a5d4e379657e03b846bab3295b",
+      "size": 13713
+    },
+    {
+      "path": "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50a3296d67a021b4779f0cf47277ee1ba1a953ac",
+      "size": 91984
+    },
+    {
+      "path": "evidence/all-methods-20261024/COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59a5bcc9488f57310f45ffb802c4a94fc1a80164",
+      "size": 1517
+    },
+    {
+      "path": "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68fc7e9e4857490012687fde72df3f44f2da86e9",
+      "size": 322
+    },
+    {
+      "path": "evidence/all-methods-20261024/ENVIRONMENT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c582ed66f866ca3381f31502bada5776edff122e",
+      "size": 467
+    },
+    {
+      "path": "evidence/all-methods-20261024/EXECUTION_SOURCE_BINDINGS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7345f0c76bdaf0bb57810c0c41b8a5fbb747fd14",
+      "size": 1687
+    },
+    {
+      "path": "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91d25935224b04f899b0146315d73cd526b0f128",
+      "size": 1083996
+    },
+    {
+      "path": "evidence/all-methods-20261024/PREVIOUS_DELIVERY_NONMUTATION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef5b494fb2cf0d0f320d569db8202743791f3b4d",
+      "size": 195
+    },
+    {
+      "path": "evidence/all-methods-20261024/PROTOCOL_AND_NATIVE_NONMUTATION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5531f276e5703eef13a5d9a92e226fa4b8cb5001",
+      "size": 3409
+    },
+    {
+      "path": "evidence/all-methods-20261024/PROTOCOL_SOURCE_BINDING.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8422c983d24efcad789fa085eedfbb583dbef36",
+      "size": 809
+    },
+    {
+      "path": "evidence/all-methods-20261024/REMOTE_AND_OFFICIAL_SOURCES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "873adb25c34d17c960ae354d64ff7a4f9d10d5c0",
+      "size": 877773
+    },
+    {
+      "path": "evidence/all-methods-20261024/adapter-and-policy-green.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3f0c72d6f3843af6b13f4402cef534c7a084ccd",
+      "size": 98
+    },
+    {
+      "path": "evidence/all-methods-20261024/adapter-green.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2405a51e91f4384c644b0ce10ba12c8e9272ff9",
+      "size": 98
+    },
+    {
+      "path": "evidence/all-methods-20261024/adapter-red.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26470d2dbf673f309524c62b5be030d383671392",
+      "size": 1045
+    },
+    {
+      "path": "evidence/all-methods-20261024/audit-command.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0e81e0b2d0c45f89c1c39e75fa0d5a02c75ce7b",
+      "size": 96
+    },
+    {
+      "path": "evidence/all-methods-20261024/audit-command.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20937ed4d56f5bc772d2be01d1958f1d4995b5d7",
+      "size": 235
+    },
+    {
+      "path": "evidence/all-methods-20261024/delivery-verification-green.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3daa641dbf9e968b28e72a1f4e154f96009a4a2e",
+      "size": 251
+    },
+    {
+      "path": "evidence/all-methods-20261024/delivery-verification-red.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "362ab28f6a60d342e65d3a9dbc11cba39c61959f",
+      "size": 287
+    },
+    {
+      "path": "evidence/all-methods-20261024/delivery-verification.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "evidence/all-methods-20261024/supplement-command.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "495ba6dda3ae8bf83eedd6217cf7eb22dd8c0ce6",
+      "size": 110
+    },
+    {
+      "path": "evidence/all-methods-20261024/supplement-command.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf7225fe26c193fa787a8c109b9c8d8a694ec550",
+      "size": 13804
+    },
+    {
+      "path": "evidence/all-methods-20261024/yen-command.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b839be69d871e869452b801296b6bbe1ac38498",
+      "size": 105
+    },
+    {
+      "path": "evidence/all-methods-20261024/yen-command.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f9f626c68bb5e247baa114e06f3381cb1b53bba",
+      "size": 141
+    },
+    {
+      "path": "evidence/environment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c0dd6dd35dc3d4fe479de69eaf0ec7d63e8f536",
+      "size": 320
+    },
+    {
+      "path": "evidence/final-execution-20261023/AUTHORIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "923eccbbbf106fa6854f793a9c29f37a46a4c294",
+      "size": 25567
+    },
+    {
+      "path": "evidence/final-execution-20261023/EXECUTION_HASHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1e2aa01304f7dbf566694bf45a86221f8474422",
+      "size": 665990
+    },
+    {
+      "path": "evidence/final-execution-20261023/FINAL_SOURCE_FINGERPRINTS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6a24ed232751c37e12b20bdea2020b37401c6b9",
+      "size": 9805
+    },
+    {
+      "path": "evidence/final-execution-20261023/FULL_TEST_RESULT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190ff1ff9edca5a2c5609100955a4c9f12363d11",
+      "size": 273
+    },
+    {
+      "path": "evidence/final-execution-20261023/IRCoT_REAL_DEVELOPMENT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "804686ed51b509eeeeb5b80a8e610416183581ef",
+      "size": 1029
+    },
+    {
+      "path": "evidence/final-execution-20261023/IRCoT_REPLAY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9098a25affc9028b88963af91408cf4a56368b3b",
+      "size": 86
+    },
+    {
+      "path": "evidence/final-execution-20261023/MODEL_DOWNLOAD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b92b7789f16480d670acfb8b9242a3d1fceebd5",
+      "size": 1800
+    },
+    {
+      "path": "evidence/final-execution-20261023/REMOTE_READS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3ac6c4d412094fc5d9c8297ba0d9b708c58578d",
+      "size": 304912
+    },
+    {
+      "path": "evidence/final-execution-20261023/model-metadata.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25555eae1b652c923cd5962a7ed5af96f2e936c2",
+      "size": 10852
+    },
+    {
+      "path": "evidence/followup-20261023/BASE_CONFIG_SOURCE_READS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16bc8483f72378070c09b42ff54f9284ea78cc53",
+      "size": 155658
+    },
+    {
+      "path": "evidence/followup-20261023/DATA_LICENSE_READS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abefa199fc70c8c4f4bc4d8bd74ed5d02ca2343b",
+      "size": 39724
+    },
+    {
+      "path": "evidence/followup-20261023/EXECUTION_HASHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e748f2082b3fd446bbf911fbd224c850fc2bfcc",
+      "size": 885598
+    },
+    {
+      "path": "evidence/followup-20261023/FacebookAI--roberta-base.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "835d3ec4b4513567c226531f20b455bada64b0f0",
+      "size": 2812
+    },
+    {
+      "path": "evidence/followup-20261023/MDR_CHECKPOINT_HEAD.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bb3f1b678986606ceee30a86679b6d5bacbe509",
+      "size": 606
+    },
+    {
+      "path": "evidence/followup-20261023/UNCHANGED_PROTOCOL_AND_STATISTICS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afabcffb805bf6314410b67469851cb164da5555",
+      "size": 1116
+    },
+    {
+      "path": "evidence/followup-20261023/google--flan-t5-base.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c53c8ea2b21543a7365333440a03ac9b296c361",
+      "size": 2699
+    },
+    {
+      "path": "evidence/followup-20261023/google--flan-t5-large.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "000e59f014bf96c048a48eb8345322ab9b8b5abc",
+      "size": 2706
+    },
+    {
+      "path": "evidence/gminus-20261023/DELIVERY_BINDING_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8adde337431aab6a252da9bcf4527575a9b3596",
+      "size": 4053
+    },
+    {
+      "path": "evidence/gminus-20261023/EXECUTION_AUTHORIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "742f2035d4f853478a8addb590bb0499837a5dee",
+      "size": 15189
+    },
+    {
+      "path": "evidence/gminus-20261023/IRCOT_OFFICIAL_README.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36df9faa4d1c35191efa9022d02dd8f39ab74b92",
+      "size": 15625
+    },
+    {
+      "path": "evidence/gminus-20261023/MDR_OFFICIAL_README.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2ccedfc2414820d7b5e84dfe9997b02d34ca766",
+      "size": 9887
+    },
+    {
+      "path": "evidence/gminus-20261023/REMOTE_BRANCHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc815f8ebffac43ed10e6077ea720f497e6eac88",
+      "size": 1053
+    },
+    {
+      "path": "evidence/gminus-20261023/REMOTE_READ_ONLY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27e5e7e0e9816f7bb256abfa7cdda11d12d2a0cb",
+      "size": 1674
+    },
+    {
+      "path": "evidence/gminus-20261023/SOURCE_FINGERPRINTS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "372d52c418f6992a9726754ef5e5c3df063d538d",
+      "size": 7791
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e56571059ee6f9c967a8dada98283a53a4fa608",
+      "size": 4268
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/DIAGNOSTIC_SPINDLE_EXECUTED_V2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e31abf54c51a756f79faccbc8001384cb063fcdb",
+      "size": 9045
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/EXECUTED_V2_SOURCE_BINDING.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1736a2e17bdac9b6b73ce81eead7a9b0aefc2cef",
+      "size": 9073
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/HUB_EXECUTED_SOURCE_BINDING.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b02499669e1cee92edb060bc6b622a2d8e6fa1dc",
+      "size": 8861
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/MODEL_AVAILABILITY.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6f30b51dc4a58ad918d3e7c95343143edc1e0c8",
+      "size": 1177
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/OLD_DATA_NONMUTATION_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1073b880c75291bd1abc5b03e25867b8889d8f9d",
+      "size": 155
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/ORACLE_EXECUTED_DIFFICULTY_V2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecaa1a0efe42061d9c20f59d9afa67627d8bb565",
+      "size": 3743
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/PATH_TRUTH_EXECUTED_V2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "089e5d797e0bb976f060b766399e76415ead0e50",
+      "size": 1750
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/REMOTE_AND_LITERATURE_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9871450274f95cf1ea207369fe1a637b4fb20a64",
+      "size": 2776
+    },
+    {
+      "path": "evidence/method-diagnosis-20261024/YEN_IMPLEMENTATION_BINDING.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9afe59130cc3329e0241f9ca24247434eeb4af3",
+      "size": 513
+    },
+    {
+      "path": "evidence/p0-closure-20261023/DELIVERY_BINDING_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1ff19bcc4af23c1092c54cf0410550073591998",
+      "size": 4423
+    },
+    {
+      "path": "evidence/p0-closure-20261023/EXECUTED_MODEL_AND_METHOD_SOURCE_EC2774.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12a19b22b7d5541ab6cd68451e5e4ff196d3ca2b",
+      "size": 7660
+    },
+    {
+      "path": "evidence/p0-closure-20261023/EXECUTION_AUTHORIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49b0b8da400595dee1a1b3762465413a14aa342e",
+      "size": 27215
+    },
+    {
+      "path": "evidence/p0-closure-20261023/EXECUTION_HASHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35a64aa1f82c2852210e9fed9a23d3a80e0e618d",
+      "size": 1430620
+    },
+    {
+      "path": "evidence/p0-closure-20261023/EXECUTION_HASHES_FINAL.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8e97f966d16ab37947b89bc738385f3c50b7e17",
+      "size": 1654792
+    },
+    {
+      "path": "evidence/p0-closure-20261023/HISTORICAL_EVIDENCE_UNCHANGED.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7d7dff6790094ad9562d8d05ddc2df6d4e4682c",
+      "size": 112
+    },
+    {
+      "path": "evidence/p0-closure-20261023/MDR_ALTERNATIVE_RECHECK.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "305aaec7c994c1cdcedd1013d35cbaaf3f02cc81",
+      "size": 61777
+    },
+    {
+      "path": "evidence/p0-closure-20261023/MODEL_RECHECK.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b08d84f4addecd8f6d945f3e1fdd65a2052da1a7",
+      "size": 324
+    },
+    {
+      "path": "evidence/p0-closure-20261023/OFFICIAL_SOURCE_RECHECK.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "817f73539d850b8f10ae71859dfaca001b7fc345",
+      "size": 69888
+    },
+    {
+      "path": "evidence/p0-closure-20261023/REMOTE_READS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a6b803242be6a0181230acae5e82d6861ed11fa",
+      "size": 305452
+    },
+    {
+      "path": "evidence/p0-closure-20261023/SOURCE_FINGERPRINTS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e59176be0e8646352d302665160b5024ab788971",
+      "size": 7660
+    },
+    {
+      "path": "evidence/protocols/010.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd294c34b1f4f1527ba88f9b84c01a5e41cc5d1e",
+      "size": 16760
+    },
+    {
+      "path": "evidence/protocols/011.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea4004a5e0813f5abd486630d722f84c539355a9",
+      "size": 66960
+    },
+    {
+      "path": "evidence/protocols/014.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b04b481e70e7b9bef6236525af3a53006d749bd4",
+      "size": 18848
+    },
+    {
+      "path": "evidence/protocols/015.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "236f1a2f53a6be85725de31aca8ecd78c2c590b0",
+      "size": 10465
+    },
+    {
+      "path": "evidence/protocols/016-r3.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94ce5935c51a0c48a5c39207660407341aac165e",
+      "size": 159460
+    },
+    {
+      "path": "evidence/protocols/SOURCE_MANIFEST.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89405461fb37da7cedb8ac05cf06704c8a9bd1c4",
+      "size": 1118
+    },
+    {
+      "path": "evidence/recovery-current-20261024/CPU_DEPENDENCIES_ACTUAL.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f85cfe033dbe9c14caa6cfd201a0e3ad76c4b6f1",
+      "size": 307
+    },
+    {
+      "path": "evidence/recovery-current-20261024/EFFICIENTRAG_LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2f52a2bad4e27e2d9c68a755abb74cb8943f2fa",
+      "size": 1074
+    },
+    {
+      "path": "evidence/recovery-current-20261024/EfficientRAG-attempt.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d700713d49c4e920d4a88174cd9857602bc2560c",
+      "size": 247
+    },
+    {
+      "path": "evidence/recovery-current-20261024/HF_ALTERNATE_PROBES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8e7752ee6de04b1f191b3b40e1e15e8934801be",
+      "size": 437
+    },
+    {
+      "path": "evidence/recovery-current-20261024/IRCoT-attempt.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "218c8ed56a2daaa9edba32196b7613f961f876cd",
+      "size": 2727
+    },
+    {
+      "path": "evidence/recovery-current-20261024/MATRIX_COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b786253c80093edb3a91ded0ebfb235baf19f155",
+      "size": 2070
+    },
+    {
+      "path": "evidence/recovery-current-20261024/MDR-attempt.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "evidence/recovery-current-20261024/MDR-encoder-attempt.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7bc0213406d5953b02d56f9a4682943e47f5df3",
+      "size": 3686
+    },
+    {
+      "path": "evidence/recovery-current-20261024/MDR_LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b28d560c9cbbb829dec5bf3eb23f8ddae46d697",
+      "size": 19332
+    },
+    {
+      "path": "evidence/recovery-current-20261024/RESOURCE_SAMPLES.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16e1ad2db52dc01279300b9841269fe8e1ceb31b",
+      "size": 19847
+    },
+    {
+      "path": "evidence/recovery-current-20261024/ambiguity-control.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e568dc5723d4cef09ea36ba9650bbf22ec4df502",
+      "size": 25
+    },
+    {
+      "path": "evidence/recovery-current-20261024/auxiliary-audit.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ede1d6b08b28571e033ca4635be4613e8aa4eab",
+      "size": 45
+    },
+    {
+      "path": "evidence/recovery-current-20261024/benchmark-generation.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cf36b1b4d1fc933e80c2a8d9efe9cb9a91ad2f4",
+      "size": 423
+    },
+    {
+      "path": "evidence/recovery-current-20261024/durable_delivery_before.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55507935597509cc4afa083b1bdf36562109c72f",
+      "size": 1086
+    },
+    {
+      "path": "evidence/recovery-current-20261024/efficient_entry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "782bfb7860d835aceba69a7f92e341b6db007a90",
+      "size": 9248
+    },
+    {
+      "path": "evidence/recovery-current-20261024/efficient_tree.json.response.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "166c21bdc092e31ce370484c18b35e796713a8b4",
+      "size": 59098
+    },
+    {
+      "path": "evidence/recovery-current-20261024/fault-campaign.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3248204ddeba517a776bc2ba3b742db2d1f0942",
+      "size": 35
+    },
+    {
+      "path": "evidence/recovery-current-20261024/flush-close-thread-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdd17d16a242dce9cb5314dcc7612d29a9a25e88",
+      "size": 98
+    },
+    {
+      "path": "evidence/recovery-current-20261024/forensics.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67965466ae23091bf9b22d4085225be709efcd97",
+      "size": 48
+    },
+    {
+      "path": "evidence/recovery-current-20261024/full-suite-final.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f332573aea8e4f647340feb3d852525e1d9e8d9",
+      "size": 268
+    },
+    {
+      "path": "evidence/recovery-current-20261024/full-suite-io-final.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91a3aa850b8172c046e0b7c5c9e899d6f1ee7e6d",
+      "size": 268
+    },
+    {
+      "path": "evidence/recovery-current-20261024/full-suite-portable.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11bb31770a66e557fd414ef0573b7c4798fbfa71",
+      "size": 274
+    },
+    {
+      "path": "evidence/recovery-current-20261024/full-suite-v1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cc53d36586ee72bb22dc02b233996c33933cd1a",
+      "size": 268
+    },
+    {
+      "path": "evidence/recovery-current-20261024/gminus-fresh.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a4db3c036b56a88653f7d83161204d5724e610",
+      "size": 194
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-0.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d9f1a2baf502a1ee4d647e4a1ca826443491a80",
+      "size": 1320
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a56a6e2b2d1b3fc09e4c8fb814b9d0625a89cc7",
+      "size": 1319
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b29f2b937687672a2b59ba057213b8a0d411457d",
+      "size": 1310
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04b4cdd22fe9d000a15909d123abc7b4ed41ca5a",
+      "size": 1293
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00df1ac8f66e61f01ddbf893ee60d9617fe00ea9",
+      "size": 1318
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5187c1c4694d9a6a203197b276606519c22a7e1",
+      "size": 1312
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4668d879a2c21918b7c289afad1d207eebae98ab",
+      "size": 1300
+    },
+    {
+      "path": "evidence/recovery-current-20261024/heldout-7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "679c3c1e76a4f67edbc302ca30ca0c5a117be730",
+      "size": 1297
+    },
+    {
+      "path": "evidence/recovery-current-20261024/matrix-controller.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d906a21e761331e477204d631fc0afaae6e011f8",
+      "size": 293
+    },
+    {
+      "path": "evidence/recovery-current-20261024/mdr_model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4171898c9e542a5bdcd26b23bf480f75afa9608",
+      "size": 4976
+    },
+    {
+      "path": "evidence/recovery-current-20261024/mdr_model.py.response.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d5ec2d809b8ce05d38514e59e88aa31b86a1220",
+      "size": 11036
+    },
+    {
+      "path": "evidence/recovery-current-20261024/model-download.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "evidence/recovery-current-20261024/negative-analysis.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2459d69aa51c64375313805434e3fa2b22c45c75",
+      "size": 15
+    },
+    {
+      "path": "evidence/recovery-current-20261024/packaging.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01d92d75a4a21b1f1c59ea9686461baa74efa1a6",
+      "size": 2088
+    },
+    {
+      "path": "evidence/recovery-current-20261024/paired-replacement.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a104e4228018ecfcb690b5736eda1cb89079bb",
+      "size": 13
+    },
+    {
+      "path": "evidence/recovery-current-20261024/postprocess.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b765134eae4e848165e9afa0bd390de0e6840e94",
+      "size": 15
+    },
+    {
+      "path": "evidence/recovery-current-20261024/public-conjunction-fresh.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20908b0bf87335844e037014ddf18ece9e1fd53c",
+      "size": 89
+    },
+    {
+      "path": "evidence/recovery-current-20261024/race-after.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1a06861ce35c796a5a7850d7e6a57d0443a55cd",
+      "size": 15
+    },
+    {
+      "path": "evidence/recovery-current-20261024/race-before.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47616d04d08fdb8ba6e63583e76a3ca4ffb068d6",
+      "size": 948
+    },
+    {
+      "path": "evidence/recovery-current-20261024/race-v2-after.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1a06861ce35c796a5a7850d7e6a57d0443a55cd",
+      "size": 15
+    },
+    {
+      "path": "evidence/recovery-current-20261024/race-v2-before.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fd4f95cb626f67d762ff0cfa0f97b4ff9431b84",
+      "size": 955
+    },
+    {
+      "path": "evidence/recovery-current-20261024/random-fault-campaign.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3248204ddeba517a776bc2ba3b742db2d1f0942",
+      "size": 35
+    },
+    {
+      "path": "evidence/recovery-current-20261024/regression-after.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1edcaa5b5b8f6d1ca58b11e61a5aedcaf0303f05",
+      "size": 98
+    },
+    {
+      "path": "evidence/recovery-current-20261024/regression-before.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebf5e478b5526e0ce50fe220bd5dec1eb4202f85",
+      "size": 1240
+    },
+    {
+      "path": "evidence/recovery-current-20261024/relocation-green.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c28b05aba5cd021eda343b3b8700225188ffcc4f",
+      "size": 99
+    },
+    {
+      "path": "evidence/recovery-current-20261024/relocation-red.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67fb37ed71b04da9f300e794b51a1ffe16b91068",
+      "size": 1282
+    },
+    {
+      "path": "evidence/recovery-current-20261024/remote-0.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "645f134209484ea790dd175dcbd5085c341b0c80",
+      "size": 5957
+    },
+    {
+      "path": "evidence/recovery-current-20261024/remote-1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc38924390fd1303bea523b347a3a6f507eddc35",
+      "size": 295322
+    },
+    {
+      "path": "evidence/recovery-current-20261024/report-build.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7f860f96a9acd68db049fb33af689a0ed64cc87",
+      "size": 21
+    },
+    {
+      "path": "evidence/recovery-current-20261024/reproducibility.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c891bd3381d3e612158742b21119feba2551b1dd",
+      "size": 47
+    },
+    {
+      "path": "evidence/recovery-current-20261024/resource-monitor.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "evidence/recovery-current-20261024/targeted-green.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dd5486ea72ed5a6fe188161fa3f8e49a06414f8",
+      "size": 99
+    },
+    {
+      "path": "evidence/recovery-current-20261024/torch-install.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b3d4306ada0349d99427cff6ffb1e72d540eabc",
+      "size": 2842
+    },
+    {
+      "path": "evidence/recovery-current-20261024/trace-analysis.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bad58cf20ee09766bddce5edaaf08c0d7c2edab1",
+      "size": 581
+    },
+    {
+      "path": "evidence/recovery-current-20261024/transformers-install.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d1f1c19474d502f20f7fdd77836e33acb2cdad0",
+      "size": 5088
+    },
+    {
+      "path": "evidence/remote_sources.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a2e26b68bd61a65d579aebdd08167e938011395",
+      "size": 449348
+    },
+    {
+      "path": "evidence/restored-execution-20261024/ACTUAL_COMMANDS_AND_EXIT_CODES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41f0b46f087915ba439afa67eafe4e53297d2a52",
+      "size": 1495
+    },
+    {
+      "path": "evidence/restored-execution-20261024/ENVIRONMENT_LOCK.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27e6dc2f06ffecc19a2914493671397ad0867467",
+      "size": 1804
+    },
+    {
+      "path": "evidence/restored-execution-20261024/REMOTE_BRANCHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84d8a8061ce992dc8e4c19f969860f91b0a6014f",
+      "size": 5918
+    },
+    {
+      "path": "evidence/restored-execution-20261024/RESTORE_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00f4c66d12882c2b2195cac1151a3012367294b7",
+      "size": 638
+    },
+    {
+      "path": "evidence/restored-execution-20261024/calibration.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4e055278cc95391315b78a1571c00bd222319e6",
+      "size": 43
+    },
+    {
+      "path": "evidence/restored-execution-20261024/candidate-ai-review.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c9acf44f7b1f6bef808432ef5c3a2fdfe626175",
+      "size": 30
+    },
+    {
+      "path": "evidence/restored-execution-20261024/model-download.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5d3982b61e5780db3df1c02117093031227eb31",
+      "size": 268
+    },
+    {
+      "path": "evidence/restored-execution-20261024/natural-source.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90fb20575b535f6e87a979f4388f07647609d633",
+      "size": 112
+    },
+    {
+      "path": "evidence/restored-execution-20261024/paid-development.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31fc908ddc0b9a1494990109b60376bc1d8747cf",
+      "size": 2923
+    },
+    {
+      "path": "evidence/restored-execution-20261024/pyarrow-install.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7304908aebdc472fa3ff5e7707b8b2f9609cf53f",
+      "size": 423
+    },
+    {
+      "path": "evidence/restored-execution-20261024/statistics-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1acf3f9d8ae990e3244ec1dea14245a84bba389",
+      "size": 98
+    },
+    {
+      "path": "evidence/restored-execution-20261024/targeted-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc0ade101b176867512f57c2e857decbe45e845c",
+      "size": 98
+    },
+    {
+      "path": "evidence/restored-execution-20261024/torch-install.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fe9c7d57484f0c0d0438ec893597e1e7afb618c",
+      "size": 2802
+    },
+    {
+      "path": "evidence/restored-execution-20261024/transformers-install.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c52f2e0985cd204d43b20bd76110238e9b966a93",
+      "size": 5158
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/ASAI_LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff6792f9bfa854a90953f29c858b5d43f626aaa1",
+      "size": 1077
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/ASAI_OFFICIAL_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc33c32a3e8b10929cf313c3f3e9647ce48df957",
+      "size": 18565
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/AUTHORIZATION_AND_SCOPE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfe7354df033e0cfcb09ef6c6c617c9846bbdcb2",
+      "size": 1265
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/COMMANDS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2141071dfdec7e233ed4a76b4bb9cfa8fc49cf",
+      "size": 2440
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/GRAPH_FRAME_INDEPENDENT_AUDIT.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ef273dc6a69c6312110c279e1487ba5a6d5ae47",
+      "size": 888
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/PROTOCOL_INPUT_HASHES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40c1346a7874214e445fe01a56f92baca2f8e294",
+      "size": 929
+    },
+    {
+      "path": "evidence/scoped-formal-20261023/REMOTE_STATE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdd79874cc3dfb0825293496e1c069629d14175e",
+      "size": 2606
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a64a2c01f82f8a54daae54eb1af8479c16cc0ee7",
+      "size": 616
+    },
+    {
+      "path": "requirements-followup-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "589edfedfb8f3d2a1b59d95c5894b89814ca1a4f",
+      "size": 135
+    },
+    {
+      "path": "requirements-p0-development.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d2cd9f01c8b7554b36c5d316a2161791fc4925",
+      "size": 169
+    },
+    {
+      "path": "requirements-preparation.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5836f9e3f2cba711fda359ea7c031dbe1bf950fd",
+      "size": 143
+    },
+    {
+      "path": "scripts/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "scripts/acceptance.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8391fcc85e3e78bfa69f33f8dcda5de297232e18",
+      "size": 3180
+    },
+    {
+      "path": "scripts/acceptance_revision.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfa4920c4c2970dca19b559ed6d5baf965931bbf",
+      "size": 5383
+    },
+    {
+      "path": "scripts/ai_review_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7624532d3172ae804eacd762beb75476ddc6f2eb",
+      "size": 33655
+    },
+    {
+      "path": "scripts/ai_review_integrity_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "167201c005221077a4cc78210693de62f808449a",
+      "size": 5761
+    },
+    {
+      "path": "scripts/ai_review_pipeline_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ebe9456c315b7b0065595b0dac5228e5d4ef718",
+      "size": 9429
+    },
+    {
+      "path": "scripts/ai_review_quality_controls.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e61adb6e170dbc131481910b7eb6b3413bb5030",
+      "size": 3623
+    },
+    {
+      "path": "scripts/ai_review_reconcile.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7c37c61f7aca0761146cda6a4a6b1fcc826867c",
+      "size": 8297
+    },
+    {
+      "path": "scripts/all_methods_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e8d4449a8a51c664a8895ea7346938fab021f1c",
+      "size": 11413
+    },
+    {
+      "path": "scripts/all_methods_supplement.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92abace9c2b1610c8d47cbae619e7abf464b76ce",
+      "size": 5387
+    },
+    {
+      "path": "scripts/all_methods_yen_reference.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "025045755bf79908d6962bbf6d6ae132d22979d2",
+      "size": 6804
+    },
+    {
+      "path": "scripts/ambiguity_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02e32b62fbd46a80ebcc1f49b57cdf434ac5406a",
+      "size": 1259
+    },
+    {
+      "path": "scripts/behavior_cycle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b96a4b899232ea4a9e0a84e4a9b9d0b93898438",
+      "size": 17540
+    },
+    {
+      "path": "scripts/behavior_report.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d40a93e10a109462fc40c45759099ec65af49875",
+      "size": 16306
+    },
+    {
+      "path": "scripts/build_all_methods_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfd18729b3d7439b6fec9c23e2859d219817f237",
+      "size": 36812
+    },
+    {
+      "path": "scripts/build_method_diagnosis_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49d67ac72c1bbe45823718d0f75eced8f0de338e",
+      "size": 30624
+    },
+    {
+      "path": "scripts/build_preparation_documents.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36598326126f6584cac4aa79f8fc80e7f498652f",
+      "size": 60233
+    },
+    {
+      "path": "scripts/build_scoped_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b0a44a81895f3f98bd49c201d46d52c288b5b3c",
+      "size": 20112
+    },
+    {
+      "path": "scripts/check_formal_readiness.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f69535cf49037b60be1b4e7811a7ff44372b8e32",
+      "size": 591
+    },
+    {
+      "path": "scripts/chunked_execution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cdbfa1032b748cd5285e82657d8f54cfd5999ae",
+      "size": 7331
+    },
+    {
+      "path": "scripts/contract_lint.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06bfd92efea77a746864b3e08a3d7e4453ba0f83",
+      "size": 1059
+    },
+    {
+      "path": "scripts/current_ambiguity_control.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be59372100dbbf65f9cc3eba112ea13040ba72fa",
+      "size": 1351
+    },
+    {
+      "path": "scripts/current_auxiliary_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfbb8a52150280948338e0cbaf79a4763818df69",
+      "size": 2863
+    },
+    {
+      "path": "scripts/current_benchmark.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1b845e86808f5a07d695e7ad30d311bc418814c",
+      "size": 6211
+    },
+    {
+      "path": "scripts/current_fault_campaign.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "530c5fe4576083f9a635d37660d32152e337312e",
+      "size": 2974
+    },
+    {
+      "path": "scripts/current_fault_campaign_random.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdd39c8218840f3092d32df205fe72006ee581a5",
+      "size": 3047
+    },
+    {
+      "path": "scripts/current_fetch_model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8382223d592d352ab74470a0dc1cfbcbaae23bc",
+      "size": 1601
+    },
+    {
+      "path": "scripts/current_finalize.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8a02b400a6f21a01ab08df35a90ff1b88a9419c",
+      "size": 5318
+    },
+    {
+      "path": "scripts/current_launch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "297eff440e2ec2020ba1a8b55cb08e0a8892237a",
+      "size": 3049
+    },
+    {
+      "path": "scripts/current_matrix.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "918905bc5a19274f8e605bb27c987c967eab2d54",
+      "size": 10736
+    },
+    {
+      "path": "scripts/current_mdr_offline_attempt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f78f4cb76e9222629ca6a7348516a51ab962b2cd",
+      "size": 629
+    },
+    {
+      "path": "scripts/current_negative_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55f3a259af6d9e1e5e6717e3d0344bee8c0986ff",
+      "size": 1556
+    },
+    {
+      "path": "scripts/current_package_workers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e39dd74514be9dd7362be0403ce5ee7b637b995d",
+      "size": 1084
+    },
+    {
+      "path": "scripts/current_postprocess.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad0d20d79f51665ae8a291598198fd0633e9c9de",
+      "size": 7120
+    },
+    {
+      "path": "scripts/current_recover_delivery_copy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1044d574324e683a7fc15aa9459714efb162d3b8",
+      "size": 1964
+    },
+    {
+      "path": "scripts/current_rederive_metadata.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a451983a2b9e4fdae5cfaa505e29c4eb13eb93b",
+      "size": 3074
+    },
+    {
+      "path": "scripts/current_reports.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c985a0404e28b863a6524f7bee30b662c8f8485",
+      "size": 21075
+    },
+    {
+      "path": "scripts/current_repro_controls.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7029e1f68d46b248a7e57184249d254edffd73d",
+      "size": 2186
+    },
+    {
+      "path": "scripts/current_resource_monitor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0258085a0da36ecdfc36ef976fcbbcbe04afd9a",
+      "size": 1553
+    },
+    {
+      "path": "scripts/current_trace_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59104c916892b2306a1ff6de97c5295dccc7a078",
+      "size": 2583
+    },
+    {
+      "path": "scripts/development_checks.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec5b78a8f5c12c15238a0272e19acb9a9bc85342",
+      "size": 2579
+    },
+    {
+      "path": "scripts/diagnosis_old_runs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba2c1cb82d02d1bfc13bcf9f876d00e1f7e9a46f",
+      "size": 6007
+    },
+    {
+      "path": "scripts/difficulty_dependency_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5dd7f952450e30694db5a237e569abd673f5643",
+      "size": 2327
+    },
+    {
+      "path": "scripts/difficulty_development.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6675fd1e2dfd5267102598d71d4aeddefec80fc8",
+      "size": 11013
+    },
+    {
+      "path": "scripts/difficulty_replay_diagnosis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f08f896b72c02b8b04e9987d33bf2fb905494af1",
+      "size": 8042
+    },
+    {
+      "path": "scripts/difficulty_statistics_check.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3dbad3cb84cba67776a89cb8bd035154774a8471",
+      "size": 2049
+    },
+    {
+      "path": "scripts/final_execution_documents.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60e622ca05449f3b8471a8260aea52826f7c401d",
+      "size": 25572
+    },
+    {
+      "path": "scripts/final_ircot_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a99da6ff161366f0a3315739374c884cb60f0ae2",
+      "size": 6529
+    },
+    {
+      "path": "scripts/final_legacy_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03c098fcf7b76717a1328e7f4ed2a4cf35d5ac52",
+      "size": 4181
+    },
+    {
+      "path": "scripts/final_model_download.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b7dda9d326652a4b68038abec54068e3a2924c3",
+      "size": 2582
+    },
+    {
+      "path": "scripts/finalize_spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad111ec46b13706ccc626b62824299482be93eb5",
+      "size": 8145
+    },
+    {
+      "path": "scripts/followup_delivery_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4560540c8f1eac3fd6e508112a05b8e6b96eca4e",
+      "size": 4277
+    },
+    {
+      "path": "scripts/followup_design_sensitivity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f37339f03617c2700c9f056c82846f2836dc227a",
+      "size": 2163
+    },
+    {
+      "path": "scripts/followup_documents.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ec8ca45a6c7dc78039554ee7c661131ddca2646",
+      "size": 39637
+    },
+    {
+      "path": "scripts/followup_evidence_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4618d07390ab1a2559e08ad8eef3d9578e46d778",
+      "size": 2960
+    },
+    {
+      "path": "scripts/followup_full_tests.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfc4511bc28886d1522ff2b0016fcdb3ae623f2f",
+      "size": 2544
+    },
+    {
+      "path": "scripts/followup_pipeline_smoke.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d4e46637d0bfeea357249001d8dddee04dcd80a",
+      "size": 3716
+    },
+    {
+      "path": "scripts/followup_resource_metadata.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4643daa8f883e14b51b82cb379e6f17697f75d3a",
+      "size": 1786
+    },
+    {
+      "path": "scripts/followup_statistics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c66df6e8aae1c71f4ad43bfa2e0bb8a59e8ef728",
+      "size": 5256
+    },
+    {
+      "path": "scripts/gminus_evidence_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5e3b84b371ed460c3014bdea6a0488c9164e302",
+      "size": 6068
+    },
+    {
+      "path": "scripts/gminus_interval_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c5379fa017f52342affc3e01ab8750169e4646f",
+      "size": 6918
+    },
+    {
+      "path": "scripts/gminus_multifact_regression.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0141354cf60c62dc9933c1266563d0d7641ac53",
+      "size": 5062
+    },
+    {
+      "path": "scripts/historical_pair_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc3e3f7e75cb5aefb728ecef3fd8ea7b083ccba0",
+      "size": 1534
+    },
+    {
+      "path": "scripts/hub_paired_development.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9de70fa65ce322ff3b04d49c1ff6526c40ce597",
+      "size": 3612
+    },
+    {
+      "path": "scripts/old_lifecycle_extras.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aae4208acf8f9fd6e55e2fb44532985423eb592",
+      "size": 1420
+    },
+    {
+      "path": "scripts/opaque_id_smoke.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae01a17cb54c7df4ed8d93d002efe4321e724173",
+      "size": 3197
+    },
+    {
+      "path": "scripts/p0_annotation_package.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87db9ff810a8e5923d7f404826bab4e23d50df7b",
+      "size": 5866
+    },
+    {
+      "path": "scripts/p0_baseline_preflight.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3344731db3202ba5f1c6357d730a5a48201274a3",
+      "size": 1889
+    },
+    {
+      "path": "scripts/p0_closure_catalog.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd1304d35ae4aa17eaa40d01d22e5617574f8c9a",
+      "size": 6449
+    },
+    {
+      "path": "scripts/p0_closure_documents.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31bf1127f8093ede5f047165c7fcfe63dcc5dda6",
+      "size": 31905
+    },
+    {
+      "path": "scripts/p0_delivery_documents.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b322351d7c8711fd06f327c1ef5a7e87c2413bc4",
+      "size": 25767
+    },
+    {
+      "path": "scripts/p0_handoff_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bd9e35b15e7aa6a1d70abb8ffa22d107f6e5bf7",
+      "size": 4687
+    },
+    {
+      "path": "scripts/p0_integration_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7361c710cb78ff063359db432617ce22714e2bd",
+      "size": 5657
+    },
+    {
+      "path": "scripts/p0_ircot_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac715d129b3b7c9e1a7441a4c7aa6ae57a3f2c5a",
+      "size": 6711
+    },
+    {
+      "path": "scripts/p0_legacy_source_reproduction.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33f12dc7207040ff35b2426f0b100b950be5318f",
+      "size": 1851
+    },
+    {
+      "path": "scripts/p0_multifact_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ceedb483be7899412943c5933930a19613cef57",
+      "size": 4237
+    },
+    {
+      "path": "scripts/p0_public_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "810c5e9a1184471428e14df76546b68de54e7fb6",
+      "size": 5670
+    },
+    {
+      "path": "scripts/p0_replay.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34adb65bc24950d04f886407a156d298c09b6fb4",
+      "size": 5491
+    },
+    {
+      "path": "scripts/p0_statistics_simulation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7db8e6ea569056cd466dcc7641a6109e22638320",
+      "size": 2895
+    },
+    {
+      "path": "scripts/preparation_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3b8c81d95450c60793ee23baf059b8a584282d1",
+      "size": 6239
+    },
+    {
+      "path": "scripts/public_source_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab778d9753d2e09ecfcdec5becab0b61823a2699",
+      "size": 1443
+    },
+    {
+      "path": "scripts/published_yen_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3834e518936e08db9c7ac115cf9786a7e6d819e",
+      "size": 4503
+    },
+    {
+      "path": "scripts/r3_development.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25d9ea826203cbcaa9478ee92d03e0068bcf0420",
+      "size": 10974
+    },
+    {
+      "path": "scripts/reconcile_research_results.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5428a64e92f10e18826caa609524e032d919f45c",
+      "size": 3197
+    },
+    {
+      "path": "scripts/recovery_current_forensics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8bfb511cb3c9318b51475e27a1643383208cea3",
+      "size": 2472
+    },
+    {
+      "path": "scripts/reliability_fault_pilot.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b592fc440c455b05a90141ce58a7fefacef27aff",
+      "size": 4477
+    },
+    {
+      "path": "scripts/reproduce_behavior.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5501658f94c82030a9b888bd144112515734af86",
+      "size": 2754
+    },
+    {
+      "path": "scripts/reproduce_spindle_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "627819c1f1524f5579ea0626289006d82a4ab301",
+      "size": 1592
+    },
+    {
+      "path": "scripts/reproduce_v020.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5385f1d8ef41d27a4e7377e37b8932179e89d51",
+      "size": 1304
+    },
+    {
+      "path": "scripts/research_cycle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dc557fea444a4e96262c8d81ec8dd7a3a3c802d",
+      "size": 14988
+    },
+    {
+      "path": "scripts/resume_behavior.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "694fcae6c6bc7fd78436cfaaa17a3c73066db897",
+      "size": 5584
+    },
+    {
+      "path": "scripts/resumed_calibration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb38fe60fba9368c7b7426ecbcaa3f42570c2962",
+      "size": 1718
+    },
+    {
+      "path": "scripts/resumed_context_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b61f8d3c9ac5470a26658c792b980be534f318a",
+      "size": 1136
+    },
+    {
+      "path": "scripts/resumed_development.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17cabb91d2b449b7e760efd9e4ed05ae89451258",
+      "size": 6701
+    },
+    {
+      "path": "scripts/resumed_model_download.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9645fa42813778ae1efb95ea4c72afe1d77007d",
+      "size": 1685
+    },
+    {
+      "path": "scripts/resumed_natural_review.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffb7c4488a2d199613f8236177ad01385b61809c",
+      "size": 2857
+    },
+    {
+      "path": "scripts/resumed_natural_source.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93c6973eaee9b9dda29a57fd39e014da48f9caaa",
+      "size": 3233
+    },
+    {
+      "path": "scripts/resumed_reports.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8761400a744ff8a197a5c73094cb595ae2c9470f",
+      "size": 15395
+    },
+    {
+      "path": "scripts/revision_probes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2750f2fabf16aaa296a297cc87af8f9b2894501b",
+      "size": 2083
+    },
+    {
+      "path": "scripts/run_r3_guarded.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b784659636914a26de5ab3a58db7b97f34289243",
+      "size": 2410
+    },
+    {
+      "path": "scripts/scoped_formal_execution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20d9d88f912be56c399898291d197cd0b8aff937",
+      "size": 17960
+    },
+    {
+      "path": "scripts/scoped_graph_execution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a068d2ac0bdb672dddb88545c9c0fc4015427f0",
+      "size": 18764
+    },
+    {
+      "path": "scripts/scoped_graph_replay.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43c39257e64cc6662cbe31ec1b69739e5738f1e8",
+      "size": 1454
+    },
+    {
+      "path": "scripts/scoped_source_and_quality_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eeb6c729cd563f5c1791dbadf0e34144d86aa5f4",
+      "size": 5150
+    },
+    {
+      "path": "scripts/spindle_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d7ff5bb5625705c7661d2f7cffa3d03dc7a3c54",
+      "size": 11130
+    },
+    {
+      "path": "scripts/spindle_cycle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38462bd06057d330b95307899ff0a521394607f6",
+      "size": 22442
+    },
+    {
+      "path": "scripts/stopping_counterexamples.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e59b59d3cf2cd9e1f75d9dd615e16328caa7099",
+      "size": 2802
+    },
+    {
+      "path": "scripts/supplementary_replay.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b32bcb336cd6d41dab476dd3e20bf961ba0b625",
+      "size": 4080
+    },
+    {
+      "path": "scripts/trace_diagnosis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3cac19da996867ef00c2ae6479f09ae6f6f3f20",
+      "size": 11839
+    },
+    {
+      "path": "scripts/verify_all_methods_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "530c02a29b79e2b2d3d5230bc8c24f75da53482d",
+      "size": 1479
+    },
+    {
+      "path": "src/evidence_platform/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bff2e0fb469a8cb93c3e503d602f29a8bcc5c3e6",
+      "size": 112
+    },
+    {
+      "path": "src/evidence_platform/audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f8129526096e4fec89c97263f7e865c8134a834",
+      "size": 5396
+    },
+    {
+      "path": "src/evidence_platform/cli.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69cf2ac6e3a02eace7d02b3c2fb314b6bb9bd2b3",
+      "size": 3309
+    },
+    {
+      "path": "src/evidence_platform/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c0df9e564417faa2dd5079a4259fc3f1be4c427",
+      "size": 2819
+    },
+    {
+      "path": "src/evidence_platform/contracts/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c4447c552adc22a6e85574d95cb06037fd9f830",
+      "size": 95
+    },
+    {
+      "path": "src/evidence_platform/contracts/access_protocol.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec203274aacaafaffed804645fca8a905158cb43",
+      "size": 4653
+    },
+    {
+      "path": "src/evidence_platform/contracts/constants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aad98d3f90dc284136a46931bba7bbbb8f2e62d0",
+      "size": 590
+    },
+    {
+      "path": "src/evidence_platform/contracts/metric_definitions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ed14e2c6f0bd6615d7c7b79d2ce585a770468fd",
+      "size": 1910
+    },
+    {
+      "path": "src/evidence_platform/contracts/schemas.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9ed14be8f3f415e54ea5e17565c495063ee97e8",
+      "size": 8587
+    },
+    {
+      "path": "src/evidence_platform/contracts/terminology.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71154d284f11dbe5e8a6feece7a4517e42deea4f",
+      "size": 8998
+    },
+    {
+      "path": "src/evidence_platform/controlled_generator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25ab3437010b335669762bca8c4a4d795bff0124",
+      "size": 8429
+    },
+    {
+      "path": "src/evidence_platform/dataset_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e17d314bb029fdefc43d5fc849e4bedba61f69e",
+      "size": 5461
+    },
+    {
+      "path": "src/evidence_platform/diagnostics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c05a415bb267f8b77954cb54100da1d9efa21aa7",
+      "size": 4824
+    },
+    {
+      "path": "src/evidence_platform/execution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca3fbbd29326da5567d3678dbbaf7e0be6216a43",
+      "size": 15210
+    },
+    {
+      "path": "src/evidence_platform/generator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66b1c2af1cb770523053425b935f0bfc2d135af3",
+      "size": 15022
+    },
+    {
+      "path": "src/evidence_platform/index.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a81edd09109d90dcc66ca303556c2145c89541d8",
+      "size": 4290
+    },
+    {
+      "path": "src/evidence_platform/interfaces.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c00a67e57019c95b9b990f4ad817049e55b69d2",
+      "size": 851
+    },
+    {
+      "path": "src/evidence_platform/io_service.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f4d9206f337ce4a4448cb7a0d784f8c161867ba",
+      "size": 2420
+    },
+    {
+      "path": "src/evidence_platform/legacy/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ace0f9fea586854314e336b3fb120b0d4faf6f0b",
+      "size": 383
+    },
+    {
+      "path": "src/evidence_platform/legacy/access.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78a0d335149abb355ff231554d7e328f09a3a40f",
+      "size": 4767
+    },
+    {
+      "path": "src/evidence_platform/legacy/data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e8d1c86954a3c84ca705fdb618c5004a539c96a",
+      "size": 3544
+    },
+    {
+      "path": "src/evidence_platform/legacy/fixtures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f63de6cb6e73cf558dc270c57e9d985baf06f84",
+      "size": 1751
+    },
+    {
+      "path": "src/evidence_platform/legacy/generate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "279c125ee96d52de6b73d15a221a131e6d3ea272",
+      "size": 3449
+    },
+    {
+      "path": "src/evidence_platform/legacy/judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01f0b87d8b436dd940af22c4c5450263701045c3",
+      "size": 2069
+    },
+    {
+      "path": "src/evidence_platform/methods/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55d9b93cb4b37b46ca89f4484373a45b8ca80b97",
+      "size": 42
+    },
+    {
+      "path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34ea04bcfb3c02f54dc0517d1c06accb73c66553",
+      "size": 10572
+    },
+    {
+      "path": "src/evidence_platform/methods/adaptive_spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d114a26c967f15f5ef3e8d676ad51e00a16e120",
+      "size": 10448
+    },
+    {
+      "path": "src/evidence_platform/methods/association_expansion.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a8d51a32b97650597db32709e14af446f30b79d",
+      "size": 2823
+    },
+    {
+      "path": "src/evidence_platform/methods/body_facts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8fe0c6ad0cf7ea43b9386716dc7a14de5d0a755",
+      "size": 383
+    },
+    {
+      "path": "src/evidence_platform/methods/diagnostic_spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bd32a13a3dfa7f41f1434183cd2ad51b2de6325",
+      "size": 9245
+    },
+    {
+      "path": "src/evidence_platform/methods/direct_retrieval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ed28dceafde1a2c836f3470fcbed6670fb36b33",
+      "size": 1330
+    },
+    {
+      "path": "src/evidence_platform/methods/dummy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b47c39a1f96503416cfbd817df885aa37fd8b1b",
+      "size": 476
+    },
+    {
+      "path": "src/evidence_platform/methods/recursive_association.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28ba8f0bd3ae5bfd330c25870c76c1cce8306658",
+      "size": 4458
+    },
+    {
+      "path": "src/evidence_platform/methods/registry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb86b57e854204f7cf05a7acb1db008f99951619",
+      "size": 3346
+    },
+    {
+      "path": "src/evidence_platform/methods/spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5458521b0ef7498db28943d050faf875bdbc8cfd",
+      "size": 7328
+    },
+    {
+      "path": "src/evidence_platform/methods/tail_stub.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1558f33f6ab65337d9efc40e75f6f2f967809fa",
+      "size": 564
+    },
+    {
+      "path": "src/evidence_platform/persistence.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe817d1b6921be24f66c05be72ca39eee894030",
+      "size": 1718
+    },
+    {
+      "path": "src/evidence_platform/prefix_evaluation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e9618524e410fe2254c0f284cc74b54b593b687",
+      "size": 8253
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b7c8800bd635735c658f875de2101a20d4ffa76",
+      "size": 109
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/access.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2a6ebc1cbe2c96419c197ae41a6ead0d2614171",
+      "size": 8065
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/ai_review.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5212bc3f73e8385fc81f19122ecb698ad9a5a6e1",
+      "size": 6916
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/all_methods.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f85040e4708fe6fe9121ebd865fc566ad37c053",
+      "size": 2289
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/approved_operations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "485d0275ed7fe6eaadfec3d092911480ba266cc1",
+      "size": 3850
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/baselines.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db92315b9f62f300dc2faf06c7c0c11aa3d72662",
+      "size": 9515
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/candidate_preparation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfc848bf53a26719abc2b2c3120ed71cd5f8d5f3",
+      "size": 2026
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/claims.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f89c5acbbd92d25e36ee052fd190d33160cb7eb2",
+      "size": 5339
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/core.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3346befe05ae9e6ae8776e19bfec285f1daf40de",
+      "size": 8255
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/durable_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2828ab1a8cb655d170f6b131f3ead23ade01301",
+      "size": 4918
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/evaluation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cee298bc9565e9a92f6b65c06f4bf604343442e",
+      "size": 6479
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/final_design.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf3f8739d9c101307dcbaf278f75ec3c4197b1f",
+      "size": 1445
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/final_gate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85b07e981207192c220a994d6277e022c083c001",
+      "size": 1346
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/interval_refutations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd6af73b192983a2654ba30fbb1908c2cd2017c0",
+      "size": 4274
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/ircot_adapter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b5b90964895a4540dd925798d31a5f8654235fe",
+      "size": 4082
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/legacy_bridge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c00440a5665b258c5048ac55d959826098f74ab4",
+      "size": 4190
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/oracle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82c89538a56c0c77cdf144a8d29d1f1331414824",
+      "size": 3893
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/paid_references.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df6d364a64a599c789d5a25bd527dd0ddfa7a04f",
+      "size": 2349
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/path_truth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57bd910457de48aa4ca3f440e191071b628bb719",
+      "size": 1903
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da439d2f4944a333fea4b4636fd0392b9b19c172",
+      "size": 15080
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/preparation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85351190c41fc6b1573f1a99a703157ac57fb6c6",
+      "size": 9726
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/provenance_metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f1f996a06feae16281016d6c94252deeac7797c",
+      "size": 6703
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/receipts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d6c73f833a8196670ec39fee1c5c7e6eb6a78f1",
+      "size": 2024
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/refutation_scoring.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cb23b6cf8a11e1fee9ea4c3e26229467cd1b7fa",
+      "size": 2621
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/reliability.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a825c268ed7506221939d8338e46a19cc5756858",
+      "size": 6557
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/scoped_formal.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fb429eed0a62976f5be5b1be2b9b48c7e56eb51",
+      "size": 3469
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/statistics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e739e689982da64ce3ab3e5c48d4085c7251a98",
+      "size": 3262
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/statistics_diagnostics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43538fdc304e6e6a34be49c020df1d5650c22323",
+      "size": 3911
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/summary_receipts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99c09223aa5b3168a9d561e3de172101a0b3d740",
+      "size": 5719
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/time_codec.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2505e678df6c4ea5d9a1637035ee5200cbd65d3",
+      "size": 3395
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/witness.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9901bac6bf3f2ffdf83f69713cb75c05f458bdf2",
+      "size": 2518
+    },
+    {
+      "path": "src/evidence_platform/replay.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "120d636044b69f832a0483b4a0b6ab3041c738ae",
+      "size": 4335
+    },
+    {
+      "path": "src/evidence_platform/reporting.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2fce59940e4ab5fca6fd19a581b1a2bea78e9b",
+      "size": 11589
+    },
+    {
+      "path": "src/evidence_platform/research_reporting.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc2b60c5cc18604f6db017aa08224f7bdf70c7f0",
+      "size": 6190
+    },
+    {
+      "path": "src/evidence_platform/storage.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b74825a93b19a17378902e9e478d2f00797f210",
+      "size": 4072
+    },
+    {
+      "path": "src/evidence_platform/transport.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23404cca54a85f0663cf69bcfa7814a3a8073ec7",
+      "size": 1816
+    },
+    {
+      "path": "src/evidence_platform/util.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffabf6ad0d79eff70f5044df08830d2f2a6f8158",
+      "size": 1012
+    },
+    {
+      "path": "src/evidence_platform/verifier.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c48fc857b9fb99177786681e57409fd0f984039",
+      "size": 2732
+    },
+    {
+      "path": "src/evidence_platform/worker.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b19a5a2186203162df0078d4b60e49f87bf5eb27",
+      "size": 2361
+    },
+    {
+      "path": "tests/fixtures/v02_manual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d55bf25a9339fd6a7c85f5f8ff95546fca2a2ae",
+      "size": 3393
+    },
+    {
+      "path": "tests/r3/test_ai_review.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "351e9547186ed038342ccac75d4729e97738a443",
+      "size": 15909
+    },
+    {
+      "path": "tests/r3/test_all_methods_adapters.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7dc7fe07503abb6f2fbf9c36f3576ef4183652b",
+      "size": 1941
+    },
+    {
+      "path": "tests/r3/test_contracts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ce22f115fb45dc72e170e0ac2bd84c3d8faae8a",
+      "size": 10590
+    },
+    {
+      "path": "tests/r3/test_delivery_io_current.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38d2607d68d46017084e3284071524fa589d9336",
+      "size": 1774
+    },
+    {
+      "path": "tests/r3/test_delivery_recovery_current.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d1289c6c02180fd400ed909f2295d4361653273",
+      "size": 3176
+    },
+    {
+      "path": "tests/r3/test_diagnostic_spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90d84c0252b080622cd15f0df5a8541606a1484a",
+      "size": 863
+    },
+    {
+      "path": "tests/r3/test_durable_delivery.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95ada1d77d2dacb8c96b6b6f024a15117341ba53",
+      "size": 1018
+    },
+    {
+      "path": "tests/r3/test_final_gate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b54f1cddde586be15ca8502c4d309e29628e217b",
+      "size": 745
+    },
+    {
+      "path": "tests/r3/test_final_legacy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d88a9ec7a9ccacf6bd76ea01823c78cddd950a8",
+      "size": 1405
+    },
+    {
+      "path": "tests/r3/test_final_operations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b89ce0e6d201c3e6b877889f9c0c24234b1f0a09",
+      "size": 2525
+    },
+    {
+      "path": "tests/r3/test_final_split.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f03f58969b9cc0b88fc74d409666a6c7496412b",
+      "size": 1190
+    },
+    {
+      "path": "tests/r3/test_final_summary_reviews.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef12a6d515e753542943f91cb0ddcb7f59a531bb",
+      "size": 2031
+    },
+    {
+      "path": "tests/r3/test_followup_preparation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d949a1e5dcfeeab9419191f800b59ae9d335564b",
+      "size": 1901
+    },
+    {
+      "path": "tests/r3/test_followup_rules.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "866fd00d8924014db04fedc7603cd7a60cad89c4",
+      "size": 8579
+    },
+    {
+      "path": "tests/r3/test_followup_statistics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b9df0bae405c4f99b8839905864b8a6ac9dd051",
+      "size": 1670
+    },
+    {
+      "path": "tests/r3/test_gminus_interval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d98ef95dd917c5f948e09672b12f24dc0d08799b",
+      "size": 11488
+    },
+    {
+      "path": "tests/r3/test_p0_conformance.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2149eecf2954fe0203bfad6bc882ea5a13bb1fe6",
+      "size": 14353
+    },
+    {
+      "path": "tests/r3/test_p0_human_evidence.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55107d0c54e1656f7f7873f2380a40e8efd55b35",
+      "size": 531
+    },
+    {
+      "path": "tests/r3/test_p0_independent_cases.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a805a33d034b8a01de3a8a7287cbcd0d4be770a",
+      "size": 1930
+    },
+    {
+      "path": "tests/r3/test_p0_ircot_controls.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f623e9297daf1268007ee258dd5d1c20ef609721",
+      "size": 1040
+    },
+    {
+      "path": "tests/r3/test_p0_multifact.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c73bfd3c8d97e9adf5da39fcaf55bf0bcf4f7551",
+      "size": 1698
+    },
+    {
+      "path": "tests/r3/test_p0_public_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77658a9d08b5cce54214ae09899692aec141592e",
+      "size": 3520
+    },
+    {
+      "path": "tests/r3/test_p0_regressions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c0c79df94ddf42f63a262d2842bf18a0e50d0d",
+      "size": 1184
+    },
+    {
+      "path": "tests/r3/test_path_truth.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f07466b6a1b6e59be239f7182ac3f2fea326907f",
+      "size": 2345
+    },
+    {
+      "path": "tests/r3/test_preparation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c805dcfc440c137480eb7174947108ccac8289a6",
+      "size": 8783
+    },
+    {
+      "path": "tests/r3/test_provenance_reliability.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "855f7df43d13a92578275af33db81bf5b1f93e4a",
+      "size": 9720
+    },
+    {
+      "path": "tests/r3/test_scoped_formal.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7244c7d30027b100dfcb3fa06b213e8e088483e",
+      "size": 2808
+    },
+    {
+      "path": "tests/test_adaptive_spindle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f048dd2a096e126ea912b2346cc635bea13b59a2",
+      "size": 2942
+    },
+    {
+      "path": "tests/test_attack_cases.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bb04adaa11a8aed5ce521f31959656907f00c41",
+      "size": 7120
+    },
+    {
+      "path": "tests/test_baseline_experiment_configs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf873e0ee882c5e0564a1f56f220b5ccc1b85517",
+      "size": 1199
+    },
+    {
+      "path": "tests/test_baselines.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d2b2422ff4deebd64d0f955013185b76b9d0bad",
+      "size": 2709
+    },
+    {
+      "path": "tests/test_chunked_execution.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c8b8fcc4c0f471665828a6bea1baae80aaf8ec1",
+      "size": 1374
+    },
+    {
+      "path": "tests/test_consistency_acceptance.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ea71cb852e0031e86cb3acd528ef5567d4a8a35",
+      "size": 3787
+    },
+    {
+      "path": "tests/test_evaluation_contract.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f092f1902838d5ee75d66f3b865580e664f7331e",
+      "size": 1268
+    },
+    {
+      "path": "tests/test_platform.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7741ec1d5cf42de05b8cc2de2bc2c72be9193850",
+      "size": 6201
+    },
+    {
+      "path": "tests/test_research_cycle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e57db737dc68da47db212d2d6bbd736ca4cc4a1",
+      "size": 5817
+    },
+    {
+      "path": "tests/test_revision_021.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f6f34769f4e6258457fc568cdaacc641e5daa49",
+      "size": 13654
+    },
+    {
+      "path": "tests/test_revision_022.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d9d061bc1c8367cfa0bc73b1f6202778a4e9615",
+      "size": 14462
+    },
+    {
+      "path": "tests/test_spindle_cycle.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "910c0ca51c5f0123c6a48a49a19471c52eaeb935",
+      "size": 5477
+    },
+    {
+      "path": "tests/test_utf8_io.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d964edacca02fb70d9c329d4b20b81011d5f98d",
+      "size": 1225
+    },
+    {
+      "path": "tests/test_v02.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28641dc8f7612c7bd4b754943a5e0b33b6ec5972",
+      "size": 12139
+    },
+    {
+      "path": "vendor/bfr/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ba287e0014473ad9914860203ffae6dc356c3c5",
+      "size": 1073
+    },
+    {
+      "path": "vendor/bfr/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0df6aa6b3a2ff9fe142c2b14e05dd2988a7328e8",
+      "size": 2701
+    },
+    {
+      "path": "vendor/bfr/analysis/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81635bcc699ad3b0b0cba1a9e9071b3902bf903e",
+      "size": 79
+    },
+    {
+      "path": "vendor/bfr/analysis/dynamic_cue_retrieval_env.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db3a806f1368cfd979e502d6c424623a2126df43",
+      "size": 21150
+    },
+    {
+      "path": "vendor/bfr/analysis/evidence_expansion.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4862ba28874c47edca01ccb854a441a6e9cc067",
+      "size": 10283
+    },
+    {
+      "path": "vendor/bfr/analysis/evidence_state.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3912bfcd89f433d34f1a8b37bd3c60e00988ecfb",
+      "size": 25428
+    },
+    {
+      "path": "vendor/bfr/analysis/evidence_state_v2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c712ac7a7f706cdd0ab26b2073e2df50639243f",
+      "size": 9608
+    },
+    {
+      "path": "vendor/bfr/analysis/parameterized_evidence_action.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5413c4e6eb01803b2f00bbe974d15195d109ab9f",
+      "size": 1684
+    },
+    {
+      "path": "vendor/bfr/bfr/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ac12259c564eb49f9bbe06abb211514af481d38",
+      "size": 194
+    },
+    {
+      "path": "vendor/bfr/bfr/pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a481eb62099c346af88f8ebfe0085a44a00970c0",
+      "size": 5518
+    },
+    {
+      "path": "vendor/bfr/evaluation/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbf40bb8501ff509b1cb26b46e47b211b802634f",
+      "size": 61
+    },
+    {
+      "path": "vendor/bfr/evaluation/metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cd6cb932a05d686cbb3b89775fb720dd0288f44",
+      "size": 7101
+    },
+    {
+      "path": "vendor/bfr/examples/toy_bfr.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a4c2777d95d1d124ce94c0e292d06330951b5d7",
+      "size": 2856
+    },
+    {
+      "path": "vendor/bfr/experiments/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/bm25_retriever.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa68706319bbd40d770a86fd46dabe9ca7361e1c",
+      "size": 3450
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/encode_query.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a18ebd6221262af1f9f3b3319e5132379137bf2",
+      "size": 1617
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/eval_retrieval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6106847f15b6df89f546caee46f84587f46e90aa",
+      "size": 6805
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/extract_attributes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cc1269182f3182b74ea2c83da1439ba4c648cc7",
+      "size": 6619
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/fca_ms_selector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7daabfd304cd91d3c892d5e6083f354e82e68fda",
+      "size": 15440
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/fca_reranker.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d2f3321e831ee82612cf738799f2eda916fab20",
+      "size": 6859
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/load_amem_cache.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28972c5837f63dca3afc3c6654f7f05ddad71902",
+      "size": 5799
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/ms_select_prompts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfd2d9985d24da4a9ed5a87ef79e1b71f3cc989a",
+      "size": 5729
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/query_decomposition.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fd02ae4f75c3821b55527d2e051ebeb0379ba9a",
+      "size": 3358
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/question_analyzer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1739be54f097616b8182beb733eb84754015708c",
+      "size": 13638
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/set_sufficiency_prompts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4165f1b5881197a86e7513c343213706ca8b1559",
+      "size": 6620
+    },
+    {
+      "path": "vendor/bfr/experiments/fca_real_locomo/stage_recall.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fd3b58a2b211dcd7e144284ee2203af9b56cb4a",
+      "size": 7535
+    },
+    {
+      "path": "vendor/bfr/models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2573ab90e1f301eb78fddbfc8efb8a40f198add1",
+      "size": 46
+    },
+    {
+      "path": "vendor/bfr/models/evidence_candidate_router.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "260c93c3c958f84106b572f87bc958c56392e848",
+      "size": 9154
+    },
+    {
+      "path": "vendor/bfr/models/evidence_cue_generator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ed6901b24b1e1b599790c79ba63ddf1d1e9d309",
+      "size": 11191
+    },
+    {
+      "path": "vendor/bfr/models/memory_agent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cf46c69e4acbdaff3cb9ca894ca56d0b0ef0dd2",
+      "size": 1097
+    },
+    {
+      "path": "vendor/bfr/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70652f80317eafce00621adbbaff6dc4f082d0a1",
+      "size": 305
+    },
+    {
+      "path": "vendor/bfr/retrieval/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a07a0769a6a046cca839d201810e980482e82971",
+      "size": 62
+    },
+    {
+      "path": "vendor/bfr/retrieval/multiview_flat_retriever.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "073f67745642234d09c411c0cbbf9fb7645dbb3b",
+      "size": 12464
+    },
+    {
+      "path": "vendor/bfr/retrieval/shared_flat_retriever.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5cbbb73e48bf8bd0aa864ff8cea367f3596f2f04",
+      "size": 7672
+    },
+    {
+      "path": "vendor/bfr/retrieval/stable_sort.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cee36c882f3c004e0b634fc5439a7c9ba96e0b50",
+      "size": 768
+    },
+    {
+      "path": "vendor/bfr/tools/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "vendor/bfr/tools/iclr/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0
+    },
+    {
+      "path": "vendor/bfr/tools/iclr/adapters.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5646a2d64528e934eaa4fbbf02ef0d5b79b6082",
+      "size": 7177
+    },
+    {
+      "path": "vendor/bfr/tools/iclr/make_env.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c74e51857056f53f13c241a20f9c78002badb3a2",
+      "size": 2402
+    }
+  ]
+}

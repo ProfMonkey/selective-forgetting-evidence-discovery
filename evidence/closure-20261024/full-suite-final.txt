@@ -1,0 +1,10 @@
+{
+  "exit_status": 1,
+  "collected": 413,
+  "failed": 3,
+  "seconds": 56.17518112499965,
+  "peak_rss_bytes": 120569856,
+  "fixtures": "temporary test fixtures; no project formal catalog or retained test results",
+  "formal_experiment": false,
+  "pytest_version": "8.3.5"
+}

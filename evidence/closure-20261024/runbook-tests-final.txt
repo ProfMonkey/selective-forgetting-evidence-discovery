@@ -1,0 +1,24 @@
+........FF..                                                             [100%]
+=================================== FAILURES ===================================
+____________ test_real_proof_replay_duplicate_and_corruption_retry _____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_real_proof_replay_duplica0')
+
+    def test_real_proof_replay_duplicate_and_corruption_retry(tmp_path):
+>       from current_matrix import replay
+E       ModuleNotFoundError: No module named 'current_matrix'
+
+tests/r3/test_runbook_closure.py:110: ModuleNotFoundError
+______ test_restart_replays_completed_real_proof_without_rerunning_method ______
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_restart_replays_completed0')
+
+    def test_restart_replays_completed_real_proof_without_rerunning_method(tmp_path):
+>       from current_matrix import replay
+E       ModuleNotFoundError: No module named 'current_matrix'
+
+tests/r3/test_runbook_closure.py:123: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/r3/test_runbook_closure.py::test_real_proof_replay_duplicate_and_corruption_retry
+FAILED tests/r3/test_runbook_closure.py::test_restart_replays_completed_real_proof_without_rerunning_method
+2 failed, 10 passed in 0.31s

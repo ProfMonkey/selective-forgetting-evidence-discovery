@@ -1,0 +1,9 @@
+{
+  "repo": "StonyBrookNLP/ircot",
+  "commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+  "archive_sha256": "22b94915b7848cc938b10841aaedde96151aee053edc986ef3dbcbd15bcddcea",
+  "bytes": 1991829,
+  "files": [
+    "/workspace/scratch/771c2e18286c/closure-official-ircot/ircot-3c1820f698eea5eeddb4fba3c56b64c961e063e4/commaqa/inference/ircot.py"
+  ]
+}
