@@ -1,0 +1,42 @@
+[
+  {
+    "name": "docs/project-navigation-20261020",
+    "sha": "ec71454d4cb6fd408c6db0ef427350963db001c2"
+  },
+  {
+    "name": "docs/unified-research-contract-v1",
+    "sha": "cacaeab2632e3a5849a9677eca0635564785cabd"
+  },
+  {
+    "name": "freeze/platform-v0.2.4-20261020",
+    "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+  },
+  {
+    "name": "main",
+    "sha": "986e310f2d0f47377143345dc457e5f29160ad97"
+  },
+  {
+    "name": "work/baseline-spec-v0-1",
+    "sha": "7c77dce73f9d440eace8e7618123bfd38f51fbdd"
+  },
+  {
+    "name": "work/evaluation-contract-v0-2-5",
+    "sha": "dc4df958ab29da26a596ecaa32e1b400b00f69d5"
+  },
+  {
+    "name": "work/platform-foundation-v0-1",
+    "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+  },
+  {
+    "name": "work/research-cycle-v0-1",
+    "sha": "80a472dfcb8414b467ef554e8c11dd1ade70241e"
+  },
+  {
+    "name": "work/spindle-diagnostic-v0-1",
+    "sha": "0aaef1889cbd6486c372eefa93bea9aec937bbdc"
+  },
+  {
+    "name": "work/trace-diagnosis-v0-1",
+    "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7"
+  }
+]

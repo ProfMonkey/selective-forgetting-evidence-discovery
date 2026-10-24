@@ -1,0 +1,30 @@
+{
+  "scope": "DEVELOPMENT_ONLY_INTEGRATION_NOT_RANKING",
+  "runs": 500,
+  "methods": [
+    "bm25",
+    "rrf_public",
+    "bfs_observed",
+    "multisource_bfs",
+    "rank_best"
+  ],
+  "cases": 20,
+  "K": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "fixture_records": 10000,
+  "failures": 0,
+  "elapsed_seconds": 11.210385398000199,
+  "rss_high_water_bytes": 39047168,
+  "data_hash": "bd88a624e318fefc6a09aa0775e2459f1688299b661eeb465018495399bd20df",
+  "formal_admission": false,
+  "external_model_calls": 0,
+  "source_group_semantics": "synthetic fixture labels, no claim of real-world independence",
+  "model_reproduction": false,
+  "OS_cache": "not flushed",
+  "preprocessing": "reused immutable fixture; prior cost separate"
+}

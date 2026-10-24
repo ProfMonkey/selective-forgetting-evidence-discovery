@@ -1,0 +1,10 @@
+{
+  "scope": "observed_environment_no_install",
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "cryptography": "50.0.2",
+  "model_runtime": "absent",
+  "requirements": "cryptography required for new signed witness; rest core uses Python stdlib",
+  "requirements_file": "requirements-p0-development.txt",
+  "platform_boundary": "Linux /proc/resource/CPU affinity; Windows needs separate supervisor adapter, not tested"
+}

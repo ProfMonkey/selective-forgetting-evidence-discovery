@@ -1,0 +1,9 @@
+README.md 13377 verified
+config.json 1404 verified
+generation_config.json 147 verified
+tokenizer.json 2424064 verified
+tokenizer_config.json 2537 verified
+special_tokens_map.json 2201 verified
+spiece.model 791656 verified
+model.safetensors 990345061 verified
+complete

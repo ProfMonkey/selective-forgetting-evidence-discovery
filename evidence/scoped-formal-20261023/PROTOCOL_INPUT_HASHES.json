@@ -1,0 +1,32 @@
+[
+  {
+    "path": "evidence/protocols/SOURCE_MANIFEST.json",
+    "sha256": "ed0e27e3c66a1cca46c8c5bb4b15f45d3eefb6fd8e61e8e0050edaed73c3c5c6",
+    "bytes": 1118
+  },
+  {
+    "path": "evidence/protocols/015.txt",
+    "sha256": "13c736979fffe22e5d0bf4079b2acf659536726e5cd4c72770a30e46fdaf5020",
+    "bytes": 10465
+  },
+  {
+    "path": "evidence/protocols/010.txt",
+    "sha256": "83c2dad72f185b13f0650c9c2e0da88af2d5e0eac0e247e783b6baff05e07ee6",
+    "bytes": 16760
+  },
+  {
+    "path": "evidence/protocols/011.txt",
+    "sha256": "d4182905762d9df50d194b252a79e5ccf4dbe541592cfa428f6486995e058cbd",
+    "bytes": 66960
+  },
+  {
+    "path": "evidence/protocols/014.txt",
+    "sha256": "5e87bf848f242812d7e20136afc443423d9413bd90490e357bc5daeabd8063cb",
+    "bytes": 18848
+  },
+  {
+    "path": "evidence/protocols/016-r3.md",
+    "sha256": "50bb5272c5c478b4d3a031dad95e00396220ec542c997a07ee68a0a4d62d5f0b",
+    "bytes": 159460
+  }
+]

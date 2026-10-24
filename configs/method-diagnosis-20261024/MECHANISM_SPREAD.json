@@ -1,0 +1,106 @@
+[
+  {
+    "mechanism": "alias_multifact_copy",
+    "K16_max_min": 0.125,
+    "means": {
+      "direct": 0.25,
+      "association": 0.375,
+      "recursive": 0.375,
+      "spindle": 0.375,
+      "bfs_observed": 0.25,
+      "multisource_bfs": 0.25,
+      "rank_best": 0.375
+    }
+  },
+  {
+    "mechanism": "asymmetric",
+    "K16_max_min": 1.0,
+    "means": {
+      "direct": 0.0,
+      "association": 0.25,
+      "recursive": 1.0,
+      "spindle": 1.0,
+      "bfs_observed": 0.25,
+      "multisource_bfs": 0.25,
+      "rank_best": 1.0
+    }
+  },
+  {
+    "mechanism": "chain_budget",
+    "K16_max_min": 0.25,
+    "means": {
+      "direct": 0.0,
+      "association": 0.0,
+      "recursive": 0.0,
+      "spindle": 0.25,
+      "bfs_observed": 0.0,
+      "multisource_bfs": 0.0,
+      "rank_best": 0.25
+    }
+  },
+  {
+    "mechanism": "endpoint_fanout",
+    "K16_max_min": 1.0,
+    "means": {
+      "direct": 0.0,
+      "association": 0.75,
+      "recursive": 1.0,
+      "spindle": 1.0,
+      "bfs_observed": 0.75,
+      "multisource_bfs": 0.5,
+      "rank_best": 1.0
+    }
+  },
+  {
+    "mechanism": "navigation",
+    "K16_max_min": 1.0,
+    "means": {
+      "direct": 0.0,
+      "association": 0.25,
+      "recursive": 1.0,
+      "spindle": 1.0,
+      "bfs_observed": 0.25,
+      "multisource_bfs": 0.25,
+      "rank_best": 0.5
+    }
+  },
+  {
+    "mechanism": "negative_unknown",
+    "K16_max_min": 1.0,
+    "means": {
+      "direct": 0.0,
+      "association": 0.0,
+      "recursive": 1.0,
+      "spindle": 1.0,
+      "bfs_observed": 0.0,
+      "multisource_bfs": 0.0,
+      "rank_best": 1.0
+    }
+  },
+  {
+    "mechanism": "shared_routes",
+    "K16_max_min": 0.5,
+    "means": {
+      "direct": 0.0,
+      "association": 0.125,
+      "recursive": 0.41666666666666663,
+      "spindle": 0.41666666666666663,
+      "bfs_observed": 0.25,
+      "multisource_bfs": 0.25,
+      "rank_best": 0.5
+    }
+  },
+  {
+    "mechanism": "time_conflict",
+    "K16_max_min": 0.0,
+    "means": {
+      "direct": 0.5,
+      "association": 0.5,
+      "recursive": 0.5,
+      "spindle": 0.5,
+      "bfs_observed": 0.5,
+      "multisource_bfs": 0.5,
+      "rank_best": 0.5
+    }
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "status": "PASS_DELIVERY_BINDINGS",
+  "checks": [
+    {
+      "check": "tested_vs_final_source_scope",
+      "status": "PASS",
+      "detail": {
+        "executed_model_and_method_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+        "changed_in_final_source": [
+          "src/evidence_platform/protocol_r3/approved_operations.py"
+        ],
+        "validation": "same-point rejection has new unit and full suite; unchanged legacy/model branches not falsely claimed rerun"
+      }
+    },
+    {
+      "check": "all_400_method_runs_completed_same_K_and_source",
+      "status": "PASS",
+      "detail": {
+        "runs": 400,
+        "formal": false
+      }
+    },
+    {
+      "check": "independent_method_replay",
+      "status": "PASS",
+      "detail": {
+        "runs": 400,
+        "proofs": 262,
+        "signatures": 400,
+        "ledger": 400,
+        "not_formal": true
+      }
+    },
+    {
+      "check": "prior_three_multifact_failures_preserved",
+      "status": "PASS",
+      "detail": [
+        {
+          "run_id": "association-dev-19-K8",
+          "method": "association",
+          "case": "multi_fact",
+          "K": 8,
+          "state": "NEITHER",
+          "phase1_stop": "TECH_ERROR",
+          "proofs": 0
+        },
+        {
+          "run_id": "recursive-dev-19-K8",
+          "method": "recursive",
+          "case": "multi_fact",
+          "K": 8,
+          "state": "NEITHER",
+          "phase1_stop": "TECH_ERROR",
+          "proofs": 0
+        },
+        {
+          "run_id": "spindle-dev-19-K8",
+          "method": "spindle",
+          "case": "multi_fact",
+          "K": 8,
+          "state": "NEITHER",
+          "phase1_stop": "TECH_ERROR",
+          "proofs": 0
+        }
+      ]
+    },
+    {
+      "check": "full_tests_actual_zero_failure",
+      "status": "PASS",
+      "detail": {
+        "exit_status": 0,
+        "collected": 314,
+        "failed": 0,
+        "seconds": 50.723906704999536,
+        "peak_rss_bytes": 108240896,
+        "fixtures": "temporary test fixtures; no project formal catalog or retained test results",
+        "formal_experiment": false,
+        "pytest_version": "8.3.5"
+      }
+    },
+    {
+      "check": "public_pipeline_actual_replay",
+      "status": "PASS",
+      "detail": {
+        "runs": 4,
+        "proofs": 6,
+        "registries": 4,
+        "ledger": 4,
+        "signatures": 4,
+        "formal": false
+      }
+    },
+    {
+      "check": "actual_model_latest_source_binding",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS_REAL_MODEL_DEVELOPMENT_PORT",
+        "formal": false,
+        "cost_CNY": 0,
+        "original_native_reproduction": false,
+        "torch": "2.5.1+cpu",
+        "transformers": "4.46.3",
+        "load_seconds": 0.5755082139999104,
+        "official_prompt_example_output": "Walls and Bridges is the fifth studio album by English musician John Lennon. Walls and Bridges was the fifth studio album by John Lennon. Wikipedia Title: Nobody Loves You (When You're Down and Out) \"Nobody Loves You (When You're Down and Out)\" is a song written by John Lennon released on his 1974 album \"Walls and Bridges\". Wikipedia Title: Unfinished Music No. 1: Two Virgins is the first of three experimental albums released by John Lennon and Yoko Ono on Apple Records. Therefore, the final answer is Walls and Bridges.",
+        "runs": 2,
+        "model_calls": 7,
+        "formal_admission": false,
+        "scope": "real generation with repository demonstration and two structured development tasks; not native benchmark reproduction or strong-baseline formal admission",
+        "seconds": 97.56726090100028,
+        "peak_rss_bytes": 1824362496
+      }
+    },
+    {
+      "check": "no_fake_human_annotations",
+      "status": "PASS",
+      "detail": "READY_FOR_REAL_HUMAN_HANDOFF_NOT_ANNOTATED"
+    },
+    {
+      "check": "catalog_not_inflated_to_independent_1200",
+      "status": "PASS",
+      "detail": "PARTIAL_ACTUAL_DEVELOPMENT_CATALOG_FORMAL_BLOCKED"
+    },
+    {
+      "check": "approved_protocol_and_official_statistics_preserved",
+      "status": "PASS",
+      "detail": {
+        "files": 8
+      }
+    },
+    {
+      "check": "formal_start_remains_denied",
+      "status": "PASS",
+      "detail": "FORMAL_START_BLOCKED:1,2,3,4,5,6,7,8,9"
+    }
+  ],
+  "scope": "evidence integrity only, not rule completion/statistical calibration/formal experiment admission",
+  "formal": false
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "formal-preparation-candidate-1",
+  "rules_accepted": false,
+  "parameters_approved": false,
+  "data_authorized": false,
+  "methods_admitted": false,
+  "protocol_frozen": false,
+  "experiment_authorized": false,
+  "development_only": true
+}

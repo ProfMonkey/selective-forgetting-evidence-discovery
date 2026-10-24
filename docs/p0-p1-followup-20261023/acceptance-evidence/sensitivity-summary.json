@@ -1,0 +1,71 @@
+{
+  "scope": "EXPLORATORY_MECHANISM_DIAGNOSTIC_PREDECLARED_BEFORE_THIS_RUN",
+  "config": {
+    "status": "EXPLORATORY_MECHANISM_DIAGNOSTIC_PREDECLARED_BEFORE_THIS_RUN",
+    "seed": 2026102317,
+    "outer_datasets": 200,
+    "fixed_tasks_per_stratum": 100,
+    "family_counts_per_stratum": [
+      2,
+      5,
+      10,
+      25
+    ],
+    "bootstrap_draws_for_family_sweep": 999,
+    "B_sensitivity_total_families": [
+      4,
+      20
+    ],
+    "B_values": [
+      199,
+      999,
+      4999
+    ],
+    "scope": "test family count at fixed task N; test B on same datasets and nested same-seed draws; no change to formal B10000 or automatic design selection"
+  },
+  "family_sweep": [
+    {
+      "families": 4,
+      "tasks": 200,
+      "coverage": 0.61
+    },
+    {
+      "families": 10,
+      "tasks": 200,
+      "coverage": 0.91
+    },
+    {
+      "families": 20,
+      "tasks": 200,
+      "coverage": 0.955
+    },
+    {
+      "families": 50,
+      "tasks": 200,
+      "coverage": 0.945
+    }
+  ],
+  "B_sensitivity": [
+    {
+      "families": 4,
+      "tasks": 200,
+      "coverage_by_B": {
+        "199": 0.69,
+        "999": 0.7,
+        "4999": 0.7
+      }
+    },
+    {
+      "families": 20,
+      "tasks": 200,
+      "coverage_by_B": {
+        "199": 0.885,
+        "999": 0.895,
+        "4999": 0.9
+      }
+    }
+  ],
+  "elapsed_seconds": 18.332082403000186,
+  "formal_plan_changed": false,
+  "warning": "exploratory mechanism run after first diagnostic, not a new confirmatory threshold or cherry-picked replacement"
+}

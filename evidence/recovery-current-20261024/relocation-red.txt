@@ -1,0 +1,20 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________ test_transport_relocation_checks_new_copy_not_original ____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-3/test_transport_relocation_chec0')
+
+    def test_transport_relocation_checks_new_copy_not_original(tmp_path):
+     import shutil
+     from evidence_platform.protocol_r3.durable_delivery import verify_delivery
+     a=tmp_path/'original';a.mkdir();p=a/'events.jsonl';p.write_text('{"hash":"h"}\n');r={'log_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'h'}}};commit_delivery(p,a/'report.json',r);b=tmp_path/'copy';shutil.copytree(a,b);(b/'events.jsonl').write_bytes(b'')
+>    assert verify_delivery(b/'report.json')['status']=='INCOMPLETE'
+E    AssertionError: assert 'VERIFIED_TERMINAL' == 'INCOMPLETE'
+E      
+E      - INCOMPLETE
+E      + VERIFIED_TERMINAL
+
+tests/r3/test_delivery_recovery_current.py:44: AssertionError
+=========================== short test summary info ============================
+FAILED tests/r3/test_delivery_recovery_current.py::test_transport_relocation_checks_new_copy_not_original
+1 failed, 12 deselected in 0.04s

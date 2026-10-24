@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "exact_core_signatures_independently_recomputed": 740,
+  "split_entity_overlap": 0,
+  "counts": {
+    "development": {
+      "tasks": 444,
+      "positive": 402,
+      "multi_route": 402,
+      "negative_only": 42,
+      "conflict": 45
+    },
+    "validation": {
+      "tasks": 148,
+      "positive": 130,
+      "multi_route": 130,
+      "negative_only": 18,
+      "conflict": 15
+    },
+    "heldout": {
+      "tasks": 148,
+      "positive": 134,
+      "multi_route": 134,
+      "negative_only": 14,
+      "conflict": 14
+    }
+  },
+  "inference_scope": "one generator, conditional fixed benchmark only",
+  "source_license_correction": "Root repository LICENSE does not exist. Authored synthetic data has no imported third-party text; internal user-authorized use; no public license assigned. Earlier v2 generic repository-license wording not a verified license."
+}

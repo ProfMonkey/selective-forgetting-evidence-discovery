@@ -1,0 +1,3 @@
+# Core interfaces use Python stdlib, SQLite FTS5.
+# Only the unchanged BFR author demo uses numpy. No install performed this run.
+numpy==2.3.5

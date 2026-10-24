@@ -1,0 +1,47 @@
+{
+  "adapter_red": {
+    "command": "PYTHONPATH=src:/workspace/scratch/771c2e18286c/followup-test-deps python -m pytest tests/r3/test_all_methods_adapters.py -q",
+    "exit": 2,
+    "log": "adapter-red.txt"
+  },
+  "adapter_green": {
+    "command": "same after implementing separate decoder adapter",
+    "exit": 0,
+    "log": "adapter-green.txt"
+  },
+  "policy_green": {
+    "command": "python -m pytest tests/r3/test_all_methods_adapters.py tests/r3/test_diagnostic_spindle.py -q",
+    "exit": 0,
+    "log": "adapter-and-policy-green.txt"
+  },
+  "full_suite": {
+    "command": "PYTHONPATH=/workspace/scratch/771c2e18286c/followup-test-deps python scripts/followup_full_tests.py artifacts/all-methods-20261024/full-suite-v1",
+    "exit": 0,
+    "result": "artifacts/all-methods-20261024/full-suite-v1/result.json"
+  },
+  "verify_red": {
+    "command": "python scripts/verify_all_methods_delivery.py",
+    "exit": 1,
+    "evidence": "delivery-verification-red.json"
+  },
+  "verify_green": {
+    "command": "python scripts/verify_all_methods_delivery.py",
+    "exit": 0,
+    "evidence": "delivery-verification-green.txt"
+  },
+  "supplement": {
+    "command": "python scripts/all_methods_supplement.py",
+    "exit_code": 0,
+    "seconds": 172.25418551600023
+  },
+  "yen": {
+    "command": "python scripts/all_methods_yen_reference.py",
+    "exit_code": 0,
+    "seconds": 11.940260398000191
+  },
+  "audit": {
+    "command": "python scripts/all_methods_audit.py",
+    "exit_code": 0,
+    "seconds": 82.51462119799999
+  }
+}

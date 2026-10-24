@@ -1,0 +1,90 @@
+[
+  {
+    "worker": 0,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "0"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1297.7660006330002
+  },
+  {
+    "worker": 1,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "1"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1304.975211042
+  },
+  {
+    "worker": 2,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "2"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1545.2678792410002
+  },
+  {
+    "worker": 3,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "3"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1545.2683819060003
+  },
+  {
+    "worker": 4,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "4"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1545.2728803560003
+  },
+  {
+    "worker": 5,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "5"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1545.2731900510003
+  },
+  {
+    "worker": 6,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "6"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1545.2734297810002
+  },
+  {
+    "worker": 7,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "scripts/current_matrix.py",
+      "heldout",
+      "7"
+    ],
+    "exit_code": 0,
+    "controller_seconds": 1651.0529302270002
+  }
+]

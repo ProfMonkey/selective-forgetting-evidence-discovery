@@ -1,0 +1,98 @@
+{
+  "model": "FacebookAI/roberta-base",
+  "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "602b71f15d40ed68c5f96330e3f3175a76a32126",
+      "size": 445
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "a57bd1a36742d07c767fcbc6187d539fcf1774e4",
+      "size": 9079
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "8db5e7ac5bfc9ec8b613b776009300fe3685d957",
+      "size": 481
+    },
+    {
+      "rfilename": "dict.txt",
+      "blobId": "9b4d2de40fa2cbeb2c6128cfd031b9872ef4d054",
+      "size": 603290
+    },
+    {
+      "rfilename": "flax_model.msgpack",
+      "blobId": "d9b0f69d25209f871bd513268c016d40e795b491",
+      "size": 498796983,
+      "lfs": {
+        "sha256": "7647e7df15dfddb7d5c07fcbed7a21e3881ccfea085791cf09917aa05947bba3",
+        "size": 498796983,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "merges.txt",
+      "blobId": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+      "size": 456318
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "ef5b64ef432a25ec7b377679a208753ee7dbce48",
+      "size": 498818054,
+      "lfs": {
+        "sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+        "size": 498818054,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "7f444f8a051dc794fa685b9275064a0e29b4c966",
+      "size": 501200538,
+      "lfs": {
+        "sha256": "278b7a95739c4392fae9b818bb5343dde20be1b89318f37a6d939e1e1b9e461b",
+        "size": 501200538,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "rust_model.ot",
+      "blobId": "2fdc937b5daf1bd4f25ee945909c5728ff7f9189",
+      "size": 655617312,
+      "lfs": {
+        "sha256": "9eab94d556cd9151ba760802bc2151c7ac51675bb81e017b25de41c1ebd6c3a0",
+        "size": 655617312,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tf_model.h5",
+      "blobId": "67ebf09fb5c9ac9255289f89b5e5ea559c1ea2bf",
+      "size": 657434796,
+      "lfs": {
+        "sha256": "8ad49e51cdfa998f1d26f24d6966e1a00c3df44c6e334995fdb4d622ce1e4e10",
+        "size": 657434796,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "ad0bcbeb288f0d1373d88e0762e66357f55b8311",
+      "size": 1355863
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "34ddbd64a4cd3f2d9d8a9120d3662d0bf91baead",
+      "size": 25
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "5606f48548d99a9829d10a96cd364b816b02cd21",
+      "size": 898823
+    }
+  ],
+  "metadata_url": "https://huggingface.co/api/models/FacebookAI/roberta-base?blobs=true",
+  "metadata_sha256": "a68534df78058e1d151c44b0fa08aba2e3f0b6aaa9bdc2e900f2c9f7ced785e7"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "method": "Association",
+    "identity": "r3-all-facts-v2",
+    "multifact": "PASS_STRUCTURED_ENGINEERING",
+    "new_runs": 15,
+    "new_proofs": 15,
+    "native_or_formal": false,
+    "status": "DEVELOPMENT_ADAPTER_ONLY",
+    "review_policy_change_does_not_grant_admission": true
+  },
+  {
+    "method": "RecursiveAssociation",
+    "identity": "r3-all-facts-v2",
+    "multifact": "PASS_STRUCTURED_ENGINEERING",
+    "new_runs": 15,
+    "new_proofs": 15,
+    "native_or_formal": false,
+    "status": "DEVELOPMENT_ADAPTER_ONLY",
+    "review_policy_change_does_not_grant_admission": true
+  },
+  {
+    "method": "SpindleSearch",
+    "identity": "r3-all-facts-v2",
+    "multifact": "PASS_STRUCTURED_ENGINEERING",
+    "new_runs": 15,
+    "new_proofs": 15,
+    "native_or_formal": false,
+    "status": "DEVELOPMENT_ADAPTER_ONLY",
+    "review_policy_change_does_not_grant_admission": true
+  },
+  {
+    "method": "IRCoT",
+    "native_reproduction": "NOT_RUN",
+    "actual_adapted_generation": "HISTORICAL_PASS",
+    "new_model_calls": 0,
+    "new_replayed_runs": 2,
+    "formal_fair_admission": "PARTIAL_NOT_ADMITTED",
+    "review_policy_change_does_not_grant_admission": true
+  },
+  {
+    "method": "MDR",
+    "native_reproduction": "NOT_RUN",
+    "model_weights": "NOT_DOWNLOADED",
+    "formal_fair_admission": "BLOCKED",
+    "review_policy_change_does_not_grant_admission": true
+  }
+]

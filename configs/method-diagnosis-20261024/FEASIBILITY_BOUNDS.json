@@ -1,0 +1,44 @@
+{
+  "4": {
+    "positive_tasks": 27,
+    "cardinality_ceiling_macro": 0.7654320987654322,
+    "all_routes_need_more_than_K": [
+      "chain_budget-0",
+      "chain_budget-1",
+      "chain_budget-2",
+      "chain_budget-3",
+      "shared_routes-0",
+      "shared_routes-1",
+      "shared_routes-2",
+      "shared_routes-3"
+    ]
+  },
+  "8": {
+    "positive_tasks": 27,
+    "cardinality_ceiling_macro": 0.8518518518518519,
+    "all_routes_need_more_than_K": [
+      "chain_budget-0",
+      "chain_budget-1",
+      "chain_budget-2",
+      "chain_budget-3"
+    ]
+  },
+  "16": {
+    "positive_tasks": 27,
+    "cardinality_ceiling_macro": 0.9259259259259259,
+    "all_routes_need_more_than_K": [
+      "chain_budget-2",
+      "chain_budget-3"
+    ]
+  },
+  "32": {
+    "positive_tasks": 27,
+    "cardinality_ceiling_macro": 1.0,
+    "all_routes_need_more_than_K": []
+  },
+  "64": {
+    "positive_tasks": 27,
+    "cardinality_ceiling_macro": 1.0,
+    "all_routes_need_more_than_K": []
+  }
+}

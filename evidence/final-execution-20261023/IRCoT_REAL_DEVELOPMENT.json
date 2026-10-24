@@ -1,0 +1,16 @@
+{
+  "status": "PASS_REAL_MODEL_DEVELOPMENT_PORT",
+  "formal": false,
+  "cost_CNY": 0,
+  "original_native_reproduction": false,
+  "torch": "2.5.1+cpu",
+  "transformers": "4.46.3",
+  "load_seconds": 0.5118421649999618,
+  "official_prompt_example_output": "Walls and Bridges is the fifth studio album by English musician John Lennon. Walls and Bridges was the fifth studio album by John Lennon. Wikipedia Title: Nobody Loves You (When You're Down and Out) \"Nobody Loves You (When You're Down and Out)\" is a song written by John Lennon released on his 1974 album \"Walls and Bridges\". Wikipedia Title: Unfinished Music No. 1: Two Virgins is the first of three experimental albums released by John Lennon and Yoko Ono on Apple Records",
+  "runs": 2,
+  "model_calls": 7,
+  "formal_admission": false,
+  "scope": "real generation with repository demonstration and two structured development tasks; not native benchmark reproduction or strong-baseline formal admission",
+  "seconds": 81.01422737799999,
+  "peak_rss_bytes": 1726799872
+}

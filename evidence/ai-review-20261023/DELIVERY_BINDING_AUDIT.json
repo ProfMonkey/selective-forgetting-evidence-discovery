@@ -1,0 +1,263 @@
+{
+  "status": "PASS_DELIVERY_INTEGRITY",
+  "scope": "artifact_bindings_and_dev_evidence_only_NOT_formal_semantic_or_statistical_certification",
+  "checks": [
+    {
+      "check": "historical_artifacts_protocols_and_gminus_bytes_preserved",
+      "status": "PASS",
+      "detail": {
+        "files": 12811,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "approved_core_unchanged:src/evidence_platform/protocol_r3/statistics.py",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "check": "approved_core_unchanged:src/evidence_platform/protocol_r3/evaluation.py",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "check": "approved_core_unchanged:src/evidence_platform/protocol_r3/provenance_metrics.py",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "check": "approved_core_unchanged:src/evidence_platform/protocol_r3/reliability.py",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "check": "approved_core_unchanged:src/evidence_platform/protocol_r3/oracle.py",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "check": "approved_core_unchanged:src/evidence_platform/protocol_r3/core.py",
+      "status": "PASS",
+      "detail": {}
+    },
+    {
+      "check": "original_empty_human_package:manifest.json",
+      "status": "PASS",
+      "detail": {
+        "files": 8,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "original_empty_human_package:package-v2-manifest.json",
+      "status": "PASS",
+      "detail": {
+        "files": 10,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "human_records_not_backfilled",
+      "status": "PASS",
+      "detail": {
+        "human_requirement": "REMOVED",
+        "historical_completed": 0
+      }
+    },
+    {
+      "check": "21_reconciled_not_formal_gold",
+      "status": "PASS",
+      "detail": {
+        "items": 21,
+        "formal_tasks": 0
+      }
+    },
+    {
+      "check": "known_corrections_preserved",
+      "status": "PASS",
+      "detail": {
+        "cases": [
+          "dev-05",
+          "dev-11",
+          "dev-14",
+          "Lennon-authorship"
+        ]
+      }
+    },
+    {
+      "check": "pipeline-policy-final",
+      "status": "PASS",
+      "detail": {
+        "runs": 7,
+        "proofs": 4,
+        "signatures": 7,
+        "ledgers": 7,
+        "formal": false,
+        "new_model_API_calls": 0,
+        "wall_seconds": 0.03315174800013665,
+        "peak_rss_bytes": 21618688,
+        "cost_CNY": 0
+      }
+    },
+    {
+      "check": "gminus-policy-final",
+      "status": "PASS",
+      "detail": {
+        "runs": 10,
+        "proofs": 6,
+        "counterexample_proofs": 4,
+        "signatures": 10,
+        "ledgers": 10,
+        "formal": false,
+        "wall_seconds": 0.05157833699990988,
+        "process_peak_rss_bytes": 21495808,
+        "paid_calls": 0
+      }
+    },
+    {
+      "check": "multifact-policy-final",
+      "status": "PASS",
+      "detail": {
+        "tasks": 3,
+        "methods": 3,
+        "runs": 45,
+        "proofs": 45,
+        "signatures": 45,
+        "ledgers": 45,
+        "formal": false,
+        "independent_statistical_families": null
+      }
+    },
+    {
+      "check": "historical_IRCoT_replay_not_new_generation",
+      "status": "PASS",
+      "detail": {
+        "runs": 2,
+        "proofs": 2,
+        "signatures": 2,
+        "ledger": 2,
+        "not_formal": true
+      }
+    },
+    {
+      "check": "runtime_policy_and_formal_candidate_policy_same_hash",
+      "status": "PASS",
+      "detail": {
+        "certificates": 7,
+        "policy_hash": "25666347060f27533e313506d5b59284bdc6e09cdd4b6355bb5e6604ea7f8bda"
+      }
+    },
+    {
+      "check": "actual_full_and_unit_exit_zero",
+      "status": "PASS",
+      "detail": {
+        "exit_status": 0,
+        "collected": 357,
+        "failed": 0,
+        "seconds": 49.64976441199997,
+        "peak_rss_bytes": 109629440,
+        "fixtures": "temporary test fixtures; no project formal catalog or retained test results",
+        "formal_experiment": false,
+        "pytest_version": "8.3.5"
+      }
+    },
+    {
+      "check": "quality_claim_scope_honest",
+      "status": "PASS",
+      "detail": {
+        "reviewed": 28,
+        "trusted_control_gold_items": 24,
+        "adjudicated_controls": 21,
+        "control_errors": 0,
+        "control_error_rate": 0.0,
+        "control_abstentions": 3,
+        "control_abstention_rate": 0.125,
+        "natural_probes": 4,
+        "natural_gold_accuracy": null,
+        "general_NL_accuracy": null,
+        "independent_model_comparison": null,
+        "formal_validation": false,
+        "reason": "Controlled synthetic grammar only; Work deployment revision and sampling configuration unavailable; no general-NL gold."
+      }
+    },
+    {
+      "check": "canonical_guard_not_human_count_and_still_blocks_scientific_gaps",
+      "status": "PASS",
+      "detail": {
+        "result": "AI_REVIEW_QUALITY_BLOCKED:EVIDENCE_COMPLETE,QUALITY_VALIDATED,MODEL_LOCKED,LICENSE_CHECKED,HELDOUT_ISOLATED"
+      }
+    },
+    {
+      "check": "gate_path:1",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/gminus-policy-final/independent-replay.json"
+      }
+    },
+    {
+      "check": "gate_path:2",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/pipeline-policy-final/independent-replay.json"
+      }
+    },
+    {
+      "check": "gate_path:3",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/quality-controls-v1/quality_report.json"
+      }
+    },
+    {
+      "check": "gate_path:4",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/p0-closure-20261023/catalog-v1/report.json"
+      }
+    },
+    {
+      "check": "gate_path:5",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/candidate-preparation-audit.json"
+      }
+    },
+    {
+      "check": "gate_path:6",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/ircot-historical-replay.json"
+      }
+    },
+    {
+      "check": "gate_path:7",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/full-suite-policy-final/result.json"
+      }
+    },
+    {
+      "check": "gate_path:8",
+      "status": "PASS",
+      "detail": {
+        "path": "configs/final-execution-20261023/ai-review/FORMAL_RUN_MANIFEST.json"
+      }
+    },
+    {
+      "check": "gate_path:9",
+      "status": "PASS",
+      "detail": {
+        "path": "artifacts/ai-review-20261023/full-suite-policy-final/result.json"
+      }
+    },
+    {
+      "check": "current_model_resource_not_falsely_claimed",
+      "status": "PASS",
+      "detail": {
+        "weights_present_at_prior_runtime_location": false,
+        "new_weights_download": false,
+        "new_paid_API_calls": 0
+      }
+    }
+  ]
+}

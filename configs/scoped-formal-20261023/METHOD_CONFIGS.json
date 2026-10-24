@@ -1,0 +1,38 @@
+{
+  "source_commit": "1dc038d7c24edee27ba9b3411d8893ac35f99d26",
+  "source_fingerprint": "bf61d49607f5ca2f54b9ad7fc6a60098e6f95466ab0ba87061dfe7f5f7b327de",
+  "runner_sha256": "f46d7ec8d47c4326828022633165141db37a72ff4b1d7988beadc6c26155b743",
+  "methods": [
+    "direct",
+    "association",
+    "recursive",
+    "spindle",
+    "bm25",
+    "rrf_public",
+    "bfs_observed",
+    "multisource_bfs",
+    "rank_best"
+  ],
+  "common": {
+    "tier": "L",
+    "N": 10000,
+    "K": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "main_K": 16,
+    "max_queries": 200,
+    "stage_seconds": 120,
+    "single_source_once_budget": true,
+    "offline_body_semantic_index": false,
+    "index": "SQLite FTS5 BM25 token search; IDs only before open",
+    "phase2": "Shared actual method-component proof assembler on sealed C only; no evaluator rescue",
+    "models": null,
+    "randomness": "NOT_APPLICABLE: all nine admitted implementations ignore seeds; no fictitious independent replications"
+  },
+  "native_limits": "Unchanged source constructors; separate native stop in every report",
+  "external_reproduction": "Only RRF formula applied to public endpoint rankings; no trained-paper native reproduction claim"
+}

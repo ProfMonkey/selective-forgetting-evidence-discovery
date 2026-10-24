@@ -1,0 +1,12 @@
+{
+  "missing_MNAR": {
+    "checked": 400,
+    "finite_sample_mean_inside_identification_bound": 400,
+    "not_confidence_coverage": true
+  },
+  "incomplete_truth": {
+    "checked": 400,
+    "finite_sample_mean_inside_identification_bound": 400,
+    "not_confidence_coverage": true
+  }
+}

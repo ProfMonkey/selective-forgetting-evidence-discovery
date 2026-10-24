@@ -1,0 +1,155 @@
+[
+  {
+    "rule_id": "D01-R00",
+    "source": "evidence/protocols/014.txt P018至P023",
+    "name": "版本",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "BLOCKED",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R00_rule_fingerprint",
+    "scope": "正式公开冻结未发生；开发指纹检查通过"
+  },
+  {
+    "rule_id": "D01-R01",
+    "source": "evidence/protocols/014.txt P024至P029",
+    "name": "显式单调",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R01_declared_monotone",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R02",
+    "source": "evidence/protocols/014.txt P030至P035",
+    "name": "合取",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R02_conjunction",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R03",
+    "source": "evidence/protocols/014.txt P036至P041",
+    "name": "类型传递",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R03_typed_transitivity",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R04",
+    "source": "evidence/protocols/014.txt P042至P047",
+    "name": "逆关系",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R04_inverse",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R05",
+    "source": "evidence/protocols/014.txt P048至P053",
+    "name": "必要别名",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R05_necessary_alias",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R06",
+    "source": "evidence/protocols/014.txt P054至P059",
+    "name": "类型转换",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R06_conversion",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R07",
+    "source": "evidence/protocols/014.txt P060至P065",
+    "name": "时点",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R07_instant",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R08",
+    "source": "evidence/protocols/014.txt P066至P071",
+    "name": "区间",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R08_contiguous_interval",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R09",
+    "source": "evidence/protocols/014.txt P072至P077",
+    "name": "未知时间",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R09_unknown_and_timeless",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R10",
+    "source": "evidence/protocols/014.txt P078至P083",
+    "name": "非空根基",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R10_nonempty_grounding",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R11",
+    "source": "evidence/protocols/014.txt P084至P089",
+    "name": "循环",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R11_no_circular_self_proof",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R12",
+    "source": "evidence/protocols/014.txt P090至P095",
+    "name": "正反分离",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PARTIAL",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R12_conflict_without_explosion",
+    "scope": "原子正反/冲突通过；合取反驳无已批准完整语义"
+  },
+  {
+    "rule_id": "D01-R13",
+    "source": "evidence/protocols/014.txt P096至P101",
+    "name": "歧义",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PARTIAL",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R13_explicit_ambiguity_state",
+    "scope": "明确歧义状态与保守拒绝通过；自由文本解释集合未实现"
+  },
+  {
+    "rule_id": "D01-R14",
+    "source": "evidence/protocols/014.txt P102至P107",
+    "name": "记录最小",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R14_inclusion_not_cardinality",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R15",
+    "source": "evidence/protocols/014.txt P108至P113",
+    "name": "两种最小",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PASS",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R15_fact_record_minimality",
+    "scope": "限定显式结构化开发语义通过；不是规则包正式批准"
+  },
+  {
+    "rule_id": "D01-R16",
+    "source": "evidence/protocols/014.txt P114至P119",
+    "name": "来源链",
+    "approval": "D01=B; 规则包待正式批准",
+    "technical_status": "PARTIAL",
+    "test": "tests/r3/test_p0_conformance.py::D01Acceptance.test_R16_receipts_and_hidden_premise",
+    "scope": "结构化直接正文跨度通过；一般S摘要来源链未完成"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "PASS_DELIVERY_CONSISTENCY_NOT_FORMAL_READINESS",
+  "reports_hashed": 4640,
+  "csv_cells": 6560,
+  "actual_executed": 4435,
+  "expected_preserved_proof_NA": 1,
+  "formal_runs": 0,
+  "search_not_rerun": true,
+  "CI_not_triggered": true
+}

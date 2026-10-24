@@ -1,0 +1,116 @@
+{
+  "scope": "DEVELOPMENT_FAULT_INJECTION_ONLY",
+  "cases": [
+    {
+      "phase": "acquisition",
+      "child_exit_code": 42,
+      "fault": "confirmed Python MemoryError under per-child RLIMIT_AS",
+      "fault_stimulus_address_space_bytes": 67108864,
+      "allocation_attempt_bytes": 134217728,
+      "kernel_oom": false,
+      "elapsed_seconds": 0.05902441400007774,
+      "observations": {
+        "phase": "acquisition",
+        "exception": "MemoryError",
+        "seal": null,
+        "terminal": {
+          "count": 3,
+          "hash": "bf7630c848d87376e6c877f2b14ce4a3e6092ced9594f2fb6bbd9fd57928f015"
+        },
+        "unique_opened": 1,
+        "rss_high_water_bytes": 14417920
+      },
+      "stage_log_audit": {
+        "acquisition_log_trusted": false,
+        "assembly_log_trusted": false,
+        "terminal_checkpoint_verified": true,
+        "checkpoint_origin": "must be independently retained by trusted runner"
+      },
+      "score": {
+        "version": "stage-reliability-0.1",
+        "raw": {
+          "search": 1.0,
+          "proof": 0.0
+        },
+        "adjusted": {
+          "search": 0.0,
+          "proof": 0.0
+        },
+        "status": {
+          "search": "INVALID_PHASE_FAILURE",
+          "proof": "INVALID_UPSTREAM_DELIVERY"
+        },
+        "invalid_phases": [
+          "search",
+          "proof"
+        ],
+        "pollution_scope_known": true,
+        "polluted_phases": [],
+        "in_planned_denominator": true,
+        "adjusted_values_available": true,
+        "warning": "eligibility here is score availability, not formal experiment authorization"
+      }
+    },
+    {
+      "phase": "assembly",
+      "child_exit_code": 42,
+      "fault": "confirmed Python MemoryError under per-child RLIMIT_AS",
+      "fault_stimulus_address_space_bytes": 67108864,
+      "allocation_attempt_bytes": 134217728,
+      "kernel_oom": false,
+      "elapsed_seconds": 0.06972656999982974,
+      "observations": {
+        "phase": "assembly",
+        "exception": "MemoryError",
+        "seal": {
+          "count": 3,
+          "hash": "44cd6245b7cd2266233e6fda314ea6551a9c066430e4f37fefa885c1a8e56b84"
+        },
+        "terminal": {
+          "count": 4,
+          "hash": "90be5527a71d12e9fd828c207b1d4e8ddaf6192c5557b2058c07d04959815566"
+        },
+        "unique_opened": 1,
+        "rss_high_water_bytes": 14417920
+      },
+      "stage_log_audit": {
+        "acquisition_log_trusted": true,
+        "assembly_log_trusted": true,
+        "terminal_checkpoint_verified": true,
+        "checkpoint_origin": "must be independently retained by trusted runner"
+      },
+      "score": {
+        "version": "stage-reliability-0.1",
+        "raw": {
+          "search": 1.0,
+          "proof": 0.0
+        },
+        "adjusted": {
+          "search": 1.0,
+          "proof": 0.0
+        },
+        "status": {
+          "search": "VALID",
+          "proof": "INVALID_PHASE_FAILURE"
+        },
+        "invalid_phases": [
+          "proof"
+        ],
+        "pollution_scope_known": true,
+        "polluted_phases": [],
+        "in_planned_denominator": true,
+        "adjusted_values_available": true,
+        "warning": "eligibility here is score availability, not formal experiment authorization"
+      }
+    }
+  ],
+  "model_calls": 0,
+  "formal_test": false,
+  "limitations": [
+    "not CUDA OOM",
+    "not kernel OOM-kill",
+    "not physical RAM exhaustion",
+    "not disk-service failure",
+    "not hostile-worker checkpoint security"
+  ]
+}

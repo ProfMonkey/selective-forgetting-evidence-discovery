@@ -1,0 +1,34 @@
+[
+  {
+    "file": "evidence/protocols/016-r3.md",
+    "sha256": "50bb5272c5c478b4d3a031dad95e00396220ec542c997a07ee68a0a4d62d5f0b"
+  },
+  {
+    "file": "evidence/protocols/011.txt",
+    "sha256": "d4182905762d9df50d194b252a79e5ccf4dbe541592cfa428f6486995e058cbd"
+  },
+  {
+    "file": "evidence/protocols/SOURCE_MANIFEST.json",
+    "sha256": "ed0e27e3c66a1cca46c8c5bb4b15f45d3eefb6fd8e61e8e0050edaed73c3c5c6"
+  },
+  {
+    "file": "evidence/protocols/015.txt",
+    "sha256": "13c736979fffe22e5d0bf4079b2acf659536726e5cd4c72770a30e46fdaf5020"
+  },
+  {
+    "file": "evidence/protocols/014.txt",
+    "sha256": "5e87bf848f242812d7e20136afc443423d9413bd90490e357bc5daeabd8063cb"
+  },
+  {
+    "file": "evidence/protocols/010.txt",
+    "sha256": "83c2dad72f185b13f0650c9c2e0da88af2d5e0eac0e247e783b6baff05e07ee6"
+  },
+  {
+    "file": "src/evidence_platform/protocol_r3/statistics.py",
+    "sha256": "994a6735468c2e3e678129809db0577e5f3a3ecfefe8be123c2b94499940aed8"
+  },
+  {
+    "file": "configs/formal-preparation/FORMAL_READINESS.json",
+    "sha256": "f89bcdb31e8bbaa474c96c2948cd85cde7d277c3ccb391a4191ab26856bc3381"
+  }
+]

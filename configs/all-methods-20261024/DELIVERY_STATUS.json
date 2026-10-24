@@ -1,0 +1,26 @@
+{
+  "development_comparison_done": true,
+  "all_core_methods_complete_five_K": 28,
+  "actual_new_executed": 2575,
+  "all_comparison_rows": 4640,
+  "new_formal_confirmatory_runs": 0,
+  "strong_published_modern_full_admission": 0,
+  "public_native_yen_limited_reference_runs": 95,
+  "protocol_frozen": false,
+  "unresolved": {
+    "status": "BLOCKED",
+    "exception": "FORMAL_START_BLOCKED:3,4,5,6,7,8,9,10",
+    "formal_runs_launched": 0,
+    "no_score_based_gate": true
+  },
+  "tests": {
+    "exit_status": 0,
+    "collected": 384,
+    "failed": 0,
+    "seconds": 43.78316241900029,
+    "peak_rss_bytes": 113848320,
+    "fixtures": "temporary test fixtures; no project formal catalog or retained test results",
+    "formal_experiment": false,
+    "pytest_version": "8.3.5"
+  }
+}

@@ -1,0 +1,15 @@
+
+==================================== ERRORS ====================================
+____________ ERROR collecting tests/r3/test_all_methods_adapters.py ____________
+ImportError while importing test module '/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/tests/r3/test_all_methods_adapters.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/r3/test_all_methods_adapters.py:4: in <module>
+    from evidence_platform.methods.adaptive_multifact_spindle import AdaptiveMultiFactSpindleSearch
+E   ModuleNotFoundError: No module named 'evidence_platform.methods.adaptive_multifact_spindle'
+=========================== short test summary info ============================
+ERROR tests/r3/test_all_methods_adapters.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.08s

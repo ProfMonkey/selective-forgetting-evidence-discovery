@@ -1,0 +1,12 @@
+{
+  "status": "PASS_DEVELOPMENT_SELECTIVE",
+  "runs": 30,
+  "cases": [
+    "direct",
+    "multi_target",
+    "conflict"
+  ],
+  "purpose": "changed R12 observation-state and R13 provenance event regression, not research ranking",
+  "elapsed_seconds": 1.0630278060002638,
+  "formal": false
+}

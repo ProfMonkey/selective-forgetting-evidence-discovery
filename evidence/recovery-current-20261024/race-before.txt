@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/scripts/current_fault_campaign.py", line 10, in <module>
+    spec=importlib.util.spec_from_file_location('old',E/'durable_delivery_before.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);state=m.commit_delivery(log,p/'report.json',r);log.write_bytes(b'');assert state['status']!='LOCAL_DURABLE_DELIVERY_CHECKED' or hashlib.sha256(log.read_bytes()).hexdigest()==r['log_sha256'],'FALSE_SUCCESS_AFTER_VERIFIED_TAIL_LOSS'
+                                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: FALSE_SUCCESS_AFTER_VERIFIED_TAIL_LOSS

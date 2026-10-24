@@ -1,0 +1,124 @@
+{
+  "scope": "PREREQUISITE_CHECK_NOT_MODEL_REPRODUCTION",
+  "modules": {
+    "torch": false,
+    "transformers": false,
+    "sentence_transformers": false
+  },
+  "cached_models": [],
+  "ircot_adapter_actual_guard": "BLOCKED_REAL_GENERATOR_REQUIRED",
+  "candidates": [
+    {
+      "repo": "StonyBrookNLP/ircot",
+      "sha": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+      "readme_sha256": "2802a8ca8b503c6462b37dd9977ca1d737f0d2bab315b4ae183ea3f6bf13fc44",
+      "prerequisite_lines": [
+        "python -m spacy download en_core_web_sm",
+        "You can download all our processed data by running",
+        "./download/processed_data.sh",
+        "The data will be downloaded in `processed_data/{dataset_name}/`. If you're just looking for just dev/test data we used in the paper, it's `processed_data/{dataset_name}/{dev|test}_subsampled.jsonl`.",
+        "# 1. Download raw data:",
+        "./download/raw_data.sh",
+        "./download/raw_data.sh",
+        "The data will be downloaded in `raw_data/{dataset_name}/`.",
+        "wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.10.2-darwin-x86_64.tar.gz",
+        "wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.10.2-darwin-x86_64.tar.gz.sha512",
+        "wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.10.2-linux-x86_64.tar.gz",
+        "wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-7.10.2-linux-x86_64.tar.gz.sha512",
+        "Next, index the wikipedia corpuses for the datasets. Make sure you've downloaded `raw_data` and `processed_data`.",
+        "Next, if you want to use flan-t5-* models, start the llm_server by running:",
+        "MODEL_NAME={model_name} uvicorn serve:app --port 8010 --app-dir llm_server # model_name: flan-t5-xxl, flan-t5-xl, flan-t5-large, flan-t5-base",
+        "First, download dataset repositories for official evaluation: `./download/official_eval.sh`.",
+        "- MODEL: choose from (`codex`, `flan-t5-xxl`, `flan-t5-xl`, `flan-t5-large`, `flan-t5-base`, `none`)",
+        "# Download Predictions",
+        "If you do not want to run models but just see the predictions/outputs they generated, you can download them by running",
+        "./download/predictions.sh",
+        "This will not only download the final best-HP predictions on the test set but also all HP-tuning predictions on the dev set. They will be stored in"
+      ],
+      "native_run": "NOT_RUN_PREREQUISITES_BLOCKED",
+      "strict_K_admission": "BLOCKED",
+      "models_used": []
+    },
+    {
+      "repo": "stanford-futuredata/Baleen",
+      "sha": "936c50540ce92d307a5d612c745fc046575285fa",
+      "readme_sha256": "b3cf677711c594d97454a24582ca5e1df306dbda6c7e1328871cfa1b157c88b3",
+      "prerequisite_lines": [
+        "## Download",
+        "wget https://downloads.cs.stanford.edu/nlp/data/colbert/baleen/hover.tar.gz",
+        "wget https://downloads.cs.stanford.edu/nlp/data/colbert/baleen/wiki.abstracts.2017.tar.gz",
+        "# Checkpoints for Baleen retrieval and condesening (8 GB compressed)",
+        "wget https://downloads.cs.stanford.edu/nlp/data/colbert/baleen/hover.checkpoints-v1.0.tar.gz",
+        "tar -xvzf hover.checkpoints-v1.0.tar.gz",
+        "python -m hover_indexing --root /path/to/save/experiments/ --datadir /path/to/downloads/ --index wiki17.hover.2bit --nbits 2",
+        "python -m hover_inference --root /path/to/save/experiments/ --datadir /path/to/downloads/ --index wiki17.hover.2bit"
+      ],
+      "native_run": "NOT_RUN_PREREQUISITES_BLOCKED",
+      "strict_K_admission": "BLOCKED",
+      "models_used": []
+    },
+    {
+      "repo": "NIL-zhuang/EfficientRAG-official",
+      "sha": "47c38cf88a35a18aa3f1864836acd5cffb314992",
+      "readme_sha256": "feec807153bcb045342e59077dbd41a3b165fa57050f8f3b5eba25e5777be055",
+      "prerequisite_lines": [
+        "You can now download our synthesized data from this [link](https://box.nju.edu.cn/f/a86b512077c7489b8da3/).",
+        "You need to install PyTorch >= 2.1.0 first, and then install dependent Python libraries by running the command",
+        "1. Download the dataset from [HotpotQA](https://huggingface.co/datasets/hotpotqa/hotpot_qa), [2WikiMQA](https://github.com/Alab-NII/2wikimultihop) and [MuSiQue](https://huggingface.co/datasets/dgslibisey/MuSiQue). Separate them as train, dev and test set, and then put them under `data/dataset`.",
+        "2. Download the retriever model [Contriever](https://huggingface.co/facebook/contriever-msmarco) and base model [DeBERTa](https://huggingface.co/microsoft/deberta-v3-large), put them under `model_cache`"
+      ],
+      "native_run": "NOT_RUN_PREREQUISITES_BLOCKED",
+      "strict_K_admission": "BLOCKED",
+      "models_used": []
+    },
+    {
+      "repo": "facebookresearch/multihop_dense_retrieval",
+      "sha": "62eb2427e36a648a927c6e39bb4c748796f7b366",
+      "readme_sha256": "2f9fbd724a46cb5c158a47a9f8da8833436465c827300a25ba46c2fd2983d9c7",
+      "prerequisite_lines": [
+        "2. Download the necessary data files and pretrained retrieval models",
+        "bash ./scripts/download_hotpot.sh",
+        "As the HotpotQA task requires evaluating the prediction of supporting sentences, we do sentence segmetation on the MDR retrieval result before feeding into the answer extraction models. Follow the script [scripts/add_sp_label.sh](scripts/add_sp_label.sh) to annotate the retrieved chains for train/val data. Supposing we got the top100 retrieved results in `data/hotpot/dev_retrieval_top100_sp.json`:",
+        "--init_checkpoint models/qa_electra.pt \\",
+        "This step happens after the previous training stage and reuses the checkpoint",
+        "--init-retriever {CHECKPOINT_PT}",
+        "--init_checkpoint ${MODEL_CHECKPOINT} \\",
+        "* `${SAVE_PATH}`: path to save the numpy vectors and ID2DOC lookup table."
+      ],
+      "native_run": "NOT_RUN_PREREQUISITES_BLOCKED",
+      "strict_K_admission": "BLOCKED",
+      "models_used": []
+    },
+    {
+      "repo": "OSU-NLP-Group/HippoRAG",
+      "sha": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+      "readme_sha256": "5b6affb7fd746390990c63467f424501a3a67946461aa2e6244561130c3bc60b",
+      "prerequisite_lines": [
+        "while a new major version requires an explicit compatibility review. To reproduce",
+        "Official OpenAI and Azure endpoints receive `max_completion_tokens`, the gateways listed under [Gateway prefixes](#gateway-prefixes) receive the parameter they document (also when reached through `llm_base_url`), and other endpoints receive the more widely supported `max_tokens`. Set `llm_supports_max_completion_tokens=True` in `BaseConfig` if your endpoint requires `max_completion_tokens`, for example for some reasoning models.",
+        "The Mantle endpoint and model availability are region-specific. HippoRAG requires an explicit endpoint and raises an error if the Bedrock API key is missing. To use an existing AWS profile instead, construct a `BaseConfig` with `bedrock_mantle_auth='aws_credentials'`, `bedrock_aws_profile='<profile>'`, and `bedrock_region='<region>'`; this explicitly enables SigV4 authentication. Mantle response storage is disabled by default (`store=False`); pass `store=True` to `infer` only when server-side conversation state is required.",
+        "The first launch installs HippoRAG and its dependencies, including PyTorch, which can take longer than Claude Code's MCP startup timeout. If the server fails to connect the first time, pre-install it once and restart Claude Code:"
+      ],
+      "native_run": "NOT_RUN_PREREQUISITES_BLOCKED",
+      "strict_K_admission": "BLOCKED",
+      "models_used": []
+    },
+    {
+      "repo": "LYF199903/BFR-An-Agent-Memory-Framework-for-Evidence-Reconstruction",
+      "sha": "b55139dc1e4ea0e8aa817992af74d11955ecbfa8",
+      "readme_sha256": "df9e04f9bfe25f1fe9f8a4e64df9f69678212d8304cba65e840572b0d6e6e26b",
+      "prerequisite_lines": [
+        "Requires Python 3.10 or newer. From the repository root:",
+        "The default FCA-MS encoder is a hashed bag-of-words representation. If `sentence-transformers` and `torch` are installed, the code attempts to use `all-MiniLM-L6-v2`; that optional model may need a download. BM25 uses `rank-bm25` when installed and a local fallback otherwise."
+      ],
+      "native_run": "TOY_ONLY_NO_MODEL",
+      "strict_K_admission": "BLOCKED",
+      "models_used": []
+    }
+  ],
+  "paid_calls": 0,
+  "downloads": 0,
+  "BFR_example_log": "bfr-native-example.txt",
+  "BFR_published_status": "arXiv preprint, no peer-reviewed venue verified",
+  "formal_strong_baseline_admitted": false
+}

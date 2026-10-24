@@ -1,0 +1,12 @@
+{
+  "version": "ai-evidence-review-1",
+  "human_requirement": "REMOVED",
+  "allowed_prompt_hashes": [
+    "8551a677d95efe960a61da06b8b24a0314ef66a11682144b04077bfd4bcdaa47"
+  ],
+  "allowed_model_hashes": [],
+  "validated_modes": [
+    "structured_fact",
+    "controlled_sentence_v1"
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "command": "git bundle verify /workspace/scratch/771c2e18286c/scoped-formal-delivery-20261023/scoped-formal-local-history.bundle",
+    "exit_code": 0,
+    "status": "complete local history verified; remote not falsely equated"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/diagnosis_old_runs.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/old-audit/SUMMARY.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/difficulty_development.py artifacts/method-diagnosis-20261024/difficulty-v1",
+    "exit_code": 1,
+    "status": "INTERRUPTED_UNKNOWN",
+    "evidence": "artifacts/method-diagnosis-20261024/difficulty-v1/INTERRUPTION.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/difficulty_development.py artifacts/method-diagnosis-20261024/difficulty-v2",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/difficulty-v2/EXECUTION_STATUS.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/difficulty_replay_diagnosis.py (first strict audit)",
+    "exit_code": 1,
+    "evidence": "artifacts/method-diagnosis-20261024/difficulty-replay-command.txt",
+    "status": "Detected one truncated delivery, not suppressed"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/difficulty_replay_diagnosis.py (stage-aware audit)",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/difficulty-v2/INDEPENDENT_REPLAY.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/hub_paired_development.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/hub-paired-v1/RESULT.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/supplementary_replay.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/SUPPLEMENTARY_INDEPENDENT_REPLAY.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/published_yen_pilot.py (successful third attempt)",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/yen-pilot-v3/RESULT.json",
+    "prior_two_failures": "RUN_BINDING / ExposureGate instead of Port; raw logs preserved; individual Python exit was not separately captured in those shell batches"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/p0_ircot_pilot.py artifacts/method-diagnosis-20261024/ircot-offline-attempt",
+    "exit_code": 1,
+    "evidence": "evidence/method-diagnosis-20261024/MODEL_AVAILABILITY.json",
+    "status": "Real offline loading attempted; torch unavailable; no model inference"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/stopping_counterexamples.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/stop-counterexamples/RESULT.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/gminus_interval_pilot.py artifacts/method-diagnosis-20261024/gminus-regression",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/gminus-regression/independent-replay.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/ambiguity_probe.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/ambiguity/RESULT.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/difficulty_statistics_check.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/statistical-diagnostic/RESULT.json"
+  },
+  {
+    "command": "python scripts/difficulty_dependency_audit.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/difficulty-v2/FAMILY_DEPENDENCY_AUDIT.json"
+  },
+  {
+    "command": "PYTHONPATH=/workspace/scratch/771c2e18286c/followup-test-deps python scripts/followup_full_tests.py artifacts/method-diagnosis-20261024/full-suite-release",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/full-suite-release/result.json"
+  },
+  {
+    "command": "new-feature red/green unittest logs",
+    "exit_code": "NOT_SEPARATELY_CAPTURED_FOR_EARLY_RED_BATCHES",
+    "status": "FAILED/OK preserved; no fabricated per-program returncode"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/opaque_id_smoke.py",
+    "exit_code": 0,
+    "evidence": "artifacts/method-diagnosis-20261024/opaque-id-smoke/RESULT.json",
+    "scope": "4 prospective interface controls; does not make old development results blinded"
+  }
+]

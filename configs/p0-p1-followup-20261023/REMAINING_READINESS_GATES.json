@@ -1,0 +1,144 @@
+[
+  {
+    "gate_id": "R12",
+    "condition": "明确完整合取反驳与时间量词",
+    "status": "PARTIAL",
+    "owner": "researcher + engineer",
+    "next_step": "批准反驳命题备选登记并据此实现",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/D01_REMAINING_RULES.md",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/unit-tests.txt"
+    ]
+  },
+  {
+    "gate_id": "R13",
+    "condition": "固定公开解释清单/解析器与裁决版本",
+    "status": "PARTIAL",
+    "owner": "annotation + engineer",
+    "next_step": "结构化测试已过；自由文本解释与解析配置待填",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/D01_REMAINING_RULES.md",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/unit-tests.txt"
+    ]
+  },
+  {
+    "gate_id": "R16",
+    "condition": "一般摘要事实蕴含与完整来源证书",
+    "status": "PARTIAL",
+    "owner": "annotation + engineer",
+    "next_step": "逐字结构化链已过；一般语义未裁决",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/D01_REMAINING_RULES.md",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/unit-tests.txt"
+    ]
+  },
+  {
+    "gate_id": "STATS",
+    "condition": "明确推断对象/独立家族设计与统计风险处置",
+    "status": "PARTIAL",
+    "owner": "researcher + statistician",
+    "next_step": "保留原定义；审核全部候选和功效/覆盖证据",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/STATISTICAL_COVERAGE_DIAGNOSIS.md",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/statistics-summary.json",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/sensitivity-summary.json"
+    ]
+  },
+  {
+    "gate_id": "MODEL_RESOURCE",
+    "condition": "真实论文后端下载/资源批准",
+    "status": "BLOCKED",
+    "owner": "researcher",
+    "next_step": "选择IRCoT base/large CPU端口申请或MDR备选；新阈值未启用",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/BASELINE_RESOURCE_REQUEST.md"
+    ]
+  },
+  {
+    "gate_id": "STRONG_BASELINE",
+    "condition": "原生/明确适配的真实模型双验收",
+    "status": "BLOCKED",
+    "owner": "engineer after resource approval",
+    "next_step": "模型复现0，正式强准入0",
+    "needs_user_approval": false,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/BASELINE_RESOURCE_REQUEST.md",
+      "docs/p0-p1-followup-20261023/METHOD_INTEGRATION_MATRIX.md"
+    ]
+  },
+  {
+    "gate_id": "METHODS",
+    "condition": "全部正式候选同账本与证明链",
+    "status": "PARTIAL",
+    "owner": "engineer",
+    "next_step": "五基础已过；旧四方法/S/真实强模型未接全",
+    "needs_user_approval": false,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/METHOD_INTEGRATION_MATRIX.md",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/independent-replay.json"
+    ]
+  },
+  {
+    "gate_id": "CATALOG",
+    "condition": "正式家族/语料/真值目录与许可",
+    "status": "BLOCKED",
+    "owner": "researcher + data engineer",
+    "next_step": "候选1200未生成，审批政策和参数后审计目录",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/DATA_TRUTH_AUDIT.md",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/prior-audit.json"
+    ]
+  },
+  {
+    "gate_id": "CORPUS_POLICY",
+    "condition": "额外整库排他约束的协议地位",
+    "status": "PARTIAL",
+    "owner": "researcher",
+    "next_step": "保留旧实现，比较family隔离与整库隔离设计",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/DATA_TRUTH_AUDIT.md"
+    ]
+  },
+  {
+    "gate_id": "DEV_REGRESSION",
+    "condition": "专项及全套本地开发回归",
+    "status": "PASS",
+    "owner": "engineer",
+    "next_step": "119专项、281全套；旧500绑定已审查，30选择性新运行",
+    "needs_user_approval": false,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/acceptance-evidence/full-suite.json",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/unit-tests.txt",
+      "docs/p0-p1-followup-20261023/acceptance-evidence/independent-replay.json"
+    ]
+  },
+  {
+    "gate_id": "FREEZE",
+    "condition": "全部条款/参数/源码/证据一致且明确整体批准",
+    "status": "BLOCKED",
+    "owner": "researcher",
+    "next_step": "不得由单项A或测试通过自动替代",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/REMAINING_READINESS_GATES.md"
+    ]
+  },
+  {
+    "gate_id": "FORMAL_START",
+    "condition": "正式数据生成及比较启动授权",
+    "status": "BLOCKED",
+    "owner": "researcher",
+    "next_step": "本轮未授权未运行",
+    "needs_user_approval": true,
+    "evidence": [
+      "docs/p0-p1-followup-20261023/REMAINING_READINESS_GATES.md"
+    ]
+  }
+]

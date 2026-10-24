@@ -1,0 +1,98 @@
+[
+  {
+    "path": "evidence/protocols/010.txt",
+    "bytes": 16760,
+    "sha256": "83c2dad72f185b13f0650c9c2e0da88af2d5e0eac0e247e783b6baff05e07ee6",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "evidence/protocols/011.txt",
+    "bytes": 66960,
+    "sha256": "d4182905762d9df50d194b252a79e5ccf4dbe541592cfa428f6486995e058cbd",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "evidence/protocols/014.txt",
+    "bytes": 18848,
+    "sha256": "5e87bf848f242812d7e20136afc443423d9413bd90490e357bc5daeabd8063cb",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "evidence/protocols/015.txt",
+    "bytes": 10465,
+    "sha256": "13c736979fffe22e5d0bf4079b2acf659536726e5cd4c72770a30e46fdaf5020",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "evidence/protocols/016-r3.md",
+    "bytes": 159460,
+    "sha256": "50bb5272c5c478b4d3a031dad95e00396220ec542c997a07ee68a0a4d62d5f0b",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "evidence/protocols/SOURCE_MANIFEST.json",
+    "bytes": 1118,
+    "sha256": "ed0e27e3c66a1cca46c8c5bb4b15f45d3eefb6fd8e61e8e0050edaed73c3c5c6",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/core.py",
+    "sha256": "5bbfc895258c508b66e94875373ac620b7b5682583fee2e8d72b41c791c05b9b",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/evaluation.py",
+    "sha256": "854901838ab0d5f2074ed4da884f7b17d1160f2c0846b7d5a123ab4ebbfdb5d4",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/pipeline.py",
+    "sha256": "57d53eb1090350dffb39a81a5c33cb9e09a128a4fd195b8182372a26cba42d62",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/access.py",
+    "sha256": "1f030e89662e084cfbddd396a3b4f493b111481e755b394ff5ed01948d1fcaab",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/statistics.py",
+    "sha256": "994a6735468c2e3e678129809db0577e5f3a3ecfefe8be123c2b94499940aed8",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/reliability.py",
+    "sha256": "8555dd2cf6804b9a4cc38542e78009e433bc7f0858fc9ff9d814b0ee67aa2f0f",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/oracle.py",
+    "sha256": "33fd79c23ace6083335221189ab6ab8243ed8e09a40ab6f9785e133f892db5bd",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/methods/spindle.py",
+    "sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/methods/adaptive_spindle.py",
+    "sha256": "d97dc3a7c60568c0b37504c370b97be32b7a36c990deccbff5c0dcc342ece778",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/methods/recursive_association.py",
+    "sha256": "b01a687862e995e94cc16f70f1630b4a5a4905364161ad36ae3f0221000ab942",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/methods/association_expansion.py",
+    "sha256": "8a963182fd42686d0ea8b0f3f6ec5d1ee1ea40dd114573e247f7ad4b0e56a256",
+    "unchanged_from_c5d4449": true
+  },
+  {
+    "path": "src/evidence_platform/methods/direct_retrieval.py",
+    "sha256": "70e41a9370d41b2fe6c056b88575537e060af43631cd55b679c7fb55c2cc3050",
+    "unchanged_from_c5d4449": true
+  }
+]

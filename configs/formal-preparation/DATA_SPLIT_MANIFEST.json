@@ -1,0 +1,83 @@
+{
+  "version": "split-candidate-1",
+  "status": "PENDING_APPROVAL_NOT_GENERATED",
+  "source": "011 P276/P341/P344/P366-P368 in local paragraph extraction; 016-r3 AP10/§11.1",
+  "N_per_corpus": 10000,
+  "K": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "candidate_total_tasks": 1200,
+  "layer_task_quotas_development_validation_heldout": {
+    "structured_main": [
+      160,
+      160,
+      320
+    ],
+    "stress": [
+      64,
+      64,
+      128
+    ],
+    "structural_ood": [
+      0,
+      16,
+      48
+    ],
+    "natural_semireal": [
+      30,
+      30,
+      60
+    ],
+    "public_multihop": [
+      30,
+      30,
+      60
+    ]
+  },
+  "split_totals": [
+    284,
+    300,
+    616
+  ],
+  "corpus_generation_seeds_candidate": [
+    2026102201,
+    2026102202,
+    2026102203,
+    2026102204,
+    2026102205
+  ],
+  "split_seed_candidate": 20261023,
+  "algorithm_seeds_candidate": [
+    13,
+    17,
+    29
+  ],
+  "bootstrap_seed_candidate": 20261022,
+  "namespace_separation": true,
+  "family_definition": "dependency components of shared source events/core variants; not algorithm/K/seed IDs",
+  "stratum": "corpus_block_id x family_design_class",
+  "allocator": "split_exact_task_quotas per predeclared allocation stratum; global dependency and corpus checks after allocation",
+  "allocation_infeasible": "BLOCK; never split families or select by outcome",
+  "family_size_variation": "quotas are task targets, not family quotas; exact feasibility awaits actual metadata catalog",
+  "public_dataset_candidates": [
+    "HotpotQA",
+    "MuSiQue"
+  ],
+  "dataset_revisions": null,
+  "licenses": null,
+  "task_ids": [],
+  "generator_version": null,
+  "corpus_id_list": [],
+  "truth_complete_by_layer": {
+    "structured_main": "only if exhaustive closure / valid decomposition certificate completes",
+    "stress": "same requirement; truncated retained in incomplete stratum",
+    "structural_ood": "same requirement",
+    "natural_semireal": "annotation coverage unless independently certified complete",
+    "public_multihop": "annotation coverage; not presumed complete"
+  },
+  "formal_generation_allowed": false
+}

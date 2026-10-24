@@ -1,0 +1,36 @@
+[
+  {
+    "command": "python scripts/development_checks.py unit --output artifacts/p0-closure-20261023/unit-temporal-final.txt",
+    "exit_code": 0,
+    "tests": 152,
+    "evidence": "artifacts/p0-closure-20261023/unit-temporal-final.txt"
+  },
+  {
+    "command": "python scripts/followup_full_tests.py artifacts/p0-closure-20261023/full-suite-temporal-final",
+    "exit_code": 0,
+    "tests": 314,
+    "seconds": 50.723906704999536,
+    "evidence": "artifacts/p0-closure-20261023/full-suite-temporal-final/result.json"
+  },
+  {
+    "command": "FOLLOWUP_OUTPUT_DIR=artifacts/p0-closure-20261023/method-pilot-delivery PYTHONPATH=src python scripts/p0_multifact_pilot.py",
+    "exit_code": 0,
+    "runs": 400,
+    "evidence": "artifacts/p0-closure-20261023/method-pilot-delivery/summary.json"
+  },
+  {
+    "command": "python scripts/p0_replay.py --directory artifacts/p0-closure-20261023/method-pilot-delivery --output artifacts/p0-closure-20261023/method-pilot-delivery/independent-replay.json",
+    "exit_code": 0,
+    "evidence": "artifacts/p0-closure-20261023/method-pilot-delivery/independent-replay.json"
+  },
+  {
+    "command": "python scripts/p0_public_pilot.py artifacts/p0-closure-20261023/public-pipeline-temporal-final",
+    "exit_code": 0,
+    "evidence": "artifacts/p0-closure-20261023/public-pipeline-temporal-final/independent-replay.json"
+  },
+  {
+    "command": "python scripts/p0_ircot_pilot.py artifacts/p0-closure-20261023/ircot-controls-real-delivery",
+    "exit_code": 0,
+    "evidence": "artifacts/p0-closure-20261023/ircot-controls-real-delivery/summary.json"
+  }
+]

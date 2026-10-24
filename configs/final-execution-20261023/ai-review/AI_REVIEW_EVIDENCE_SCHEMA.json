@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:association-evidence:ai-review:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "policy_hash",
+    "input",
+    "input_hash",
+    "review_provenance_type",
+    "model",
+    "prompt_hash",
+    "output",
+    "scope",
+    "license_status",
+    "created_at",
+    "review_history"
+  ],
+  "properties": {
+    "version": {
+      "const": "ai-evidence-review-1"
+    },
+    "policy_hash": {
+      "type": "string"
+    },
+    "input": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "source_version",
+        "source_hash",
+        "spans",
+        "target",
+        "normalized_facts",
+        "context",
+        "tense",
+        "quantifier",
+        "polarity",
+        "alternatives",
+        "summary_content_hash",
+        "language_mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "source_version": {
+          "type": "string"
+        },
+        "source_hash": {
+          "type": "string"
+        },
+        "spans": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start",
+              "end",
+              "quote",
+              "hash"
+            ],
+            "properties": {
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "quote": {
+                "type": "string"
+              },
+              "hash": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "target": {},
+        "normalized_facts": {
+          "type": "array"
+        },
+        "context": {},
+        "tense": {},
+        "quantifier": {},
+        "polarity": {},
+        "alternatives": {
+          "type": "array"
+        },
+        "summary_content_hash": {},
+        "language_mode": {
+          "enum": [
+            "structured_fact",
+            "controlled_sentence_v1",
+            "unrestricted_text"
+          ]
+        }
+      }
+    },
+    "input_hash": {
+      "type": "string"
+    },
+    "review_provenance_type": {
+      "enum": [
+        "AI_SINGLE_REVIEW",
+        "AI_RECHECK",
+        "DETERMINISTIC_VERIFICATION",
+        "UNJUDGED"
+      ]
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "interface",
+        "model_id",
+        "deployment_revision",
+        "settings"
+      ],
+      "properties": {
+        "interface": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": "string"
+        },
+        "deployment_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "settings": {
+          "type": "object"
+        }
+      }
+    },
+    "prompt_hash": {
+      "type": "string"
+    },
+    "output": {
+      "type": "object",
+      "required": [
+        "decision",
+        "reason",
+        "fact_decisions"
+      ],
+      "properties": {
+        "decision": {
+          "enum": [
+            "SUPPORTED",
+            "UNSUPPORTED",
+            "UNJUDGED",
+            "AMBIGUOUS",
+            "CONFLICT"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fact_decisions": {
+          "type": "array"
+        }
+      }
+    },
+    "scope": {
+      "enum": [
+        "development",
+        "formal_candidate"
+      ]
+    },
+    "license_status": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "review_history": {
+      "type": "array",
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "method-candidate-1",
+  "method_id": "ircot_l_candidate",
+  "status": "BLOCKED_REAL_MODEL_AND_NATIVE_EXAMPLE_CHECK",
+  "paper": "https://aclanthology.org/2023.acl-long.557/",
+  "official_repo": "StonyBrookNLP/ircot",
+  "official_commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+  "license": "Apache-2.0",
+  "adapter": "src/evidence_platform/protocol_r3/ircot_adapter.py",
+  "core": "question retrieval -> real next-sentence generation from paid documents -> sentence retrieval -> native answer stop",
+  "candidate_model": "google/flan-t5-large",
+  "candidate_reason": "paper evaluates this family; keep published reasoning mechanism; smaller base model is an explicit resource alternative",
+  "provider": "local weights if separately authorized",
+  "model_revision": null,
+  "weights_sha256": null,
+  "tokenizer_revision": null,
+  "prompt_path": "configs/formal-preparation/ircot-prompt-candidate.txt",
+  "prompt_status": "NEW_ADAPTATION_NOT_APPROVED_NOT_AUTHOR_REPRODUCTION",
+  "prompt_sha256": "5d614826c2eaec666b5fc8aa623d986b214cdc38e17ce2a8724f5eb42e08c4b1",
+  "temperature_candidate": 0,
+  "context_tokens_candidate": 2048,
+  "max_output_tokens_candidate": 128,
+  "max_reason_steps_candidate": 10,
+  "per_step_k_candidates": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "per_step_k_development_default": 2,
+  "stop_variant": "native-answer-stop; coverage variant not silently substituted",
+  "online_K": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "permission_tier": "L for shared lexical adapter; native index is Elasticsearch BM25 and separately checked",
+  "model_calls_executed": 0,
+  "native_reproduction": false,
+  "formal_admission": false,
+  "blocked": [
+    "weights unavailable and download unauthorized",
+    "runtime/model/tokenizer/revision/prompt not frozen",
+    "original public-example execution not done",
+    "resource profile not available",
+    "SQLite versus Elasticsearch retrieval adaptation must be reported"
+  ]
+}

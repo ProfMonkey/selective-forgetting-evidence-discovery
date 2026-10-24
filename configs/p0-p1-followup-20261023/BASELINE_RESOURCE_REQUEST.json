@@ -1,0 +1,179 @@
+{
+  "status": "RESOURCE_REQUEST_NOT_AUTHORIZATION",
+  "primary_recommended_low_resource_option": {
+    "model": "google/flan-t5-base",
+    "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+    "tokenizer_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+    "selected_artifacts": [
+      {
+        "rfilename": "config.json",
+        "size": 1404,
+        "lfs": null
+      },
+      {
+        "rfilename": "generation_config.json",
+        "size": 147,
+        "lfs": null
+      },
+      {
+        "rfilename": "model.safetensors",
+        "size": 990345061,
+        "lfs": {
+          "sha256": "1dfb70afdcedceb9f9fae2f9b68e004ad934361fb35b9b2bd50b45ea90790fc8",
+          "size": 990345061,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "special_tokens_map.json",
+        "size": 2201,
+        "lfs": null
+      },
+      {
+        "rfilename": "spiece.model",
+        "size": 791656,
+        "lfs": {
+          "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+          "size": 791656,
+          "pointerSize": 131
+        }
+      },
+      {
+        "rfilename": "tokenizer.json",
+        "size": 2424064,
+        "lfs": null
+      },
+      {
+        "rfilename": "tokenizer_config.json",
+        "size": 2537,
+        "lfs": null
+      }
+    ],
+    "selected_download_bytes": 993567070,
+    "status": "PENDING_RESEARCHER_MODEL_AND_RESOURCE_APPROVAL",
+    "official_code_commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+    "native_config": "base_configs/ircot_flan_t5_base_hotpotqa.jsonnet",
+    "execution_variant": "PROPOSED_CPU_PORT_not_unmodified_author_server",
+    "requested_process_address_space_GiB": 6,
+    "suggested_host_available_RAM_GiB": [
+      6,
+      8
+    ],
+    "requested_disk_GiB": 8,
+    "requested_CPUs": 2,
+    "concurrent_model_workers": 1,
+    "requested_single_pilot_wall_seconds": 1200,
+    "requested_batch_wall_seconds": 3600,
+    "paid_service_budget": 0,
+    "dependencies": "official transformers Git commit 8637316e5e94ba0a2493e5df7846f2f23f46eaef, accelerate0.15.0, torch constraint >=1.7 !=1.12.0; isolated Python3.10 proposed, exact wheel lock pending resolution",
+    "candidate_torch_CPU_version": "1.13.1",
+    "download_total_GB_estimate": [
+      1.5,
+      3.0
+    ],
+    "native_server_cuda_required": true,
+    "license": "Apache-2.0"
+  },
+  "original_large_candidate_preserved": {
+    "model": "google/flan-t5-large",
+    "model_revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+    "tokenizer_revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+    "selected_artifacts": [
+      {
+        "rfilename": "config.json",
+        "size": 662,
+        "lfs": null
+      },
+      {
+        "rfilename": "generation_config.json",
+        "size": 147,
+        "lfs": null
+      },
+      {
+        "rfilename": "model.safetensors",
+        "size": 3132668804,
+        "lfs": {
+          "sha256": "a9dd06ce490f139af36e9eb77dd3758b4fd07a08a73d5a1abe5ff2591e2d388e",
+          "size": 3132668804,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "special_tokens_map.json",
+        "size": 2201,
+        "lfs": null
+      },
+      {
+        "rfilename": "spiece.model",
+        "size": 791656,
+        "lfs": {
+          "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+          "size": 791656,
+          "pointerSize": 131
+        }
+      },
+      {
+        "rfilename": "tokenizer.json",
+        "size": 2424064,
+        "lfs": null
+      },
+      {
+        "rfilename": "tokenizer_config.json",
+        "size": 2539,
+        "lfs": null
+      }
+    ],
+    "selected_download_bytes": 3135890073,
+    "status": "PENDING_APPROVAL; not replaced by base automatically",
+    "requested_process_address_space_GiB": 12,
+    "suggested_host_available_RAM_GiB": [
+      12,
+      16
+    ],
+    "requested_disk_GiB": 16,
+    "download_total_GB_estimate": [
+      3.8,
+      6.0
+    ]
+  },
+  "MDR_backup": {
+    "official_commit": "62eb2427e36a648a927c6e39bb4c748796f7b366",
+    "retrieval_checkpoint_names": [
+      "q_encoder.pt",
+      "doc_encoder.pt"
+    ],
+    "checkpoint_bytes": 1002008790,
+    "checkpoint_sha256": null,
+    "checkpoint_revision": null,
+    "backbone_model": "FacebookAI/roberta-base",
+    "backbone_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "tokenizer_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "actual_checkpoint_backbone_compatibility": "pending inspection after permitted download; not inferred solely from bert default in config.py",
+    "dependency": "transformers==2.11.0; native evaluation imports torch/faiss and hardcodes CUDA",
+    "license": "CC-BY-NC-4.0; backbone MIT",
+    "runtime_proposal": {
+      "GPU_VRAM_GiB": 8,
+      "host_RAM_GiB": [
+        8,
+        12
+      ],
+      "disk_GiB": [
+        8,
+        16
+      ],
+      "CPUs": 2,
+      "concurrency": 1
+    },
+    "download_total_GB_estimate": [
+      1.5,
+      4.0
+    ],
+    "native_full_wikipedia_index_included": false,
+    "full_index_size": "NOT_MEASURED_NOT_AUTHORIZED",
+    "status": "BLOCKED_MISSING_IMMUTABLE_CHECKPOINT_HASH_AND_GPU_OR_DECLARED_CPU_PORT",
+    "backbone_model_evidence": "Official README training/encoding examples use roberta-base; generic config.py default bert-base-uncased is not a checkpoint identity; actual downloaded checkpoint still requires inspection."
+  },
+  "all_numbers_scope": "new proposed resource ceilings/estimates, not approved, not benchmark measurements",
+  "actual_model_calls": 0,
+  "actual_weight_downloads": 0
+}

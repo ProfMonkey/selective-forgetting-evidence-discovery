@@ -1,0 +1,8 @@
+{
+  "actual_algorithm_file": "/workspace/scratch/771c2e18286c/method-diagnosis-deps/networkx/algorithms/simple_paths.py",
+  "sha256": "7096f623c28c749de848655a9d5c29cda7b0b25ea79bd2ffb12a889328a126f2",
+  "note": "Pilot metadata source_file points to a decorator wrapper; this supplementary binding pins actual algorithm module, no results changed",
+  "version": "3.5",
+  "official_commit": "4fa222d2fb157e1b7f8c753c9f92e5907d1ddeb4",
+  "wheel_source": "artifacts/method-diagnosis-20261024/networkx-install.json"
+}

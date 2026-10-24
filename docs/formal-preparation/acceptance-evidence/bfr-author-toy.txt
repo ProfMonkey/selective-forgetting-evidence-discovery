@@ -1,0 +1,12 @@
+{
+  "method": "BFR-MV",
+  "stage1_seed_ids": [
+    "m_arrive"
+  ],
+  "final_evidence_ids": [
+    "m_arrive",
+    "m_lens",
+    "m_order"
+  ]
+}
+elapsed_seconds 0.49437173500018616

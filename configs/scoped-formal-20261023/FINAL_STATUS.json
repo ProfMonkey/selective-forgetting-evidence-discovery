@@ -1,0 +1,16 @@
+{
+  "scope": "SCOPED_STRUCTURED_DESCRIPTIVE",
+  "completed_units": 7560,
+  "graph_units": 6660,
+  "v2_units": 900,
+  "full_1200_matrix": "NOT_RUN",
+  "whole_protocol_frozen": false,
+  "strong_paper_baseline_admitted": false,
+  "natural_language_formal_tasks": 0,
+  "human_count_is_gate": false,
+  "payable_model_calls": 0,
+  "statistics_inference": "NA_NOT_VALIDATED",
+  "formal_failures": 0,
+  "rule_core_unchanged": true,
+  "all_raw_equals_adjusted_checked": true
+}

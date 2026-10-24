@@ -1,0 +1,7 @@
+{
+  "start": false,
+  "actual_guard": "evidence_platform.protocol_r3.final_gate.permit_start",
+  "reason": "FORMAL_START_BLOCKED:3,4,5,6,7,8,9,10",
+  "new_confirmatory_runs": 0,
+  "no_human_gate": true
+}

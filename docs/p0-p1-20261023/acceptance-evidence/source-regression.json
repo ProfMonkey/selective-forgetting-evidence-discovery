@@ -1,0 +1,8 @@
+{
+  "parent_commit": "ca908a48a861ab704a4066fc06ebd39ddf9be9ec",
+  "scope": "RETROSPECTIVE_REPRODUCTION_ON_IMMUTABLE_PARENT",
+  "expected_fact_attributed_visible_coverage": 0.5,
+  "parent_actual": 1.0,
+  "fixed_actual": 0.5,
+  "source_identity_unchanged": true
+}

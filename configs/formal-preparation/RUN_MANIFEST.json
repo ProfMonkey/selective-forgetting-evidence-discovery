@@ -1,0 +1,51 @@
+{
+  "version": "run-candidate-1",
+  "status": "BLOCKED_PENDING_FORMAL_ADMISSION",
+  "formal_runs": [],
+  "task_source": "DATA_SPLIT_MANIFEST.json task_ids currently empty",
+  "matrix": "each eligible admitted method x approved task x K x algorithm_seed; each K fresh state",
+  "run_id": "candidate- + first20 SHA256(task_id,family_id,split,K,seed,method,config_hash,data_hash)",
+  "required_fields": [
+    "experiment_id",
+    "task_id",
+    "family_id",
+    "corpus_id",
+    "bootstrap_stratum",
+    "split",
+    "truth_version",
+    "rule_hash",
+    "data_hash",
+    "method_version",
+    "config_hash",
+    "K",
+    "algorithm_seed",
+    "native_limits",
+    "common_limits",
+    "triggered_limit",
+    "attempt_number",
+    "first_attempt_id",
+    "paired_window",
+    "events_path",
+    "proof_path",
+    "raw_path",
+    "verified_path",
+    "stats_path"
+  ],
+  "preflight_gate_file": "FORMAL_READINESS.json",
+  "run_gate": "preparation.require_formal_ready; candidate manifest is not permission",
+  "retry": "first attempt immutable; same frozen config, new attempt ID; confirmed infrastructure window reruns whole affected pairing; method failures retained in planned denominator",
+  "preserved_first_attempts": [
+    "artifacts/preparation-dev/pilot",
+    "artifacts/preparation-dev/pilot-final"
+  ],
+  "authorization": {
+    "schema_version": "formal-preparation-candidate-1",
+    "rules_accepted": false,
+    "parameters_approved": false,
+    "data_authorized": false,
+    "methods_admitted": false,
+    "protocol_frozen": false,
+    "experiment_authorized": false,
+    "development_only": true
+  }
+}

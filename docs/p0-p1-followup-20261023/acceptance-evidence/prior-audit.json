@@ -1,0 +1,51 @@
+{
+  "status": "PASS_PRIOR_LOG_BINDINGS_AUDIT_NOT_REEXECUTION",
+  "prior_runs_audited": 500,
+  "submitted_proofs_counted": 363,
+  "previous_full_proof_replay": {
+    "runs": 500,
+    "proofs": 363,
+    "signatures": 500,
+    "ledger": 500,
+    "not_formal": true
+  },
+  "new_proof_verification_claim": false,
+  "root_trust": "runner registry and delivered package fingerprint; no independent external publication/timestamp or hostile-worker sandbox",
+  "formal_catalog": {
+    "status": "BLOCKED_EMPTY_FORMAL_CATALOG",
+    "actual_tasks": 0,
+    "expected_candidate_tasks": 1200,
+    "missing": {}
+  },
+  "quotas_checked": {
+    "structured_main": [
+      160,
+      160,
+      320
+    ],
+    "stress": [
+      64,
+      64,
+      128
+    ],
+    "structural_ood": [
+      0,
+      16,
+      48
+    ],
+    "natural_semireal": [
+      30,
+      30,
+      60
+    ],
+    "public_multihop": [
+      30,
+      30,
+      60
+    ]
+  },
+  "actual_formal_task_ids": 0,
+  "formal_split_frozen": false,
+  "original_98_unit_log_sha256": "5daaf3f9f6267973b4827e7024593f88ba8188bbee8dc82955e5f98fca06eae8",
+  "original_2_legacy_log_sha256": "82e2830efa53232b5ce9dff1d383672534bf6f5c4b2fb70219d886fff5433bf5"
+}

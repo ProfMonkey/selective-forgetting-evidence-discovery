@@ -1,0 +1,40 @@
+{
+  "commands": [
+    {
+      "command": "PYTHONPATH=src:/workspace/scratch/771c2e18286c/followup-test-deps:/workspace/scratch/771c2e18286c/method-diagnosis-deps python -m pytest -q tests/r3/test_p0_ircot_controls.py tests/r3/test_delivery_io_current.py",
+      "exit_code": 0,
+      "passed": 6,
+      "stdout": "targeted-tests.txt"
+    },
+    {
+      "command": "PYTHONPATH=src:/workspace/scratch/771c2e18286c/followup-test-deps:/workspace/scratch/771c2e18286c/method-diagnosis-deps python -m pytest -q tests/r3/test_followup_statistics.py",
+      "exit_code": 0,
+      "passed": 4,
+      "stdout": "statistics-tests.txt"
+    },
+    {
+      "command": "/workspace/scratch/771c2e18286c/restored-ircot-env/bin/python scripts/resumed_development.py",
+      "exit_code": 0,
+      "planned": 80,
+      "recorded": 80,
+      "stdout": "paid-development.txt"
+    },
+    {
+      "command": "/workspace/scratch/771c2e18286c/restored-ircot-env/bin/python scripts/resumed_calibration.py",
+      "exit_code": 0,
+      "simulations": 3000,
+      "stdout": "calibration.txt"
+    },
+    {
+      "command": "/workspace/scratch/771c2e18286c/restored-ircot-env/bin/python scripts/resumed_natural_source.py",
+      "exit_code": 0,
+      "stdout": "natural-source.txt"
+    },
+    {
+      "command": "/workspace/scratch/771c2e18286c/restored-ircot-env/bin/python scripts/resumed_natural_review.py",
+      "exit_code": 0,
+      "stdout": "candidate-ai-review.txt"
+    }
+  ],
+  "no_full401_or406_rerun_claim": true
+}

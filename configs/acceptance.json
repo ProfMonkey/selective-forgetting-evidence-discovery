@@ -1,0 +1,7 @@
+{
+  "experiment_id": "platform_v02_dummy_acceptance",
+  "dataset_scales": [1000, 10000, 100000],
+  "open_budgets": [2, 10],
+  "seeds": [20261020, 20261021],
+  "task_split": "heldout_test"
+}

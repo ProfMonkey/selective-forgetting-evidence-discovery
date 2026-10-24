@@ -1,0 +1,9 @@
+{
+  "remote_source_files_unchanged": 89,
+  "config_jsons_parsed": 13,
+  "rules_matrix_rows": 47,
+  "development_logs_integrity": 1000,
+  "original_worktree_preserved": true,
+  "formal_gate_expected_exit": 2,
+  "no_formal_tasks_generated": true
+}

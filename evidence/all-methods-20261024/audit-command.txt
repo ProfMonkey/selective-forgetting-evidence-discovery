@@ -1,0 +1,1 @@
+{"rows": 4640, "methods": 29, "new_replay": {"acquisition_seals_read_verified": 4435, "terminal_seals_read_verified": 4434, "new_metric_groups": 4830, "new_runs_replayed": 2575, "new_verified_proofs": 1598}, "integrity_exceptions": 1}

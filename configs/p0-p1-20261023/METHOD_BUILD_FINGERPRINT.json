@@ -1,0 +1,23 @@
+{
+  "source_hash": "25e54b55494cc9bcde3caa22e74c05032f970b189ae5f928768a6177a9222665",
+  "files": {
+    "src/evidence_platform/protocol_r3/__init__.py": "8b1633a7421170590125a84cfe622b9d8444d10c686352eddc567f5174e89acb",
+    "src/evidence_platform/protocol_r3/access.py": "1f030e89662e084cfbddd396a3b4f493b111481e755b394ff5ed01948d1fcaab",
+    "src/evidence_platform/protocol_r3/baselines.py": "6af85a239938a8652d3446cc04d6cbead8fae44c11f07d21fbaaae99b2d9ef04",
+    "src/evidence_platform/protocol_r3/core.py": "5bbfc895258c508b66e94875373ac620b7b5682583fee2e8d72b41c791c05b9b",
+    "src/evidence_platform/protocol_r3/evaluation.py": "854901838ab0d5f2074ed4da884f7b17d1160f2c0846b7d5a123ab4ebbfdb5d4",
+    "src/evidence_platform/protocol_r3/ircot_adapter.py": "a32b721a8c328d8c8924dd365f3eca7af118c3913a8e1ff8853436507097418d",
+    "src/evidence_platform/protocol_r3/oracle.py": "a8b457b61d0f9ef71f5e0b5599c0c5b91bfa9ec625535fd7a7d0d2d2aefb9841",
+    "src/evidence_platform/protocol_r3/pipeline.py": "ed3723fec52cc574aaf02700b70cf00966250b08d6dfdd2eca96b82acbf97237",
+    "src/evidence_platform/protocol_r3/preparation.py": "d4a1339d22fca5ccc14f4250291f413e22ef5708f15d3506417657b0da9f28ca",
+    "src/evidence_platform/protocol_r3/provenance_metrics.py": "6961986c12a810ce785c491edcc59e45eb10ced3f9c22eb4d420aac76c18a3bd",
+    "src/evidence_platform/protocol_r3/receipts.py": "9a26bc34ad9a568411c2499fb52ed4c3133af90f6125a8efca1bd3a58af57676",
+    "src/evidence_platform/protocol_r3/reliability.py": "8555dd2cf6804b9a4cc38542e78009e433bc7f0858fc9ff9d814b0ee67aa2f0f",
+    "src/evidence_platform/protocol_r3/statistics.py": "994a6735468c2e3e678129809db0577e5f3a3ecfefe8be123c2b94499940aed8",
+    "src/evidence_platform/protocol_r3/time_codec.py": "4449d20da5cc0d919fdb9da8bc1981880d1d3a198a59e7431122825d9aebfdb4",
+    "src/evidence_platform/protocol_r3/witness.py": "6a1c297ceb8ff5ce2670f5d9db8194d1c374e42798b470703053b8773a751f64"
+  },
+  "prior_local_commit": "ca908a48a861ab704a4066fc06ebd39ddf9be9ec",
+  "upstream_snapshot": "ba04e5cb3660da968fb8a667be2431a1ba9496d7",
+  "status": "DEVELOPMENT_CANDIDATE_NOT_FROZEN"
+}

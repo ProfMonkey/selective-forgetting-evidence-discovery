@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "condition": "R00及全部适用推理/权限/真值规则",
+    "status": "PARTIAL",
+    "evidence": [
+      "docs/final-execution-20261023/D01_CONFORMANCE_FINAL.md"
+    ],
+    "blocker": "区间反驳、正式类型/解析规则包及部分原审批题文仍不完整；不能整体冻结"
+  },
+  {
+    "id": 2,
+    "condition": "R12/R13/R16正式范围/标注流程",
+    "status": "PARTIAL",
+    "evidence": [
+      "docs/final-execution-20261023/R12_R13_R16_VALIDATION.md"
+    ],
+    "blocker": "真实独立双人/第三人标注0；一般自然语言全链和pipeline公共反驳登记未接全"
+  },
+  {
+    "id": 3,
+    "condition": "统计校准/主比较/多重比较",
+    "status": "BLOCKED",
+    "evidence": [
+      "docs/final-execution-20261023/STATISTICAL_CALIBRATION_FINAL.md"
+    ],
+    "blocker": "已定推广目标，未获匹配正式设计的可靠校准；主方法/对照声明族未固定"
+  },
+  {
+    "id": 4,
+    "condition": "正式规模/家族图/划分/真值",
+    "status": "BLOCKED",
+    "evidence": [
+      "configs/final-execution-20261023/DATA_SPLIT_PLAN.json"
+    ],
+    "blocker": "1200候选，实际目录及独立家族未知；不得在其它门禁前生成正式数据"
+  },
+  {
+    "id": 5,
+    "condition": "全部正式方法/至少一强基线准入",
+    "status": "PARTIAL",
+    "evidence": [
+      "configs/final-execution-20261023/METHOD_ADMISSION_MATRIX.json",
+      "artifacts/final-execution-20261023/ircot-real-v2/independent-replay.json"
+    ],
+    "blocker": "真实模型已运行，严格强准入0；旧三关联类多事实明确失败"
+  },
+  {
+    "id": 6,
+    "condition": "访问/证明/日志/指标端到端",
+    "status": "PARTIAL",
+    "evidence": [
+      "artifacts/final-execution-20261023/legacy-replay-v1/independent-replay.json",
+      "artifacts/final-execution-20261023/ircot-real-v2/independent-replay.json"
+    ],
+    "blocker": "开发范围通过；正式自然语言/阶段污染/全权限仍未全域验收"
+  },
+  {
+    "id": 7,
+    "condition": "方法/模型/依赖/种子/资源/清单冻结",
+    "status": "PARTIAL",
+    "evidence": [
+      "configs/final-execution-20261023/CPU_ENVIRONMENT_LOCK.txt",
+      "configs/final-execution-20261023/FORMAL_RUN_MANIFEST.json"
+    ],
+    "blocker": "模型已固定，正式方法/提示/主比较和完整任务清单未冻结"
+  },
+  {
+    "id": 8,
+    "condition": "保留隔离/失败/重跑规则",
+    "status": "PARTIAL",
+    "evidence": [
+      "docs/final-execution-20261023/DATA_TRUTH_SPLIT_AUDIT.md",
+      "artifacts/final-execution-20261023/legacy-replay-v1/SELECTION.json"
+    ],
+    "blocker": "失败历史保留；正式split/隔离执行证据尚不存在"
+  },
+  {
+    "id": 9,
+    "condition": "免费现有资源及安全余量",
+    "status": "PARTIAL",
+    "evidence": [
+      "artifacts/final-execution-20261023/model-download-v1/report.json",
+      "artifacts/final-execution-20261023/ircot-real-v2/summary.json"
+    ],
+    "blocker": "已执行CPU开发范围资源实测通过；完整正式矩阵耗时/索引资源仍须复核，因此正式资源门禁保持PARTIAL"
+  },
+  {
+    "id": 10,
+    "condition": "报告/日志/版本产物路径",
+    "status": "PASS",
+    "evidence": [
+      "docs/final-execution-20261023/FINAL_DELIVERY.md",
+      "configs/final-execution-20261023/SOURCE_INDEX.json"
+    ],
+    "blocker": "文件与失败原始日志保留；不替代其它门禁"
+  }
+]

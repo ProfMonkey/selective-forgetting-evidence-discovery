@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "affinity_cpus": 9,
+  "packages": {
+    "cryptography": "50.0.2",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0"
+  },
+  "source_hash": "25e54b55494cc9bcde3caa22e74c05032f970b189ae5f928768a6177a9222665",
+  "cgroup_memory_max": "8589934592",
+  "cgroup_cpu_max": "800000 100000",
+  "result_directory_bytes": 42358564
+}

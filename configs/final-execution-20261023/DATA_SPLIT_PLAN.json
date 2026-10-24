@@ -1,0 +1,63 @@
+{
+  "status": "ARITHMETIC_ONLY_NOT_ACTUAL_FAMILY_FEASIBILITY",
+  "ratios": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "ratio_scope": "global; structural OOD remains development 0",
+  "layers": [
+    {
+      "stratum": "structured_main",
+      "candidate_tasks": 640,
+      "target_tasks": [
+        422,
+        125,
+        93
+      ]
+    },
+    {
+      "stratum": "stress",
+      "candidate_tasks": 256,
+      "target_tasks": [
+        154,
+        51,
+        51
+      ]
+    },
+    {
+      "stratum": "structural_ood",
+      "candidate_tasks": 64,
+      "target_tasks": [
+        0,
+        16,
+        48
+      ]
+    },
+    {
+      "stratum": "natural_semireal",
+      "candidate_tasks": 120,
+      "target_tasks": [
+        72,
+        24,
+        24
+      ]
+    },
+    {
+      "stratum": "public_multihop",
+      "candidate_tasks": 120,
+      "target_tasks": [
+        72,
+        24,
+        24
+      ]
+    }
+  ],
+  "totals": [
+    720,
+    240,
+    240
+  ],
+  "actual_tasks": 0,
+  "actual_families": null
+}

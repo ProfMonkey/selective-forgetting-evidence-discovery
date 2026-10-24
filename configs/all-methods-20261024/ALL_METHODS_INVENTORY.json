@@ -1,0 +1,1748 @@
+[
+  {
+    "method": "adaptive_cache",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "AdaptiveMultiFactSpindleSearch",
+      "version": "0.2.0-multifact-adapter-1",
+      "bridge_priority": 0,
+      "schedule": 1,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0,
+        "schedule": 1,
+        "stop_rule": 0,
+        "patience": 8,
+        "min_opens": 12
+      },
+      "code_path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "code_sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+      "source_last_commit": "963f5bbcceb2df706ad5660432878c26fc12d81b",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "adaptive_entity8",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "AdaptiveMultiFactSpindleSearch",
+      "version": "0.2.0-multifact-adapter-1",
+      "bridge_priority": 0,
+      "stop_rule": 2,
+      "patience": 8,
+      "min_opens": 12,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0,
+        "schedule": 0,
+        "stop_rule": 2,
+        "patience": 8,
+        "min_opens": 12
+      },
+      "code_path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "code_sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+      "source_last_commit": "963f5bbcceb2df706ad5660432878c26fc12d81b",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "adaptive_nav4",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "AdaptiveMultiFactSpindleSearch",
+      "version": "0.2.0-multifact-adapter-1",
+      "bridge_priority": 0,
+      "stop_rule": 1,
+      "patience": 4,
+      "min_opens": 8,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0,
+        "schedule": 0,
+        "stop_rule": 1,
+        "patience": 4,
+        "min_opens": 8
+      },
+      "code_path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "code_sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+      "source_last_commit": "963f5bbcceb2df706ad5660432878c26fc12d81b",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "adaptive_nav8",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "AdaptiveMultiFactSpindleSearch",
+      "version": "0.2.0-multifact-adapter-1",
+      "bridge_priority": 0,
+      "stop_rule": 1,
+      "patience": 8,
+      "min_opens": 12,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0,
+        "schedule": 0,
+        "stop_rule": 1,
+        "patience": 8,
+        "min_opens": 12
+      },
+      "code_path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "code_sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+      "source_last_commit": "963f5bbcceb2df706ad5660432878c26fc12d81b",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "adaptive_novelty",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "AdaptiveMultiFactSpindleSearch",
+      "version": "0.2.0-multifact-adapter-1",
+      "bridge_priority": 0,
+      "schedule": 2,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0,
+        "schedule": 2,
+        "stop_rule": 0,
+        "patience": 8,
+        "min_opens": 12
+      },
+      "code_path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "code_sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+      "source_last_commit": "963f5bbcceb2df706ad5660432878c26fc12d81b",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "adaptive_original",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "AdaptiveMultiFactSpindleSearch",
+      "version": "0.2.0-multifact-adapter-1",
+      "bridge_priority": 0,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0,
+        "schedule": 0,
+        "stop_rule": 0,
+        "patience": 8,
+        "min_opens": 12
+      },
+      "code_path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+      "code_sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+      "source_last_commit": "963f5bbcceb2df706ad5660432878c26fc12d81b",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "association",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "association",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/association_expansion.py",
+      "code_sha256": "8a963182fd42686d0ea8b0f3f6ec5d1ee1ea40dd114573e247f7ad4b0e56a256",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "bfs_observed",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "bfs_observed",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/protocol_r3/baselines.py",
+      "code_sha256": "f98dabb1538326dc5f79466635701dfe7fbd790ad5e65dcc9d46c244099dfa0c",
+      "source_last_commit": "8970cfe3b57bd7a0dae6c15cdb4758516e36e795",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "bm25",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "LexicalSearch",
+      "version": "r3-baselines-1",
+      "fusion": false,
+      "rrf_constant": null,
+      "resolved_constructor_parameters": {
+        "fusion": false,
+        "page_size": 20,
+        "max_offset": 1000
+      },
+      "code_path": "src/evidence_platform/protocol_r3/baselines.py",
+      "code_sha256": "f98dabb1538326dc5f79466635701dfe7fbd790ad5e65dcc9d46c244099dfa0c",
+      "source_last_commit": "8970cfe3b57bd7a0dae6c15cdb4758516e36e795",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "direct",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "direct",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/direct_retrieval.py",
+      "code_sha256": "70e41a9370d41b2fe6c056b88575537e060af43631cd55b679c7fb55c2cc3050",
+      "source_last_commit": "037c14e78774d92bbe4976a8bd9e32a404051bc6",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "multisource_bfs",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "multisource_bfs",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/protocol_r3/baselines.py",
+      "code_sha256": "f98dabb1538326dc5f79466635701dfe7fbd790ad5e65dcc9d46c244099dfa0c",
+      "source_last_commit": "8970cfe3b57bd7a0dae6c15cdb4758516e36e795",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "paid_bfs_plus_yen1971",
+    "category": "published_classical_adapted_system_reference",
+    "implementation_identity": "explicit paid-BFS plus actual official NetworkX Yen",
+    "status": "PARTIAL_LIMITED_DOMAIN_REFERENCE",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 95,
+    "unavailable_cells": 65,
+    "configuration": {
+      "name": "paid_bfs_plus_yen1971",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "scripts/all_methods_yen_reference.py",
+      "code_sha256": "585c9f02a73e68dafa1713e2c2426ddfe9d17adafb30cbfa04402128013785c9",
+      "source_last_commit": "UNCOMMITTED_AT_EXECUTION_SEE_SOURCE_SHA256",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "system_reference",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/yen-reference-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "rank_best",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "rank_best",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/protocol_r3/baselines.py",
+      "code_sha256": "f98dabb1538326dc5f79466635701dfe7fbd790ad5e65dcc9d46c244099dfa0c",
+      "source_last_commit": "8970cfe3b57bd7a0dae6c15cdb4758516e36e795",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "recursive",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "recursive",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/recursive_association.py",
+      "code_sha256": "b01a687862e995e94cc16f70f1630b4a5a4905364161ad36ae3f0221000ab942",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "recursive_all_relations",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "RecursiveAssociationSearch",
+      "version": "0.1.0",
+      "relation_filter": 0,
+      "resolved_constructor_parameters": {
+        "recursive": 1,
+        "relation_filter": 0,
+        "seed_count": 2,
+        "page_size": 20,
+        "max_queries": 200,
+        "max_depth": 32,
+        "max_offset": 1000
+      },
+      "code_path": "src/evidence_platform/methods/recursive_association.py",
+      "code_sha256": "b01a687862e995e94cc16f70f1630b4a5a4905364161ad36ae3f0221000ab942",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "recursive_no_recursion",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "RecursiveAssociationSearch",
+      "version": "0.1.0",
+      "recursive": 0,
+      "resolved_constructor_parameters": {
+        "recursive": 0,
+        "relation_filter": 1,
+        "seed_count": 2,
+        "page_size": 20,
+        "max_queries": 200,
+        "max_depth": 32,
+        "max_offset": 1000
+      },
+      "code_path": "src/evidence_platform/methods/recursive_association.py",
+      "code_sha256": "b01a687862e995e94cc16f70f1630b4a5a4905364161ad36ae3f0221000ab942",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "rrf_public",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "LexicalSearch",
+      "version": "r3-baselines-1",
+      "fusion": true,
+      "rrf_constant": 60,
+      "resolved_constructor_parameters": {
+        "fusion": true,
+        "page_size": 20,
+        "max_offset": 1000
+      },
+      "code_path": "src/evidence_platform/protocol_r3/baselines.py",
+      "code_sha256": "f98dabb1538326dc5f79466635701dfe7fbd790ad5e65dcc9d46c244099dfa0c",
+      "source_last_commit": "8970cfe3b57bd7a0dae6c15cdb4758516e36e795",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "spindle",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_bridge1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "SpindleSearch",
+      "version": "0.1.0",
+      "bridge_priority": 1,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 1,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0
+      },
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_combined_v1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "spindle_combined_v1",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/diagnostic_spindle.py",
+      "code_sha256": "8be18a2ace9299ed3e1afe77469a31cc6974650532acab5c1770b3c23bca0c93",
+      "source_last_commit": "5ecd5f251ba979862dc3e05238a1b632150003cd",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_hub_v1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "spindle_hub_v1",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/diagnostic_spindle.py",
+      "code_sha256": "8be18a2ace9299ed3e1afe77469a31cc6974650532acab5c1770b3c23bca0c93",
+      "source_last_commit": "5ecd5f251ba979862dc3e05238a1b632150003cd",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/hub-paired-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_skip4",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "SpindleSearch",
+      "version": "0.1.0",
+      "bridge_priority": 0,
+      "blocked_open_ordinal": 4,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 4
+      },
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_skip8",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "SpindleSearch",
+      "version": "0.1.0",
+      "bridge_priority": 0,
+      "blocked_open_ordinal": 8,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 8
+      },
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_skip_first",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "spindle_skip_first",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_skip_first_bridge1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "SpindleSearch",
+      "version": "0.1.0",
+      "bridge_priority": 1,
+      "blocked_open_ordinal": 1,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 1,
+        "directional": 1,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 1
+      },
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_stop_v1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "spindle_stop_v1",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/diagnostic_spindle.py",
+      "code_sha256": "8be18a2ace9299ed3e1afe77469a31cc6974650532acab5c1770b3c23bca0c93",
+      "source_last_commit": "5ecd5f251ba979862dc3e05238a1b632150003cd",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_throttle_v1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "name": "spindle_throttle_v1",
+      "exact_existing_source_and_parameters": "see bound prior run manifest and original registered constructor; not newly tuned",
+      "code_path": "src/evidence_platform/methods/diagnostic_spindle.py",
+      "code_sha256": "8be18a2ace9299ed3e1afe77469a31cc6974650532acab5c1770b3c23bca0c93",
+      "source_last_commit": "5ecd5f251ba979862dc3e05238a1b632150003cd",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_undirected_bridge0",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "SpindleSearch",
+      "version": "0.1.0",
+      "bridge_priority": 0,
+      "directional": 0,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 0,
+        "directional": 0,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0
+      },
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "spindle_undirected_bridge1",
+    "category": "internal_or_general_control",
+    "implementation_identity": "actual versioned search implementation + common actual-submission assembler",
+    "status": "PASS_DEVELOPMENT_FUNCTIONAL_ONLY",
+    "formal_status": "BLOCKED_GLOBAL_CONFIRMATION",
+    "planned_cells": 160,
+    "executed_cells": 155,
+    "unavailable_cells": 5,
+    "configuration": {
+      "class": "SpindleSearch",
+      "version": "0.1.0",
+      "bridge_priority": 1,
+      "directional": 0,
+      "resolved_constructor_parameters": {
+        "bridge_priority": 1,
+        "directional": 0,
+        "fairness_interval": 4,
+        "page_size": 20,
+        "max_queries": 1000,
+        "max_depth": 32,
+        "max_offset": 1000,
+        "blocked_open_ordinal": 0
+      },
+      "code_path": "src/evidence_platform/methods/spindle.py",
+      "code_sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c",
+      "source_last_commit": "ec2774b0c865a88c4def52a978ae8d76650e560d",
+      "model": null,
+      "prompt": null,
+      "tokenizer": null,
+      "temperature": null,
+      "information_tier": "L",
+      "online_K": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "seeds": [
+        0
+      ],
+      "deterministic_repeats": 1,
+      "random_repeats": "NOT_APPLICABLE_IMPLEMENTATIONS_DETERMINISTIC",
+      "index_sha256": "9b613b4b03a92932b86eb8cc98410fa11904686c2306bd37b4535043ecd1f38c",
+      "preprocessing": "shared SQLite FTS5, no method graph/labels before paid body",
+      "effective_query_cap": 200,
+      "phase_seconds": 120,
+      "larger_N": "DEFERRED",
+      "comparison": "search_mechanism",
+      "formal_admission": false
+    },
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1"
+    ],
+    "limitation": "historical source IDs labelled vs new opaque; audited policies do not branch on task_id; timing not cache-isolated; no untouched independent validation"
+  },
+  {
+    "method": "IRCoT",
+    "category": "external_paper_or_preprint",
+    "paper": "https://aclanthology.org/2023.acl-long.557/",
+    "venue": "ACL2023",
+    "official_repository": "StonyBrookNLP/ircot",
+    "commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+    "license": "Apache-2.0",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "torch/transformers and real FLAN checkpoint absent. Historical CPU base adaptation is not current native large/ES reproduction; previous actual exit1 preserved.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "MDR",
+    "category": "external_paper_or_preprint",
+    "paper": "https://openreview.net/forum?id=EMHoBG0avc1",
+    "venue": "ICLR2021",
+    "official_repository": "facebookresearch/multihop_dense_retrieval",
+    "commit": "62eb2427e36a648a927c6e39bb4c748796f7b366",
+    "license": "CC-BY-NC-4.0",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "trained query/doc checkpoints, embedding index and runtime unavailable; no sparse proxy advertised as dense model.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "EfficientRAG",
+    "category": "external_paper_or_preprint",
+    "paper": "https://aclanthology.org/2024.emnlp-main.199/",
+    "venue": "EMNLP2024",
+    "official_repository": "NIL-zhuang/EfficientRAG-official",
+    "commit": "47c38cf88a35a18aa3f1864836acd5cffb314992",
+    "license": "MIT",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "README re-read: Contriever and DeBERTa base plus trained Labeler/Filter checkpoints, PyTorch. Synthesized training data release is not release of trained task checkpoints. No inference model fabricated.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "HippoRAG2",
+    "category": "external_paper_or_preprint",
+    "paper": "https://proceedings.mlr.press/v267/gutierrez25a.html",
+    "venue": "ICML2025",
+    "official_repository": "OSU-NLP-Group/HippoRAG",
+    "commit": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+    "license": "MIT",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "actual implementation and pyproject read; torch2.5.1/transformers4.45.2/igraph unavailable. LLM+embedding and full-corpus graph are S, not free L information. No paid endpoints or large model download.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "Baleen",
+    "category": "external_paper_or_preprint",
+    "paper": "https://proceedings.nips.cc/paper_files/paper/2021/hash/e8b1cbd05f6e6a358a81dee52493dd06-Abstract.html",
+    "venue": "NeurIPS2021",
+    "official_repository": "stanford-futuredata/Baleen",
+    "commit": "936c50540ce92d307a5d612c745fc046575285fa",
+    "license": "MIT",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "official README re-read; ColBERT and large checkpoints/index absent; no compression heuristic passed off as trained system.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "BFR",
+    "category": "external_paper_or_preprint",
+    "paper": "https://arxiv.org/abs/2610.09348",
+    "venue": "2026 preprint",
+    "official_repository": "LYF199903/BFR-An-Agent-Memory-Framework-for-Evidence-Reconstruction",
+    "commit": "b55139dc1e4ea0e8aa817992af74d11955ecbfa8",
+    "license": "MIT",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "author fallback toy success is historical only; full memory concept/lookup scans violate L if uncharged; no native full-S certified source ledger. Not established published venue.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "EPGM",
+    "category": "external_paper_or_preprint",
+    "paper": "https://arxiv.org/abs/2609.25913",
+    "venue": "2026 preprint",
+    "official_repository": "xiaoqi-7/GraphMemory",
+    "commit": "df29287116fa1565b3fd6b485022cd6090dc0b27",
+    "license": "UNVERIFIED_LICENSE",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "license not cleared, ISETrace/model/trained R-GCN conditions unresolved; source-span Token budget not record K. No source redistribution.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "AIR",
+    "category": "external_paper_or_preprint",
+    "paper": "https://aclanthology.org/2020.acl-main.414/",
+    "venue": "ACL2020",
+    "official_repository": "vikas95/AIR-retriever",
+    "commit": "114740b26c8a6da96c2e693d4587ca893d29fb14",
+    "license": "UNVERIFIED_LICENSE",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "official source inspected last turn, license unresolved and real GloVe100d/NLTK resources unavailable; no fake embeddings.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "Yadav_joint_2021",
+    "category": "external_paper_or_preprint",
+    "paper": "https://aclanthology.org/2021.naacl-main.363/",
+    "venue": "NAACL2021",
+    "official_repository": null,
+    "commit": null,
+    "license": "UNVERIFIED",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "paper verified: joint evidence clusters plus trained RoBERTa. Unique official repo/license/checkpoint not established; do not conflate AIR2020.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "PullNet",
+    "category": "external_paper_or_preprint",
+    "paper": "https://aclanthology.org/D19-1242/",
+    "venue": "EMNLP-IJCNLP2019",
+    "official_repository": null,
+    "commit": null,
+    "license": "UNVERIFIED",
+    "status": "BLOCKED",
+    "runtime_status": "NOT_RUN_THIS_ROUND",
+    "formal_status": "BLOCKED",
+    "reason": "paper verified: learned graph CNN expansion and answer extraction. Author code/checkpoint not uniquely resolved. Guessed language/pullnet path returned404; no confirmed implementation in inspected tree. Not a claim no code exists anywhere.",
+    "minimum_unblocking": "resolve listed source/runtime/weight conditions; preserve native mechanism; publish explicit L/D/S and record-K mapping; actual paired development verification before admission",
+    "evidence": [
+      "evidence/all-methods-20261024/BASELINE_FIXED_SOURCES.json",
+      "evidence/all-methods-20261024/EXTERNAL_MORE.json",
+      "docs/formal-preparation/BASELINE_LITERATURE_AND_ADMISSION.md",
+      "evidence/all-methods-20261024/CURRENT_RUNTIME_PREFLIGHT.json"
+    ]
+  },
+  {
+    "method": "bidirectional_uniform_control",
+    "category": "discussed_candidate_not_implemented",
+    "status": "NOT_IMPLEMENTED",
+    "formal_status": "NOT_RUN",
+    "reason": "abstract direction in010, not an actual registered implementation; multisource BFS is not relabelled bidirectional uniform, RRF is not relabelled MMR"
+  },
+  {
+    "method": "diversity_constrained_control",
+    "category": "discussed_candidate_not_implemented",
+    "status": "NOT_IMPLEMENTED",
+    "formal_status": "NOT_RUN",
+    "reason": "abstract direction in010, not an actual registered implementation; multisource BFS is not relabelled bidirectional uniform, RRF is not relabelled MMR"
+  },
+  {
+    "method": "DummySearchMethod",
+    "category": "interface_test_only",
+    "status": "INCOMPATIBLE_RESEARCH_BASELINE",
+    "formal_status": "NOT_ADMITTED",
+    "reason": "test client/stub explicitly excluded; not evidence of method performance"
+  },
+  {
+    "method": "TailAcceptanceStub",
+    "category": "interface_test_only",
+    "status": "INCOMPATIBLE_RESEARCH_BASELINE",
+    "formal_status": "NOT_ADMITTED",
+    "reason": "test client/stub explicitly excluded; not evidence of method performance"
+  },
+  {
+    "method": "interface_recursive_client_not_formal_baseline",
+    "category": "interface_test_only",
+    "status": "INCOMPATIBLE_RESEARCH_BASELINE",
+    "formal_status": "NOT_ADMITTED",
+    "reason": "test client/stub explicitly excluded; not evidence of method performance"
+  }
+]

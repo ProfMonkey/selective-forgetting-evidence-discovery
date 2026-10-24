@@ -1,0 +1,52 @@
+[
+  {
+    "rule_id": "D01-R12",
+    "source": "014 P090—095；015 P018—020/P031—033；016-r3 §5.8/§6",
+    "implementation": "claims.judged_state；pipeline.execute；evaluation.support_state/oracle.entails",
+    "tests": [
+      "tests/r3/test_followup_rules.py::RemainingClaimsTests::test_R12_unproved_conjunct_is_not_refutation",
+      "tests/r3/test_followup_rules.py::RemainingClaimsTests::test_R12_explicit_negative_and_conflict"
+    ],
+    "command": "python scripts/development_checks.py unit --output artifacts/NEW-DIR/tests.txt",
+    "actual_evidence": "artifacts/p0-p1-followup-20261023/targeted-delivery.txt",
+    "test_scope_status": "PASS",
+    "overall_rule_status": "PARTIAL",
+    "boundary": "原子显式正反/冲突、合取正向可核验；完整合取反驳映射及区间量词未定",
+    "approval": "original D01=B retained; package DRAFT_PENDING_FORMAL_APPROVAL"
+  },
+  {
+    "rule_id": "D01-R13",
+    "source": "014 P096—101；015 P063；016-r3 §6与D06",
+    "implementation": "claims.check_interpretation/diagnose_interpretations；pipeline.execute",
+    "tests": [
+      "tests/r3/test_followup_rules.py::RemainingClaimsTests::test_R13_per_interpretation_no_best_of",
+      "tests/r3/test_followup_rules.py::RemainingClaimsTests::test_R13_public_selection_fixed_and_unknown",
+      "tests/r3/test_followup_rules.py::RemainingClaimsTests::test_pipeline_does_not_merge_ambiguity_unknown_negative"
+    ],
+    "command": "python scripts/development_checks.py unit --output artifacts/NEW-DIR/tests.txt",
+    "actual_evidence": "artifacts/p0-p1-followup-20261023/targeted-delivery.txt",
+    "test_scope_status": "PASS",
+    "overall_rule_status": "PARTIAL",
+    "boundary": "显式解释集合/条件诊断/公开预选/未知门禁通过；自然语言合理解释集合未生成",
+    "approval": "original D01=B retained; package DRAFT_PENDING_FORMAL_APPROVAL"
+  },
+  {
+    "rule_id": "D01-R16",
+    "source": "014 P114—119；015 P024—026/P034—036；016-r3 §4/§7",
+    "implementation": "summary_receipts.SummaryRegistry；receipts.bind_receipts/verify_submission",
+    "tests": [
+      "tests/r3/test_followup_rules.py::SummaryChainTests::test_R16_summary_exact_quote_with_multiple_origins",
+      "tests/r3/test_followup_rules.py::SummaryChainTests::test_R16_missing_or_self_approved_certificate",
+      "tests/r3/test_followup_rules.py::SummaryChainTests::test_R16_partial_summary_does_not_certify_unseen_fact",
+      "tests/r3/test_followup_rules.py::SummaryChainTests::test_R16_origin_changed_span_or_conflicting_polarity",
+      "tests/r3/test_followup_rules.py::SummaryChainTests::test_R16_negative_quote_not_positive_entailment",
+      "tests/r3/test_followup_rules.py::SummaryChainTests::test_R16_general_semantic_derivation_unjudged"
+    ],
+    "command": "python scripts/development_checks.py unit --output artifacts/NEW-DIR/tests.txt",
+    "actual_evidence": "artifacts/p0-p1-followup-20261023/targeted-delivery.txt",
+    "test_scope_status": "PASS",
+    "overall_rule_status": "PARTIAL",
+    "boundary": "有独立预置hash的结构化逐字摘要来源链通过；任意自然语言蕴含/多步语义派生仍未实现",
+    "approval": "original D01=B retained; package DRAFT_PENDING_FORMAL_APPROVAL"
+  }
+]

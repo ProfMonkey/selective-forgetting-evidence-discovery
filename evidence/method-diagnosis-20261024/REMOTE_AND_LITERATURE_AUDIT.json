@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-10-23T16:49:34.900Z",
+  "repo": "ProfMonkey/selective-forgetting-evidence-discovery",
+  "external_baselines": {
+    "air0": {
+      "repo": "vikas95/AIR-retriever",
+      "license": null
+    },
+    "air1": {
+      "commit": "114740b26c8a6da96c2e693d4587ca893d29fb14"
+    },
+    "nx-commit-tag": {
+      "tag": "networkx-3.5",
+      "commit": "4fa222d2fb157e1b7f8c753c9f92e5907d1ddeb4"
+    },
+    "ircot": {
+      "actual_read_length": 15624,
+      "source": "StonyBrookNLP/ircot@3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+      "native_runtime_this_round": false
+    },
+    "mdr": {
+      "actual_read_length": 9886,
+      "source": "facebookresearch/multihop_dense_retrieval@62eb2427e36a648a927c6e39bb4c748796f7b366",
+      "native_runtime_this_round": false
+    }
+  },
+  "branches?per_page=100": [
+    {
+      "name": "docs/project-navigation-20261020",
+      "sha": "ec71454d4cb6fd408c6db0ef427350963db001c2"
+    },
+    {
+      "name": "docs/unified-research-contract-v1",
+      "sha": "cacaeab2632e3a5849a9677eca0635564785cabd"
+    },
+    {
+      "name": "freeze/platform-v0.2.4-20261020",
+      "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+    },
+    {
+      "name": "main",
+      "sha": "986e310f2d0f47377143345dc457e5f29160ad97"
+    },
+    {
+      "name": "work/baseline-spec-v0-1",
+      "sha": "7c77dce73f9d440eace8e7618123bfd38f51fbdd"
+    },
+    {
+      "name": "work/evaluation-contract-v0-2-5",
+      "sha": "dc4df958ab29da26a596ecaa32e1b400b00f69d5"
+    },
+    {
+      "name": "work/platform-foundation-v0-1",
+      "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+    },
+    {
+      "name": "work/research-cycle-v0-1",
+      "sha": "80a472dfcb8414b467ef554e8c11dd1ade70241e"
+    },
+    {
+      "name": "work/spindle-diagnostic-v0-1",
+      "sha": "0aaef1889cbd6486c372eefa93bea9aec937bbdc"
+    },
+    {
+      "name": "work/trace-diagnosis-v0-1",
+      "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7"
+    }
+  ],
+  "pulls?state=open&per_page=100": [
+    {
+      "number": 7,
+      "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7"
+    },
+    {
+      "number": 6,
+      "sha": "0aaef1889cbd6486c372eefa93bea9aec937bbdc"
+    },
+    {
+      "number": 5,
+      "sha": "80a472dfcb8414b467ef554e8c11dd1ade70241e"
+    },
+    {
+      "number": 4,
+      "sha": "7c77dce73f9d440eace8e7618123bfd38f51fbdd"
+    },
+    {
+      "number": 3,
+      "sha": "dc4df958ab29da26a596ecaa32e1b400b00f69d5"
+    },
+    {
+      "number": 2,
+      "sha": "cacaeab2632e3a5849a9677eca0635564785cabd"
+    },
+    {
+      "number": 1,
+      "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+    }
+  ],
+  "actions/runs?per_page=1": [
+    {
+      "id": 39528649491,
+      "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7",
+      "conclusion": "failure"
+    }
+  ]
+}

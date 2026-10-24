@@ -1,0 +1,12 @@
+{
+  "experiment_id": "controlled_noise_interface_acceptance",
+  "dataset_scales": [1000, 10000, 100000],
+  "open_budgets": [2, 10],
+  "seeds": [20261020],
+  "task_split": "heldout_test",
+  "dataset_mode": "controlled_noise",
+  "dataset_purpose": "interface_acceptance",
+  "method_name": "DummySearchMethod",
+  "method_version": "1.0.0",
+  "method_parameters": {}
+}

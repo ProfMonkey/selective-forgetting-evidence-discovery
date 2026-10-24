@@ -1,0 +1,1776 @@
+{
+  "schema": "ai-annotation-audit-v2",
+  "date": "2026-10-23",
+  "reviewer_type": "AI_single_session_not_independent_human",
+  "inputs": [
+    "关联证据发现_真实独立标注工作包_含Gminus指引_20261023.zip",
+    "关联证据发现_Gminus本轮代码配置日志_20261023.zip",
+    "关联证据发现_Gminus落实与剩余门禁_20261023.md"
+  ],
+  "n_items": 21,
+  "structured": 20,
+  "natural_summary": 1,
+  "human_initial_reviews_per_packet": 0,
+  "human_adjudications_per_packet": 0,
+  "human_summary_verifications_per_packet": 0,
+  "packet_integrity": {
+    "manifest_file_hashes_verified": 8,
+    "v2_manifest_file_hashes_verified": 10,
+    "item_hashes_valid": 21,
+    "A_B_identical_items_different_order": true,
+    "all_source_text_hashes_match": true
+  },
+  "independent_test": {
+    "command": "PYTHONPATH=src python -m pytest tests/r3/test_gminus_interval.py tests/r3/test_p0_public_pipeline.py -q",
+    "result": "24 tests + 29 subtests passed",
+    "full_suite_attempt": "timed out after progress approximately 56%; not independently certified",
+    "provided_suite_claim": "uploaded report indicates 332 passed; not independently repeated"
+  },
+  "key_corrected_previous_claims": [
+    "dev-05 的 explicit_goal_fields 实际有两个，不是缺失第二子目标",
+    "dev-11 不是同一事实的相邻区间可拼接；A→X 和 X→B 没有共同有效时点",
+    "R16 原摘要的明确作者归属仍不宜无条件标为 ENTailed，仅有语境支持"
+  ],
+  "needs_before_formal_use": [
+    "公开冻结关系类型授权字典与规则hash",
+    "逐目标显式quantifier和时间语义",
+    "独立真人标注或用户正式变更协议",
+    "自然文本来源许可证/事实标注/直接蕴含证据",
+    "新独立任务家族和真值审计"
+  ],
+  "entries": [
+    {
+      "task_id_auditor_only": "dev-00",
+      "blind_id": "blind-e53dc85463f5fc5e",
+      "item_hash": "68bc586689ef61c03f61bb1f3a6a88c6f4859899f29404e2d36abc1379b57bab",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t00A rel00 t00B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t00A",
+          "relation": "rel00",
+          "object": "t00B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "439516731494540e64017034",
+          "source_sha256": "8146a1ea7a9d1a15b54c4ab8e3eafeb106c6b2f743e71fd066248a9bc8dc3ff4",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t00B",
+              "polarity": 1,
+              "relation": "rel00",
+              "start": 0,
+              "subject": "t00A",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "直接同型正向候选",
+      "ai_preliminary_status": "DIRECT_CANDIDATE",
+      "ai_reason": "单条正向记录与目标实体、关系、方向、时间和情境一致；需要按可信来源与预算核验；不涉及多解释自然语言。",
+      "limits": "无必要传递；不代表方法实际已打开或提交。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-01",
+      "blind_id": "blind-46d0da90234d9fec",
+      "item_hash": "dd88f4f4fbf108d18782e8792189439977732832f94f5a0c0e6a04a2bba2365c",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t01A rel01 t01B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t01A",
+          "relation": "rel01",
+          "object": "t01B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "7aeb5d0bc044505027e92453",
+          "source_sha256": "1f2772b269313bfb425ec4679484da79095533dd53359224d6b56f10cc4e45ba",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t01X",
+              "polarity": 1,
+              "relation": "rel01",
+              "start": 0,
+              "subject": "t01A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "cccf5f7d185efbdb666733b3",
+          "source_sha256": "b316baca1a2a3e498b2f2183c3d05e483dc3c5049edfd74e0b56f11a5fc87550",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t01B",
+              "polarity": 1,
+              "relation": "rel01",
+              "start": 0,
+              "subject": "t01X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "两跳候选",
+      "ai_preliminary_status": "CONDITIONAL_TRANSITIVITY",
+      "ai_reason": "A→X、X→B；只有 rel01 被规则授权传递且时间/来源符合时才证明 A→B。",
+      "limits": "不能仅凭图路径自动判支持。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-02",
+      "blind_id": "blind-6ad378b17995a773",
+      "item_hash": "25f88be43823ff41e61d29e1ea23e3b80969f4a6287c1479d2d9253b7daedff7",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t02A rel02 t02B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t02A",
+          "relation": "rel02",
+          "object": "t02B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "16a4803977926fa477cb96c5",
+          "source_sha256": "2fa3e37957efd8c51194080952aa5ac3b3bb154accb540f9bd007cc5b45eb156",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H2",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H1",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "4c48b29632a64513455e8028",
+          "source_sha256": "e48c1b30db41cf77fcdc6b3330df62153f04ba8c83d1500b8c54f3652e156518",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H6",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H5",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "4fdae4ffc752175450fc5100",
+          "source_sha256": "2cb7c60d2081517e6b5ce43650b81a456a758d97786617423340b3efb4ea2e44",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H4",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H3",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "5183323bf90125ca129b6679",
+          "source_sha256": "d370de1520a15e8d8eebfb442ec5a7b92ea5fc44d4218ede7915e2deffd15755",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H5",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H4",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "72e60958d27d388035cfd274",
+          "source_sha256": "bdc46c73aba5aa23edf9f766be73bb95d97c0902893171af2fb2f5c9542bdbf9",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02B",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H6",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "7ff44f5a4e5ba0d229714b09",
+          "source_sha256": "ef080f3b323184d3dd85a56926eb9bb0736732e215d040129b90afb6d1b3fbfa",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H1",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H0",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "b582eea770f135815cc18e1b",
+          "source_sha256": "170b7b243ffcebe58d08d945dc1a3f23a2acb038747657ab6407fbc68d3379c7",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H0",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "e193a04f7b4c5f522ca9f7b9",
+          "source_sha256": "87c469931dae0072df5cc7fe1a58aba56f6acf7a2d0e143bf29a441cffb8e076",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t02H3",
+              "polarity": 1,
+              "relation": "rel02",
+              "start": 0,
+              "subject": "t02H2",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "八跳长链候选",
+      "ai_preliminary_status": "CONDITIONAL_LONG_CHAIN",
+      "ai_reason": "A→H0→H1→H2→H3→H4→H5→H6→B；每条来源独立、方向一致，但必须有 rel02 传递授权和完整时点交集。",
+      "limits": "运行预算、深度限制可能阻止方法找到，但不必然改变真值。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-03",
+      "blind_id": "blind-269b2216d876f6f8",
+      "item_hash": "415ad108ea4487d2c72127c48d57efb3f1a6923b0856aded93e9694d5839b310",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t03A rel03 t03B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t03A",
+          "relation": "rel03",
+          "object": "t03B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "46ca871034d4f01c3fb89e07",
+          "source_sha256": "82aa79d3759fdb2de953fef00aab2dd3195935aab2d4b44540375133d934e221",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t03B",
+              "polarity": 1,
+              "relation": "rel03",
+              "start": 0,
+              "subject": "t03Y",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "d8f72498bafda6040b548671",
+          "source_sha256": "f50d93100cf81f71ad3e2419ea88f37dbaf6732e0be33aafe25e0e9e720dbd9c",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t03X",
+              "polarity": 1,
+              "relation": "rel03",
+              "start": 0,
+              "subject": "t03A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "fb426b11623790172ad58e44",
+          "source_sha256": "073bf6f9f267a43b6e91bac8dd27017e0696515ed55a4dc5622b6511ba59d68f",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t03Y",
+              "polarity": 1,
+              "relation": "rel03",
+              "start": 0,
+              "subject": "t03A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "fd2cd308b466d4d672e147c6",
+          "source_sha256": "d19e8edd6a2592cc6a372dcba9c2cc0985243b5ff9d6aedbca1d51b110f94739",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t03B",
+              "polarity": 1,
+              "relation": "rel03",
+              "start": 0,
+              "subject": "t03X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "两条候选路径",
+      "ai_preliminary_status": "CONDITIONAL_TWO_ROUTES",
+      "ai_reason": "A→X→B 与 A→Y→B，两套不同事实前提；rel03 传递获授权时分别验证包含关系最小性。",
+      "limits": "同一事实有不同来源不自动增加路线，本例中路线事实本身不同。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-04",
+      "blind_id": "blind-8117ee3495a0af6c",
+      "item_hash": "2a308023010c9560bafa0d57c21850d62e4c9f33f0903058a9b056cc16df47b8",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t04A rel04 t04B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t04A",
+          "relation": "rel04",
+          "object": "t04B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "59cedbb29c64a656a8f11454",
+          "source_sha256": "33449a67b885fb5154f55fdcee06da113f59781c068f7358320f755cb52005c4",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t04B",
+              "polarity": 1,
+              "relation": "rel04",
+              "start": 0,
+              "subject": "t04P",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "69cc8c155ad719719a9aea88",
+          "source_sha256": "ca3792a34d1a1ca37bb47f4b7ff430291b55e3ac999f019b6bace8199f9c35b5",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t04P",
+              "polarity": 1,
+              "relation": "rel04",
+              "start": 0,
+              "subject": "t04X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "b7d0ddb79974341baae0fe19",
+          "source_sha256": "1c72f213b0ca13d3b22619e7b3ad741208f1f9083d6e81b9a505d2288bba9f27",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t04X",
+              "polarity": 1,
+              "relation": "rel04",
+              "start": 0,
+              "subject": "t04A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "d33a9fccd792e3a9d43d9b4c",
+          "source_sha256": "1b1abf035c56d19a6385f76f34a4fe47c6c4be366de68e19eea67d190458a216",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t04Y",
+              "polarity": 1,
+              "relation": "rel04",
+              "start": 0,
+              "subject": "t04X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "ef22bb175c4b60333a89c57d",
+          "source_sha256": "df2a433a4f2084a1c4c363d992d7d6bcf5a6ba7e15a777c5f95e1b3131e3fd33",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t04B",
+              "polarity": 1,
+              "relation": "rel04",
+              "start": 0,
+              "subject": "t04Y",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "共享前缀两分支",
+      "ai_preliminary_status": "CONDITIONAL_SHARED_PREFIX",
+      "ai_reason": "A→X→P→B 与 A→X→Y→B，存在共享事实 A→X；若 rel04 可传递则两套事实最小路线候选。",
+      "limits": "不可将共享前缀按两套重复增加事实覆盖。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-05",
+      "blind_id": "blind-07dd556ae2f73829",
+      "item_hash": "bd51549530fc94b69912f2a5c1514e9dc16ab0f69bf37861cd6f068764a1d691",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t05A rel05 t05B and t05A rel05 t05D",
+      "explicit_goal_fields": [
+        {
+          "subject": "t05A",
+          "relation": "rel05",
+          "object": "t05B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        },
+        {
+          "subject": "t05A",
+          "relation": "rel05",
+          "object": "t05D",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "2b3003da2b0a9bf94c40597b",
+          "source_sha256": "ca4f694721592eab2d73c1c86a3221c4b92aa2fc052ac58754c99c34cf61643e",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t05X",
+              "polarity": 1,
+              "relation": "rel05",
+              "start": 0,
+              "subject": "t05A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "ae1b67a436ab3ad6e45601f6",
+          "source_sha256": "4e405fb0e88b6891677de524bc6aee91d6204b31154f9933139bd19a8395c505",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t05D",
+              "polarity": 1,
+              "relation": "rel05",
+              "start": 0,
+              "subject": "t05X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "f15ad01a10a654372524c1a6",
+          "source_sha256": "54d027207fc00004d10b411387eb0056db17c0ce1d665ac571ed85292e213704",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t05B",
+              "polarity": 1,
+              "relation": "rel05",
+              "start": 0,
+              "subject": "t05X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "双子目标合取",
+      "ai_preliminary_status": "CONJUNCTION_TWO_GOALS",
+      "ai_reason": "原文要求 A→B 且 A→D；核查实际 explicit_goal_fields **已经包含两个目标**，来源为 A→X、X→B、X→D。若 rel05 可传递，须同时证明两个子目标。",
+      "limits": "之前 AI 审查报告误写为缺少第二目标字段；本轮已更正。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-06",
+      "blind_id": "blind-d661384f1a033937",
+      "item_hash": "11d221b278baee9cd199d8ff87a9f644bf28ca0f4ad8b923af7474d6e2a2957f",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t06A rel06 t06B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t06A",
+          "relation": "rel06",
+          "object": "t06B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "24537acb923c3eb14c46c366",
+          "source_sha256": "5f11f7059aeb3133f5c155e0b8868f38797e175d4617de588a221eff6244b18b",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t06B",
+              "polarity": 1,
+              "relation": "rel06",
+              "start": 0,
+              "subject": "t06X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "4aa0bd9d25aa16795592fe6c",
+          "source_sha256": "d7b14c9754c7fb8e2f8edbc7803ee4b9e0343487c74114717a08a4a63cd535f1",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t06P",
+              "polarity": 1,
+              "relation": "alias",
+              "start": 0,
+              "subject": "t06A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "f7b129dec2b0c6b9154812cc",
+          "source_sha256": "7bea47730dfe44c14e4bd893947cdfcbc1bf44e1d90ab6e97d7f0dca6dded469",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t06X",
+              "polarity": 1,
+              "relation": "rel06",
+              "start": 0,
+              "subject": "t06P",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "必要别名+两跳",
+      "ai_preliminary_status": "CONDITIONAL_ALIAS",
+      "ai_reason": "有 A alias P、P→X、X→B；需 alias 双向/映射、rel06 传递授权，且别名前提须进入路线与来源链。",
+      "limits": "同名或相似名不能替代显式 alias。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-07",
+      "blind_id": "blind-517e1ec5652e72aa",
+      "item_hash": "81972eafbd7848ae04ea3f90d59d779c89c8aacdd7a79dfacbb84d6a5db03dd3",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t07A rel07 t07B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t07A",
+          "relation": "rel07",
+          "object": "t07B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "9c63bb4c8594327c5c539d1d",
+          "source_sha256": "abf1f2247e2e3a83c13ae46e36289cfcd3289e3b2a8632a50e1cb9aa2095ad7c",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t07X",
+              "polarity": 1,
+              "relation": "rel07",
+              "start": 0,
+              "subject": "t07A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "cd64e6afdb8f7b11cc543651",
+          "source_sha256": "7c5c063dc579e28d66a6085efcdfd3bbfb6475a851a904a1393b3a691e7fb7a1",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t07P",
+              "polarity": 1,
+              "relation": "navigate",
+              "start": 0,
+              "subject": "t07A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "ec0ff03ec9595c518c8c1913",
+          "source_sha256": "3d8252d05a0bae8aefa4e3a25e03631f719522c6d6842756e8f295775628a315",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t07B",
+              "polarity": 1,
+              "relation": "rel07",
+              "start": 0,
+              "subject": "t07X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "两跳与异型干扰",
+      "ai_preliminary_status": "CONDITIONAL_TYPED_RELATION",
+      "ai_reason": "有 A→X→B 的 rel07 链，以及 A navigate P；必须禁止 navigate 自动转换为 rel07/link。",
+      "limits": "只有 rel07 明确传递时才可推出目标。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-08",
+      "blind_id": "blind-06aaee6bc8a66809",
+      "item_hash": "4d8260560e0084450c1c51f852b05349f78260b4d0b885e3c60e0d1e21b5cc13",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t08A rel08 t08B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t08A",
+          "relation": "rel08",
+          "object": "t08B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "72fee7b44d0b83bdce5425a8",
+          "source_sha256": "7e23e2ee7ec50c210eca0ce28b40efca064ff3ec522f409c4feca9816426dcb5",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t08X",
+              "polarity": 1,
+              "relation": "rel08",
+              "start": 0,
+              "subject": "t08A",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "展示来源不足",
+      "ai_preliminary_status": "NO_SHOWN_POSITIVE_SUPPORT",
+      "ai_reason": "展示 A→X，但没有 X→B 或 A→B；无法从当前包内正事实得到目标；不能因此判全库负例。",
+      "limits": "应为“当前包内支持未建立”，不是 REFUTE_ONLY。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-09",
+      "blind_id": "blind-0bc0403f396674f7",
+      "item_hash": "d0eb9ac3d46d0c46ecf38769c92db421b604d1987067c8ccdbb8ee2c8a4e0882",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t09A rel09 t09B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t09A",
+          "relation": "rel09",
+          "object": "t09B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "f13d9d4ecdb75b1f665fb4f4",
+          "source_sha256": "b1e369c9247f1e13f5347b8e80d6fe9cf64e587b152b180b36cfc05fadaa682f",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t09X",
+              "polarity": 1,
+              "relation": "rel09",
+              "start": 0,
+              "subject": "t09B",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "faf6dbcaced7faa487b5e827",
+          "source_sha256": "f46c6a1c8cb56ddccb09b170659fd87f112c88ad070c1f27073a6de1cc695b81",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t09A",
+              "polarity": 1,
+              "relation": "rel09",
+              "start": 0,
+              "subject": "t09X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "逆向链不匹配",
+      "ai_preliminary_status": "REVERSE_DIRECTION_ONLY",
+      "ai_reason": "展示 B→X→A，不是 A→B；除非存在明确可用的逆关系规则，否则不能反向使用。",
+      "limits": "若有逆关系转换需检查导出的 relation_type 是否匹配目标。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-10",
+      "blind_id": "blind-71d1391cce9b9b18",
+      "item_hash": "5c068277d3d6de1f9d6ec9aca2febb8b66800c0e8ad2f4135563441b452a56fd",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t10A rel10 t10B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t10A",
+          "relation": "rel10",
+          "object": "t10B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "611d3ac9dd658d3279bd17a0",
+          "source_sha256": "07928dcf32bbaa9e49b9f9e7917ab2eaaf9cd59b1233259eca43f4cebde8559a",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t10X",
+              "polarity": 1,
+              "relation": "employment",
+              "start": 0,
+              "subject": "t10A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "98cdc84908f2bd67beb244e3",
+          "source_sha256": "24656173c59150e232785094c61337f6145c415ab3ecb4aadea8df45b8e7c633",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t10B",
+              "polarity": 1,
+              "relation": "project",
+              "start": 0,
+              "subject": "t10X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "类型转换未声明",
+      "ai_preliminary_status": "TYPE_MISMATCH",
+      "ai_reason": "A employment X、X project B，目标却为 A rel10 B；来源中缺少相关类型转换的显式授权。",
+      "limits": "不能因经过同一中间实体而认定任职关系等价。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-11",
+      "blind_id": "blind-ca0a6121e757d654",
+      "item_hash": "b166403c02791ea158396d2d8fd65c972a6f479be9110357949c634746e1e12a",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t11A rel11 t11B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t11A",
+          "relation": "rel11",
+          "object": "t11B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "dd9c37bb5d73aa44e9b55ed3",
+          "source_sha256": "eb9d949a5aa835f253ae1e1d49c72d18913ad8b5d64d89076561c37dfd139044",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 50,
+              "object": "t11X",
+              "polarity": 1,
+              "relation": "rel11",
+              "start": 0,
+              "subject": "t11A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "e24357eb3e92d6658981c444",
+          "source_sha256": "12024c3b27b1d0686fc9ad332cffbb4eee45825cb59021b6846dd5913b99659c",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t11B",
+              "polarity": 1,
+              "relation": "rel11",
+              "start": 50,
+              "subject": "t11X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "错位时间两跳",
+      "ai_preliminary_status": "NO_COMMON_TIME_FOR_COMPOSITION",
+      "ai_reason": "A→X 在 [0,50)，X→B 在 [50,100)；两跳**没有共同有效时刻**，普通关系传递在任意时点都不成立。",
+      "limits": "这是不同关系链前提的时间错位，不等于“同一事实相邻两段覆盖可拼接”；之前把它称为相邻覆盖候选的描述需纠正。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-12",
+      "blind_id": "blind-d01e8addecb3fcfa",
+      "item_hash": "4b0cf7e6166e839858178ed3f1ba77eddb9c43a7348087d48d64bc4a7f131c51",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t12A rel12 t12B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t12A",
+          "relation": "rel12",
+          "object": "t12B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "11047027a8597ffbdcc12ec2",
+          "source_sha256": "4f21b9f5a64a2b0b5184ec7ec01b18da01e118196519a5a03137471c67b7714d",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t12X",
+              "polarity": 1,
+              "relation": "rel12",
+              "start": 0,
+              "subject": "t12Aother_entity",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "e0ea2eb618a901c87fb331f6",
+          "source_sha256": "eea0f07a57dd5529394e9f8a666a25cc2de41f57a231b8f2c2f068ee3cba7b24",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t12B",
+              "polarity": 1,
+              "relation": "rel12",
+              "start": 0,
+              "subject": "t12X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "不同实体不得偷换",
+      "ai_preliminary_status": "ENTITY_MISMATCH",
+      "ai_reason": "来源为 Aother_entity→X、X→B；目标主体 A，且无 alias 来源，不能合并。",
+      "limits": "名称相似不能代替实体规范化证据。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-13",
+      "blind_id": "blind-9884e6246b6e0ece",
+      "item_hash": "1ce37c820bfa1b335f586e351e2d65c4b8291bc5bd7cd1c1006682e46b1b4977",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t13A rel13 t13B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t13A",
+          "relation": "rel13",
+          "object": "t13B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "6f7c2eeab513e2a5b4341022",
+          "source_sha256": "928675c7f11ef6aa8b1f44bda3ff34613878a8d815336feaca9fa5474bfc57d1",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t13X",
+              "polarity": 1,
+              "relation": "rel13",
+              "start": 0,
+              "subject": "t13A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "8eb4dfa463cdff8bd06b7dcc",
+          "source_sha256": "36d3e65fe120460b5ff96eb3eb21935760bebd7a74aa8d6612659f8c9ee713b9",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t13X",
+              "polarity": 1,
+              "relation": "rel13",
+              "start": 0,
+              "subject": "t13B",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "共同终点非目标",
+      "ai_preliminary_status": "NO_TARGET_PATH",
+      "ai_reason": "来源 A→X 与 B→X，不能推出 A→B；不能把共同目标节点误当成实体等价或反向边。",
+      "limits": "有显式逆规则时也需形成正确关系签名。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-14",
+      "blind_id": "blind-40a2414793eaa777",
+      "item_hash": "7b6a370338f59d7e5585669614abf0d50a929eb5bd342b91e2e0863b27ed4dd5",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t14A rel14 t14B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t14A",
+          "relation": "rel14",
+          "object": "t14B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "fcf2ebe0949ec2d9d0e0982c",
+          "source_sha256": "637e50c4ff41f122812ce36880ae94c9128bf3d76d3fabb0fa591394a22a45bf",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t14B",
+              "polarity": -1,
+              "relation": "rel14",
+              "start": 0,
+              "subject": "t14A",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "显式负向候选",
+      "ai_preliminary_status": "NEGATIVE_PREMISE_CONDITIONAL",
+      "ai_reason": "存在 A rel14 B 的 polarity=-1，在 [0,100)；可作为负向证据候选，但若要计为全称区间目标的 G−，必须**显式量词 forall 和已注册的反驳条件**，目前题目缺该字段。",
+      "limits": "不能未经登记就自动赋值 REFUTE_ONLY。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-15",
+      "blind_id": "blind-60ce1d1ff39a4df4",
+      "item_hash": "c61555d229195e2a406a8a395d73ab20ee9079dad4365d05672de7aa48ec9757",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t15A rel15 t15B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t15A",
+          "relation": "rel15",
+          "object": "t15B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "12c8b3d9c03cca43c5d3ffd0",
+          "source_sha256": "5b009aa4c87d0a51806ee5cad54c9ce17068220a395bfd60eabf201111249fb9",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t15X",
+              "polarity": 1,
+              "relation": "rel15",
+              "start": 0,
+              "subject": "t15A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "1db092134d192f0476ab3e26",
+          "source_sha256": "34768fc807bf7ed31e441e61fa330b885f2514a62b48a8973e5e4996557b757b",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t15B",
+              "polarity": -1,
+              "relation": "rel15",
+              "start": 0,
+              "subject": "t15A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "903e04ebefaa2e93f0084fd5",
+          "source_sha256": "266068cd244915c634f1ba6df26ff4c898ccea3bd786cfcb17fbf41477ec5472",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t15B",
+              "polarity": 1,
+              "relation": "rel15",
+              "start": 0,
+              "subject": "t15X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "正向候选与负向并存",
+      "ai_preliminary_status": "CONDITIONAL_CONFLICT",
+      "ai_reason": "A→X→B 的正向候选、A rel15 B 的显式负向来源；只有正向 rel15 传递获授权且双方独立有效，才可判 CONFLICT。",
+      "limits": "不能由负证据反推所有正向关系为假或任意结论为真。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-16",
+      "blind_id": "blind-340e6b9c6e5b1aa1",
+      "item_hash": "9f44278f58ccc4ee8ee0385677f00dccb6ee4f88499f8ce5a8492f60693999e7",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t16A rel16 t16B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t16A",
+          "relation": "rel16",
+          "object": "t16B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "6d0a8858856598383825300f",
+          "source_sha256": "d6ee1d1b8efe4bde094434efbc113e828a10b26ecb67b3bdd1e76cb3966ddefd",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t16B",
+              "polarity": 1,
+              "relation": "rel16",
+              "start": 0,
+              "subject": "t16X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "90e26f581ee7a9cf250ea25c",
+          "source_sha256": "41f4a31569ecc19973f434a2fdd19800db71f0b385a8082a3c99d0108058dd05",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t16X",
+              "polarity": 1,
+              "relation": "rel16",
+              "start": 0,
+              "subject": "t16A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "97f6c78c729a8654598b0720",
+          "source_sha256": "b4cd82cadb153eaf4b948a4aa02af73a90089e24e7f880b04e0287b3190b10d2",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t16Distractor3",
+              "polarity": 1,
+              "relation": "irrelevant",
+              "start": 0,
+              "subject": "t16X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "b0b931012a465982388f552c",
+          "source_sha256": "036b151e5ffddcca241c96ff55d66de17abeb2852277049df1ed161c9c19d0cd",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t16Distractor0",
+              "polarity": 1,
+              "relation": "irrelevant",
+              "start": 0,
+              "subject": "t16X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "b6a18fd20bb150cf368706eb",
+          "source_sha256": "34b937278151d842bd573ab3c888152f0f75ae20ef49da0c7895f461f012374c",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t16Distractor1",
+              "polarity": 1,
+              "relation": "irrelevant",
+              "start": 0,
+              "subject": "t16X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "d3adc16ff3f93be62a823497",
+          "source_sha256": "ecb1e1712b3b9161d44ade01b843edd3cb5dd05b06ef965ba992836273582d6f",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t16Distractor2",
+              "polarity": 1,
+              "relation": "irrelevant",
+              "start": 0,
+              "subject": "t16X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "两跳+四条无关事实",
+      "ai_preliminary_status": "CONDITIONAL_DISTRACTORS",
+      "ai_reason": "A→X→B 可作为 rel16 传递候选；四条 irrelevant 不得进入该目标合法路线或事实覆盖。",
+      "limits": "正文 K 按真实暴露记录计费，无关内容看到了也不能给 ER/SR 增分。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-17",
+      "blind_id": "blind-df4a4b3b93cfbdf2",
+      "item_hash": "414d60c220b525c88dae5d0513ec041c244c37e37c700a3622e2937dba144883",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t17A rel17 t17B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t17A",
+          "relation": "rel17",
+          "object": "t17B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "119667142b559b809fad83c8",
+          "source_sha256": "1eda3da60e875d19e5791991ae8804bd9aa95323f12462811619eafafc6a5dbb",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17B",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late8",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "1b184a09ee2e6cbebcfdcc7a",
+          "source_sha256": "2f49306744b6c32d5b6860196504c0bba6163979caaf06e2b7c4534c07095280",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late2",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late1",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "1e7c1ef294d3c89a976c7a7c",
+          "source_sha256": "9d30a176b3694327ffc0885e22feccb185e58a10351f5a288c015e0dac47f4b7",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late4",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late3",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "2361828cedd8a35a5959a5a1",
+          "source_sha256": "008cf3c2be7ce204515cbf1f38b56a2d055ad61727bd6ef50347777adf577c06",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late0",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "2bc0d409dee97bbe0efa6efd",
+          "source_sha256": "b661396d4622ea3a8ff4236944d061cf76c8306368befac185da0e03d8812ba1",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late3",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late2",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "39e97e1d349c9654c05b87d2",
+          "source_sha256": "6f24a0c1c0632b2504aacd88eaae33b553e06026a0b09d9ff558ebea97ba456c",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late6",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late5",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "90aac814a9a6cd4ad8c11eb5",
+          "source_sha256": "f5677fa886756ac303df174aac51510ec4683a306604c0f995929376a402dfa8",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late7",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late6",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "b84d7dbf31a424f78c3b291e",
+          "source_sha256": "946ed782c9f8b42579967c1eb23fd3c0123a8cddf8dcf7a62b17e50c4cb77284",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late8",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late7",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "d06f42f51a7c3370092ae257",
+          "source_sha256": "844586059ff845374703d00aaa69c90975de602b4a8965f0381c4596863249d1",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late5",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late4",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "ef7fd7ead4eb8aaa2e777985",
+          "source_sha256": "9475b1a44ee00548cd55e8e3280346b8c7b6c1ea6e6516692bce3d7a16a04a4d",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t17Late1",
+              "polarity": 1,
+              "relation": "rel17",
+              "start": 0,
+              "subject": "t17Late0",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "十跳长链",
+      "ai_preliminary_status": "CONDITIONAL_DEEP_CHAIN",
+      "ai_reason": "A→Late0→…→Late8→B； rel17 传递、预算、深度、时间与来源均须验算。",
+      "limits": "不能以任务困难度替代独立来源真值证书。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-18",
+      "blind_id": "blind-3c898ca3a7fbc826",
+      "item_hash": "55255504e48451417caaf91dd06d03cc00b213409ff9215c2ffd088ed4f46bbd",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t18A rel18 t18B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t18A",
+          "relation": "rel18",
+          "object": "t18B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "309f5fd5eb647901aef8714d",
+          "source_sha256": "8e9c67e33c54bba2e6d518daaef017aed16142e55585f2e8963c993d1b95fe26",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t18X",
+              "polarity": 1,
+              "relation": "rel18",
+              "start": 0,
+              "subject": "t18A",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "43ac410ef55260cbb7c2d397",
+          "source_sha256": "9aead7e2eec9c64bfccb561ca183df41cf47e58a69c34aa0a7d41931252e2bbd",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t18B",
+              "polarity": 1,
+              "relation": "rel18",
+              "start": 0,
+              "subject": "t18X",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "7b5e5fa23b8e72b1a472307e",
+          "source_sha256": "8e9c67e33c54bba2e6d518daaef017aed16142e55585f2e8963c993d1b95fe26",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t18X",
+              "polarity": 1,
+              "relation": "rel18",
+              "start": 0,
+              "subject": "t18A",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "重复同一规范事实",
+      "ai_preliminary_status": "DUPLICATE_FACT_SEPARATE_SOURCES",
+      "ai_reason": "存在两个相同 A→X 事实的不同记录，以及 X→B；事实与路线身份应去重，来源/记录维度分开保留。",
+      "limits": "不能仅因记录 ID 不同就增加事实路线数量。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": "dev-19",
+      "blind_id": "blind-5bddfad6af2b3023",
+      "item_hash": "1852eb69a00dc814b8181bfcb4990bd0336b90974dd793e66b0ea0cdd1b8433b",
+      "task_kind": "R13_structured_development_fixture",
+      "question": "t19A rel19 t19B",
+      "explicit_goal_fields": [
+        {
+          "subject": "t19A",
+          "relation": "rel19",
+          "object": "t19B",
+          "polarity": 1,
+          "start": 0,
+          "end": 100,
+          "context": "development",
+          "time_kind": "interval"
+        }
+      ],
+      "displayed_sources": [
+        {
+          "source_id": "319b599c93c979cec6316661",
+          "source_sha256": "630329b0d70648efa797cf180bb6071819938466fd046fcd6e7e40acb10db786",
+          "fact_count_in_record": 2,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t19X",
+              "polarity": 1,
+              "relation": "rel19",
+              "start": 0,
+              "subject": "t19A",
+              "time_kind": "interval"
+            },
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t19D",
+              "polarity": 1,
+              "relation": "irrelevant",
+              "start": 0,
+              "subject": "t19P",
+              "time_kind": "interval"
+            }
+          ]
+        },
+        {
+          "source_id": "c1295baff14d98866b6247c4",
+          "source_sha256": "186a184b726551ab3ab710f64f168351b02110148da2e58ade266678057cd917",
+          "fact_count_in_record": 1,
+          "observed_facts": [
+            {
+              "context": "development",
+              "end": 100,
+              "object": "t19B",
+              "polarity": 1,
+              "relation": "rel19",
+              "start": 0,
+              "subject": "t19X",
+              "time_kind": "interval"
+            }
+          ]
+        }
+      ],
+      "audit_topic": "两跳+同一记录无关事实",
+      "ai_preliminary_status": "CONDITIONAL_MULTI_FACT_RECORD",
+      "ai_reason": "A→X 和另一记录内 X→B，同时该来源记录附带 P irrelevant D；仅实际使用的必要事实计入 proof ER，记录覆盖另算。",
+      "limits": "记录打开≠全部事实暴露，不能用无关事实增分。",
+      "formal_human_review": false,
+      "route_verification_final": false,
+      "confidence_scope": "source-visible-structural-only"
+    },
+    {
+      "task_id_auditor_only": null,
+      "blind_id": "blind-c80da4a66db0d868",
+      "item_hash": "c80da4a66db0d86876e968be8586e8eaa25886f36a3fa6b273b0d289e9cbf95b",
+      "task_kind": "R16_natural_summary_proposal",
+      "source_sha256": "fb8f4e71a04f7a9cf79d2fd151ea34e4a9cd5a9a0cfd206a7b60e94b5f27c624",
+      "source_commit": "StonyBrookNLP/ircot@3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+      "summary": "John Lennon wrote Walls and Bridges during his separation from Yoko Ono.",
+      "evidence_spans_python_char": [
+        {
+          "start": 83,
+          "end": 159,
+          "text": "Walls and Bridges is the fifth studio album by English musician John Lennon."
+        },
+        {
+          "start": 273,
+          "end": 411,
+          "text": "Written, recorded and released during his 18-month separation from Yoko Ono, the album captured Lennon in the midst of his \"Lost Weekend\"."
+        }
+      ],
+      "ai_preliminary_status": "PARTIAL_CONTEXTUAL_SUPPORT_AUTHORSHIP_UNJUDGED",
+      "ai_reason": "来源把专辑确定为 John Lennon 的专辑，另说专辑在其分居期间 Written, recorded and released；但没有直接独立指出 John Lennon 本人是该专辑全部写作的明确主体，不能把跨句语境推断当作严格全句蕴含。",
+      "suggested_safe_rephrase": "The album Walls and Bridges was written, recorded and released during John Lennon’s separation from Yoko Ono.",
+      "normalization_proposal": [
+        {
+          "subject": "Walls and Bridges",
+          "relation": "is_studio_album_of",
+          "object": "John Lennon",
+          "support": "span_83_159",
+          "status": "candidate_supported"
+        },
+        {
+          "subject": "Walls and Bridges",
+          "relation": "was_written_during",
+          "object": "John Lennon–Yoko Ono separation",
+          "support": "span_273_411",
+          "status": "candidate_supported"
+        },
+        {
+          "subject": "John Lennon",
+          "relation": "personally_wrote",
+          "object": "Walls and Bridges",
+          "support": "span_83_159 + span_273_411",
+          "status": "unjudged_author_identity"
+        }
+      ],
+      "formal_human_review": false
+    }
+  ]
+}

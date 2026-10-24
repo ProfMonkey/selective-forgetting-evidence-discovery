@@ -1,0 +1,7 @@
+{
+  "runs": 30,
+  "proofs": 40,
+  "signatures": 30,
+  "ledger": 30,
+  "not_formal": true
+}

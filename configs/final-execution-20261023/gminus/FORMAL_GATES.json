@@ -1,0 +1,107 @@
+{
+  "version": "gminus-prompt-10-gates-1",
+  "historical_gate_order": "configs/final-execution-20261023/p0-closure/FORMAL_GATES.json",
+  "gates": [
+    {
+      "id": 1,
+      "condition": "R00及全部适用R01–R16无实质未解冲突",
+      "status": "PARTIAL",
+      "reason": "结构化秒域已有开发证据；R13一般自然语言解释及R16真实人工链尚未完成。",
+      "evidence": [
+        "evidence/protocols/016-r3.md"
+      ],
+      "minimum_unblock": "先完成实际范围审查和对应验收，不以Gminus替代所有规则。"
+    },
+    {
+      "id": 2,
+      "condition": "Gminus接入及适用测试",
+      "status": "PASS",
+      "reason": "仅显式有限UTC秒域forall区间；10开发运行、6证明（4局部反例）、10签名/账本独立回放；其他语义安全阻断。",
+      "evidence": [
+        "artifacts/gminus-20261023/interval-pilot-status-final/independent-replay.json"
+      ],
+      "minimum_unblock": "本适用域已验收；无界/未知/非全称仍BLOCKED，不能外推为一般自然文本已验收。"
+    },
+    {
+      "id": 3,
+      "condition": "R13/R16真实审查",
+      "status": "BLOCKED",
+      "reason": "实际独立初审0、第三人裁决0、自然摘要人工核验0；21项盲化包已审计。",
+      "evidence": [
+        "artifacts/gminus-20261023/human-handoff-v2/package-v2-manifest.json"
+      ],
+      "minimum_unblock": "由两位实际不同人员执行，分歧第三人；不得用模型角色代替。"
+    },
+    {
+      "id": 4,
+      "condition": "适用实际家族设计的统计校准",
+      "status": "BLOCKED",
+      "reason": "现有20任务同一保守模板依赖组件；已有假设诊断percentile/basic覆盖0/200，不是正式抽样框校准。",
+      "evidence": [
+        "artifacts/p0-closure-20261023/catalog-v1/report.json"
+      ],
+      "minimum_unblock": "先建实际独立抽样框，再按既定估计目标和固定权重校准；不靠增加B修复。"
+    },
+    {
+      "id": 5,
+      "condition": "正式任务/独立家族/依赖/真值/split",
+      "status": "BLOCKED",
+      "reason": "现有20开发任务，正式0；独立抽样家族数未知；单组件不能拆60/20/20。",
+      "evidence": [
+        "artifacts/p0-closure-20261023/catalog-v1/dependencies.json"
+      ],
+      "minimum_unblock": "有来源许可和依赖证据的候选目录及全依赖闭包划分；1200只是候选目标。"
+    },
+    {
+      "id": 6,
+      "condition": "正式方法及至少一个强论文基线准入",
+      "status": "PARTIAL",
+      "reason": "IRCoT真实CPU适配和回放已成立；原生复现未运行，正式公平准入未完成；MDR权重和环境缺口。",
+      "evidence": [
+        "artifacts/gminus-20261023/historical-ircot-replay.json"
+      ],
+      "minimum_unblock": "补明确适配规范/适用域开发证据和正式配置，不能用两任务代替强准入。"
+    },
+    {
+      "id": 7,
+      "condition": "权限/预算/来源/证明/封存/指标端到端",
+      "status": "PARTIAL",
+      "reason": "结构化新10+45+4运行回放通过，历史400+2回放；一般自然文本及全部权限正式域未完成。",
+      "evidence": [
+        "artifacts/gminus-20261023/new-multifact-status-final/independent-replay.json"
+      ],
+      "minimum_unblock": "完成真实正式范围/摘要/权限跨域验收，保留当前通过范围。"
+    },
+    {
+      "id": 8,
+      "condition": "全部配置/种子/分母/重跑规则固定",
+      "status": "PARTIAL",
+      "reason": "开发配置绑定source hash；正式数据/方法/模型prompt/主比较尚未联合冻结。",
+      "evidence": [
+        "configs/final-execution-20261023/gminus/FORMAL_RUN_MANIFEST.json"
+      ],
+      "minimum_unblock": "先补数据方法准入，再完整绑定；不用已有A选择冒充整体冻结。"
+    },
+    {
+      "id": 9,
+      "condition": "免费资源承载完整矩阵及余量",
+      "status": "PARTIAL",
+      "reason": "本轮全测52.05秒、峰值108806144字节；历史CPU模型峰值约1.824GB。完整正式矩阵尚不存在。",
+      "evidence": [
+        "artifacts/gminus-20261023/full-suite-status-final/result.json"
+      ],
+      "minimum_unblock": "在固定开发资源任务上量测完整候选配置；不把容器结果当用户笔记本实测。"
+    },
+    {
+      "id": 10,
+      "condition": "路径/日志/配置/hash证据完整",
+      "status": "PASS",
+      "reason": "新开发证据完整；历史字节未覆盖、hash审计与本地版本包可追溯。",
+      "evidence": [
+        "evidence/gminus-20261023/DELIVERY_BINDING_AUDIT.json"
+      ],
+      "minimum_unblock": "仅完整性通过，不能替代科学或正式准入门禁。"
+    }
+  ],
+  "start_permitted": false
+}

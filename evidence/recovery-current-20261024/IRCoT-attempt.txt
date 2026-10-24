@@ -1,0 +1,29 @@
+{"status": "FAIL_REAL_MODEL_PILOT", "formal": false, "cost_CNY": 0, "original_native_reproduction": false, "error": "OSError(\"Incorrect path_or_model_id: '/workspace/scratch/771c2e18286c/ai-review-work/flan-t5-base-7bcac572'. Please provide either the path to a local folder or the repo_id of a model on the Hub.\")", "seconds": 2.1264691790000825, "peak_rss_bytes": 326430720}
+Traceback (most recent call last):
+  File "/workspace/scratch/771c2e18286c/current-ircot-env/lib/python3.12/site-packages/transformers/utils/hub.py", line 403, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/771c2e18286c/current-ircot-env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/workspace/scratch/771c2e18286c/current-ircot-env/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/workspace/scratch/771c2e18286c/ai-review-work/flan-t5-base-7bcac572'. Use `repo_type` argument if needed.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/scripts/p0_ircot_pilot.py", line 69, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/scripts/p0_ircot_pilot.py", line 25, in main
+    tokenizer=AutoTokenizer.from_pretrained(modeldir,local_files_only=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/771c2e18286c/current-ircot-env/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 857, in from_pretrained
+    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/771c2e18286c/current-ircot-env/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 689, in get_tokenizer_config
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/workspace/scratch/771c2e18286c/current-ircot-env/lib/python3.12/site-packages/transformers/utils/hub.py", line 469, in cached_file
+    raise EnvironmentError(
+OSError: Incorrect path_or_model_id: '/workspace/scratch/771c2e18286c/ai-review-work/flan-t5-base-7bcac572'. Please provide either the path to a local folder or the repo_id of a model on the Hub.

@@ -1,0 +1,167 @@
+{
+  "status": "PASS_EVIDENCE_INTEGRITY",
+  "scope": "integrity_and_development_only_NOT_formal_admission",
+  "checks": [
+    {
+      "check": "historical_execution_bytes_unchanged",
+      "status": "PASS",
+      "detail": {
+        "files": 9151,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "human_handoff_integrity",
+      "status": "PASS",
+      "detail": {
+        "items": 21,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "no_fabricated_people_or_judgements",
+      "status": "PASS",
+      "detail": {
+        "completed_first_reviews": 0,
+        "real_adjudications": 0,
+        "real_summary_verifications": 0
+      }
+    },
+    {
+      "check": "catalog_and_family_dependence_not_inflated",
+      "status": "PASS",
+      "detail": {
+        "existing_development_tasks": 20,
+        "conservative_components": 1,
+        "independently_sampled_families": null,
+        "formal_tasks": 0,
+        "formal_split": null
+      }
+    },
+    {
+      "check": "existing_10000_record_development_DB_hash",
+      "status": "PASS",
+      "detail": {
+        "sha256": "bd88a624e318fefc6a09aa0775e2459f1688299b661eeb465018495399bd20df",
+        "new_formal_generation": false
+      }
+    },
+    {
+      "check": "existing_model_weight_pin",
+      "status": "PASS",
+      "detail": {
+        "bytes": 990345061,
+        "sha256": "1dfb70afdcedceb9f9fae2f9b68e004ad934361fb35b9b2bd50b45ea90790fc8",
+        "new_download": false,
+        "new_generation": false
+      }
+    },
+    {
+      "check": "historical-method-replay",
+      "status": "PASS",
+      "detail": {
+        "runs": 400,
+        "proofs": 262,
+        "signatures": 400,
+        "ledger": 400,
+        "not_formal": true
+      }
+    },
+    {
+      "check": "historical-ircot-replay",
+      "status": "PASS",
+      "detail": {
+        "runs": 2,
+        "proofs": 2,
+        "signatures": 2,
+        "ledger": 2,
+        "not_formal": true
+      }
+    },
+    {
+      "check": "interval-pilot-status-final",
+      "status": "PASS",
+      "detail": {
+        "runs": 10,
+        "proofs": 6,
+        "counterexample_proofs": 4,
+        "signatures": 10,
+        "ledgers": 10,
+        "formal": false,
+        "wall_seconds": 0.05009184400023514,
+        "process_peak_rss_bytes": 21495808,
+        "paid_calls": 0
+      }
+    },
+    {
+      "check": "new-multifact-status-final",
+      "status": "PASS",
+      "detail": {
+        "tasks": 3,
+        "methods": 3,
+        "runs": 45,
+        "proofs": 45,
+        "signatures": 45,
+        "ledgers": 45,
+        "formal": false,
+        "independent_statistical_families": null
+      }
+    },
+    {
+      "check": "point-regression-status-final",
+      "status": "PASS",
+      "detail": {
+        "runs": 4,
+        "proofs": 6,
+        "registries": 4,
+        "ledger": 4,
+        "signatures": 4,
+        "formal": false
+      }
+    },
+    {
+      "check": "current_full_suite",
+      "status": "PASS",
+      "detail": {
+        "exit_status": 0,
+        "collected": 332,
+        "failed": 0,
+        "seconds": 52.0459534900001,
+        "peak_rss_bytes": 108806144,
+        "fixtures": "temporary test fixtures; no project formal catalog or retained test results",
+        "formal_experiment": false,
+        "pytest_version": "8.3.5"
+      }
+    },
+    {
+      "check": "current_R3_unit",
+      "status": "PASS",
+      "detail": {
+        "tests": 170,
+        "exit_code": 0
+      }
+    },
+    {
+      "check": "original_protocol_and_production_statistics_unchanged",
+      "status": "PASS",
+      "detail": {
+        "files": 7,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "interval-pilot-status-final_source_binding",
+      "status": "PASS",
+      "detail": {
+        "source_hash": "6891baa4e49a2735606e65865e753ee3c2504c7cf1ff1626f7fb2b247f8ea0ca"
+      }
+    },
+    {
+      "check": "new-multifact-status-final_source_binding",
+      "status": "PASS",
+      "detail": {
+        "source_hash": "6891baa4e49a2735606e65865e753ee3c2504c7cf1ff1626f7fb2b247f8ea0ca"
+      }
+    }
+  ]
+}

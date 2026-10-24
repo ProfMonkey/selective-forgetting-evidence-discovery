@@ -1,0 +1,38 @@
+{
+  "source": "evidence/final-execution-20261023/AUTHORIZATION.md",
+  "sha256": "adc5802b53543dff27d6a5d7feeeedbad2e442bc3c5a7124a306e0e874b33ab2",
+  "D01": "B",
+  "historical_other_choices": "preserved, see original approval sources",
+  "approved_now": {
+    "six_followup_directions": true,
+    "AP10-1": "A",
+    "AP10-2": "A",
+    "AP10-3": "A",
+    "AP10-4": "A",
+    "AP10-5": "A",
+    "AP10-6": "A",
+    "AP10-7": "A",
+    "AP10-8": "A"
+  },
+  "candidate_tasks": 1200,
+  "split_ratios": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "deterministic_repeats": 1,
+  "random_repeats": 3,
+  "primary_K": 16,
+  "secondary_K": [
+    4,
+    8,
+    32,
+    64
+  ],
+  "estimand": "mean paired effect in new task families; also finite-test-set description",
+  "cost_cap_CNY": 0,
+  "allowed_model": "google/flan-t5-base",
+  "formal_start": "CONDITIONAL_TEN_GATES_ALL_PASS",
+  "overall_protocol_frozen": false,
+  "larger_N": "DEFERRED"
+}

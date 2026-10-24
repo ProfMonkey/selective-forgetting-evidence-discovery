@@ -1,0 +1,93 @@
+{
+  "schema": "ai-review-amendment-conditional-formal-plan-1",
+  "authorization_source": "evidence/final-execution-20261023/AUTHORIZATION.md",
+  "N": 10000,
+  "K": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "primary_K": 16,
+  "secondary_K": [
+    4,
+    8,
+    32,
+    64
+  ],
+  "candidate_tasks": 1200,
+  "split_ratio": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "deterministic_repetitions": 1,
+  "random_repetitions": 3,
+  "seed_plan": {
+    "data_generation": 2026102301,
+    "split": 2026102302,
+    "method_random": [
+      2026102303,
+      2026102304,
+      2026102305
+    ],
+    "statistics_bootstrap": 20261022,
+    "statistics_MC": 20261022
+  },
+  "seed_plan_state": "explicit operational plan, frozen only after all gate evidence and final source/model/task manifest binding",
+  "task_ids": [],
+  "method_configs": [],
+  "run_ids": [],
+  "start_permitted": false,
+  "status": "BLOCKED",
+  "reason": "AI review quality, actual formal sampling frame/statistics/strong baseline/full configuration not ready; no human-count condition",
+  "cannot_execute_empty_manifest": true,
+  "required_per_run": [
+    "task_id",
+    "family_id",
+    "stratum",
+    "split",
+    "N",
+    "K",
+    "method_commit",
+    "model_revision",
+    "prompt_hash",
+    "config_hash",
+    "data_hash",
+    "rule_hash",
+    "algorithm_seed",
+    "attempt",
+    "budget_ledger",
+    "exposure_receipts",
+    "submitted_proofs",
+    "independent_verdicts",
+    "raw",
+    "adjusted",
+    "failure_scope",
+    "time_RSS_disk",
+    "paired_window"
+  ],
+  "generated_formal_data": false,
+  "actual_formal_tasks": 0,
+  "documented_existing_development_tasks": 20,
+  "documented_development_components": 1,
+  "independent_formal_families": null,
+  "new_authorization": "evidence/ai-review-20261023/EXECUTION_AUTHORIZATION.md",
+  "gminus_contract_sha256": "10df67ebd2e4d623d0bbb190eef4346c64442770615ff86a1e6bb892dcb738fd",
+  "gminus_registry_version": "public-refutations-2-universal",
+  "admission_guard": "evidence_platform.protocol_r3.final_gate.permit_start_ai_review",
+  "review_policy_hash": "25666347060f27533e313506d5b59284bdc6e09cdd4b6355bb5e6604ea7f8bda",
+  "review_evidence": {
+    "policy_active": true,
+    "evidence_complete": false,
+    "quality_validated": false,
+    "model_locked": false,
+    "license_checked": false,
+    "heldout_isolated": false
+  },
+  "human_requirement": "REMOVED",
+  "formal_protocol_frozen": false,
+  "candidate_preparation_distinct": true,
+  "actual_guard_result": "AI_REVIEW_QUALITY_BLOCKED:EVIDENCE_COMPLETE,QUALITY_VALIDATED,MODEL_LOCKED,LICENSE_CHECKED,HELDOUT_ISOLATED"
+}

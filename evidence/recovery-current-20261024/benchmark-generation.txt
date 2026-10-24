@@ -1,0 +1,16 @@
+/workspace/scratch/771c2e18286c/method-diagnosis-deps/networkx/utils/backends.py:535: UserWarning: The hashes produced for directed graphs changed in version v3.5 due to a bugfix to track in and out edges separately (see documentation).
+  return self.orig_func(*args, **kwargs)
+tasks 90
+tasks 180
+tasks 270
+tasks 360
+tasks 450
+tasks 540
+tasks 630
+tasks 720
+tasks 810
+tasks 900
+tasks 990
+tasks 1080
+tasks 1170
+complete 1200

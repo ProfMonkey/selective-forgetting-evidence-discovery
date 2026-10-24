@@ -1,0 +1,62 @@
+{
+  "scope": "DEVELOPMENT_SYNTHETIC_NOT_HELDOUT",
+  "status": "DIAGNOSTIC_NOT_FORMAL_CALIBRATION_APPROVAL",
+  "DGP": "independent symmetric cluster effects plus bounded individual noise; each task superpopulation mean=0; fixed family-size design",
+  "limitations": [
+    "finite-frozen-task descriptive mean is known; simulated inference target is a repeated-family superpopulation with zero mean",
+    "100 datasets gives wide Monte Carlo error",
+    "1000 bootstrap used for bounded development simulation, formal candidate remains 10000",
+    "no new acceptance threshold, no guarantee for actual unknown data DGP",
+    "few families expected unreliable"
+  ],
+  "scenarios": [
+    {
+      "scenario": "balanced",
+      "covered": 91,
+      "datasets": 100,
+      "bootstrap_per_dataset": 1000,
+      "coverage": 0.91,
+      "coverage_binomial_wilson95": [
+        0.837737871472837,
+        0.9519274599974348
+      ]
+    },
+    {
+      "scenario": "unequal_families",
+      "covered": 93,
+      "datasets": 100,
+      "bootstrap_per_dataset": 1000,
+      "coverage": 0.93,
+      "coverage_binomial_wilson95": [
+        0.8625048526092651,
+        0.9656807389327273
+      ]
+    },
+    {
+      "scenario": "few_families",
+      "covered": 76,
+      "datasets": 100,
+      "bootstrap_per_dataset": 1000,
+      "coverage": 0.76,
+      "coverage_binomial_wilson95": [
+        0.6676766365018553,
+        0.8330867444305122
+      ]
+    }
+  ],
+  "exact_hand_check": {
+    "p": 0.5,
+    "extreme": 2,
+    "count": 4,
+    "mode": "exact",
+    "tie_tolerance_development_only": 1e-12
+  },
+  "mc_formula_check": {
+    "p": 0.5114885114885115,
+    "extreme": 511,
+    "count": 1000,
+    "mode": "monte_carlo",
+    "tie_tolerance_development_only": 1e-12
+  },
+  "elapsed_seconds": 5.888703759000009
+}

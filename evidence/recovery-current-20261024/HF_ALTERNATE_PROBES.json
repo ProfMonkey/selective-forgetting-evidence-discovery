@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://huggingface.co/google/flan-t5-base/raw/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/README.md",
+    "exit_code": 0,
+    "stdout": "200 13377\n",
+    "stderr": "",
+    "seconds": 7.852795961999959
+  },
+  {
+    "url": "https://huggingface.co/google/flan-t5-base/resolve/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/README.md?download=true",
+    "status": "PROCESS_WALL_TIMEOUT_12",
+    "seconds": 12.013432824000006
+  }
+]

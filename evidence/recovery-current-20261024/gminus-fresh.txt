@@ -1,0 +1,1 @@
+{"runs": 10, "proofs": 6, "counterexample_proofs": 4, "signatures": 10, "ledgers": 10, "formal": false, "wall_seconds": 0.07636615699993854, "process_peak_rss_bytes": 21880832, "paid_calls": 0}

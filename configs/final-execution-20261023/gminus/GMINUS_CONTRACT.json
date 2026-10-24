@@ -1,0 +1,18 @@
+{
+  "version": "gminus-universal-interval-A-1",
+  "authorization": "evidence/gminus-20261023/EXECUTION_AUTHORIZATION.md",
+  "registry_version": "public-refutations-2-universal",
+  "quantifier": "forall",
+  "time_domain": "utc-second",
+  "bounds": "[)",
+  "explicit_semantics_required": true,
+  "local_counterexample": true,
+  "negative_everywhere": false,
+  "finite_bounded_structured_scope": true,
+  "nonuniversal_or_unknown": "BLOCKED",
+  "unknown_or_unbounded_time": "BLOCKED",
+  "automatic_transitivity": false,
+  "proof_submission_required": true,
+  "independent_receipts_and_verifier_required": true,
+  "scope": "DEVELOPMENT_VALIDATED_NOT_WHOLE_PROTOCOL_FREEZE"
+}

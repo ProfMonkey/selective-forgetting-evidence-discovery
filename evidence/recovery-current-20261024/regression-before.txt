@@ -1,0 +1,15 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________________ test_tail_loss_invalidates_prior_delivery ___________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_tail_loss_invalidates_pri0')
+
+    def test_tail_loss_invalidates_prior_delivery(tmp_path):
+     p=tmp_path/'events.jsonl';e={'hash':'h'};p.write_text(json.dumps(e)+'\n');r={'log_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'h'}},'submitted_proofs':[],'receipts':[]};commit_delivery(p,tmp_path/'report.json',r);p.write_bytes(b'')
+>    from evidence_platform.protocol_r3.durable_delivery import verify_delivery
+E    ImportError: cannot import name 'verify_delivery' from 'evidence_platform.protocol_r3.durable_delivery' (/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/src/evidence_platform/protocol_r3/durable_delivery.py)
+
+tests/r3/test_delivery_recovery_current.py:8: ImportError
+=========================== short test summary info ============================
+FAILED tests/r3/test_delivery_recovery_current.py::test_tail_loss_invalidates_prior_delivery
+1 failed in 0.02s

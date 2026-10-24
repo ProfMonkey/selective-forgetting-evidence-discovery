@@ -1,0 +1,20 @@
+[
+  {
+    "name": "q_encoder.pt",
+    "status": 200,
+    "content_length": "501002903",
+    "ETag": "\"1cae1389feacb4e6d495f3fbac742ef6-32\"",
+    "last_modified": "Tue, 05 Jan 2021 22:26:40 GMT",
+    "model_sha256": null,
+    "caution": "ETag is not treated as SHA256 or immutable model revision"
+  },
+  {
+    "name": "doc_encoder.pt",
+    "status": 200,
+    "content_length": "501005887",
+    "ETag": "\"dfc255586b0fc24dd09ec85d8f4ed4b2-32\"",
+    "last_modified": "Tue, 05 Jan 2021 22:25:33 GMT",
+    "model_sha256": null,
+    "caution": "ETag is not treated as SHA256 or immutable model revision"
+  }
+]

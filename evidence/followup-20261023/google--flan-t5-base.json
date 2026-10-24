@@ -1,0 +1,93 @@
+{
+  "model": "google/flan-t5-base",
+  "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "e2e68308705c59d0e047f13c1116ed223f9b7fec",
+      "size": 1434
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "0926373f7a2843e99ce6a2d19f3aa834ebf1f944",
+      "size": 13377
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "d41e16cd4cd58621695da4f94132f516d07251af",
+      "size": 1404
+    },
+    {
+      "rfilename": "flax_model.msgpack",
+      "blobId": "41ba7c20408303a2bf99d41d5175e26230ad6896",
+      "size": 990323615,
+      "lfs": {
+        "sha256": "e08fabc4ea8c1393e8d2bfb2d047afef7ee57ce4e70bedf7daaa28f9874c8a00",
+        "size": 990323615,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "d52815623b46b7db1c4b957b5a83a8ad30b0146a",
+      "size": 147
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "56384aed8801379e98a4b0670968deb78d7b9257",
+      "size": 990345061,
+      "lfs": {
+        "sha256": "1dfb70afdcedceb9f9fae2f9b68e004ad934361fb35b9b2bd50b45ea90790fc8",
+        "size": 990345061,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "f40b9b153ba54100ac31503b807bfc36628510ad",
+      "size": 990402637,
+      "lfs": {
+        "sha256": "521ad557548700c7f342a804b51c7c17440c33662c387883c0a39ebbdec17a28",
+        "size": 990402637,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "2c19eb6e3b583f52d34b903b5978d3d30b6b7682",
+      "size": 2201
+    },
+    {
+      "rfilename": "spiece.model",
+      "blobId": "317a5ccbde45300f5d1d970d4d449af2108b147e",
+      "size": 791656,
+      "lfs": {
+        "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+        "size": 791656,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "tf_model.h5",
+      "blobId": "1d410ce85dae6e6a5c0684840e59c7d5604b933c",
+      "size": 1188285040,
+      "lfs": {
+        "sha256": "8cf13641aecafcf14bea1d4d4b07fe0a69f4aad0431d57bfb20c23a846ffd88f",
+        "size": 1188285040,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "fc669fbad1a6a82119ca3e1fa75db33ee22ca47d",
+      "size": 2424064
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "e3685b0cb5c8909cf3e7d72ffc16ca94c861bdfb",
+      "size": 2537
+    }
+  ],
+  "metadata_url": "https://huggingface.co/api/models/google/flan-t5-base?blobs=true",
+  "metadata_sha256": "a61618bd1570653f543ab6eb81fe03b936ed93c36aa53644ead88c64996fad9a"
+}

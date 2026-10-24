@@ -1,0 +1,6 @@
+{
+  "command": "python scripts/verify_all_methods_delivery.py",
+  "exit_code": 1,
+  "observed_error": "AttributeError: NoneType object has no attribute startswith; a nonexecuted unit has null proof status",
+  "fix": "handle null unavailable status; no experiment data or score changed"
+}

@@ -1,0 +1,67 @@
+{
+  "checked_date": "2026-10-23",
+  "remote": [
+    {
+      "branch": "work/trace-diagnosis-v0-1",
+      "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7"
+    },
+    [
+      {
+        "number": 7,
+        "draft": true,
+        "head": "ba04e5cb3660da968fb8a667be2431a1ba9496d7",
+        "ref": "work/trace-diagnosis-v0-1"
+      },
+      {
+        "number": 6,
+        "draft": true,
+        "head": "0aaef1889cbd6486c372eefa93bea9aec937bbdc",
+        "ref": "work/spindle-diagnostic-v0-1"
+      },
+      {
+        "number": 5,
+        "draft": true,
+        "head": "80a472dfcb8414b467ef554e8c11dd1ade70241e",
+        "ref": "work/research-cycle-v0-1"
+      },
+      {
+        "number": 4,
+        "draft": true,
+        "head": "7c77dce73f9d440eace8e7618123bfd38f51fbdd",
+        "ref": "work/baseline-spec-v0-1"
+      },
+      {
+        "number": 3,
+        "draft": true,
+        "head": "dc4df958ab29da26a596ecaa32e1b400b00f69d5",
+        "ref": "work/evaluation-contract-v0-2-5"
+      },
+      {
+        "number": 2,
+        "draft": true,
+        "head": "cacaeab2632e3a5849a9677eca0635564785cabd",
+        "ref": "docs/unified-research-contract-v1"
+      },
+      {
+        "number": 1,
+        "draft": true,
+        "head": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4",
+        "ref": "work/platform-foundation-v0-1"
+      }
+    ],
+    {
+      "total_count": 72,
+      "runs": [
+        {
+          "id": 39528649491,
+          "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7",
+          "status": "completed",
+          "conclusion": "failure",
+          "created_at": "2026-10-21T01:40:08Z"
+        }
+      ]
+    }
+  ],
+  "push": false,
+  "CI_triggered": false
+}

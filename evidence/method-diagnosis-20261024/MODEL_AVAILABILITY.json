@@ -1,0 +1,42 @@
+{
+  "python_modules": {
+    "torch": false,
+    "transformers": false,
+    "networkx": false
+  },
+  "explicit_paths": [
+    {
+      "path": "/workspace/scratch/771c2e18286c/ircot-model",
+      "exists": false
+    },
+    {
+      "path": "/workspace/scratch/771c2e18286c/flan-t5-base",
+      "exists": false
+    },
+    {
+      "path": "/workspace/scratch/771c2e18286c/model-cache",
+      "exists": false
+    },
+    {
+      "path": "/workspace/scratch/771c2e18286c/p0-ircot-model",
+      "exists": false
+    },
+    {
+      "path": "/root/.cache/huggingface/hub/models--google--flan-t5-base",
+      "exists": false
+    }
+  ],
+  "note": "Bounded inspection of explicit expected locations, not a global claim no model exists anywhere. No model download or paid inference.",
+  "actual_prior_model_paths": [
+    {
+      "path": "/workspace/scratch/771c2e18286c/ai-review-work/ircot-cpu-env",
+      "exists": false
+    },
+    {
+      "path": "/workspace/scratch/771c2e18286c/ai-review-work/flan-t5-base-7bcac572",
+      "exists": false
+    }
+  ],
+  "actual_offline_adapter_attempt_exit": 1,
+  "networkx_installed_custom_target": "/workspace/scratch/771c2e18286c/method-diagnosis-deps"
+}

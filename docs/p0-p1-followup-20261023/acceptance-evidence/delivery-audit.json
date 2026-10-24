@@ -1,0 +1,86 @@
+{
+  "status": "PASS_DELIVERY_EVIDENCE",
+  "checks": [
+    {
+      "check": "source_fingerprints",
+      "status": "PASS",
+      "detail": {
+        "checked": 18,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "original_protocol_and_official_statistics_unchanged",
+      "status": "PASS",
+      "detail": {
+        "checked": 8,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "preserved_execution_hashes",
+      "status": "PASS",
+      "detail": {
+        "checked": 4483,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "rule_tests_exist_and_pass_in_saved_log",
+      "status": "PASS",
+      "detail": {
+        "mapped_tests": 11,
+        "errors": []
+      }
+    },
+    {
+      "check": "documented_development_counts",
+      "status": "PASS",
+      "detail": {
+        "specialized": 119,
+        "full_suite": {
+          "exit_status": 0,
+          "collected": 281,
+          "failed": 0,
+          "seconds": 51.86719397200022,
+          "peak_rss_bytes": 108093440,
+          "fixtures": "temporary test fixtures; no project formal catalog or retained test results",
+          "formal_experiment": false,
+          "pytest_version": "8.3.5"
+        },
+        "replay": {
+          "runs": 30,
+          "proofs": 40,
+          "signatures": 30,
+          "ledger": 30,
+          "not_formal": true
+        }
+      }
+    },
+    {
+      "check": "all_gate_evidence_paths_resolve",
+      "status": "PASS",
+      "detail": {
+        "gates": 12,
+        "missing": []
+      }
+    },
+    {
+      "check": "no_false_formal_method_admission",
+      "status": "PASS",
+      "detail": {
+        "methods": 16,
+        "formal_admitted": 0
+      }
+    },
+    {
+      "check": "formal_task_ids_remain_empty",
+      "status": "PASS",
+      "detail": "candidate metadata only; not a generated or frozen split"
+    }
+  ],
+  "seconds": 0.489870341999449,
+  "examined_commit": "ddb3a2011e02ffbb416b98c8422a17102e0ade6f",
+  "scope": "document/evidence binding only, not semantic completeness, statistical calibration or formal admission",
+  "formal": false
+}

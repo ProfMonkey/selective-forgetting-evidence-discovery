@@ -1,0 +1,145 @@
+{
+  "version": "ai-review-amendment-10-gates-1",
+  "human_requirement": "REMOVED",
+  "prior_version": "configs/final-execution-20261023/gminus/FORMAL_GATES.json",
+  "mapping": [
+    {
+      "old_gate": 1,
+      "new_gate": 1
+    },
+    {
+      "old_gate": 2,
+      "new_gate": 1,
+      "note": "Gminus retains scoped PASS, no longer separate top-level gate"
+    },
+    {
+      "old_gate": 3,
+      "new_gate": [
+        2,
+        3
+      ],
+      "note": "replace people prerequisite with AI workflow plus quality; historical status unchanged"
+    },
+    {
+      "old_gate": 4,
+      "new_gate": 4
+    },
+    {
+      "old_gate": 5,
+      "new_gate": 5
+    },
+    {
+      "old_gate": 6,
+      "new_gate": 6
+    },
+    {
+      "old_gate": 7,
+      "new_gate": 7
+    },
+    {
+      "old_gate": 8,
+      "new_gate": 8
+    },
+    {
+      "old_gate": 9,
+      "new_gate": 9
+    },
+    {
+      "old_gate": 10,
+      "new_gate": 10
+    }
+  ],
+  "gates": [
+    {
+      "id": 1,
+      "condition": "R00/R01–R16及Gminus适用域",
+      "status": "PARTIAL",
+      "reason": "Gminus结构秒域回归通过；正式规则包、自然解释及任务类型授权仍未整体冻结。",
+      "evidence": [
+        "artifacts/ai-review-20261023/gminus-policy-final/independent-replay.json"
+      ]
+    },
+    {
+      "id": 2,
+      "condition": "R13/R16新AI协议与执行链",
+      "status": "PARTIAL",
+      "reason": "真人要求REMOVED；21项复核和7运行链路已执行；一般自然语言解释/摘要域尚未验证。",
+      "evidence": [
+        "artifacts/ai-review-20261023/pipeline-policy-final/independent-replay.json"
+      ]
+    },
+    {
+      "id": 3,
+      "condition": "AI质量/独立性/来源及语义真值",
+      "status": "BLOCKED",
+      "reason": "24受控规则探针只有21可评分、0错误、3拒判；一般文本可靠性NA，作者归属及许可仍未裁定，Work精确模型修订不可得。",
+      "evidence": [
+        "artifacts/ai-review-20261023/quality-controls-v1/quality_report.json"
+      ]
+    },
+    {
+      "id": 4,
+      "condition": "适用正式家族的统计校准",
+      "status": "BLOCKED",
+      "reason": "仍只有一个保守模板组件，无正式抽样框；原单组件模拟不能支持超总体推断。",
+      "evidence": [
+        "artifacts/p0-closure-20261023/catalog-v1/report.json"
+      ]
+    },
+    {
+      "id": 5,
+      "condition": "正式任务/独立家族/真值/划分",
+      "status": "BLOCKED",
+      "reason": "20既有开发任务，独立抽样家族数未知，正式任务0、split0；候选准备可独立推进但元数据条件尚缺。",
+      "evidence": [
+        "artifacts/ai-review-20261023/candidate-preparation-audit.json"
+      ]
+    },
+    {
+      "id": 6,
+      "condition": "强论文基线及方法公平准入",
+      "status": "PARTIAL",
+      "reason": "IRCoT历史真实生成与本轮2证明回放；原生及严格正式准入未完成。",
+      "evidence": [
+        "artifacts/ai-review-20261023/ircot-historical-replay.json"
+      ]
+    },
+    {
+      "id": 7,
+      "condition": "访问/预算/暴露/证明/最小性/日志/指标",
+      "status": "PARTIAL",
+      "reason": "新195专项、357全测及7+10+45最终开发运行通过；不是全部自然文本正式范围验收。",
+      "evidence": [
+        "artifacts/ai-review-20261023/full-suite-policy-final/result.json"
+      ]
+    },
+    {
+      "id": 8,
+      "condition": "方法/模型/prompt/种子/分母及清单冻结",
+      "status": "PARTIAL",
+      "reason": "版本化开发policy/脚本和原始证据齐备；正式数据/模型部署pin/适用域与全manifest仍缺。",
+      "evidence": [
+        "configs/final-execution-20261023/ai-review/FORMAL_RUN_MANIFEST.json"
+      ]
+    },
+    {
+      "id": 9,
+      "condition": "全正式矩阵免费资源安全余量",
+      "status": "PARTIAL",
+      "reason": "当前容器全测及小型链路实测通过，未定义完整正式矩阵；恢复包不含模型权重/runtime。",
+      "evidence": [
+        "artifacts/ai-review-20261023/full-suite-policy-final/result.json"
+      ]
+    },
+    {
+      "id": 10,
+      "condition": "路径/原始证据/版本/hash完整性",
+      "status": "PASS",
+      "reason": "来源包和历史证据不覆盖；本轮完整性审计、原始日志/证书及本地bundle可追溯。",
+      "evidence": [
+        "evidence/ai-review-20261023/DELIVERY_BINDING_AUDIT.json"
+      ]
+    }
+  ],
+  "formal_start_permitted": false
+}

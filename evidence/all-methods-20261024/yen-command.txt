@@ -1,0 +1,8 @@
+{
+  "units": 160,
+  "executed": 95,
+  "incompatible": 65,
+  "seconds": 11.735708516000159,
+  "peak_rss_bytes": 38322176,
+  "formal": false
+}

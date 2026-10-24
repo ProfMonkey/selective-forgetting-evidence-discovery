@@ -1,0 +1,5 @@
+最新P0–P1增量见[交付目录](../p0-p1-20261023/README.md)；以下保留此前报告及历史证据。
+
+# 审核入口
+
+最新进展先读 [2026-10-23增量交付](PROVENANCE_RELIABILITY_CONTINUATION_20261023.md)。上一轮完整交付仍在 [DELIVERY_REPORT.md](DELIVERY_REPORT.md)，准入状态见 [FORMAL_EXPERIMENT_READINESS.md](FORMAL_EXPERIMENT_READINESS.md)。配置仍为候选，正式任务清单为空，不运行正式矩阵。

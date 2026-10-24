@@ -1,0 +1,87 @@
+[
+  {
+    "endpoint": "branches?per_page=100",
+    "data": [
+      {
+        "branch": "docs/project-navigation-20261020",
+        "sha": "ec71454d4cb6fd408c6db0ef427350963db001c2"
+      },
+      {
+        "branch": "docs/unified-research-contract-v1",
+        "sha": "cacaeab2632e3a5849a9677eca0635564785cabd"
+      },
+      {
+        "branch": "freeze/platform-v0.2.4-20261020",
+        "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+      },
+      {
+        "branch": "main",
+        "sha": "986e310f2d0f47377143345dc457e5f29160ad97"
+      },
+      {
+        "branch": "work/baseline-spec-v0-1",
+        "sha": "7c77dce73f9d440eace8e7618123bfd38f51fbdd"
+      },
+      {
+        "branch": "work/evaluation-contract-v0-2-5",
+        "sha": "dc4df958ab29da26a596ecaa32e1b400b00f69d5"
+      },
+      {
+        "branch": "work/platform-foundation-v0-1",
+        "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+      },
+      {
+        "branch": "work/research-cycle-v0-1",
+        "sha": "80a472dfcb8414b467ef554e8c11dd1ade70241e"
+      },
+      {
+        "branch": "work/spindle-diagnostic-v0-1",
+        "sha": "0aaef1889cbd6486c372eefa93bea9aec937bbdc"
+      },
+      {
+        "branch": "work/trace-diagnosis-v0-1",
+        "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7"
+      }
+    ]
+  },
+  {
+    "endpoint": "pulls?state=open&per_page=100",
+    "data": [
+      {
+        "pr": 7,
+        "head": "work/trace-diagnosis-v0-1",
+        "sha": "ba04e5cb3660da968fb8a667be2431a1ba9496d7"
+      },
+      {
+        "pr": 6,
+        "head": "work/spindle-diagnostic-v0-1",
+        "sha": "0aaef1889cbd6486c372eefa93bea9aec937bbdc"
+      },
+      {
+        "pr": 5,
+        "head": "work/research-cycle-v0-1",
+        "sha": "80a472dfcb8414b467ef554e8c11dd1ade70241e"
+      },
+      {
+        "pr": 4,
+        "head": "work/baseline-spec-v0-1",
+        "sha": "7c77dce73f9d440eace8e7618123bfd38f51fbdd"
+      },
+      {
+        "pr": 3,
+        "head": "work/evaluation-contract-v0-2-5",
+        "sha": "dc4df958ab29da26a596ecaa32e1b400b00f69d5"
+      },
+      {
+        "pr": 2,
+        "head": "docs/unified-research-contract-v1",
+        "sha": "cacaeab2632e3a5849a9677eca0635564785cabd"
+      },
+      {
+        "pr": 1,
+        "head": "work/platform-foundation-v0-1",
+        "sha": "9d1875832c8c9d80cd9d4bc3b383a4f4632f84e4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "approval": "USER_EXPLICIT_PROSPECTIVE_AMENDMENT",
+  "human_requirement": "REMOVED",
+  "legacy_human_records_preserved": true,
+  "natural_language_quality": "NOT_YET_VALIDATED",
+  "model_deployment_revision": null,
+  "all_protocol_frozen": false,
+  "AI_is_not_independent_gold": true,
+  "schema_semantic_checks": "AIReviewRegistry.check plus source/span and deterministic verifier; JSON shape alone never authenticates source or entailment"
+}

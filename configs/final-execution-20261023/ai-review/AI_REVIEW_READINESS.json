@@ -1,0 +1,28 @@
+{
+  "current_formal_scope_assessment": {
+    "version": "ai-evidence-review-1",
+    "human_requirement": "REMOVED",
+    "status": "BLOCKED",
+    "reasons": [
+      "EVIDENCE_COMPLETE",
+      "QUALITY_VALIDATED",
+      "MODEL_LOCKED",
+      "LICENSE_CHECKED",
+      "HELDOUT_ISOLATED"
+    ],
+    "human_counts_used_for_admission": false,
+    "scope": "REVIEW_GATE_ONLY"
+  },
+  "evidence": {
+    "policy_active": true,
+    "evidence_complete": false,
+    "quality_validated": false,
+    "model_locked": false,
+    "license_checked": false,
+    "heldout_isolated": false
+  },
+  "human_initial_reviews": 0,
+  "human_adjudications": 0,
+  "human_summary_verifications": 0,
+  "counts_are_historical_only_not_admission_conditions": true
+}

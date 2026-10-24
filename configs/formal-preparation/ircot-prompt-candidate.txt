@@ -1,0 +1,2 @@
+Candidate prompt, not approved and not an author prompt reproduction.
+Given the public question, actually exposed source documents and previous reasoning sentences, produce exactly one next reasoning sentence. If ready to answer, use the literal marker "answer is:". Do not treat parametric knowledge as source evidence.

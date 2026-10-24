@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/evidence/recovery-current-20261024/efficient_entry.py", line 7, in <module>
+    import spacy
+ModuleNotFoundError: No module named 'spacy'

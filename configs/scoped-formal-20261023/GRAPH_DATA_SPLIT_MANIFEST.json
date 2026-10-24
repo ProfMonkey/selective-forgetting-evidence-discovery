@@ -1,0 +1,21 @@
+{
+  "version": "graph-frame-v1",
+  "N": 10000,
+  "counts": {
+    "development": 444,
+    "validation": 148,
+    "heldout": 148
+  },
+  "seed": 2026102302,
+  "families": 740,
+  "family_definition": "Exact canonical directed signed graph, fixed public endpoints, exhaustive 5! internal permutations; each distinct core is one family, not name variants",
+  "data_sha256": {
+    "development": "02152edaf8b14cecfb858cc63cc161c967cb50d1c29ee4fea4830d86456499f9",
+    "validation": "0a528f0cf1d237e1a05d775885e72374ac06e3881978fa38c0d9253d23d44a1b",
+    "heldout": "d9a01d7766bad8267d14b625978b242b679e3de0ac33314bcf9b722b5d38adbd"
+  },
+  "manifest_digest": "5cac232424a991844684a3a7d8eff18229708c759010ba6ac08f6db0e81f7066",
+  "status": "FROZEN_SCOPED_DESCRIPTIVE_NOT_WHOLE_PROTOCOL",
+  "original1200": "NOT_COMPLETED",
+  "exact_tasks": "artifacts/scoped-formal-20261023/graph-frame-v1/TASKS.json"
+}

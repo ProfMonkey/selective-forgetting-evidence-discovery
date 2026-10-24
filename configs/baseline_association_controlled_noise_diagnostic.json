@@ -1,0 +1,26 @@
+{
+  "dataset_scales": [
+    1000,
+    10000
+  ],
+  "open_budgets": [
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    20261020
+  ],
+  "task_split": "heldout_test",
+  "experiment_type": "search_only",
+  "timeout_ms": 5000,
+  "query_limit_count": 100,
+  "timeout_scoring": "zero",
+  "aggregation": "task_macro_mean_population_sd_seed_min_max",
+  "dataset_purpose": "interface_acceptance",
+  "dataset_mode": "controlled_noise",
+  "experiment_id": "baseline_v01_controlled_noise_diagnostic",
+  "method_name": "AssociationExpansionBaseline",
+  "method_version": "1.0.0",
+  "method_parameters": {}
+}

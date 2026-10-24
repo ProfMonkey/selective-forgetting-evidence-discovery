@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "selective-forgetting-evidence-platform"
+version = "0.2.4"
+description = "Protocol-governed associative evidence discovery research platform"
+requires-python = ">=3.11"
+dependencies = []
+[project.optional-dependencies]
+r3 = ["cryptography==50.0.2"]
+test = ["pytest==8.3.5"]
+[project.scripts]
+evidence-platform = "evidence_platform.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+markers = ["acceptance: actual 1k/10k/100k dataset and subprocess runs"]
+

@@ -1,0 +1,58 @@
+[
+  {
+    "command": "PYTHONPATH=src python -m unittest discover -s tests/r3 -p test_scoped_formal.py -v",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/admission-tests.txt"
+  },
+  {
+    "command": "PYTHONPATH=src python -m unittest discover -s tests/r3 -v",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/r3-tests.txt"
+  },
+  {
+    "command": "PYTHONPATH=/workspace/scratch/771c2e18286c/followup-test-deps python scripts/followup_full_tests.py artifacts/scoped-formal-20261023/full-suite",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/full-suite/result.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/scoped_graph_execution.py prepare artifacts/scoped-formal-20261023/graph-frame-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/graph-preparation.txt"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/scoped_graph_execution.py smoke artifacts/scoped-formal-20261023/graph-frame-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/graph-smoke.txt"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/scoped_graph_execution.py run artifacts/scoped-formal-20261023/graph-frame-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/graph-matrix.txt"
+  },
+  {
+    "command": "python scripts/public_source_probe.py",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/public-source-probe/SOURCE_AUDIT.json"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/scoped_graph_replay.py artifacts/scoped-formal-20261023/graph-frame-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/graph-frame-v1/INDEPENDENT_REPLAY.json"
+  },
+  {
+    "command": "python scripts/build_scoped_delivery.py",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/report-generation.txt"
+  },
+  {
+    "command": "PYTHONPATH=src python scripts/scoped_source_and_quality_audit.py artifacts/scoped-formal-20261023/graph-frame-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/scoped-formal-20261023/graph-frame-v1/SOURCE_AND_QUALITY_AUDIT.json"
+  },
+  {
+    "command": "portable_connection read-only pinned-path checks (2 assertions)",
+    "exit_code": 0,
+    "prior_helper_failure": "artifacts/scoped-formal-20261023/portable-replay-path-first-failure.txt",
+    "evidence": "artifacts/scoped-formal-20261023/portable-replay-path-test.json"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "condition": "原始协议/结果及版本可追溯",
+    "status": "PASS",
+    "evidence": [
+      "evidence/all-methods-20261024/PREVIOUS_DELIVERY_NONMUTATION.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 2,
+    "condition": "本开发域预算、事实和证明契约",
+    "status": "PASS",
+    "evidence": [
+      "artifacts/all-methods-20261024/INDEPENDENT_REPLAY.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 3,
+    "condition": "独立来源家族、1200与隔离split",
+    "status": "BLOCKED",
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/difficulty-v2/FAMILY_DEPENDENCY_AUDIT.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 4,
+    "condition": "计划自然/半真实来源与完整金标准",
+    "status": "BLOCKED",
+    "evidence": [
+      "artifacts/ai-review-20261023/reconciled-delivery/AI_REVIEW_21_CASES.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 5,
+    "condition": "适用竞争论文基线的公平准入",
+    "status": "BLOCKED",
+    "evidence": [
+      "docs/all-methods-20261024/STRONG_PAPER_BASELINE_REPORT.md"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 6,
+    "condition": "冻结方法身份及独立验证范围",
+    "status": "PARTIAL",
+    "evidence": [
+      "configs/all-methods-20261024/METHOD_CONFIGS.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 7,
+    "condition": "全部正式单元完整日志、权限与盲化",
+    "status": "PARTIAL",
+    "evidence": [
+      "artifacts/all-methods-20261024/MISSING_LOG_FORENSICS.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 8,
+    "condition": "真实抽样依赖与统计校准",
+    "status": "BLOCKED",
+    "evidence": [
+      "artifacts/method-diagnosis-20261024/statistical-diagnostic/ACTUAL_DEPENDENCY_INTERFACE_CHECK.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 9,
+    "condition": "确认性矩阵缓存/资源协议验收",
+    "status": "PARTIAL",
+    "evidence": [
+      "artifacts/all-methods-20261024/supplement-v1/RESULT.json"
+    ],
+    "human_count_gate": false
+  },
+  {
+    "id": 10,
+    "condition": "全新未接触保留数据与冻结清单",
+    "status": "NOT_RUN",
+    "evidence": [
+      "artifacts/all-methods-20261024/all_methods_run_manifest.json"
+    ],
+    "human_count_gate": false
+  }
+]

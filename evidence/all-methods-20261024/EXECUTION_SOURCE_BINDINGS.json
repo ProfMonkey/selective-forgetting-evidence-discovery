@@ -1,0 +1,32 @@
+[
+  {
+    "path": "scripts/all_methods_supplement.py",
+    "sha256": "5831c7b0312b09d2cd97773e99c6659e2e4595ec25aa7fca2856ad3afdfe7831",
+    "note": "execution source preserved; final audit script output CSV name was subsequently clarified only; no method/metric change"
+  },
+  {
+    "path": "scripts/all_methods_yen_reference.py",
+    "sha256": "585c9f02a73e68dafa1713e2c2426ddfe9d17adafb30cbfa04402128013785c9",
+    "note": "execution source preserved; final audit script output CSV name was subsequently clarified only; no method/metric change"
+  },
+  {
+    "path": "scripts/all_methods_audit.py",
+    "sha256": "1cb6959c1e6a2942153acdd9460c8f6e58f3a43041c1f49680c10e0ed131698a",
+    "note": "execution source preserved; final audit script output CSV name was subsequently clarified only; no method/metric change"
+  },
+  {
+    "path": "scripts/historical_pair_analysis.py",
+    "sha256": "f64e81a0c2d8b53e40bcf4584e3f6a5d616e6d577d472316b0efbabdb9475a17",
+    "note": "execution source preserved; final audit script output CSV name was subsequently clarified only; no method/metric change"
+  },
+  {
+    "path": "src/evidence_platform/methods/adaptive_multifact_spindle.py",
+    "sha256": "de60c4d217e78e65ac5de21088d628d95fda45a7d440abc372479275baef7b86",
+    "note": "execution source preserved; final audit script output CSV name was subsequently clarified only; no method/metric change"
+  },
+  {
+    "path": "src/evidence_platform/protocol_r3/all_methods.py",
+    "sha256": "7a17e29fb1ea2791494fa95138a034cfe91e319152b74dcdf6172e5745e0454a",
+    "note": "execution source preserved; final audit script output CSV name was subsequently clarified only; no method/metric change"
+  }
+]

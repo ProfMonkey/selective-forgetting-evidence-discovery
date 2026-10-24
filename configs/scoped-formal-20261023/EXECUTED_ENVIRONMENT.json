@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sqlite": "3.53.1",
+  "cryptography": "50.0.2",
+  "numpy_required_for_this_run": false,
+  "torch_required_for_this_run": false,
+  "source_root_license": null,
+  "CI_triggered": false
+}

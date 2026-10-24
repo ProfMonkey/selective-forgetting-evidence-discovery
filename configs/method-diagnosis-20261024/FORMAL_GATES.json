@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "condition": "旧结果与非修改核查",
+    "status": "PASS",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/old-audit/SUMMARY.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 2,
+    "condition": "受控真值/有限规则技术域",
+    "status": "PASS",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/difficulty-v2/INDEPENDENT_REPLAY.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 3,
+    "condition": "真实独立家族与1200家族隔离",
+    "status": "BLOCKED",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/difficulty-v2/FAMILY_DEPENDENCY_AUDIT.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 4,
+    "condition": "半真实/自然许可与可信金标准",
+    "status": "BLOCKED",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/../scoped-formal-20261023/public-source-probe/SOURCE_AUDIT.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 5,
+    "condition": "强发表论文公平准入",
+    "status": "BLOCKED",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/yen-pilot-v3/RESULT.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 6,
+    "condition": "停止/节流/观测度改进稳健性",
+    "status": "PARTIAL",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/difficulty-v2/SUMMARY.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 7,
+    "condition": "访问/预算/证明/交付完整性",
+    "status": "PARTIAL",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/difficulty-v2/TERMINAL_DELIVERY_FAILURE.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 8,
+    "condition": "统计抽样/聚类/CI校准",
+    "status": "BLOCKED",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/statistical-diagnostic/ACTUAL_DEPENDENCY_INTERFACE_CHECK.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 9,
+    "condition": "完整确认性矩阵与公平资源",
+    "status": "PARTIAL",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/difficulty-v2/EXECUTION_STATUS.json"
+    ],
+    "human_count_condition": false
+  },
+  {
+    "id": 10,
+    "condition": "全新确认性数据和清单冻结",
+    "status": "NOT_RUN",
+    "evidence": [
+      "/workspace/scratch/771c2e18286c/ai-review-work/formal-preparation/artifacts/method-diagnosis-20261024/difficulty-v2/FROZEN_DEVELOPMENT_MANIFEST.json"
+    ],
+    "human_count_condition": false
+  }
+]

@@ -1,0 +1,7 @@
+# Observed runnable development environment; no model runtime or weights
+cryptography==50.0.2
+cffi==2.1.1
+pycparser==3.11
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0

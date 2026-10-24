@@ -1,0 +1,14 @@
+{
+  "available_modules": {
+    "torch": false,
+    "transformers": false,
+    "igraph": false,
+    "sentence_transformers": false,
+    "numpy": true,
+    "nltk": false,
+    "spacy": false
+  },
+  "model_files": "No model download; earlier exact Flan directory absence preserved",
+  "paid_calls": 0,
+  "large_downloads": 0
+}

@@ -1,0 +1,18 @@
+{
+  "status": "CHECKPOINT_PARTIAL_EXECUTION_NOT_FINAL",
+  "restored_base": "f4b1029935d1a6ef59bb6e619ef82a1c8e80b537",
+  "source_commit": "af0c17b",
+  "branch": "work/restored-execution-20261024",
+  "original_snapshot_seen": "c5d4449bbf1f20e9eff834921e8d9f7330b7422d",
+  "recovery_archive_sha256": "1ee6e121a9d46e9f8f0deb77d091654744388f132192ddcbafd43c77790b35d5",
+  "unrestored_claims_not_used": [
+    "84 development units",
+    "81 model calls",
+    "406 tests",
+    "720 saturation checks",
+    "3000 calibration simulations"
+  ],
+  "new_results_use_unique_ids": true,
+  "previous_workspace_retained": true,
+  "no_push_no_CI": true
+}

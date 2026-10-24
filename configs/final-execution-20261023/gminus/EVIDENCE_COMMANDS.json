@@ -1,0 +1,72 @@
+[
+  {
+    "id": "unit-first-red",
+    "command": "PYTHONPATH=src python -m unittest discover -s tests/r3 -p test_gminus_interval.py",
+    "exit_code": 1,
+    "evidence": "artifacts/gminus-20261023/first-red.txt",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "unit-fixture-first",
+    "command": "python scripts/development_checks.py unit --output artifacts/gminus-20261023/unit-first.txt",
+    "exit_code": 1,
+    "evidence": "artifacts/gminus-20261023/unit-first.txt",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "unit-final",
+    "command": "python scripts/development_checks.py unit --output artifacts/gminus-20261023/unit-status-final.txt",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/unit-status-final.txt",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "full",
+    "command": "python scripts/followup_full_tests.py artifacts/gminus-20261023/full-suite-status-final",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/full-suite-status-final/result.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "interval",
+    "command": "PYTHONPATH=src python scripts/gminus_interval_pilot.py artifacts/gminus-20261023/interval-pilot-status-final",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/interval-pilot-status-final/independent-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "point",
+    "command": "PYTHONPATH=src python scripts/p0_public_pilot.py artifacts/gminus-20261023/point-regression-status-final",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/point-regression-status-final/independent-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "new-multifact",
+    "command": "PYTHONPATH=src python scripts/gminus_multifact_regression.py artifacts/gminus-20261023/new-multifact-status-final",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/new-multifact-status-final/independent-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "historical-method",
+    "command": "PYTHONPATH=src python scripts/p0_replay.py --directory artifacts/p0-closure-20261023/method-pilot-delivery --output artifacts/gminus-20261023/historical-method-replay.json",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/historical-method-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "historical-model",
+    "command": "PYTHONPATH=src python scripts/p0_replay.py --directory artifacts/p0-closure-20261023/ircot-controls-real-delivery --output artifacts/gminus-20261023/historical-ircot-replay.json",
+    "exit_code": 0,
+    "evidence": "artifacts/gminus-20261023/historical-ircot-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  },
+  {
+    "id": "integrity",
+    "command": "PYTHONPATH=src python scripts/gminus_evidence_audit.py",
+    "exit_code": 0,
+    "evidence": "evidence/gminus-20261023/DELIVERY_BINDING_AUDIT.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY_AUDIT"
+  }
+]

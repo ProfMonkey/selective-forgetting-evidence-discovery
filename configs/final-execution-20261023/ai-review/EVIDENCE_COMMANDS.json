@@ -1,0 +1,86 @@
+[
+  {
+    "id": "unit-first-red",
+    "command": "PYTHONPATH=src python -m unittest discover -s tests/r3 -p test_ai_review.py",
+    "exit_code": 1,
+    "evidence": "artifacts/ai-review-20261023/first-red.txt",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "legacy-migration-first-red",
+    "command": "PYTHONPATH=src python -m unittest discover -s tests/r3 -p test_ai_review.py",
+    "exit_code": 1,
+    "evidence": "artifacts/ai-review-20261023/legacy-migration-first-red.txt",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "unit-final",
+    "command": "python scripts/development_checks.py unit --output artifacts/ai-review-20261023/unit-policy-final.txt",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/unit-policy-final.txt",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "full-final",
+    "command": "PYTHONPATH=/workspace/scratch/771c2e18286c/followup-test-deps python scripts/followup_full_tests.py artifacts/ai-review-20261023/full-suite-policy-final",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/full-suite-policy-final/result.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "reconcile",
+    "command": "PYTHONPATH=src python scripts/ai_review_reconcile.py artifacts/ai-review-20261023/reconciled-delivery",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/reconciled-delivery/AI_REVIEW_21_CASES.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "quality-prepare",
+    "command": "PYTHONPATH=src python scripts/ai_review_quality_controls.py prepare artifacts/ai-review-20261023/quality-controls-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/quality-controls-v1/review_inputs.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "quality-score",
+    "command": "PYTHONPATH=src python scripts/ai_review_quality_controls.py score artifacts/ai-review-20261023/quality-controls-v1",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/quality-controls-v1/quality_report.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "AI-pipeline",
+    "command": "PYTHONPATH=src python scripts/ai_review_pipeline_pilot.py artifacts/ai-review-20261023/pipeline-policy-final",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/pipeline-policy-final/independent-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "Gminus",
+    "command": "PYTHONPATH=src python scripts/gminus_interval_pilot.py artifacts/ai-review-20261023/gminus-policy-final",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/gminus-policy-final/independent-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "multifact",
+    "command": "PYTHONPATH=src python scripts/gminus_multifact_regression.py artifacts/ai-review-20261023/multifact-policy-final",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/multifact-policy-final/independent-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "IRCoT-replay",
+    "command": "PYTHONPATH=src python scripts/p0_replay.py --directory artifacts/p0-closure-20261023/ircot-controls-real-delivery --output artifacts/ai-review-20261023/ircot-historical-replay.json",
+    "exit_code": 0,
+    "evidence": "artifacts/ai-review-20261023/ircot-historical-replay.json",
+    "scope": "DEVELOPMENT_OR_READ_ONLY"
+  },
+  {
+    "id": "integrity",
+    "command": "PYTHONPATH=src python scripts/ai_review_integrity_audit.py",
+    "exit_code": 0,
+    "evidence": "evidence/ai-review-20261023/DELIVERY_BINDING_AUDIT.json",
+    "scope": "INTEGRITY_NOT_FORMAL_SCIENTIFIC_ADMISSION"
+  }
+]

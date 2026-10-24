@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "condition": "R00及全部适用规则闭合",
+    "status": "PARTIAL",
+    "reason": "R12时点执行/计分已接通；区间G−量词仍未授权，真实自然解析未验收",
+    "evidence": [
+      "artifacts/p0-closure-20261023/public-pipeline-temporal-final/independent-replay.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": 0
+  },
+  {
+    "id": 2,
+    "condition": "R12/R13/R16及真实标注",
+    "status": "PARTIAL",
+    "reason": "真实初审/裁决/摘要核验均0；标注材料已齐",
+    "evidence": [
+      "artifacts/p0-closure-20261023/human-handoff-v1/manifest.json",
+      "artifacts/p0-closure-20261023/unit-temporal-final.txt"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": 0
+  },
+  {
+    "id": 3,
+    "condition": "适用统计校准/主要声明",
+    "status": "BLOCKED",
+    "reason": "单组件不足推广；正式抽样框和主比较未冻结",
+    "evidence": [
+      "artifacts/p0-closure-20261023/catalog-v1/calibration-design.json",
+      "artifacts/p0-closure-20261023/catalog-v1/report.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": null
+  },
+  {
+    "id": 4,
+    "condition": "正式任务/家族/真值/split",
+    "status": "BLOCKED",
+    "reason": "实际20开发任务/1保守组件，正式0，三份家族划分不可能",
+    "evidence": [
+      "artifacts/p0-closure-20261023/catalog-v1/catalog.json",
+      "artifacts/p0-closure-20261023/catalog-v1/dependencies.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": null
+  },
+  {
+    "id": 5,
+    "condition": "方法接入及强基线正式准入",
+    "status": "PARTIAL",
+    "reason": "多事实技术失败已修；IRCoT原生/适配正式范围未验收，强正式准入0",
+    "evidence": [
+      "artifacts/p0-closure-20261023/method-pilot-delivery/independent-replay.json",
+      "artifacts/p0-closure-20261023/ircot-controls-real-delivery/independent-replay.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": 0
+  },
+  {
+    "id": 6,
+    "condition": "权限/预算/证明/日志全链",
+    "status": "PARTIAL",
+    "reason": "400开发+4公共登记回放通过，非自然语言/全权限正式全域验收",
+    "evidence": [
+      "artifacts/p0-closure-20261023/method-pilot-delivery/independent-replay.json",
+      "artifacts/p0-closure-20261023/public-pipeline-temporal-final/independent-replay.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": 0
+  },
+  {
+    "id": 7,
+    "condition": "全部配置/种子/资源/清单固定",
+    "status": "PARTIAL",
+    "reason": "模型及适配已绑定，正式方法/数据/声明族未冻结",
+    "evidence": [
+      "configs/final-execution-20261023/p0-closure/METHOD_ADMISSION_MATRIX.json",
+      "artifacts/p0-closure-20261023/ircot-delivery-repeat-comparison.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": 0
+  },
+  {
+    "id": 8,
+    "condition": "保留隔离/失败分母/重跑",
+    "status": "PARTIAL",
+    "reason": "原失败保留，正式heldout不存在，不能用全开发目录冒充",
+    "evidence": [
+      "artifacts/p0-closure-20261023/catalog-v1/report.json",
+      "artifacts/final-execution-20261023/legacy-pilot-v1/runs.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": null
+  },
+  {
+    "id": 9,
+    "condition": "完整正式矩阵资源安全",
+    "status": "PARTIAL",
+    "reason": "当前CPU运行资源通过，整个正式矩阵没有定义和实测，不把局部RSS当总成本",
+    "evidence": [
+      "artifacts/p0-closure-20261023/ircot-controls-real-delivery/summary.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": null
+  },
+  {
+    "id": 10,
+    "condition": "数据/配置/日志/版本路径可用",
+    "status": "PASS",
+    "reason": "路径与hash审计、原失败与本地bundle交付；不是其它门禁的替代",
+    "evidence": [
+      "evidence/p0-closure-20261023/DELIVERY_BINDING_AUDIT.json"
+    ],
+    "command": "see EVIDENCE_COMMANDS.json",
+    "exit_code": 0
+  }
+]

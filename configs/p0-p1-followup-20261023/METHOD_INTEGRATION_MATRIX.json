@@ -1,0 +1,205 @@
+[
+  {
+    "method": "bm25",
+    "source": "src/evidence_platform/protocol_r3/baselines.py",
+    "sha256": "6af85a239938a8652d3446cc04d6cbead8fae44c11f07d21fbaaae99b2d9ef04",
+    "native_version": "local candidate",
+    "Port_Gate_pipeline": "PASS_L_STRUCTURED_DEVELOPMENT",
+    "explicit_proof": "common assembler actual submission",
+    "spans": "direct structured receipts",
+    "replay": "prior 500 raw signatures/ledger audited; 30 changed-pipeline runs checked",
+    "status": "PASS_DEVELOPMENT_ONLY",
+    "formal_admitted": false,
+    "parameters": {
+      "fusion": false,
+      "page_size": 20,
+      "max_offset": 1000
+    }
+  },
+  {
+    "method": "rrf_public",
+    "source": "src/evidence_platform/protocol_r3/baselines.py",
+    "sha256": "6af85a239938a8652d3446cc04d6cbead8fae44c11f07d21fbaaae99b2d9ef04",
+    "native_version": "local candidate",
+    "Port_Gate_pipeline": "PASS_L_STRUCTURED_DEVELOPMENT",
+    "explicit_proof": "common assembler actual submission",
+    "spans": "direct structured receipts",
+    "replay": "prior 500 raw signatures/ledger audited; 30 changed-pipeline runs checked",
+    "status": "PASS_DEVELOPMENT_ONLY",
+    "formal_admitted": false,
+    "parameters": {
+      "fusion": true,
+      "page_size": 20,
+      "max_offset": 1000
+    }
+  },
+  {
+    "method": "bfs_observed",
+    "source": "src/evidence_platform/protocol_r3/baselines.py",
+    "sha256": "6af85a239938a8652d3446cc04d6cbead8fae44c11f07d21fbaaae99b2d9ef04",
+    "native_version": "local candidate",
+    "Port_Gate_pipeline": "PASS_L_STRUCTURED_DEVELOPMENT",
+    "explicit_proof": "common assembler actual submission",
+    "spans": "direct structured receipts",
+    "replay": "prior 500 raw signatures/ledger audited; 30 changed-pipeline runs checked",
+    "status": "PASS_DEVELOPMENT_ONLY",
+    "formal_admitted": false,
+    "parameters": {
+      "policy": "bfs",
+      "page_size": 20,
+      "max_depth": 32,
+      "max_offset": 1000
+    }
+  },
+  {
+    "method": "multisource_bfs",
+    "source": "src/evidence_platform/protocol_r3/baselines.py",
+    "sha256": "6af85a239938a8652d3446cc04d6cbead8fae44c11f07d21fbaaae99b2d9ef04",
+    "native_version": "local candidate",
+    "Port_Gate_pipeline": "PASS_L_STRUCTURED_DEVELOPMENT",
+    "explicit_proof": "common assembler actual submission",
+    "spans": "direct structured receipts",
+    "replay": "prior 500 raw signatures/ledger audited; 30 changed-pipeline runs checked",
+    "status": "PASS_DEVELOPMENT_ONLY",
+    "formal_admitted": false,
+    "parameters": {
+      "policy": "multisource_bfs",
+      "page_size": 20,
+      "max_depth": 32,
+      "max_offset": 1000
+    }
+  },
+  {
+    "method": "rank_best",
+    "source": "src/evidence_platform/protocol_r3/baselines.py",
+    "sha256": "6af85a239938a8652d3446cc04d6cbead8fae44c11f07d21fbaaae99b2d9ef04",
+    "native_version": "local candidate",
+    "Port_Gate_pipeline": "PASS_L_STRUCTURED_DEVELOPMENT",
+    "explicit_proof": "common assembler actual submission",
+    "spans": "direct structured receipts",
+    "replay": "prior 500 raw signatures/ledger audited; 30 changed-pipeline runs checked",
+    "status": "PASS_DEVELOPMENT_ONLY",
+    "formal_admitted": false,
+    "parameters": {
+      "policy": "rank_best",
+      "page_size": 20,
+      "max_depth": 32,
+      "max_offset": 1000
+    }
+  },
+  {
+    "method": "DirectRetrievalBaseline",
+    "source": "src/evidence_platform/methods/direct_retrieval.py",
+    "sha256": "70e41a9370d41b2fe6c056b88575537e060af43631cd55b679c7fb55c2cc3050",
+    "native_version": "1.0.0",
+    "native_interface": "run(task,access,seed,open_budget_count), MethodOutput candidate IDs",
+    "Port_Gate_pipeline": "NOT_ADAPTED",
+    "explicit_proof": false,
+    "spans": "not R3 content receipts",
+    "replay": "old-schema regressions only, no new-protocol replay",
+    "status": "PARTIAL_LEGACY_ONLY",
+    "formal_admitted": false
+  },
+  {
+    "method": "AssociationExpansionBaseline",
+    "source": "src/evidence_platform/methods/association_expansion.py",
+    "sha256": "1523d2f1d051fe26ae456af8add2561797c4c2a0b4a7f629b98b35a5a8df8bc6",
+    "native_version": "1.0.0",
+    "native_interface": "run(task,access,seed,open_budget_count), MethodOutput candidate IDs",
+    "Port_Gate_pipeline": "NOT_ADAPTED",
+    "explicit_proof": false,
+    "spans": "not R3 content receipts",
+    "replay": "old-schema regressions only, no new-protocol replay",
+    "status": "PARTIAL_LEGACY_ONLY",
+    "formal_admitted": false
+  },
+  {
+    "method": "RecursiveAssociationSearch",
+    "source": "src/evidence_platform/methods/recursive_association.py",
+    "sha256": "5436199238113dbec53c1c0cebdb5c07f5d765b3d5881f90fef3b5a8d0533343",
+    "native_version": "0.1.0",
+    "native_interface": "run(task,access,seed,open_budget_count), MethodOutput candidate IDs",
+    "Port_Gate_pipeline": "NOT_ADAPTED",
+    "explicit_proof": false,
+    "spans": "not R3 content receipts",
+    "replay": "old-schema regressions only, no new-protocol replay",
+    "status": "PARTIAL_LEGACY_ONLY",
+    "formal_admitted": false
+  },
+  {
+    "method": "SpindleSearch",
+    "source": "src/evidence_platform/methods/spindle.py",
+    "sha256": "201655584afd251e985f01b48c6bfa9e9d0634692c30187880f80e9b40b87150",
+    "native_version": "0.1.0",
+    "native_interface": "run(task,access,seed,open_budget_count), MethodOutput candidate IDs",
+    "Port_Gate_pipeline": "NOT_ADAPTED",
+    "explicit_proof": false,
+    "spans": "not R3 content receipts",
+    "replay": "old-schema regressions only, no new-protocol replay",
+    "status": "PARTIAL_LEGACY_ONLY",
+    "formal_admitted": false
+  },
+  {
+    "method": "IRCoT",
+    "native_commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+    "Port_Gate_pipeline": "IRCoTLAdapter is candidate only",
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "BLOCKED_MODEL_ENV_AND_ADAPTER_DIFFERENCES",
+    "formal_admitted": false
+  },
+  {
+    "method": "MDR",
+    "native_commit": "62eb2427e36a648a927c6e39bb4c748796f7b366",
+    "Port_Gate_pipeline": false,
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "BLOCKED_CHECKPOINT_HASH_AND_RUNTIME",
+    "formal_admitted": false
+  },
+  {
+    "method": "EfficientRAG",
+    "native_commit": "47c38cf88a35a18aa3f1864836acd5cffb314992",
+    "Port_Gate_pipeline": false,
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "SOURCE_AUDITED_NOT_RUN",
+    "formal_admitted": false
+  },
+  {
+    "method": "HippoRAG2",
+    "native_commit": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+    "Port_Gate_pipeline": false,
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "SOURCE_AUDITED_NOT_RUN",
+    "formal_admitted": false
+  },
+  {
+    "method": "Baleen",
+    "native_commit": "936c50540ce92d307a5d612c745fc046575285fa",
+    "Port_Gate_pipeline": false,
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "SOURCE_AUDITED_NOT_RUN",
+    "formal_admitted": false
+  },
+  {
+    "method": "BFR",
+    "native_commit": "b55139dc1e4ea0e8aa817992af74d11955ecbfa8",
+    "Port_Gate_pipeline": false,
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "AUTHOR_FALLBACK_TOY_ONLY_STRICT_K_BLOCKED",
+    "formal_admitted": false
+  },
+  {
+    "method": "EPGM",
+    "native_commit": "df29287116fa1565b3fd6b485022cd6090dc0b27",
+    "Port_Gate_pipeline": false,
+    "explicit_proof": "not admitted",
+    "spans": "not admitted",
+    "status": "PREPRINT_LICENSE_UNCLEARED_NOT_RUN",
+    "formal_admitted": false
+  }
+]

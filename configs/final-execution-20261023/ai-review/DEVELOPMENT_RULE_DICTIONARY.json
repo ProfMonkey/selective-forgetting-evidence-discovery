@@ -1,0 +1,242 @@
+{
+  "dev-01": {
+    "transitive": [
+      "rel01"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "0c4950e6c5582c913bb02080c9dbb7494d0a33f518d738811c9c1ae46b8d906f",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-19": {
+    "transitive": [
+      "rel19"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "68958b924794c52fe3fe7a639e0dbbbdaeda2d5da604d978fd78b7d6fc324cfb",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-10": {
+    "transitive": [
+      "rel10"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "445b9fb4d816201d1eaffc26b247a6dff28832f7020918a76d6d55d373fc6955",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-13": {
+    "transitive": [
+      "rel13"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "71ab24d8ea01c8b15588274bfe9309df9c62343519125abd19b2b361dd1ea176",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-02": {
+    "transitive": [
+      "rel02"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "1ebe6ded910b2ea4f1a7df92e66b76fc9321306abd313a602ba78d0cd9220f59",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-08": {
+    "transitive": [
+      "rel08"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "56260621dadbe7da4a693b10745bc60e08bb520b53c126fbcb2fd9f6f120f970",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-17": {
+    "transitive": [
+      "rel17"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "f5403155a1de0725dd6336ead492ff6b3d55fe835d47d370c1c76174c62dea30",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-05": {
+    "transitive": [
+      "rel05"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "f3bd2f68f6d15c8cb1c83440dfdd0f294bcb5af55910d93b1351f1c9346fefd7",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-07": {
+    "transitive": [
+      "rel07"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "2be9a7e64d472c6b515993db677291bf6179cbf440822c9a303fbf5971015556",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-18": {
+    "transitive": [
+      "rel18"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "9fa460de65f0a10f12a27cfccca85127f45592802a6202f58075bdb3898b2dd7",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-09": {
+    "transitive": [
+      "rel09"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "a23b90bd0e12b2e501bd7fe10e9caf83eee7990247f53647d2b6d527121634b0",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-06": {
+    "transitive": [
+      "rel06"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "47a61cc39428c4a5ed0255cff3cc9af0e06ba380dcc3bffd7303e09d69b468a7",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-11": {
+    "transitive": [
+      "rel11"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "96e9bc917c995e952073358f10bb32199f3166272232066409371ab45254e69d",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-12": {
+    "transitive": [
+      "rel12"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "92bb2be6e7ddcb7dcb1aa03d3f2ee7c183c0fa2f54dece0e2cb0dbd427716f07",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-14": {
+    "transitive": [
+      "rel14"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "67348762337352b64fff47c265cc58fdbff1a4eec52d8642c5d3fe4849bf7b2c",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-03": {
+    "transitive": [
+      "rel03"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "14959c044cd6e47ee0aef37c0749508fd08f4a9a1c2189b2ab4da3855293a176",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-15": {
+    "transitive": [
+      "rel15"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "62ca991705d4c440eb88b32c0ee79a13cb4ae2bd3a8c69d55c161a3daae076dd",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-04": {
+    "transitive": [
+      "rel04"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "61629709d0f5a06f344bf7eb3ef2a5ce0751c2b6878d68671d7a02015b102bc1",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-16": {
+    "transitive": [
+      "rel16"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "8a95c4699bdc9ff431f930a763c552a8ad4fb1bef7190608e4a3e0f0379e667b",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  },
+  "dev-00": {
+    "transitive": [
+      "rel00"
+    ],
+    "inverse": [],
+    "conversions": [],
+    "alias": true,
+    "interval_coverage": [],
+    "version": "development-typed-rules-2-timefix",
+    "fingerprint": "582a565f2cf47fde9eae97292b8ef67fb364cf8224430fb5ac4149a956d69c60",
+    "scope": "existing_development_configuration_NOT_new_formal_relation_authorization"
+  }
+}

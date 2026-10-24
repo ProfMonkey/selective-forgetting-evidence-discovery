@@ -1,0 +1,35 @@
+{
+  "scope": "DEVELOPMENT_ONLY",
+  "methods": [
+    "bm25",
+    "rrf_public",
+    "bfs_observed",
+    "multisource_bfs",
+    "rank_best"
+  ],
+  "cases": 20,
+  "records": 10000,
+  "K": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "independent_runs": 1000,
+  "paired_identical_replays": 500,
+  "failures": [],
+  "budget_and_ledger_checks": true,
+  "proof_receipt_checks": true,
+  "external_model_calls": 0,
+  "heldout_access": false,
+  "formal_ranking_produced": false,
+  "fixture_sha256": "bd88a624e318fefc6a09aa0775e2459f1688299b661eeb465018495399bd20df",
+  "elapsed_seconds": 15.621293427999944,
+  "process_peak_rss_bytes": 29126656,
+  "memory_measurement": "whole_process_high_water_not_per_method",
+  "preprocessing": "reused_previous_R3_shared_lexical_index_cost_reported_separately",
+  "cold_cache": "fresh_SQLite_connection_and_empty_method_state_OS_page_cache_not_flushed",
+  "cooperative_only": true,
+  "formal_admission": false
+}

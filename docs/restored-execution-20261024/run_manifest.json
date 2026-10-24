@@ -1,0 +1,107 @@
+{
+  "branch": "work/restored-execution-20261024",
+  "base": "f4b1029935d1a6ef59bb6e619ef82a1c8e80b537",
+  "scope": "DEVELOPMENT_AFTER_RESTORE_NOT_NEW_CONFIRMATION",
+  "model_download": {
+    "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+    "files": [
+      {
+        "name": "README.md",
+        "bytes": 13377,
+        "sha256": "b6fb54f6831f3677f537cdb83d6f822e8705d203c605a9ec4c8192bda5a89828",
+        "official_hash_match": true
+      },
+      {
+        "name": "config.json",
+        "bytes": 1404,
+        "sha256": "7c1853dbfa0e4aac093eb109a358b6ab25fe86b7c15185a91322f0ed26f0f940",
+        "official_hash_match": true
+      },
+      {
+        "name": "generation_config.json",
+        "bytes": 147,
+        "sha256": "f5a1c7e2be8092018d8835128987edf0111637dd98e90599cc80310fef75d95a",
+        "official_hash_match": true
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 2424064,
+        "sha256": "fe2ebbbbde2985be723e0ce18217853e4020c5e9d35bd07be2c27ab9d3ead57a",
+        "official_hash_match": true
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 2537,
+        "sha256": "4c55124402e4ce48c7125d04b9af152a125eda9e7c80829f8f99f2ec69f3f68d",
+        "official_hash_match": true
+      },
+      {
+        "name": "special_tokens_map.json",
+        "bytes": 2201,
+        "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+        "official_hash_match": true
+      },
+      {
+        "name": "spiece.model",
+        "bytes": 791656,
+        "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+        "official_hash_match": true
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 990345061,
+        "sha256": "1dfb70afdcedceb9f9fae2f9b68e004ad934361fb35b9b2bd50b45ea90790fc8",
+        "official_hash_match": true
+      }
+    ],
+    "seconds": 104.844407206
+  },
+  "development": {
+    "planned": 80,
+    "recorded": 80,
+    "model_calls": 44,
+    "input_tokens": 73409,
+    "output_tokens": 3135,
+    "load_seconds": 0.39754796900001566,
+    "total_seconds": 464.35828809000003,
+    "peak_rss_bytes": 2607992832,
+    "formal": false,
+    "phase_failures": 0
+  },
+  "candidate_ai_review": {
+    "actual_model_calls": 4,
+    "formally_admitted": 0,
+    "single_model_not_independent_gold": true,
+    "all_unjudged": true,
+    "reason": "no qualified open-natural-D01 target interpretation or exhaustive route gold; existing policy/model applicability not certified"
+  },
+  "total_current_model_calls": 48,
+  "new_calibration_trials": 3000,
+  "tests": {
+    "interfaces_delivery": 6,
+    "statistics": 4,
+    "formal_acceptance": false
+  },
+  "unrestored_prior_counts_not_combined": true,
+  "no_src_changes": true,
+  "no_CI_no_push": true,
+  "commands": [
+    "restored-ircot-env/bin/python scripts/resumed_development.py",
+    "restored-ircot-env/bin/python scripts/resumed_natural_source.py",
+    "restored-ircot-env/bin/python scripts/resumed_natural_review.py",
+    "restored-ircot-env/bin/python scripts/resumed_calibration.py",
+    "python scripts/resumed_context_audit.py"
+  ],
+  "independent_replay_function": "scripts/current_matrix.py::replay",
+  "prerequisites": "restore bundle+fixed benchmark into fresh folder; model pinned download outside repo; exact ENVIRONMENT_LOCK; scripts output exist_ok=False to preserve history",
+  "model_run_source_commit": "af0c17bddaefd3abce58ebfbfc0aee9dfea2b914",
+  "executed_script_sha256": {
+    "scripts/resumed_calibration.py": "d4410d7ab5bbf88bcce571fb63456e758bebc1e79ccddb17bb8ae2d67c7bb2df",
+    "scripts/resumed_context_audit.py": "ac67fd37022051cdcef71df418673c226305ee050606af6ad9d5d52c8bb6acb0",
+    "scripts/resumed_development.py": "4bd2d7ddf389eedfc4559c29bd8298099e2310affe5cfa1fe0e6bf16c5588439",
+    "scripts/resumed_model_download.py": "f20314ce3178c2ef48295f9b9cf887998faa2e8b829b58b0bdebfd029ac40e5e",
+    "scripts/resumed_natural_review.py": "f817d3106ddc1b06a497fad3c4be70071c1d80171760d0202174b7108ce1a976",
+    "scripts/resumed_natural_source.py": "dc996ed14f0b3060fd5ca09a6b61c5b993afda914776a66b2d2a593f5df7fa4b",
+    "scripts/resumed_reports.py": "e90e9ed1cb8ce523b462fa90c5e531dacce0c9374cd63f8598cf4b30fcb086fd"
+  }
+}
