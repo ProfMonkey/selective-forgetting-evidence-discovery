@@ -1,0 +1,24 @@
+# Minimal used components; full actual environment snapshot is in the delivery.
+# Use a clean Python 3.12 venv, not an unrelated system environment.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+transformers==4.46.3
+safetensors==0.4.5
+sentencepiece==0.2.0
+rapidfuzz==3.10.1
+spacy==3.7.5
+ftfy==6.3.1
+click==8.1.8
+numpy==1.26.4
+cymem==2.0.13
+preshed==3.0.13
+murmurhash==1.0.15
+srsly==2.5.4
+tokenizers==0.20.3
+thinc==8.2.5
+blis==0.7.11
+cryptography==50.0.2
+networkx==3.5
+# Install en_core_web_sm 3.7.1 separately after checking its recorded SHA256.
+# This minimal fresh-venv installation has not been independently retested;
+# the actual current runtime and all formal executions are recorded separately.

@@ -230,3 +230,8 @@ results/
 *.sqlite
 *.sqlite.tmp
 *.jsonl.tmp
+
+# Immutable experiment data/configs/evidence are delivered as signed archives.
+configs/closure-20261024/
+evidence/continuation-20261025/
+closure-inputs/

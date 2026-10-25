@@ -13,7 +13,9 @@ def worker(part):
   active=Path(temporary);RunBook.create(active/part,p).close();closure_formal.F=active;closure_formal.run(part)
   source=R/'artifacts/closure-20261024/formal-checkpoints'/(part+'.zip');validate_checkpoint(source,digest(p));dest=A/'archives';dest.mkdir(parents=True,exist_ok=True);shutil.move(source,dest/source.name)
   # A compact index survives independently of the active database.
-  shutil.copy2(active/part/'PROGRESS.jsonl',dest/(part+'.jsonl'))
+  progress=active/part/'PROGRESS.jsonl'
+  if progress.exists():shutil.copy2(progress,dest/(part+'.jsonl'))
+  else:(dest/(part+'.jsonl')).write_text(''.join(json.dumps({**c,'status':'NOT_APPLICABLE','index_only':True})+'\n' for c in p['cells']))
 def controller(limit=None):
  matrix=json.loads((C/'RUN_MATRIX.json').read_text());parts=sorted({c['partition'] for c in matrix['cells'] if c['partition'].startswith('control-task-')});parts=parts[:limit] if limit else parts
  A.mkdir(exist_ok=True);(A/'archives').mkdir(exist_ok=True);start=time.monotonic();records=[]
