@@ -15,7 +15,7 @@ BUDGETS=[4,8,16,32,64]
 def data():return json.loads((B/'MANIFEST.json').read_text()),json.loads((B/'TASKS.json').read_text()),json.loads((B/'TRUTH.json').read_text())
 def freeze():
  audit=json.loads((A/'DATA_ADMISSION.json').read_text());assert audit['all_agree'] and audit['family_cross_split']==0 and audit['legacy_public_id_attack_matches']==0 and audit['private_key_commitment_verified']
- suite=json.loads((A/'full-suite-final-v2/result.json').read_text());assert suite['exit_status']==0 and suite['failed']==0
+ suite=json.loads((R/'artifacts/continuation-20261025/full-suite/result.json').read_text());assert suite['exit_status']==0 and suite['failed']==0
  C.mkdir(exist_ok=False);F.mkdir(exist_ok=False)
  dm,tasks,truth=data();held=[t for t in tasks if t['split']=='heldout'];corpus=dm['corpora']['heldout-0'];sf=source_fingerprint(R);code=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip()
  assert not subprocess.check_output(['git','status','--porcelain','--','src','vendor'],cwd=R,text=True).strip(),'COMMIT_IMPLEMENTATION_BEFORE_FREEZE'
@@ -30,7 +30,7 @@ def freeze():
  for ti,t in enumerate(held):
   for K in BUDGETS:
    for name in methods:
-    x={'cell_id':'cell-'+digest([t['task_id'],name,K,0])[:24],'task_id':t['task_id'],'family_id':t['family_id'],'stratum':t['stratum'],'variant':t['variant'],'method':name,'K':K,'seed':0,'config_hash':digest({'method':name,'K':K,'seed':0,'source':sf,'registry':digest(registry)}),'data_hash':corpus['sha256'],'protocol_hash':mh,'partition':('native-'+str(ti%2)) if name.startswith('ircot_') else 'control-'+str(ti%8)}
+    x={'cell_id':'cell-'+digest([t['task_id'],name,K,0])[:24],'task_id':t['task_id'],'family_id':t['family_id'],'stratum':t['stratum'],'variant':t['variant'],'method':name,'K':K,'seed':0,'config_hash':digest({'method':name,'K':K,'seed':0,'source':sf,'registry':digest(registry)}),'data_hash':corpus['sha256'],'protocol_hash':mh,'partition':('native-'+str(ti%2)) if name.startswith('ircot_') else 'control-task-'+str(ti).zfill(3)}
     if not t['complete']:x['eligibility_exclusion']='UNKNOWN_TIME_REFERENCE_INCOMPLETE_RETAINED_NOT_SCORED'
     elif name=='paid_yen' and t['variant']!=0:x['eligibility_exclusion']='NATIVE_YEN_DOMAIN_NO_ALIAS_INVERSE_MULTIFACT_ADAPTATION'
     cells.append(x)
@@ -72,7 +72,7 @@ def run(partition):
   try:
    if model is not None:current['directory']=out
    result=execute_formal(db,PublicInput(t['task_id'],t['query'],tuple(t['endpoints'])),[g],RULES,method if model is not None else make(cell['method']),cell['K'],cell['seed'],ident,getref(t['task_id']),str(rp.with_suffix('.jsonl')),manifest=m,root=R,data_path=R/corpus['path'],registry_path=pin,public_refutations=reg,trusted_refutation_hash=digest(reg));commit_delivery(rp.with_suffix('.jsonl'),rp,result);book.execution(rid);book.verify(rid,replay_one)
-   row={**cell,'run_id':rid,'status':'EXECUTED_REPLAYED','seconds':time.monotonic()-start,'SR':result['reliability']['positive']['adjusted']['search'],'proof_SR':result['reliability']['positive']['adjusted']['proof'],'ER':result['metrics']['positive'].get('ER_fact_open'),'opened':result['opened'],'phase1_stop':result['phase1_stop'],'phase2_stop':result['phase2_stop'],'report':str(rp.relative_to(R))}
+   row={**cell,'run_id':rid,'status':'EXECUTED_REPLAYED','seconds':time.monotonic()-start,'SR':result['reliability']['positive']['adjusted']['search'],'proof_SR':result['reliability']['positive']['adjusted']['proof'],'ER':result['metrics']['positive'].get('ER_fact_open'),'opened':result['opened'],'phase1_stop':result['phase1_stop'],'phase2_stop':result['phase2_stop'],'report':str(rp.relative_to(R)) if rp.is_relative_to(R) else str(rp)}
   except Exception as e:
    (out/'HARNESS_ERROR.txt').write_text(traceback.format_exc());book.fail(rid,type(e).__name__+':'+str(e));row={**cell,'run_id':rid,'status':'HARNESS_FAILED','error':repr(e),'seconds':time.monotonic()-start}
   with (F/partition/'PROGRESS.jsonl').open('a') as f:f.write(json.dumps(row)+'\n');f.flush();os.fsync(f.fileno())

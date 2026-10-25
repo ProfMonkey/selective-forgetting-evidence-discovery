@@ -24,9 +24,15 @@ def digest(value):
 
 def process_start(pid):
     try:
-        return Path(f'/proc/{pid}/stat').read_text().rsplit(') ', 1)[1].split()[19]
-    except (OSError, IndexError):
+        fields=Path(f'/proc/{pid}/stat').read_text().rsplit(') ',1)[1].split()
+        return None if fields[0]=='Z' else fields[19]
+    except (OSError,IndexError):
         return None
+
+
+def visible_process_id():
+    # /proc may show the host namespace even while os.getpid() is namespaced.
+    return int(Path('/proc/self/stat').read_text().split(' ',1)[0])
 
 
 def checkout_guard(root, expected_commit):
@@ -121,9 +127,9 @@ class RunBook:
             directory.mkdir(exist_ok=False)
             newfile(directory / 'registration.json', canonical({
                 'run_id': run_id, 'cell': json.loads(specrow[0]), 'plan_hash': self.plan_hash,
-                'pid': os.getpid(), 'process_start': process_start(os.getpid())}))
+                'pid': visible_process_id(), 'process_start': process_start(visible_process_id())}))
             self.db.execute('INSERT INTO attempts VALUES(?,?,?,?,?,?,?)',
-                            (run_id, cell_id, 'RUNNING', os.getpid(), process_start(os.getpid()), None, None))
+                            (run_id, cell_id, 'RUNNING', visible_process_id(), process_start(visible_process_id()), None, None))
             self.event('RUNNING', run_id)
             self.db.commit()
             return run_id, directory
@@ -183,13 +189,8 @@ class RunBook:
     def recover_dead(self):
         recovered = []
         for row in list(self.db.execute("SELECT * FROM attempts WHERE state IN ('RUNNING','EXECUTED','INDEPENDENTLY_REPLAYED')")):
-            try:
-                os.kill(row['pid'], 0)
-                alive = not row['process_start'] or process_start(row['pid']) == row['process_start']
-            except ProcessLookupError:
-                alive = False
-            except PermissionError:
-                alive = True
+            # Missing ownership token is unknown, never proof of a dead owner.
+            alive = not row['process_start'] or process_start(row['pid']) == row['process_start']
             if not alive:
                 self.fail(row['run_id'], 'INTERRUPTED_OWNER_PROCESS_EXITED')
                 recovered.append(row['run_id'])
@@ -235,13 +236,7 @@ class RunBook:
         """Adopt finished immutable artifacts; rerun only unfinished dead attempts."""
         recovered = []
         for row in list(self.db.execute("SELECT * FROM attempts WHERE state IN ('RUNNING','EXECUTED','INDEPENDENTLY_REPLAYED')")):
-            try:
-                os.kill(row['pid'], 0)
-                dead = bool(row['process_start']) and process_start(row['pid']) != row['process_start']
-            except ProcessLookupError:
-                dead = True
-            except PermissionError:
-                dead = False
+            dead = bool(row['process_start']) and process_start(row['pid']) != row['process_start']
             if not dead:
                 continue
             run_id = row['run_id']

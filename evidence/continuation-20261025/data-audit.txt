@@ -1,0 +1,14 @@
+/workspace/scratch/771c2e18286c/method-diagnosis-deps/networkx/utils/backends.py:535: UserWarning: The hashes produced for directed graphs changed in version v3.5 due to a bugfix to track in and out edges separately (see documentation).
+  return self.orig_func(*args, **kwargs)
+checked 200
+checked 400
+checked 600
+checked 800
+checked 1000
+checked 1200
+checked 1400
+checked 1600
+checked 1800
+checked 2000
+checked 2200
+{'tasks': 1200, 'families': 400, 'split_tasks': {'development': 720, 'calibration': 240, 'heldout': 240}, 'family_cross_split': 0, 'N_each_corpus': 10000, 'role_preserving_isomorphism_collisions_old_and_new': 0, 'complete_targets': 1195, 'unknown_time_retained': 5, 'exhaustive_scalar_vs_independent_antichain_checks': 2390, 'all_agree': True, 'legacy_public_id_attack_matches': 0, 'shared_context_no_task_partition': ['controlled-world'], 'private_key_commitment_verified': True, 'method_scores_read': False, 'natural_gold_not_claimed': True, 'source_fingerprint_note': 'generated before formal freeze, wrapper and derived source separately retained'}

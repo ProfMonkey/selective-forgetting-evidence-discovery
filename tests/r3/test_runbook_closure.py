@@ -148,3 +148,13 @@ def test_checkpoint_refuses_mutating_attempt(tmp_path):
     b=RunBook.create(tmp_path/'runs',plan());rid,_=b.begin('cell-a')
     with pytest.raises(ValueError,match='CHECKPOINT_ACTIVE'):b.checkpoint(tmp_path/'unsafe.zip')
     b.fail(rid,'FIXTURE_STOP');b.checkpoint(tmp_path/'quiescent.zip');b.close()
+
+
+def test_owner_token_uses_visible_proc_namespace(tmp_path):
+    from evidence_platform.protocol_r3.runbook import visible_process_id,process_start
+    p=visible_process_id();assert p==int(Path('/proc/self/stat').read_text().split(' ',1)[0])
+    assert process_start(p) is not None
+    b=RunBook.create(tmp_path/'runs',plan());rid,_=b.begin('cell-a')
+    row=b.db.execute('SELECT pid,process_start FROM attempts WHERE run_id=?',(rid,)).fetchone()
+    assert row['pid']==p and row['process_start']==process_start(p)
+    assert b.resume_dead(lambda p:None)==[];b.fail(rid,'FIXTURE');b.close()

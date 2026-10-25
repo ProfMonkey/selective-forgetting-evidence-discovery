@@ -4,12 +4,25 @@ No negative claim is inferred from absent positive evidence. Evaluator-only trut
 from .oracle import entails,minimal_routes,minimal_record_supports
 from .evaluation import verify_proof,ratio
 
-def reference_for_alternatives(records,targets,rules,complete):
+def _uncached_reference_for_alternatives(records,targets,rules,complete):
  facts=[f for fs in records.values() for f in fs];routes=set();supports=set()
  for target in targets:
   routes.update(minimal_routes(facts,target,rules));supports.update(minimal_record_supports(records,target,rules))
  routes={F for F in routes if not any(G<F for G in routes)};supports={F for F in supports if not any(G<F for G in supports)}
  return {'routes':frozenset(routes),'ids':set().union(*supports) if supports else set(),'complete':complete}
+
+# Trusted evaluator cache only. It is never passed to a search method or Port.
+from functools import lru_cache
+
+@lru_cache(maxsize=512)
+def _reference_cache(records,targets,rules,complete):
+ result=_uncached_reference_for_alternatives(dict(records),targets,rules,complete)
+ return result['routes'],frozenset(result['ids']),result['complete']
+
+def reference_for_alternatives(records,targets,rules,complete):
+ key=tuple(sorted((mid,tuple(sorted(fs,key=lambda f:f.key))) for mid,fs in records.items()))
+ routes,ids,flag=_reference_cache(key,tuple(tuple(t) for t in targets),rules,complete)
+ return {'routes':routes,'ids':set(ids),'complete':flag}
 
 def coverage_alternatives(gate,proofs,targets,rules,routes,*,truth_complete=True,record_truth=None):
  if not truth_complete:return {'scope':'INCOMPLETE_REFERENCE',**{x:None for x in ['ER_fact_open','ER_fact_pool','ER_fact_proof','SR_route_open','SR_route_pool','SR_route_proof']}}
