@@ -1,0 +1,12 @@
+{
+  "loss_tasks": 21,
+  "by_variant": {
+    "2": 21
+  },
+  "missing_alias_tasks": 3,
+  "retrieved_missing_task_n": 21,
+  "not_retrieved_missing_task_n": 3,
+  "rank_inversion_task_n": 11,
+  "fair_pending_task_n": 21,
+  "not_causal_attribution": "score inversions and pending queues are retrospective diagnostics; require reruns to establish policy effect"
+}

@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "v1_selections": 40922,
+    "selected_more_than_two_queries": 0,
+    "fair_selections": 9503,
+    "overlap_selections_with_merged_queries": 209,
+    "fair_chose_younger_waiting_branch": 2735
+  },
+  "trajectory_changes_vs_v1": {
+    "spindle_capped_rrf_v2": 0,
+    "spindle_overlap_rrf_v2": 0
+  },
+  "age_inversion_examples": [
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 8,
+      "ordinal": 8,
+      "selected_query": "E8f6a850fa783ba3374",
+      "selected_wait": 2,
+      "maximum_live_wait": 3
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 16,
+      "ordinal": 8,
+      "selected_query": "E8f6a850fa783ba3374",
+      "selected_wait": 2,
+      "maximum_live_wait": 3
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 32,
+      "ordinal": 8,
+      "selected_query": "E8f6a850fa783ba3374",
+      "selected_wait": 2,
+      "maximum_live_wait": 3
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 64,
+      "ordinal": 8,
+      "selected_query": "E8f6a850fa783ba3374",
+      "selected_wait": 2,
+      "maximum_live_wait": 3
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 8,
+      "ordinal": 8,
+      "selected_query": "E5d9af22a7ec1fa0520",
+      "selected_wait": 0,
+      "maximum_live_wait": 2
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 16,
+      "ordinal": 8,
+      "selected_query": "E5d9af22a7ec1fa0520",
+      "selected_wait": 0,
+      "maximum_live_wait": 2
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 32,
+      "ordinal": 8,
+      "selected_query": "E5d9af22a7ec1fa0520",
+      "selected_wait": 0,
+      "maximum_live_wait": 2
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 64,
+      "ordinal": 8,
+      "selected_query": "E5d9af22a7ec1fa0520",
+      "selected_wait": 0,
+      "maximum_live_wait": 2
+    }
+  ],
+  "interpretation": "ages reconstruct creation versus last selection, no truth used; age inversions do not alone establish causal coverage loss"
+}

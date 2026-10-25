@@ -1,0 +1,87 @@
+{
+  "first_stage": {
+    "planned": 28800,
+    "actual_runs": 28760,
+    "not_applicable": 40,
+    "missing": 0,
+    "duplicates": 0,
+    "families": 240,
+    "tasks": 720,
+    "phase_states": {
+      "COMPLETED/COMPLETED": 28760,
+      "NA/NA": 40
+    },
+    "source_commits": [
+      "c99d03d156b62f6320a835e0c87a968c4b06cdd0"
+    ]
+  },
+  "age_extension": {
+    "planned": 7200,
+    "actual_runs": 7190,
+    "not_applicable": 10,
+    "missing": 0,
+    "duplicates": 0,
+    "families": 240,
+    "tasks": 720,
+    "phase_states": {
+      "COMPLETED/COMPLETED": 7190,
+      "NA/NA": 10
+    },
+    "source_commits": [
+      "8782c8b2471962b86f574ecddb3898bb77d7e363"
+    ]
+  },
+  "final_suite": "457 passed",
+  "final_suite_exit": 0,
+  "reproducibility_first": {
+    "checks": [
+      {
+        "family": "family-000ca3874999dbdd9205e89f",
+        "cells": 120,
+        "candidate_ids_and_proofs_exact": true,
+        "scores_and_budgets_exact": true
+      },
+      {
+        "family": "family-0277fb4fe3c0a3c243371bd9",
+        "cells": 120,
+        "candidate_ids_and_proofs_exact": true,
+        "scores_and_budgets_exact": true
+      }
+    ],
+    "reexecutions": 240,
+    "selection": "lexicographically first chain and multiroute development family, no score selection",
+    "not_added_to_primary_denominator": true
+  },
+  "reproducibility_age": {
+    "reexecutions": 60,
+    "checks": [
+      {
+        "family": "family-000ca3874999dbdd9205e89f",
+        "cells": 30,
+        "candidates_proofs_scores_budget_exact": true
+      },
+      {
+        "family": "family-0277fb4fe3c0a3c243371bd9",
+        "cells": 30,
+        "candidates_proofs_scores_budget_exact": true
+      }
+    ],
+    "not_added_to_primary_denominator": true
+  },
+  "control_replications": [
+    {
+      "checked_cells": 10800,
+      "same_scores_opens_queries": true,
+      "new_control_attempts_retained": true
+    },
+    {
+      "checked_cells": 3600,
+      "same_scores_opens_queries": true,
+      "new_control_attempts_retained": true
+    }
+  ],
+  "all_runs_independently_replayed": true,
+  "no_heldout_runs": true,
+  "selected": "spindle_rank_aware_v1",
+  "old_files_unchanged": true
+}
