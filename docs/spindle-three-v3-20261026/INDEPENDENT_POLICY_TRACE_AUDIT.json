@@ -1,0 +1,32 @@
+{
+  "independently_reconstructed": true,
+  "totals": {
+    "focus_real_prefix_checks": 3595,
+    "runs": 10785,
+    "selections": 122766
+  },
+  "methods": {
+    "spindle_budget_focus_v3": {
+      "runs": 3595,
+      "selections": 40922,
+      "weight_1.5_terms": 9447,
+      "window_query_states": 0,
+      "best_rank_inversions": 6990
+    },
+    "spindle_candidate_window_v3": {
+      "runs": 3595,
+      "selections": 40922,
+      "weight_1.5_terms": 0,
+      "window_query_states": 307160,
+      "best_rank_inversions": 2297
+    },
+    "spindle_boundary_priority_v3": {
+      "runs": 3595,
+      "selections": 40922,
+      "weight_1.5_terms": 14232,
+      "window_query_states": 0,
+      "best_rank_inversions": 7856
+    }
+  },
+  "graph_implementation": "networkx SCC/descendants, independently reconstructed from legal observed-relation logs"
+}

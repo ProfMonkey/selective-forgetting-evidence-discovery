@@ -1,0 +1,6 @@
+{
+  "cells": 180,
+  "same_candidates_actual_proofs_metrics_budgets_queries": true,
+  "excluded_main": true,
+  "signature_timestamps_and_elapsed_times_not_expected_identical": true
+}

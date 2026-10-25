@@ -1,0 +1,14 @@
+{
+  "sha": "4391acbee871f174c08f1928e164427f9803b918",
+  "tree": "cd269a41896a7c2a3ad149ae93c91d6a0b44c0a8",
+  "parent": "d11d6538a0703c1471d0a0bf234ca56bda45fca2",
+  "execution_commit": "d11d6538a0703c1471d0a0bf234ca56bda45fca2",
+  "remote_preregistration_commit": "3db19d20351257c4cdd2b48e831203dc5016799f",
+  "remote_preregistration_tree": "cba55c215bf4e634c0e5835404728506521893a9",
+  "local_preregistered_execution_commit": "d11d6538a0703c1471d0a0bf234ca56bda45fca2",
+  "execution_tree_equals_remote_preregistration": true,
+  "bundle": "evidence/spindle-three-v3-20261026/SOURCE_HISTORY.bundle",
+  "bundle_sha256": "224d99adcec282e437c306835846311cc020c7d16e0d43dc01a7c65d63204388",
+  "historical_base": "5a4132c401d1108a861d2a06e28786a347d6e183",
+  "source_object_hashes_preserved": true
+}

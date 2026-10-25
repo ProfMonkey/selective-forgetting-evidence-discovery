@@ -1,0 +1,18 @@
+{
+  "planned": 21600,
+  "actual_runs": 21570,
+  "not_applicable": 30,
+  "missing": 0,
+  "duplicates": 0,
+  "families": 240,
+  "tasks": 720,
+  "positive_task_denominator": 503,
+  "cost_task_denominator": 719,
+  "source_commits": [
+    "d11d6538a0703c1471d0a0bf234ca56bda45fca2"
+  ],
+  "phase_states": {
+    "COMPLETED/COMPLETED": 21570,
+    "NA/NA": 30
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "selected": "spindle_boundary_priority_v3",
+  "candidates": [
+    {
+      "method": "spindle_boundary_priority_v3",
+      "K16_SR": 0.9485657483669412,
+      "K16_delta_vs_v1": 0.007952286282306154,
+      "K4_delta": 0.006196156394963542,
+      "K8_delta": 0.024983432736911837,
+      "worst_subgroup_delta": -0.01805555555555549,
+      "clean_phases": true,
+      "eligible": true,
+      "conditions": {
+        "K16_strict_increase": true,
+        "K4_loss_within_2pp": true,
+        "K8_loss_within_2pp": true,
+        "subgroup_loss_within_10pp": true
+      }
+    },
+    {
+      "method": "spindle_budget_focus_v3",
+      "K16_SR": 0.9144371864053773,
+      "K16_delta_vs_v1": -0.026176275679257732,
+      "K4_delta": -0.002816434724983441,
+      "K8_delta": -0.023956262425447294,
+      "worst_subgroup_delta": -0.24011299435028244,
+      "clean_phases": true,
+      "eligible": false,
+      "conditions": {
+        "K16_strict_increase": false,
+        "K4_loss_within_2pp": true,
+        "K8_loss_within_2pp": false,
+        "subgroup_loss_within_10pp": false
+      }
+    },
+    {
+      "method": "spindle_candidate_window_v3",
+      "K16_SR": 0.9346776483953423,
+      "K16_delta_vs_v1": -0.005935813689292746,
+      "K4_delta": -0.04413992237053868,
+      "K8_delta": -0.08325286376976238,
+      "worst_subgroup_delta": -0.4481481481481481,
+      "clean_phases": true,
+      "eligible": false,
+      "conditions": {
+        "K16_strict_increase": false,
+        "K4_loss_within_2pp": false,
+        "K8_loss_within_2pp": false,
+        "subgroup_loss_within_10pp": false
+      }
+    }
+  ],
+  "ranking": [
+    "spindle_boundary_priority_v3"
+  ],
+  "scope": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY"
+}

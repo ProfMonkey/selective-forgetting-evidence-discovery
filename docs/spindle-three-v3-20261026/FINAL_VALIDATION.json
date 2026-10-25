@@ -1,0 +1,87 @@
+{
+  "source_commit": "d11d6538a0703c1471d0a0bf234ca56bda45fca2",
+  "scope": "DEVELOPMENT_ONLY",
+  "full_tests": {
+    "command": "python3 -m pytest -q",
+    "exit_code": 0,
+    "passed": 488,
+    "seconds": 54.7
+  },
+  "first_full_test": {
+    "passed": 487,
+    "failed": 1,
+    "exit_code": 1,
+    "retained": true,
+    "cause": "project package metadata not installed"
+  },
+  "new_unit_integration_tests": 31,
+  "initial_smoke": {
+    "actual": 90,
+    "exit_code": 0,
+    "excluded_main": true
+  },
+  "main_matrix": {
+    "actual": 21570,
+    "NA": 30,
+    "exit_code": 0,
+    "missing": 0,
+    "duplicates": 0
+  },
+  "independent_result_replay": 21570,
+  "independent_policy_trace_reconstruction": 10785,
+  "unchanged_control_cells_checked_including_NA": 10800,
+  "post_matrix_reproduction": {
+    "actual": 180,
+    "exit_code": 0,
+    "identical": true
+  },
+  "extra_overlapping_reproduction": {
+    "actual": 180,
+    "retained": true,
+    "excluded_main_and_final_reproduction_acceptance": true
+  },
+  "physical_experiment_runs_excluding_unit_test_fixtures": 22020,
+  "old_files_changed": [],
+  "inputs_unchanged": true,
+  "all_returned_proofs_valid_and_fact_minimal": true,
+  "record_support_minimality_quality_reported_separately": true,
+  "heldout_new_policy_runs": 0,
+  "paid_calls": 0,
+  "CI_triggered": false,
+  "dependencies": {
+    "pytest": "8.3.5",
+    "cryptography": "50.0.2",
+    "numpy": "2.3.5",
+    "networkx": "3.4.2"
+  },
+  "commands": [
+    {
+      "command": "python3 scripts/spindle_three_v3_development.py",
+      "exit_code": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 scripts/spindle_three_v3_analysis.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/spindle_three_v3_trace_audit.py",
+      "exit_code": 0
+    },
+    {
+      "command": "V3_REPRODUCTION=1 V3_OUTPUT=.../reproduction-after-matrix python3 scripts/spindle_three_v3_development.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/spindle_three_v3_reproduction.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/spindle_three_v3_case_report.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/spindle_three_v3_delivery.py",
+      "exit_code": 0
+    }
+  ]
+}

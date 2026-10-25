@@ -1,0 +1,80 @@
+{
+  "spindle_budget_focus_v3": {
+    "runs": 3595,
+    "positive_task_runs": 2515,
+    "no_positive_reference_runs": 1080,
+    "positive_false_submission_runs": 0,
+    "trusted_terminal_runs": 3595,
+    "failed_phase_runs": 0,
+    "positive_proofs": 3909,
+    "invalid_proofs": 0,
+    "nonminimal_fact_proofs": 0,
+    "nonminimal_record_support_proofs": 144,
+    "negative_proofs": 1185
+  },
+  "spindle_candidate_window_v3": {
+    "runs": 3595,
+    "positive_task_runs": 2515,
+    "no_positive_reference_runs": 1080,
+    "positive_false_submission_runs": 0,
+    "trusted_terminal_runs": 3595,
+    "failed_phase_runs": 0,
+    "positive_proofs": 3818,
+    "invalid_proofs": 0,
+    "nonminimal_fact_proofs": 0,
+    "nonminimal_record_support_proofs": 139,
+    "negative_proofs": 962
+  },
+  "spindle": {
+    "runs": 3595,
+    "positive_task_runs": 2515,
+    "no_positive_reference_runs": 1080,
+    "positive_false_submission_runs": 0,
+    "trusted_terminal_runs": 3595,
+    "failed_phase_runs": 0,
+    "positive_proofs": 3800,
+    "invalid_proofs": 0,
+    "nonminimal_fact_proofs": 0,
+    "nonminimal_record_support_proofs": 137,
+    "negative_proofs": 962
+  },
+  "spindle_rank_aware_v1": {
+    "runs": 3595,
+    "positive_task_runs": 2515,
+    "no_positive_reference_runs": 1080,
+    "positive_false_submission_runs": 0,
+    "trusted_terminal_runs": 3595,
+    "failed_phase_runs": 0,
+    "positive_proofs": 3967,
+    "invalid_proofs": 0,
+    "nonminimal_fact_proofs": 0,
+    "nonminimal_record_support_proofs": 146,
+    "negative_proofs": 1185
+  },
+  "rank_best": {
+    "runs": 3595,
+    "positive_task_runs": 2515,
+    "no_positive_reference_runs": 1080,
+    "positive_false_submission_runs": 0,
+    "trusted_terminal_runs": 3595,
+    "failed_phase_runs": 0,
+    "positive_proofs": 3788,
+    "invalid_proofs": 0,
+    "nonminimal_fact_proofs": 0,
+    "nonminimal_record_support_proofs": 136,
+    "negative_proofs": 1184
+  },
+  "spindle_boundary_priority_v3": {
+    "runs": 3595,
+    "positive_task_runs": 2515,
+    "no_positive_reference_runs": 1080,
+    "positive_false_submission_runs": 0,
+    "trusted_terminal_runs": 3595,
+    "failed_phase_runs": 0,
+    "positive_proofs": 4004,
+    "invalid_proofs": 0,
+    "nonminimal_fact_proofs": 0,
+    "nonminimal_record_support_proofs": 149,
+    "negative_proofs": 1185
+  }
+}

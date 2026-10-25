@@ -1,0 +1,18 @@
+{
+  "workers": 8,
+  "main_families": 240,
+  "worker_process_high_water_mark_bytes_min": 57270272,
+  "worker_process_high_water_mark_bytes_max": 64589824,
+  "family_duration_seconds_sum": 2377.431379476001,
+  "family_duration_seconds_max": 21.596664651000083,
+  "scope": "worker lifetime high water RSS, not method-isolated per-cell RSS; elapsed includes trace/log/delivery/replay",
+  "index_preprocessing": "reused immutable existing indices; historical construction cost not remeasured, not claimed zero",
+  "new_policy_offline_preprocessing": "none; online graph/SCC cost included",
+  "tail_overlap": "first extra reproduction batch overlapped matrix tail; retain, exclude scientific denominators; timings not isolated benchmarks",
+  "hardware": {
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+    "python": "3.12.14",
+    "machine": "x86_64"
+  },
+  "concurrent_reproduction_validation": "final preregistered180 repeats performed after matrix; earlier180 extra repeats retained separately"
+}
