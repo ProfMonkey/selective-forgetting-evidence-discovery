@@ -1,0 +1,8 @@
+{
+  "base_commit": "257e6009d48f5da496070e8d2579ed5e806eaf52",
+  "execution_commit": "51492234321239542802975d04304b169abdda4b",
+  "preregistration_commit": "0d549367cea60ef3ae0e2bd40472b9e3182bd545",
+  "old_method_files_unchanged": true,
+  "expected_scope": "DEVELOPMENT_ONLY",
+  "no_formal_or_heldout_candidate_execution": true
+}

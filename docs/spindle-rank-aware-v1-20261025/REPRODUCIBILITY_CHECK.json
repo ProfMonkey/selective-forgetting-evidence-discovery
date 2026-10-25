@@ -1,0 +1,19 @@
+{
+  "selection": "lexicographically first development family per chain/multiroute stratum, no score selection",
+  "checks": [
+    {
+      "family": "family-000ca3874999dbdd9205e89f",
+      "reexecuted_cells": 90,
+      "candidate_ids_and_submitted_proofs_exact": true,
+      "metrics_and_budget_exact": true
+    },
+    {
+      "family": "family-0277fb4fe3c0a3c243371bd9",
+      "reexecuted_cells": 90,
+      "candidate_ids_and_submitted_proofs_exact": true,
+      "metrics_and_budget_exact": true
+    }
+  ],
+  "run_count": 180,
+  "not_added_to_primary_dev_denominator": true
+}

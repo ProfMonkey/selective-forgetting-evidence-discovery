@@ -1,0 +1,38 @@
+{
+  "status": "DEVELOPMENT_SELECTION_ONLY",
+  "selected": "spindle_rank_aware_v1",
+  "original_objective": 0.6511005396194263,
+  "candidates": [
+    {
+      "method": "spindle_rank_aware_v1",
+      "K8_K16_objective": 0.704243586102433,
+      "delta_objective": 0.05314304648300672,
+      "K4_overall_delta": 0.02926252011739089,
+      "K4_worst_stratum_variant_delta": -0.019444444444444445,
+      "passes_preregistered_guard_and_improvement": true,
+      "query_cost_ratio_K8": 0.9634146341463414,
+      "query_cost_ratio_K16": 0.9812044021268702
+    },
+    {
+      "method": "spindle_rank_aware_adaptive_hub_v1",
+      "K8_K16_objective": 0.7040779134715516,
+      "delta_objective": 0.05297737385212531,
+      "K4_overall_delta": 0.02926252011739089,
+      "K4_worst_stratum_variant_delta": -0.019444444444444445,
+      "passes_preregistered_guard_and_improvement": true,
+      "query_cost_ratio_K8": 0.9634146341463414,
+      "query_cost_ratio_K16": 0.9819463336218622
+    }
+  ],
+  "no_independent_test_run": true,
+  "no_population_significance_claim": true,
+  "predeclared_rule": {
+    "eligibility": "all planned complete positive tasks; failures retained adjusted as protocol; unknown reference retained NA",
+    "priority": "mean SR at K8 and K16 equally weighted; choose larger; tie prefer lower calls then original",
+    "K4_guard": "reject candidate if overall SR decline exceeds 0.02 absolute vs frozen spindle OR any stratum-variant decline exceeds 0.10; chosen before new scores",
+    "subgroups": "all stratum x variant; route count and observed-structure feature indicators; report every cell",
+    "cost": "no automatic claim cost-free; report opens/calls/acquisition/pipeline and any >2x queries/time",
+    "no_candidate": "retain original if neither passes guard and improves K8/K16 objective",
+    "no_confirmation": "No heldout reruns; no population p or CI; dev selection only"
+  }
+}

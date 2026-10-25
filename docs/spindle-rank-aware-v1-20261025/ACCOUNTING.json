@@ -1,0 +1,22 @@
+{
+  "planned": 21600,
+  "recorded": 21600,
+  "missing": 0,
+  "duplicates": 0,
+  "states": {
+    "EXECUTED_REPLAYED": 21570,
+    "NOT_APPLICABLE_UNKNOWN_TIME": 30
+  },
+  "phase_states": {
+    "COMPLETED/COMPLETED": 21570,
+    "NA/NA": 30
+  },
+  "source_commits": [
+    "51492234321239542802975d04304b169abdda4b"
+  ],
+  "family_count": 240,
+  "task_count": 720,
+  "heldout_candidate_runs": 0,
+  "all_logs_bound_and_independently_replayed": true,
+  "source_variants_used_only_offline": true
+}

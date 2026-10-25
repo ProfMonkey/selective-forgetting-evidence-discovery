@@ -1,0 +1,58 @@
+{
+  "all_legacy_tracked_files_byte_identical": true,
+  "legacy_files_checked": 779,
+  "full_suite_exit": 0,
+  "full_suite": "440 passed",
+  "development_runs": 21570,
+  "predeclared_NA": 30,
+  "complete_accounting": {
+    "planned": 21600,
+    "recorded": 21600,
+    "missing": 0,
+    "duplicates": 0,
+    "states": {
+      "EXECUTED_REPLAYED": 21570,
+      "NOT_APPLICABLE_UNKNOWN_TIME": 30
+    },
+    "phase_states": {
+      "COMPLETED/COMPLETED": 21570,
+      "NA/NA": 30
+    },
+    "source_commits": [
+      "51492234321239542802975d04304b169abdda4b"
+    ],
+    "family_count": 240,
+    "task_count": 720,
+    "heldout_candidate_runs": 0,
+    "all_logs_bound_and_independently_replayed": true,
+    "source_variants_used_only_offline": true
+  },
+  "reproducibility": {
+    "selection": "lexicographically first development family per chain/multiroute stratum, no score selection",
+    "checks": [
+      {
+        "family": "family-000ca3874999dbdd9205e89f",
+        "reexecuted_cells": 90,
+        "candidate_ids_and_submitted_proofs_exact": true,
+        "metrics_and_budget_exact": true
+      },
+      {
+        "family": "family-0277fb4fe3c0a3c243371bd9",
+        "reexecuted_cells": 90,
+        "candidate_ids_and_submitted_proofs_exact": true,
+        "metrics_and_budget_exact": true
+      }
+    ],
+    "run_count": 180,
+    "not_added_to_primary_dev_denominator": true
+  },
+  "report_scripts_executed_and_compile_passed": true,
+  "historical_case_audits": 6,
+  "actual_python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "actual_dependencies": {
+    "pytest": "8.3.5",
+    "cryptography": "46.0.3",
+    "networkx": "3.4.2"
+  },
+  "old_files_not_overwritten": true
+}

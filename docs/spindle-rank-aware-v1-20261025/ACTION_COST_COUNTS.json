@@ -1,0 +1,44 @@
+{
+  "rank_best": {
+    "retrievals": 39933,
+    "dead_retrievals": 17228,
+    "already_opened_hits": 36332,
+    "body_exposures": 41576
+  },
+  "recursive": {
+    "retrievals": 37710,
+    "dead_retrievals": 17866,
+    "already_opened_hits": 40308,
+    "body_exposures": 41576
+  },
+  "spindle_rank_aware_adaptive_hub_v1": {
+    "retrievals": 34625,
+    "dead_retrievals": 17018,
+    "already_opened_hits": 28353,
+    "candidate_selections": 40922,
+    "adaptive_penalty_selections": 449,
+    "body_exposures": 40922
+  },
+  "spindle": {
+    "branch_selections": 69776,
+    "retrievals": 34822,
+    "dead_retrievals": 17759,
+    "already_opened_hits": 30154,
+    "body_exposures": 40922
+  },
+  "spindle_rank_aware_v1": {
+    "retrievals": 34619,
+    "dead_retrievals": 17008,
+    "already_opened_hits": 28351,
+    "candidate_selections": 40922,
+    "adaptive_penalty_selections": 0,
+    "body_exposures": 40922
+  },
+  "spindle_hub_v1": {
+    "branch_selections": 70005,
+    "retrievals": 34845,
+    "dead_retrievals": 17683,
+    "already_opened_hits": 30052,
+    "body_exposures": 40922
+  }
+}
