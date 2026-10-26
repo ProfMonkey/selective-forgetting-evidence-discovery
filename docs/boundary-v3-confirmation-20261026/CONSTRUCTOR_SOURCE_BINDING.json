@@ -1,0 +1,22 @@
+[
+  {
+    "path": "scripts/spindle_three_v3_development.py",
+    "git_blob": "58fbce9cd4bb507d19c3d3b2dc5b15411646d873",
+    "matches_original_fixed_source": true
+  },
+  {
+    "path": "scripts/spindle_rank_v1_development.py",
+    "git_blob": "8c068308685b262c3c99abe28bb09aab98f8464e",
+    "matches_original_fixed_source": true
+  },
+  {
+    "path": "scripts/current_matrix.py",
+    "git_blob": "918905bc5a19274f8e605bb27c987c967eab2d54",
+    "matches_original_fixed_source": true
+  },
+  {
+    "path": "scripts/difficulty_development.py",
+    "git_blob": "6675fd1e2dfd5267102598d71d4aeddefec80fc8",
+    "matches_original_fixed_source": true
+  }
+]

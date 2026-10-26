@@ -1,0 +1,14 @@
+[
+  {
+    "control": "spindle_rank_aware_v1",
+    "point_and_interval_match": true,
+    "positive_denominator": 503,
+    "replicates": 10000
+  },
+  {
+    "control": "rank_best",
+    "point_and_interval_match": true,
+    "positive_denominator": 503,
+    "replicates": 10000
+  }
+]

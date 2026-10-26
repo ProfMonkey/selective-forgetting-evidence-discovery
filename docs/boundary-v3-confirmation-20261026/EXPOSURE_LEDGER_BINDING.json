@@ -1,0 +1,10 @@
+{
+  "sha256": "5b978cadf1cd5ad31dcfdb65009cc3e10935b9f53aef379c03a25f8588ba33a1",
+  "rows": 11846,
+  "unique_fingerprints": 2203,
+  "original_supplement_did_not_add_exclusions": true,
+  "old_frozen_exclusion_sha256": "8df30af215cec21e5ce970d9ec9df50433c4207b9d42d966d572bdbe0ee8224a",
+  "supplement_exclusion_sha256": "8df30af215cec21e5ce970d9ec9df50433c4207b9d42d966d572bdbe0ee8224a",
+  "lineage": "Initial reconstruction and later original byte recovery both retained; not counted as separate independent families",
+  "generation_times": "unknown where not recorded"
+}

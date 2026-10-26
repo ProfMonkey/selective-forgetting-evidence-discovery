@@ -1,0 +1,22 @@
+[
+  {
+    "method": "spindle_boundary_priority_v3",
+    "control": "spindle_rank_aware_v1",
+    "K": 16,
+    "delta_SR": 0.008283631544068921,
+    "lower": -0.0013417469130532263,
+    "upper": 0.019942238350215514,
+    "confidence": 0.975,
+    "scope": "COPRIMARY_97_5_PERCENT_BONFERRONI_CONDITIONAL_FAMILY_BOOTSTRAP"
+  },
+  {
+    "method": "spindle_boundary_priority_v3",
+    "control": "rank_best",
+    "K": 16,
+    "delta_SR": 0.014546056991385023,
+    "lower": -0.0069582275850083785,
+    "upper": 0.03554554925541592,
+    "confidence": 0.975,
+    "scope": "COPRIMARY_97_5_PERCENT_BONFERRONI_CONDITIONAL_FAMILY_BOOTSTRAP"
+  }
+]
