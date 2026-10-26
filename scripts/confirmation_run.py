@@ -6,13 +6,13 @@ R=Path(__file__).resolve().parents[1];sys.path[:0]=[str(R/'src'),str(R/'scripts'
 from confirmation_provenance import sha,write,verify_inventory,facts_signature
 from evidence_platform.protocol_r3.core import Fact,digest,assemble
 from evidence_platform.protocol_r3.baselines import PublicInput
-from evidence_platform.protocol_r3.pipeline import execute
+from evidence_platform.protocol_r3.confirmation import execute_confirmation
 from evidence_platform.protocol_r3.durable_delivery import commit_delivery,package_verified
 from spindle_three_v3_development import make
 from current_matrix import reference,replay
 from current_benchmark import RULES
-A=R/'artifacts/confirmation-20261026';D=A/'dataset';C=R/'configs/confirmation-20261026';O=A/'run-attempt-0'
-MANIFEST=C/'RUN_MANIFEST_EXECUTION.json'
+A=R/'artifacts/confirmation-20261026';D=A/'dataset';C=R/'configs/confirmation-20261026';O=A/'run-attempt-1'
+MANIFEST=C/'RUN_MANIFEST_REPAIR1.json'
 
 def preflight():
     m=json.loads(MANIFEST.read_text());verify_inventory(R,m['input_files']);verify_inventory(R,m['source_hashes']);verify_inventory(R,m['script_hashes'])
@@ -32,8 +32,8 @@ def preflight():
             assert {frozenset(f.key for f in p.premises) for p in proofs}=={frozenset(x) for x in truth[t['task_id']][pol]['routes']},'TRUTH_ENGINE_DISAGREEMENT'
             checked+=1
     receipt=dict(manifest_sha256=sha(MANIFEST),complete_target_truth_crosschecks=checked,task_variants=len(tasks),structural_overlap=0,unique_variant_signatures=len(signatures),method_scores_read=False,source_verified=True,ready=True)
-    if (C/'PREFLIGHT.json').exists():assert json.loads((C/'PREFLIGHT.json').read_text())==receipt
-    else:write(C/'PREFLIGHT.json',receipt)
+    if (C/'PREFLIGHT_REPAIR1.json').exists():assert json.loads((C/'PREFLIGHT_REPAIR1.json').read_text())==receipt
+    else:write(C/'PREFLIGHT_REPAIR1.json',receipt)
     return m,tasks
 
 def family_worker(fid):
@@ -44,7 +44,7 @@ def family_worker(fid):
         for K in plan['K']:
             offset=int(digest([fid,K])[:8],16)%6;methods=plan['methods'][offset:]+plan['methods'][:offset]
             for name in methods:
-                rid='confirm-'+digest([t['task_id'],name,K,0])[:28];base=dict(run_id=rid,task_id=t['task_id'],family_id=fid,stratum=t['stratum'],variant=t['variant'],method=name,K=K,complete=t['complete'],positive_routes=t['positive_routes'],split='confirmation',data_hash=dh,manifest_sha256=mh)
+                rid='confirm-a1-'+digest([t['task_id'],name,K,0])[:28];base=dict(run_id=rid,task_id=t['task_id'],family_id=fid,stratum=t['stratum'],variant=t['variant'],method=name,K=K,complete=t['complete'],positive_routes=t['positive_routes'],split='confirmation',data_hash=dh,manifest_sha256=mh)
                 if not t['complete']:
                     rows.append(dict(**base,status='NOT_APPLICABLE_UNKNOWN_TIME',SR=None,ER=None,proof_SR=None));continue
                 directory=stage/rid;directory.mkdir();rp=directory/'report.json';pin=directory/'registry.json';write(directory/'registration.json',base)
@@ -53,7 +53,7 @@ def family_worker(fid):
                 def alarm(*args):raise TimeoutError('CELL_WALL_LIMIT_180')
                 signal.signal(signal.SIGALRM,alarm);signal.alarm(plan['resource']['per_cell_wall_seconds']);begin=time.monotonic()
                 try:
-                    result=execute(db,PublicInput(t['task_id'],t['query'],tuple(t['endpoints'])),[g],RULES,make(name),K,0,ident,ref,str(rp.with_suffix('.jsonl')),registry_path=pin,public_refutations=reg,trusted_refutation_hash=digest(reg))
+                    result=execute_confirmation(db,PublicInput(t['task_id'],t['query'],tuple(t['endpoints'])),[g],RULES,make(name),K,0,ident,ref,str(rp.with_suffix('.jsonl')),manifest=m,root=R,data_path=corpus,registry_path=pin,public_refutations=reg,trusted_refutation_hash=digest(reg))
                     commit_delivery(rp.with_suffix('.jsonl'),rp,result);audit=replay(rp,db,ref,pin)
                     assert len(result['submitted_proofs'])==len(result['receipts'])
                     assert result['opened']<=K and result['retrieval_calls']<=200
@@ -70,10 +70,10 @@ def family_worker(fid):
     return dict(family_id=fid,rows=len(rows),receipt=receipt,seconds=time.monotonic()-start)
 
 def main():
-    if O.exists():raise ValueError('NO_OVERWRITE_ATTEMPT_0')
+    if O.exists():raise ValueError('NO_OVERWRITE_ATTEMPT_1')
     m,tasks=preflight();O.mkdir(parents=True)
     for x in ['raw','rows','staging']:(O/x).mkdir()
-    write(O/'RUN_START.json',dict(manifest_sha256=sha(MANIFEST),start=time.time(),argv=sys.argv,attempt=0,workers=4))
+    write(O/'RUN_START.json',dict(manifest_sha256=sha(MANIFEST),start=time.time(),argv=sys.argv,attempt=1,workers=4))
     families=sorted({t['family_id'] for t in tasks});start=time.monotonic();errors=[]
     with concurrent.futures.ProcessPoolExecutor(max_workers=4) as pool:
         pending={pool.submit(family_worker,f):f for f in families}
