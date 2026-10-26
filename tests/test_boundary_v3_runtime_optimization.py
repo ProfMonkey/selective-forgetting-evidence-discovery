@@ -113,3 +113,24 @@ def test_boundary_reused_between_body_opens_without_new_edges(monkeypatch):
     a = _run(rankings, {}, 8)
     assert len(a.opened) == 8
     assert calls[0] == 1
+
+
+def test_boundary_recomputed_after_legally_opened_relation(monkeypatch):
+    calls = [0]
+    original = scheduling.observed_boundary_states
+    def counted(*args):
+        calls[0] += 1
+        return original(*args)
+    monkeypatch.setattr(scheduling, 'observed_boundary_states', counted)
+    rankings = {'A': ['first', 'second'], 'Z': [],
+                'X': ['x1']}
+    bodies = {'first': ' | ["A","link","X"]',
+              'second': ' | ["A","link","X"]'}
+    access = _run(rankings, bodies, 3)
+    assert access.opened[0] == 'first'
+    assert calls[0] >= 2
+    selections = [e for e in access.events if e['kind'] == 'candidate_selected']
+    assert len(selections) >= 2
+    states = [e for e in access.events if e['kind'] == 'v3_selection_state']
+    assert states[0]['boundary']['A'] == 'UNKNOWN'
+    assert any(s['boundary'].get('X') == 'OBSERVED_BOUNDARY' for s in states[1:])
