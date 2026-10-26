@@ -12,33 +12,78 @@ from .body_facts import triples
 
 
 def observed_boundary_states(queries, left, right, edges):
-    """Observed navigation SCC sinks/sources, not logical proof or gold reachability.
+    """Observed navigation SCC sinks/sources, not logical proof.
 
-    Alias is already bidirectional navigation in v1. SCC condensation prevents
-    alias/cycle internal edges from erasing a genuine outer frontier. A component
-    touching both sides is nonboundary; unobserved isolated endpoints are unknown.
+    Equivalent to the original reachability-closure implementation, but SCCs
+    are built in O(V+E) time (iterative Kosaraju) rather than computing
+    reachability independently for every observed vertex. The 'UNKNOWN'
+    treatment for unobserved vertices and left/right overlap is unchanged.
     """
-    graph = defaultdict(set)
+    graph, reverse = defaultdict(set), defaultdict(set)
     vertices = set()
-    for a,b in edges:
-        graph[a].add(b); vertices.update((a,b))
-    def reach(q):
-        seen={q}; todo=[q]
+    for a, b in edges:
+        graph[a].add(b)
+        reverse[b].add(a)
+        vertices.update((a, b))
+
+    # Iterative traversal avoids recursion-depth dependence on graph shape.
+    visited, finish = set(), []
+    for start in vertices:
+        if start in visited:
+            continue
+        visited.add(start)
+        stack = [(start, iter(graph.get(start, ())))]
+        while stack:
+            node, neighbors = stack[-1]
+            nxt = next(neighbors, None)
+            if nxt is None:
+                finish.append(node)
+                stack.pop()
+            elif nxt not in visited:
+                visited.add(nxt)
+                stack.append((nxt, iter(graph.get(nxt, ()))))
+
+    component = {}
+    component_count = 0
+    for start in reversed(finish):
+        if start in component:
+            continue
+        component[start] = component_count
+        todo = [start]
         while todo:
-            for v in graph.get(todo.pop(), ()):
-                if v not in seen:seen.add(v);todo.append(v)
-        return seen
-    closure={v:reach(v) for v in vertices}
-    states={}
-    for q in queries:
-        if q not in vertices:
-            states[q]='UNKNOWN';continue
-        component={v for v in vertices if v in closure[q] and q in closure[v]}
-        meets_left=bool(component & left);meets_right=bool(component & right)
-        outgoing=any(a in component and b not in component for a,b in edges)
-        incoming=any(b in component and a not in component for a,b in edges)
-        frontier=(meets_left and not outgoing) or (meets_right and not incoming)
-        states[q]='OBSERVED_BOUNDARY' if frontier and not (meets_left and meets_right) else 'OBSERVED_NONBOUNDARY'
+            for neighbor in reverse.get(todo.pop(), ()):
+                if neighbor not in component:
+                    component[neighbor] = component_count
+                    todo.append(neighbor)
+        component_count += 1
+
+    has_left = [False] * component_count
+    has_right = [False] * component_count
+    has_outgoing = [False] * component_count
+    has_incoming = [False] * component_count
+    for vertex, cid in component.items():
+        if vertex in left:
+            has_left[cid] = True
+        if vertex in right:
+            has_right[cid] = True
+    for a, b in edges:
+        ca, cb = component[a], component[b]
+        if ca != cb:
+            has_outgoing[ca] = True
+            has_incoming[cb] = True
+
+    states = {}
+    for query in queries:
+        cid = component.get(query)
+        if cid is None:
+            states[query] = 'UNKNOWN'
+            continue
+        boundary = (
+            ((has_left[cid] and not has_outgoing[cid])
+             or (has_right[cid] and not has_incoming[cid]))
+            and not (has_left[cid] and has_right[cid])
+        )
+        states[query] = 'OBSERVED_BOUNDARY' if boundary else 'OBSERVED_NONBOUNDARY'
     return states
 
 class SpindleSchedulingV3:
@@ -65,6 +110,7 @@ class SpindleSchedulingV3:
         cursors, sources, candidates = {}, {}, {}
         positions, window_start, consumed = {}, {}, set()
         boundary_cache = {}
+        graph_revision, boundary_revision = 0, -1
         opened, seen, edges, relations, entities = [], set(), set(), set(), set()
         calls = operations = selection = duplicates = graph_rebuilds = 0
         depth_cut = offset_cut = False
@@ -171,8 +217,9 @@ class SpindleSchedulingV3:
 
         while len(opened) < open_budget_count:
             refresh_graph()
-            if self.mode == 'boundary':
+            if self.mode == 'boundary' and boundary_revision != graph_revision:
                 boundary_cache = observed_boundary_states(cursors, left, right, edges)
+                boundary_revision = graph_revision
 
             # Every observed branch has a page before cross-branch selection.
             for c in list(cursors.values()):
@@ -241,9 +288,12 @@ class SpindleSchedulingV3:
                 u, v = (b, a) if relation == 'inverse_link' else (a, b)
                 relations.add((u, relation, v))
                 entities.update((u, v))
+                previous_edge_count = len(edges)
                 edges.add((u, v))
                 if relation == 'alias':
                     edges.add((v, u))
+                if len(edges) != previous_edge_count:
+                    graph_revision += 1
                 graph_dirty = True
                 for e in (u, v):
                     depth = origin['depth'] + 1
