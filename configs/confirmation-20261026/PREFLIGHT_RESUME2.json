@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "a4fe0c10b6060e73937e10f00561306ac5a93f0dd62cc2b88517cbbc02c6b475",
+  "complete_target_truth_crosschecks": 1436,
+  "task_variants": 720,
+  "structural_overlap": 0,
+  "unique_variant_signatures": 323,
+  "method_scores_read": false,
+  "source_verified": true,
+  "ready": true
+}

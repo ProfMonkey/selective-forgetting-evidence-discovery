@@ -5,8 +5,8 @@ R=Path(__file__).resolve().parents[1];sys.path[:0]=[str(R/'src'),str(R/'scripts'
 import numpy as np
 from confirmation_provenance import write,sha
 from current_matrix import reference,replay
-A=R/'artifacts/confirmation-20261026';D=A/'dataset';C=R/'configs/confirmation-20261026';O=A/'run-attempt-1';Z=A/'analysis'
-MANIFEST=C/'RUN_MANIFEST_REPAIR1.json'
+A=R/'artifacts/confirmation-20261026';D=A/'dataset';C=R/'configs/confirmation-20261026';O=A/'run-attempt-2';Z=A/'analysis'
+MANIFEST=C/'RUN_MANIFEST_RESUME2.json'
 
 def archive_check(path):
     tasks={t['task_id']:t for t in json.loads((D/'TASKS.json').read_text())};truth=json.loads((D/'TRUTH.json').read_text());checked=[]

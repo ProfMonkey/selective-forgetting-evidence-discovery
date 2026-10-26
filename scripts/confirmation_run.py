@@ -3,7 +3,7 @@ from pathlib import Path
 import sys,json,os,hashlib,sqlite3,time,signal,resource,traceback,shutil,concurrent.futures
 from dataclasses import asdict,replace
 R=Path(__file__).resolve().parents[1];sys.path[:0]=[str(R/'src'),str(R/'scripts')]
-from confirmation_provenance import sha,write,verify_inventory,facts_signature
+from confirmation_provenance import sha,write,verify_inventory,facts_signature,retain_archived_stage,sealed_delivery_entries,verify_reusable_family
 from evidence_platform.protocol_r3.core import Fact,digest,assemble
 from evidence_platform.protocol_r3.baselines import PublicInput
 from evidence_platform.protocol_r3.confirmation import execute_confirmation
@@ -11,8 +11,8 @@ from evidence_platform.protocol_r3.durable_delivery import commit_delivery,packa
 from spindle_three_v3_development import make
 from current_matrix import reference,replay
 from current_benchmark import RULES
-A=R/'artifacts/confirmation-20261026';D=A/'dataset';C=R/'configs/confirmation-20261026';O=A/'run-attempt-1'
-MANIFEST=C/'RUN_MANIFEST_REPAIR1.json'
+A=R/'artifacts/confirmation-20261026';D=A/'dataset';C=R/'configs/confirmation-20261026';O=A/'run-attempt-2'
+MANIFEST=C/'RUN_MANIFEST_RESUME2.json'
 
 def preflight():
     m=json.loads(MANIFEST.read_text());verify_inventory(R,m['input_files']);verify_inventory(R,m['source_hashes']);verify_inventory(R,m['script_hashes'])
@@ -32,8 +32,8 @@ def preflight():
             assert {frozenset(f.key for f in p.premises) for p in proofs}=={frozenset(x) for x in truth[t['task_id']][pol]['routes']},'TRUTH_ENGINE_DISAGREEMENT'
             checked+=1
     receipt=dict(manifest_sha256=sha(MANIFEST),complete_target_truth_crosschecks=checked,task_variants=len(tasks),structural_overlap=0,unique_variant_signatures=len(signatures),method_scores_read=False,source_verified=True,ready=True)
-    if (C/'PREFLIGHT_REPAIR1.json').exists():assert json.loads((C/'PREFLIGHT_REPAIR1.json').read_text())==receipt
-    else:write(C/'PREFLIGHT_REPAIR1.json',receipt)
+    if (C/'PREFLIGHT_RESUME2.json').exists():assert json.loads((C/'PREFLIGHT_RESUME2.json').read_text())==receipt
+    else:write(C/'PREFLIGHT_RESUME2.json',receipt)
     return m,tasks
 
 def family_worker(fid):
@@ -44,7 +44,7 @@ def family_worker(fid):
         for K in plan['K']:
             offset=int(digest([fid,K])[:8],16)%6;methods=plan['methods'][offset:]+plan['methods'][:offset]
             for name in methods:
-                rid='confirm-a1-'+digest([t['task_id'],name,K,0])[:28];base=dict(run_id=rid,task_id=t['task_id'],family_id=fid,stratum=t['stratum'],variant=t['variant'],method=name,K=K,complete=t['complete'],positive_routes=t['positive_routes'],split='confirmation',data_hash=dh,manifest_sha256=mh)
+                rid='confirm-a2-'+digest([t['task_id'],name,K,0])[:28];base=dict(run_id=rid,task_id=t['task_id'],family_id=fid,stratum=t['stratum'],variant=t['variant'],method=name,K=K,complete=t['complete'],positive_routes=t['positive_routes'],split='confirmation',data_hash=dh,manifest_sha256=mh)
                 if not t['complete']:
                     rows.append(dict(**base,status='NOT_APPLICABLE_UNKNOWN_TIME',SR=None,ER=None,proof_SR=None));continue
                 directory=stage/rid;directory.mkdir();rp=directory/'report.json';pin=directory/'registry.json';write(directory/'registration.json',base)
@@ -64,17 +64,21 @@ def family_worker(fid):
                 finally:signal.alarm(0)
         db.close()
     write(stage/'ROWS.json',rows);write(stage/'RESOURCE.json',dict(family_id=fid,seconds=time.monotonic()-start,worker_cumulative_peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*1024))
-    receipt=package_verified(O/'raw'/(fid+'.zip'),{str(p.relative_to(stage)):p for p in stage.rglob('*') if p.is_file()});write(O/'rows'/(fid+'.json'),rows)
-    # Successful staging is byte-verified in the immutable archive; failed stages remain.
-    shutil.rmtree(stage)
+    receipt=package_verified(O/'raw'/(fid+'.zip'),sealed_delivery_entries(stage));write(O/'rows'/(fid+'.json'),rows)
+    retain_archived_stage(stage,receipt)
     return dict(family_id=fid,rows=len(rows),receipt=receipt,seconds=time.monotonic()-start)
 
 def main():
-    if O.exists():raise ValueError('NO_OVERWRITE_ATTEMPT_1')
+    if O.exists():raise ValueError('NO_OVERWRITE_ATTEMPT_2')
     m,tasks=preflight();O.mkdir(parents=True)
     for x in ['raw','rows','staging']:(O/x).mkdir()
-    write(O/'RUN_START.json',dict(manifest_sha256=sha(MANIFEST),start=time.time(),argv=sys.argv,attempt=1,workers=4))
-    families=sorted({t['family_id'] for t in tasks});start=time.monotonic();errors=[]
+    write(O/'RUN_START.json',dict(manifest_sha256=sha(MANIFEST),start=time.time(),argv=sys.argv,attempt=2,workers=4,reuse_policy='all complete byte-verified independently replayed families, regardless of scores'))
+    for fid,item in m['reuse_sources'].items():
+        expected=[rid for rid in m['cell_ids'] if rid in item['cell_ids']]
+        verify_reusable_family(R/item['archive'],R/item['rows'],fid,expected,item['archive_sha256'])
+        shutil.copy2(R/item['archive'],O/'raw'/(fid+'.zip'));shutil.copy2(R/item['rows'],O/'rows'/(fid+'.json'))
+    write(O/'REUSED_ARCHIVES.json',m['reuse_sources'])
+    families=sorted({t['family_id'] for t in tasks}-set(m['reuse_sources']));start=time.monotonic();errors=[]
     with concurrent.futures.ProcessPoolExecutor(max_workers=4) as pool:
         pending={pool.submit(family_worker,f):f for f in families}
         for i,future in enumerate(concurrent.futures.as_completed(pending),1):
@@ -90,7 +94,7 @@ def main():
     if errors:write(O/'FAILURES.json',errors);raise RuntimeError('MATRIX_HALTED_FAILURE_SAVED')
     rows=[r for p in sorted((O/'rows').glob('*.json')) for r in json.loads(p.read_text())];assert len(rows)==21600 and len({r['run_id'] for r in rows})==21600
     assert {r['run_id'] for r in rows}==set(m['cell_ids'])
-    write(O/'ACCOUNTING.json',dict(planned=21600,recorded=len(rows),actual=sum(r['status']=='EXECUTED_REPLAYED' for r in rows),NA=sum(r['status']=='NOT_APPLICABLE_UNKNOWN_TIME' for r in rows),missing=0,duplicates=0,families=len(families),seconds=time.monotonic()-start))
+    write(O/'ACCOUNTING.json',dict(planned=21600,recorded=len(rows),actual=sum(r['status']=='EXECUTED_REPLAYED' for r in rows),NA=sum(r['status']=='NOT_APPLICABLE_UNKNOWN_TIME' for r in rows),missing=0,duplicates=0,families=len(families)+len(m['reuse_sources']),new_families=len(families),reused_families=len(m['reuse_sources']),seconds=time.monotonic()-start))
     print('MATRIX_COMPLETE',flush=True)
 
 if __name__=='__main__':main()

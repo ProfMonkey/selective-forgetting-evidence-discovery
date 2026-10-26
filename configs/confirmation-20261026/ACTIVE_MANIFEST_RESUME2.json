@@ -1,0 +1,7 @@
+{
+  "path": "RUN_MANIFEST_RESUME2.json",
+  "sha256": "a4fe0c10b6060e73937e10f00561306ac5a93f0dd62cc2b88517cbbc02c6b475",
+  "predecessor": "c9e1e8c54c826ba855e18aff3fe1571d248b5e494dbffc0d93c612add24fb2b3",
+  "old_outputs_preserved": true,
+  "reuse_rule": "all complete verified families, no outcome selection"
+}

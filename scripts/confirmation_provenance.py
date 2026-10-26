@@ -31,6 +31,54 @@ def closed_package_entries(root, required):
         entries[name]=p
     return entries
 
+def retain_archived_stage(stage, receipt):
+    # Deletion is not a correctness precondition on weakly consistent storage.
+    # Keep the original successful staging bytes as additional evidence.
+    write(Path(stage)/'ARCHIVED_RECEIPT.json',receipt)
+
+def verify_reusable_family(archive, rows_path, family_id, expected_cells, expected_hash):
+    if sha(archive)!=expected_hash:raise ValueError('REUSE_ARCHIVE_HASH')
+    with zipfile.ZipFile(archive) as z:
+        if z.testzip() is not None:raise ValueError('REUSE_CRC')
+        rows=json.loads(z.read('ROWS.json'))
+    if rows!=json.loads(Path(rows_path).read_text()):raise ValueError('REUSE_ROWS_MISMATCH')
+    if len(rows)!=90 or {r['run_id'] for r in rows}!=set(expected_cells):raise ValueError('REUSE_INCOMPLETE_FAMILY')
+    if any(r['family_id']!=family_id or r['status'] not in ('EXECUTED_REPLAYED','NOT_APPLICABLE_UNKNOWN_TIME') for r in rows):raise ValueError('REUSE_FAILED_CELL')
+    return rows
+
+def sealed_delivery_entries(stage):
+    """Package committed immutable objects, retaining divergent live bytes as evidence.
+
+    The ledger pins the manifest, which pins every sealed artifact. No event or
+    proof is synthesized. A missing or changed sealed object is a hard failure.
+    """
+    import sqlite3
+    stage=Path(stage);entries={};recoveries=[]
+    for p in stage.rglob('*'):
+        if p.is_file():
+            rel=str(p.relative_to(stage))
+            entries['transport_inflight_evidence/'+rel+'.evidence' if p.name.endswith(('.pending','.tmp')) else rel]=p
+    for mf in stage.rglob('report.json.delivery/manifest.json'):
+        store=mf.parent;m=json.loads(mf.read_text());db=sqlite3.connect('file:'+str((store/'ledger.sqlite').resolve())+'?mode=ro',uri=True)
+        try:state=db.execute('SELECT status,manifest_hash FROM state').fetchone()
+        finally:db.close()
+        if state!=('VERIFIED_TERMINAL',sha(mf)):raise ValueError('SEALED_LEDGER_MANIFEST')
+        for name,a in m['artifacts'].items():
+            obj=store/a['object']
+            if not obj.is_file() or obj.stat().st_size!=a['bytes'] or sha(obj)!=a['sha256']:raise ValueError('SEALED_OBJECT_CHANGED')
+            live=store.parent/Path(m['live_log']).name if name=='events.jsonl' else store.parent/Path(m['live_report']).name if name=='report.json' else store/'proof.json'
+            target=str(live.relative_to(stage));actual=sha(live) if live.is_file() else None
+            if actual!=a['sha256']:
+                original='transport_originals/'+target+'.original-evidence'
+                if live.is_file():entries[original]=live
+                recoveries.append(dict(target=target,live_sha256=actual,sealed_sha256=a['sha256'],sealed_object=str(obj.relative_to(stage)),source='EXACT_EXISTING_IMMUTABLE_BYTES',original_preserved_as=original if actual else None))
+            entries[target]=obj
+    receipt=stage/'SEALED_DELIVERY_PACKAGING.json'
+    if receipt.exists():raise ValueError('NO_PACKAGING_RECEIPT_OVERWRITE')
+    write(receipt,dict(recoveries=recoveries,no_events_synthesized=True,immutable_artifacts_authoritative=True))
+    entries['SEALED_DELIVERY_PACKAGING.json']=receipt
+    return entries
+
 def write(p, value):
     p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
     with p.open('x') as f:json.dump(value,f,ensure_ascii=False,indent=2)

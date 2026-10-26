@@ -26,6 +26,47 @@ def test_packaging_never_includes_inflight_files_or_silently_omits_inputs(tmp_pa
     with pytest.raises(ValueError,match='INFLIGHT'):closed_package_entries(tmp_path,['raw.zip.pending'])
     with pytest.raises(ValueError,match='MISSING'):closed_package_entries(tmp_path,['TRUTH.json'])
 
+def test_archival_success_does_not_depend_on_directory_deletion(tmp_path,monkeypatch):
+    import shutil
+    from scripts.confirmation_provenance import retain_archived_stage
+    def fail(*args,**kw):raise OSError(39,'Directory not empty')
+    monkeypatch.setattr(shutil,'rmtree',fail)
+    stage=tmp_path/'stage';stage.mkdir();(stage/'original.jsonl').write_text('preserved')
+    retain_archived_stage(stage,{'sha256':'pinned'})
+    assert (stage/'original.jsonl').read_text()=='preserved'
+    assert json.loads((stage/'ARCHIVED_RECEIPT.json').read_text())['sha256']=='pinned'
+
+def test_resume_requires_complete_byte_bound_family(tmp_path):
+    from scripts.confirmation_provenance import verify_reusable_family
+    rows=[dict(run_id=str(i),family_id='f',status='EXECUTED_REPLAYED') for i in range(90)]
+    p=tmp_path/'raw.zip';rp=tmp_path/'rows.json';rp.write_text(json.dumps(rows))
+    with zipfile.ZipFile(p,'w') as z:z.writestr('ROWS.json',json.dumps(rows))
+    h=hashlib.sha256(p.read_bytes()).hexdigest()
+    assert len(verify_reusable_family(p,rp,'f',map(str,range(90)),h))==90
+    with pytest.raises(ValueError,match='INCOMPLETE'):verify_reusable_family(p,rp,'f',['0'],h)
+    rp.write_text('[]')
+    with pytest.raises(ValueError,match='ROWS_MISMATCH'):verify_reusable_family(p,rp,'f',map(str,range(90)),h)
+
+def test_sealed_packaging_restores_exact_committed_bytes_and_keeps_truncation(tmp_path):
+    from scripts.confirmation_provenance import sealed_delivery_entries
+    from evidence_platform.protocol_r3.durable_delivery import commit_delivery,package_verified,verify_delivery
+    stage=tmp_path/'stage';stage.mkdir();raw=b'{"hash":"terminal"}\n';log=stage/'report.jsonl';log.write_bytes(raw);rp=stage/'report.json'
+    report={'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'terminal'}}}
+    commit_delivery(log,rp,report);log.write_bytes(raw[:7])
+    entries=sealed_delivery_entries(stage)
+    assert log.read_bytes()==raw[:7] and entries['report.jsonl'].read_bytes()==raw
+    assert entries['transport_originals/report.jsonl.original-evidence'].read_bytes()==raw[:7]
+    archive=tmp_path/'raw.zip';package_verified(archive,entries)
+    with zipfile.ZipFile(archive) as z:z.extractall(tmp_path/'restored')
+    assert verify_delivery(tmp_path/'restored/report.json')['status']=='VERIFIED_TERMINAL'
+
+def test_sealed_object_corruption_is_never_repaired_by_inventing_data(tmp_path):
+    from scripts.confirmation_provenance import sealed_delivery_entries
+    from evidence_platform.protocol_r3.durable_delivery import commit_delivery
+    stage=tmp_path/'stage';stage.mkdir();raw=b'{"hash":"terminal"}\n';log=stage/'report.jsonl';log.write_bytes(raw);rp=stage/'report.json';commit_delivery(log,rp,{'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'terminal'}}})
+    mf=rp.with_name(rp.name+'.delivery')/'manifest.json';m=json.loads(mf.read_text());obj=mf.parent/m['artifacts']['events.jsonl']['object'];obj.chmod(0o600);obj.write_bytes(b'corrupt')
+    with pytest.raises(ValueError,match='SEALED_OBJECT_CHANGED'):sealed_delivery_entries(stage)
+
 def test_fingerprint_ignores_ids_order_duplicates_but_not_endpoints_or_direction():
     e=[('A','X'),('X','Y'),('Y','Z'),('X','Z')]
     assert canonical(e,'A','Z')==canonical([('b','c'),('s','b'),('b','t'),('c','t'),('c','t')],'s','t')
