@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "6c420c3453e920ba6fd8e658bc12e4fa7dab73ab58cae6934b6d116d37f9dbbc",
+  "optimized_source_sha256": "c5c37d93ca62c9429b7a200c26d0d64ab67eea31dbef2c3935551979b170f908",
+  "frozen_source_sha256": "0c3de6b940b572f741b724ab561273ca744e93449c81d12271f2ee5987add8e7",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "cpu_affinity": [
+    0
+  ],
+  "data_manifest_sha256": "93c8277494ada204c70ef4cbd4371a2910b65671550f8b764946d28a6a841361",
+  "pid": 5,
+  "start": 1793012710.1178677
+}

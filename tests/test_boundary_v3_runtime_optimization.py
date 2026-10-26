@@ -10,6 +10,39 @@ from random import Random
 from evidence_platform.methods import spindle_scheduling_v3 as scheduling
 from test_spindle_rank_aware import Access, TASK
 
+def load_frozen_module():
+    import importlib.util
+    from pathlib import Path
+    path=Path(__file__).parent/'fixtures/frozen_boundary_v3_91330.py'
+    spec=importlib.util.spec_from_file_location('evidence_platform.methods._frozen_boundary_runtime_test',path)
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module
+
+def test_new_query_on_duplicate_edge_invalidates_boundary_mapping():
+    import json
+    from pathlib import Path
+    case=json.loads((Path(__file__).parent/'fixtures/boundary_v3_new_query_without_new_edge.json').read_text())
+    got=Access(case['rankings'],case['bodies']);expected=Access(case['rankings'],case['bodies'])
+    scheduling.SpindleSchedulingV3(**case['parameters']).run(TASK,got,0,case['K'])
+    load_frozen_module().SpindleSchedulingV3(**case['parameters']).run(TASK,expected,0,case['K'])
+    assert got.opened==expected.opened and got.queries==expected.queries
+    assert got.events==expected.events
+
+def test_complete_frozen_run_differential_with_depth_guards_and_repeated_edges():
+    import json
+    random=Random(2026102611);frozen=load_frozen_module();nodes=['A','Z','X','Y','P','Q']
+    triples=[(a,'link',b) for a in nodes for b in nodes if a!=b]
+    for i in range(500):
+        ids=['m'+str(j) for j in range(12)]
+        bodies={mid:' | '+json.dumps(random.choice(triples)) for mid in ids}
+        rankings={q:random.sample(ids,random.randint(2,8)) for q in nodes}
+        a,b=Access(rankings,bodies),Access(rankings,bodies)
+        kwargs=dict(mode='boundary',max_depth=1+i%3)
+        scheduling.SpindleSchedulingV3(**kwargs).run(TASK,a,0,12)
+        frozen.SpindleSchedulingV3(**kwargs).run(TASK,b,0,12)
+        assert a.opened==b.opened and a.queries==b.queries
+        assert a.events==b.events
+
 
 def frozen_boundary_states(queries, left, right, edges):
     graph = defaultdict(set)

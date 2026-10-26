@@ -1,0 +1,6 @@
+{
+  "confirmed": "Post-delivery live JSONL tail loss in 10 files; immutable delivery objects retain exact signed full bytes. Initial run-level replay was not followed by a phase-level delivery audit, allowing later live-copy damage to escape COMPLETE.",
+  "unresolved": "Responsible external or filesystem mutation mechanism has not been identified; no claim of identifying a particular process.",
+  "fix": "Make completed live logs readonly and fail closed on final all-run delivery/hash audit; add regression test of damage after initial delivery. Preserve both damaged live copies and immutable full objects, and rerun entire fixed schedule without outcome-based selection.",
+  "strategy_source_changed": false
+}

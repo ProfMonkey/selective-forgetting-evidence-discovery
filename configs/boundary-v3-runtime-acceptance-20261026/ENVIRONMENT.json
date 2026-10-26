@@ -1,0 +1,27 @@
+{
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "python": "3.12.14",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "affinity_available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "memory": [
+    "MemTotal:       10206484 kB",
+    "MemFree:         8911080 kB",
+    "MemAvailable:    9462320 kB"
+  ],
+  "thread_env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "execution": "one serial process pinned to first allowed CPU, same local filesystem and readonly SQLite data",
+  "network_calls_in_experiment": 0
+}

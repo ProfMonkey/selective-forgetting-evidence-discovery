@@ -1,0 +1,382 @@
+{
+  "methods": [
+    {
+      "method": "frozen_boundary",
+      "seconds": {
+        "total_profiled_execute": 8.577992635000003,
+        "sqlite_native_self": 0.07588645699999999,
+        "fsync_self": 2.2207740509999994,
+        "json_self": 0.856923277,
+        "retrieval_including_logging": 0.31290460000000003,
+        "audit_event_inclusive": 2.6473137889999996,
+        "body_access_including_logging": 0.3539775230000001,
+        "proof_validation_inclusive": 0.21754716499999996,
+        "boundary_graph_inclusive": 0.10892032399999992,
+        "rrf_score_inclusive": 0.015637874000000003
+      },
+      "calls": {
+        "fsync": 6650
+      },
+      "top_self": [
+        {
+          "file": "~",
+          "function": "<built-in method posix.fsync>",
+          "seconds": 2.2207740509999994
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/oracle.py",
+          "function": "entails",
+          "seconds": 1.1860359480000002
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+          "function": "iterencode",
+          "seconds": 0.5396714389999999
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "closure",
+          "seconds": 0.49663533800000026
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "consequences",
+          "seconds": 0.37519054
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.max>",
+          "seconds": 0.33972006700000007
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.min>",
+          "seconds": 0.332486353
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/copy.py",
+          "function": "deepcopy",
+          "seconds": 0.179052887
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "combine",
+          "seconds": 0.152363792
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py",
+          "function": "_asdict_inner",
+          "seconds": 0.14386633599999998
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "<genexpr>",
+          "seconds": 0.12348481200000001
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py",
+          "function": "dumps",
+          "seconds": 0.11712432000000002
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "__post_init__",
+          "seconds": 0.10964389399999996
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+          "function": "encode",
+          "seconds": 0.10467298700000002
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "digest",
+          "seconds": 0.10386160900000001
+        }
+      ]
+    },
+    {
+      "method": "optimized_boundary",
+      "seconds": {
+        "total_profiled_execute": 8.034060047999999,
+        "sqlite_native_self": 0.07722309599999998,
+        "fsync_self": 2.203370372,
+        "json_self": 0.875780673,
+        "retrieval_including_logging": 0.314222747,
+        "audit_event_inclusive": 2.6314535560000003,
+        "body_access_including_logging": 0.350311448,
+        "proof_validation_inclusive": 0.218015075,
+        "boundary_graph_inclusive": 0.05850026199999999,
+        "rrf_score_inclusive": 0.015347707
+      },
+      "calls": {
+        "fsync": 6650
+      },
+      "top_self": [
+        {
+          "file": "~",
+          "function": "<built-in method posix.fsync>",
+          "seconds": 2.203370372
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/oracle.py",
+          "function": "entails",
+          "seconds": 0.8279900020000001
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+          "function": "iterencode",
+          "seconds": 0.550804101
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "closure",
+          "seconds": 0.509925642
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "consequences",
+          "seconds": 0.378159241
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.max>",
+          "seconds": 0.25828143699999995
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.min>",
+          "seconds": 0.24348016899999997
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/copy.py",
+          "function": "deepcopy",
+          "seconds": 0.18278685699999997
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py",
+          "function": "_asdict_inner",
+          "seconds": 0.16165103099999995
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "combine",
+          "seconds": 0.15645033300000005
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "<genexpr>",
+          "seconds": 0.12469658200000003
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py",
+          "function": "dumps",
+          "seconds": 0.12370455000000007
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "__post_init__",
+          "seconds": 0.11220462099999998
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "digest",
+          "seconds": 0.11074892300000001
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "add",
+          "seconds": 0.10590924900000001
+        }
+      ]
+    },
+    {
+      "method": "rank_aware_v1",
+      "seconds": {
+        "total_profiled_execute": 7.286475745999999,
+        "sqlite_native_self": 0.07103096400000004,
+        "fsync_self": 1.816313402,
+        "json_self": 0.6876851299999996,
+        "retrieval_including_logging": 0.298804041,
+        "audit_event_inclusive": 2.1655085140000003,
+        "body_access_including_logging": 0.339099916,
+        "proof_validation_inclusive": 0.21373939400000003,
+        "rrf_score_inclusive": 0.013296655000000004
+      },
+      "calls": {
+        "fsync": 5897
+      },
+      "top_self": [
+        {
+          "file": "~",
+          "function": "<built-in method posix.fsync>",
+          "seconds": 1.816313402
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/oracle.py",
+          "function": "entails",
+          "seconds": 0.9562216940000001
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "closure",
+          "seconds": 0.48205406400000006
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+          "function": "iterencode",
+          "seconds": 0.407587739
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "consequences",
+          "seconds": 0.357327895
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.max>",
+          "seconds": 0.2831430220000001
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.min>",
+          "seconds": 0.27572121400000005
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py",
+          "function": "_asdict_inner",
+          "seconds": 0.16686209700000001
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "combine",
+          "seconds": 0.155700074
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/copy.py",
+          "function": "deepcopy",
+          "seconds": 0.120565534
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "<genexpr>",
+          "seconds": 0.11599992499999998
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py",
+          "function": "dumps",
+          "seconds": 0.10773920799999998
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "__post_init__",
+          "seconds": 0.10002039300000004
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "add",
+          "seconds": 0.09758694400000002
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "digest",
+          "seconds": 0.09742540500000002
+        }
+      ]
+    },
+    {
+      "method": "rank_best",
+      "seconds": {
+        "total_profiled_execute": 6.369457943,
+        "sqlite_native_self": 0.07664062900000003,
+        "fsync_self": 1.1179479880000003,
+        "json_self": 0.4897183720000004,
+        "retrieval_including_logging": 0.341988399,
+        "audit_event_inclusive": 1.3096992950000002,
+        "body_access_including_logging": 0.3649816390000001,
+        "proof_validation_inclusive": 0.21420519800000007
+      },
+      "calls": {
+        "fsync": 3229
+      },
+      "top_self": [
+        {
+          "file": "~",
+          "function": "<built-in method posix.fsync>",
+          "seconds": 1.1179479880000003
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/oracle.py",
+          "function": "entails",
+          "seconds": 1.075100984
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "closure",
+          "seconds": 0.5164705270000001
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "consequences",
+          "seconds": 0.3810914790000001
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.max>",
+          "seconds": 0.32547869100000004
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.min>",
+          "seconds": 0.29487963100000014
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py",
+          "function": "iterencode",
+          "seconds": 0.271954278
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/dataclasses.py",
+          "function": "_asdict_inner",
+          "seconds": 0.2111382240000001
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "combine",
+          "seconds": 0.15972585700000008
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "<genexpr>",
+          "seconds": 0.12179423899999992
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "add",
+          "seconds": 0.10489457600000003
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "__post_init__",
+          "seconds": 0.10362858199999998
+        },
+        {
+          "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py",
+          "function": "dumps",
+          "seconds": 0.08751418299999998
+        },
+        {
+          "file": "~",
+          "function": "<built-in method builtins.any>",
+          "seconds": 0.08049510599999998
+        },
+        {
+          "file": "/workspace/scratch/b51595a2d348/runtime-optimization/src/evidence_platform/protocol_r3/core.py",
+          "function": "digest",
+          "seconds": 0.07978054600000004
+        }
+      ]
+    }
+  ],
+  "interpretation": "Cumulative anchor times include callees and overlap: search/body include audit_event, audit_event includes JSON/fsync. Do not sum these columns. SQLite/JSON/fsync are exclusive self times. Profiling separate from unprofiled wall timing. Full raw per-function and callers retained in pstats."
+}

@@ -1,0 +1,367 @@
+{
+  "pairs": 60,
+  "all_exact": true,
+  "checks": [
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-01bd2b9c4a834e420a69daaea3dbf572",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-74a09bb83d3a1da95e80bef5301cb2b8",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f0fc26b1d9a3b22b7fc3c01abc62cad5",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f0fc26b1d9a3b22b7fc3c01abc62cad5",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f0fc26b1d9a3b22b7fc3c01abc62cad5",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f0fc26b1d9a3b22b7fc3c01abc62cad5",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f0fc26b1d9a3b22b7fc3c01abc62cad5",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f6fa8032ba09487fb1dd82814adb1f4d",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f6fa8032ba09487fb1dd82814adb1f4d",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f6fa8032ba09487fb1dd82814adb1f4d",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f6fa8032ba09487fb1dd82814adb1f4d",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f6fa8032ba09487fb1dd82814adb1f4d",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f02a3dcb572166afcc597551d44e17f7",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f02a3dcb572166afcc597551d44e17f7",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f02a3dcb572166afcc597551d44e17f7",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f02a3dcb572166afcc597551d44e17f7",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-f02a3dcb572166afcc597551d44e17f7",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-190f50ad553625a40bbbf42ec2e1824d",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-190f50ad553625a40bbbf42ec2e1824d",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-190f50ad553625a40bbbf42ec2e1824d",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-190f50ad553625a40bbbf42ec2e1824d",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-190f50ad553625a40bbbf42ec2e1824d",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-6f3b4998b60f9aebbaa460e14cbefad1",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-6f3b4998b60f9aebbaa460e14cbefad1",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-6f3b4998b60f9aebbaa460e14cbefad1",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-6f3b4998b60f9aebbaa460e14cbefad1",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-6f3b4998b60f9aebbaa460e14cbefad1",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-ca94bc43ddd9ff88bb113b7d19f7b26a",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-ca94bc43ddd9ff88bb113b7d19f7b26a",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-ca94bc43ddd9ff88bb113b7d19f7b26a",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-ca94bc43ddd9ff88bb113b7d19f7b26a",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-ca94bc43ddd9ff88bb113b7d19f7b26a",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-684342a9d3a9986ae6bff3e4de139d79",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-684342a9d3a9986ae6bff3e4de139d79",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-684342a9d3a9986ae6bff3e4de139d79",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-684342a9d3a9986ae6bff3e4de139d79",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-684342a9d3a9986ae6bff3e4de139d79",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-9dfdfafbc400e1d9fb3eeb174ff01ebb",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-9dfdfafbc400e1d9fb3eeb174ff01ebb",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-9dfdfafbc400e1d9fb3eeb174ff01ebb",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-9dfdfafbc400e1d9fb3eeb174ff01ebb",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-9dfdfafbc400e1d9fb3eeb174ff01ebb",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-4fc6fb909b0463bd710303bd72c1e994",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-4fc6fb909b0463bd710303bd72c1e994",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-4fc6fb909b0463bd710303bd72c1e994",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-4fc6fb909b0463bd710303bd72c1e994",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-4fc6fb909b0463bd710303bd72c1e994",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-24c5dfc0d6946310839b2cb4d3e59a12",
+      "K": 4,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-24c5dfc0d6946310839b2cb4d3e59a12",
+      "K": 8,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-24c5dfc0d6946310839b2cb4d3e59a12",
+      "K": 16,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-24c5dfc0d6946310839b2cb4d3e59a12",
+      "K": 32,
+      "repetition": 0,
+      "exact_equal": true
+    },
+    {
+      "task_id": "task-24c5dfc0d6946310839b2cb4d3e59a12",
+      "K": 64,
+      "repetition": 0,
+      "exact_equal": true
+    }
+  ],
+  "fields": "opened order, full query results/counts, unique opens, candidate submission, SR/ER/reliability, actual proofs and claims, source metrics"
+}

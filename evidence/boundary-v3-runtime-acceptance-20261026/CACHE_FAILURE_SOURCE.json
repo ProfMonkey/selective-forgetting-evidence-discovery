@@ -1,0 +1,7 @@
+{
+  "source_commit": "1ab4405073f59bc7e59bc1027edd8df986a8b431",
+  "source_sha256": "a86c2f0dbf451a1971882f400654cfb38a6619c5e7297f45ccac471cc41d2172",
+  "first_differential_seed": 2026102611,
+  "case": 18,
+  "symptom": "new cursor on unchanged observed edges absent from cached mapping; initial found case keeps opened sequence but changes required trace state"
+}

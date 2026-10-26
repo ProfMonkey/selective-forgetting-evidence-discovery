@@ -110,7 +110,7 @@ class SpindleSchedulingV3:
         cursors, sources, candidates = {}, {}, {}
         positions, window_start, consumed = {}, {}, set()
         boundary_cache = {}
-        graph_revision, boundary_revision = 0, -1
+        graph_revision, query_revision, boundary_revision = 0, 0, (-1, -1)
         opened, seen, edges, relations, entities = [], set(), set(), set(), set()
         calls = operations = selection = duplicates = graph_rebuilds = 0
         depth_cut = offset_cut = False
@@ -119,7 +119,7 @@ class SpindleSchedulingV3:
         trace = getattr(access, 'trace', lambda **kw: None)
 
         def add(q, depth, parent):
-            nonlocal depth_cut
+            nonlocal depth_cut, query_revision
             if q not in sources or depth < sources[q][0]:
                 sources[q] = (depth, parent)
             if depth > self.max_depth:
@@ -131,6 +131,7 @@ class SpindleSchedulingV3:
             window_start[q] = 0
             cursors[q] = dict(query=q, depth=depth, parent=parent, offset=0,
                               last=False, turn=0, opens=0, stale=0, repeat=0.0)
+            query_revision += 1
             trace(kind='branch_created', query=q, depth=depth, parent_memory_id=parent)
 
         for a, b in goals:
@@ -217,9 +218,9 @@ class SpindleSchedulingV3:
 
         while len(opened) < open_budget_count:
             refresh_graph()
-            if self.mode == 'boundary' and boundary_revision != graph_revision:
+            if self.mode == 'boundary' and boundary_revision != (graph_revision, query_revision):
                 boundary_cache = observed_boundary_states(cursors, left, right, edges)
-                boundary_revision = graph_revision
+                boundary_revision = (graph_revision, query_revision)
 
             # Every observed branch has a page before cross-branch selection.
             for c in list(cursors.values()):

@@ -1,0 +1,13 @@
+{
+  "totals": {
+    "audited_runs": 2160,
+    "valid_proofs": 2844,
+    "networkx_reconstructed_runs": 1080,
+    "reconstructed_selections": 12950,
+    "exact_full_native_trace_pairs": 540
+  },
+  "failures": [],
+  "proofs": "all supported and fact-minimal, signed terminal + metrics independently replayed in harness",
+  "policy": "networkx SCC/descendants, RRF/fairness independently reconstructed from raw legal observations",
+  "scope": "all measured/profiled runs; warmups separately retained"
+}

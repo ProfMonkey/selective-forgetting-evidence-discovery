@@ -1,0 +1,14 @@
+{
+  "status": "VERIFIED_ARCHIVE",
+  "sha256": "bedf03aa274666da9792cc1623dd3caa2fe7b92401a92b7b67ab71603aec7636",
+  "files": 48719,
+  "bytes": 164128885,
+  "final_verified_deliveries": 2168,
+  "library_file_id": "libfile_5c1266c3c8bc81918bd3d818664f755b",
+  "download_url": "https://chatgpt.com/library?file_id=libfile_5c1266c3c8bc81918bd3d818664f755b&account_id=personal",
+  "branch": "work/boundary-v3-runtime-optimization-20261026",
+  "parent_commit": "1ab4405073f59bc7e59bc1027edd8df986a8b431",
+  "correctness": "PASS_AFTER_CACHE_AND_DELIVERY_GUARD_FIX",
+  "performance": "NO_ESTABLISHED_END_TO_END_SPEEDUP",
+  "historical_live_copy_mutation_origin": "UNRESOLVED; damaged and immutable original copies preserved; final sealed rerun passes all integrity checks"
+}
