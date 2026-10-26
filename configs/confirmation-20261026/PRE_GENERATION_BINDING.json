@@ -1,0 +1,8 @@
+{
+  "plan_sha256": "853974e5c785e8302e86d7d794011d1b72f3f9249eb84e86f64cee9ef5ec3ba2",
+  "families_sha256": "9b53eb032e19d3f36fc651c50f0ca72bace50e144a5e571f6c9fc8c3cbcce63a",
+  "generator_sha256": "3ad7a76169d5a2628d342e5fcf65c63b3a08b1087ff7cd4e5c3a1c68fce2603f",
+  "generator_base_sha256": "26186a4ff97a87cc33cf70c10e2cfdfbd57a916c8cadfce553faeb474b092305",
+  "private_key_commitment": "38f96445065c5a9863c4e223c6bac65076d7fef44ab6c17ee7c386cb6bc7a8ff",
+  "no_method_scores_read": true
+}

@@ -1,0 +1,10586 @@
+[
+  {
+    "family_id": "family-13c02d8772082fbd071eed7b",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 16,
+    "split": "confirmation",
+    "structure_fingerprint": "4d2518b96196c7e0a73a5fd74d18a83669432b9ff9e8ee422e2ceff968230e5c"
+  },
+  {
+    "family_id": "family-7bb4da6e2794364fba0e3eb2",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 61,
+    "split": "confirmation",
+    "structure_fingerprint": "3144c1039e0774d106be5d0fd75ef415b35394959b0c53e4aba52a98a3f97fca"
+  },
+  {
+    "family_id": "family-a50d5e67db2f7f959b5881eb",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 33,
+    "split": "confirmation",
+    "structure_fingerprint": "79ec4cd5e9d192ed54867ff8320a71db2ed2cd2f34d6201a751374c7cc0b8d6f"
+  },
+  {
+    "family_id": "family-d36853f73e49db43150ec782",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 25,
+    "split": "confirmation",
+    "structure_fingerprint": "c2143a87106448adf82425a0edba5f583de746c73572063c979a8bc54171ea64"
+  },
+  {
+    "family_id": "family-e75d4045eb317d5573a42d10",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 43,
+    "split": "confirmation",
+    "structure_fingerprint": "7f51ee3b3653c4a8135464f0e66fae0b35dc1b1c4737f31e77f0ce4544ee2f6f"
+  },
+  {
+    "family_id": "family-d1aeec14ace76f2f5816ce00",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 75,
+    "split": "confirmation",
+    "structure_fingerprint": "670e8ed59c473dd4c01ef96d9b066d4e4a58b2b400710fc1feb934e60cbc484c"
+  },
+  {
+    "family_id": "family-82ef4e300157a692033ef664",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 42,
+    "split": "confirmation",
+    "structure_fingerprint": "1a1af229ec106463e091cb44198f839bef42971c73804545ec0eef27eebd72c8"
+  },
+  {
+    "family_id": "family-3e6b6849485725cf3fc2f0ed",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 52,
+    "split": "confirmation",
+    "structure_fingerprint": "6db5f3c0ad541828820eefac66e12c301b2ef1436bcead25df885bc8c5f6fda6"
+  },
+  {
+    "family_id": "family-6cd963fff4d7fdb884887ae7",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 68,
+    "split": "confirmation",
+    "structure_fingerprint": "d65160bda14c9566db4e920af301d61d861c97465ba2e061c8c85bab513637bc"
+  },
+  {
+    "family_id": "family-8c5604abb7bd8e4a6e904220",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 45,
+    "split": "confirmation",
+    "structure_fingerprint": "9619f4436bc32da5b202e3458ad21cf259af04301c949d14c7cf4dc14308c1e8"
+  },
+  {
+    "family_id": "family-edfb79d4baf52dd01ac53c1e",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 72,
+    "split": "confirmation",
+    "structure_fingerprint": "fcb1a2ef0b58c814bf0dd0b3fe296cee1ebe4b89f62fa1a68bb5a82c4dc491e0"
+  },
+  {
+    "family_id": "family-e83941ea99a96476eae64628",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 60,
+    "split": "confirmation",
+    "structure_fingerprint": "dd994b147e3c7a0b321fe3c1a5539ffdd365f4318825ad2d2f825914f42cb610"
+  },
+  {
+    "family_id": "family-b31e803a3c49d88982a2bc21",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 55,
+    "split": "confirmation",
+    "structure_fingerprint": "4a3f0268eb4ee7f7def384bb44cc3e1fc7de8ec162105abdcce06cfc4a0374f9"
+  },
+  {
+    "family_id": "family-a723bdf5501265e925421f62",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 3,
+    "split": "confirmation",
+    "structure_fingerprint": "3fed98bbff1c05f4a31fe75b7da3af2f015960958c825ee9157808d9c7e9fca5"
+  },
+  {
+    "family_id": "family-a66911649dc88f9579a5fa38",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 23,
+    "split": "confirmation",
+    "structure_fingerprint": "79bd9d86206f9b253ed08817a3c0c92dce857cae6dc5dfc0b4796fb4e5af172e"
+  },
+  {
+    "family_id": "family-a7fbc25fe90c9887687d3c1c",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 24,
+    "split": "confirmation",
+    "structure_fingerprint": "b89e948d23406db0df3ad438c3548e061493fb3e043dde82ea7e3ec091c9f288"
+  },
+  {
+    "family_id": "family-654f48066fac8f8cc3ee60ad",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 32,
+    "split": "confirmation",
+    "structure_fingerprint": "5c07f48fe0de26c71e67d2d1b89a2b11fcae645f35648e1aca07dbabee1ff361"
+  },
+  {
+    "family_id": "family-1b68f9525d8c6703d493547f",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 36,
+    "split": "confirmation",
+    "structure_fingerprint": "f0b815c9ff3dcbab58ac8ea1d2267a8b895b16b74995c406a9dc2ab3acc0a0c7"
+  },
+  {
+    "family_id": "family-79ad452b1b1f0549d3c61cc4",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 62,
+    "split": "confirmation",
+    "structure_fingerprint": "0e5a40b45d91496e5b66bae2b86ecd7feabeffcc5659ce00ce5221a34cb90843"
+  },
+  {
+    "family_id": "family-e48e665f524447d8172ec3e7",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 22,
+    "split": "confirmation",
+    "structure_fingerprint": "2e66a4fbaba047b95936af83055a7906ce318bdb88a688c11812671cb47db3e3"
+  },
+  {
+    "family_id": "family-2c51c6e7e23acc3ff4bc8c5b",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 5,
+    "split": "confirmation",
+    "structure_fingerprint": "5257a537970a9f9324ab07280e1bada16b0bcdee41e2adf143cf585dd51695d0"
+  },
+  {
+    "family_id": "family-8cab3d080b96d98bfc3ebc71",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 49,
+    "split": "confirmation",
+    "structure_fingerprint": "b84908aebfbfd93e9ca0a67d162f93c26740a45be40ae23ce6733a86005ef163"
+  },
+  {
+    "family_id": "family-2cc224684049b22ce0ca83f5",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 48,
+    "split": "confirmation",
+    "structure_fingerprint": "c904b2d6cc8b755ef63029ebc8e2e9e0d8b577b77d497466fcc6f0ea0ab825c3"
+  },
+  {
+    "family_id": "family-cc1051afcf67d6d595742a7a",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 69,
+    "split": "confirmation",
+    "structure_fingerprint": "9ab787e598a8c6a68eaa3c07575ea5cd065107d20d9e1acbd0530118b1425445"
+  },
+  {
+    "family_id": "family-8f5b8735424b4081e683a2a4",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 65,
+    "split": "confirmation",
+    "structure_fingerprint": "a7bb18e27174e9ab3ff7665538d15409199c8db6cbc47499a99a665586241c58"
+  },
+  {
+    "family_id": "family-20efb3f812f599f5e495eadf",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 80,
+    "split": "confirmation",
+    "structure_fingerprint": "c210e22003880a295df0ab8529d805e2e59bb635e1f18b098a1474d4618343a6"
+  },
+  {
+    "family_id": "family-7bed9797d2287a6f92f1053e",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 12,
+    "split": "confirmation",
+    "structure_fingerprint": "99581fa040a09dbad96a5d4a48a358cb940e70219af6e3b964a40c23dd85b4a9"
+  },
+  {
+    "family_id": "family-28602d7406407aef971c5606",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 71,
+    "split": "confirmation",
+    "structure_fingerprint": "b7723c1e7a994a891212a8d79df1a38e1c318990b147770d3fe183401f7894bd"
+  },
+  {
+    "family_id": "family-0c84fe7f90c51c23378ac36a",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 14,
+    "split": "confirmation",
+    "structure_fingerprint": "b0579e0c7038b2678938c4ae0336ff8bc8985abd865c12d06a8bd8d21455baee"
+  },
+  {
+    "family_id": "family-3dc672dfdd1e1125d9a319f6",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 46,
+    "split": "confirmation",
+    "structure_fingerprint": "18238e08133cd88bac22a7a6b2567626763c056dd940a5bab817aadb05371112"
+  },
+  {
+    "family_id": "family-92b5cc473e0d0138d352c97e",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 64,
+    "split": "confirmation",
+    "structure_fingerprint": "91e45121436c9f48c6c5623f1a2e0a1eafedbe4db76259bade654b845af5b011"
+  },
+  {
+    "family_id": "family-1336dedfca8857a731501632",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 40,
+    "split": "confirmation",
+    "structure_fingerprint": "1d1743445e621c11e44cae6b789e4cdfde81dda93df21e4ee898ceadea5c9a1e"
+  },
+  {
+    "family_id": "family-b22a135120e95c4d94fe1fa7",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 15,
+    "split": "confirmation",
+    "structure_fingerprint": "94b8fe6f100375dbea4593665c7f9e3ff0260f8702124e42db7ca49738c11d9c"
+  },
+  {
+    "family_id": "family-4abb80c1c1224c4180f7d4ed",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 56,
+    "split": "confirmation",
+    "structure_fingerprint": "881c68a58e8b8768f1ba562c3165a2ebaee296151e4e1b3f312a109b199638a4"
+  },
+  {
+    "family_id": "family-f5d2c72a30fe50d4c1b6270f",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 63,
+    "split": "confirmation",
+    "structure_fingerprint": "ce49cdfe264064b9e0705340c1387280e93bdb4ab99cfbb21865808e0c091df4"
+  },
+  {
+    "family_id": "family-4b8965eb899cc11d9bca059c",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 59,
+    "split": "confirmation",
+    "structure_fingerprint": "8021e57b1856c842243dc4e87338158fcfd51076438c31ec2a671136b053774f"
+  },
+  {
+    "family_id": "family-36471a9f3dfc6adcea60aea5",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 26,
+    "split": "confirmation",
+    "structure_fingerprint": "5adc174ff0d2fbe27b1c868a6f084dce2a3d560250ec78540e8d58625f75aa2a"
+  },
+  {
+    "family_id": "family-a23d26f0e60b02abafa6ccf5",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 51,
+    "split": "confirmation",
+    "structure_fingerprint": "842eb31066449fe0cb2e9ed1a492499a6df8ce020d652192a8aebe8d9df364c6"
+  },
+  {
+    "family_id": "family-dba7800efccd8f5beccea567",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 19,
+    "split": "confirmation",
+    "structure_fingerprint": "9bcd6347ebdf35ee8d3e336b3073fc589adb792ee70d34b4bec06cc866139c15"
+  },
+  {
+    "family_id": "family-610943ef97c7204d240d73f4",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 57,
+    "split": "confirmation",
+    "structure_fingerprint": "1a4414f916ecb0e85f6c729adaec89a68fcb4d7fe725c91d71306e8bbaf180bb"
+  },
+  {
+    "family_id": "family-4b5a8d951b939ebef778d09f",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 30,
+    "split": "confirmation",
+    "structure_fingerprint": "bf7eb64e92cb3bd594bf98c46d7c1feeeb6a51c63ca019ca09030fbb5f56e46b"
+  },
+  {
+    "family_id": "family-42cb7393423cc4f840d1b325",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 78,
+    "split": "confirmation",
+    "structure_fingerprint": "5d09f8eb46cb33fb37f887fef219ad2d4b92743c661f4f6b27d78b8e5b2031d8"
+  },
+  {
+    "family_id": "family-33d51120d43eaf6f9a50396e",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 13,
+    "split": "confirmation",
+    "structure_fingerprint": "7aa81b59204d46aa794036d29424297f499cb33d8d30d65ed148866003a20fb1"
+  },
+  {
+    "family_id": "family-500dd26a91367ac74bd38a18",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 70,
+    "split": "confirmation",
+    "structure_fingerprint": "6ca7e18952134495c5dba8b33d21c26a2c2b0ca3421d47254c1d1c2dc83406a8"
+  },
+  {
+    "family_id": "family-3bf4ec697a4bdf1d3461815d",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 67,
+    "split": "confirmation",
+    "structure_fingerprint": "b53176b5ed658483794a403efc1be85c9955e8026ee97f4a374e6922e3449b69"
+  },
+  {
+    "family_id": "family-bbdbef995ca0e62abd9e83c0",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 2,
+    "split": "confirmation",
+    "structure_fingerprint": "9b0d9a8849521481470e698af068fa61e6713554dee8df90af7a3febdf4a93a0"
+  },
+  {
+    "family_id": "family-0d69339684b30892aad9d234",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 18,
+    "split": "confirmation",
+    "structure_fingerprint": "0e7928634bf7c4ee98d4c2983a533eaa3f37b39a997c1145527849fe6bf8f5be"
+  },
+  {
+    "family_id": "family-5018d97e88ab454020722f49",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 27,
+    "split": "confirmation",
+    "structure_fingerprint": "41730bad19cd686f50d1c914537feb6fced6cfd1159e9cd293625c85611babba"
+  },
+  {
+    "family_id": "family-6b1376555a2049c1ee6e04bc",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 10,
+    "split": "confirmation",
+    "structure_fingerprint": "3fe038b25d1f6074fd68032164a93f4d55b7ba41f54e931ac0da457a0f4de36e"
+  },
+  {
+    "family_id": "family-2b62dea4e7a8b41d4c219452",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 4,
+    "split": "confirmation",
+    "structure_fingerprint": "68395524e9449c171fb5034e82e168b04a59267c967d2008b33d100c0d27a4f6"
+  },
+  {
+    "family_id": "family-49319d6c981cd4f3ba95f07d",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 21,
+    "split": "confirmation",
+    "structure_fingerprint": "bc009848a570b56e8b0a7f48ab75f25a412d262c974f002e5e188cd2a649e921"
+  },
+  {
+    "family_id": "family-e683ac6ed742091fc6d1ec00",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 66,
+    "split": "confirmation",
+    "structure_fingerprint": "d890b376430a67e7cec24ad2749fcc058153bc9b7deccbc9aee3c76093dd3d34"
+  },
+  {
+    "family_id": "family-f5f863c64529e00aae5513e1",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 1,
+    "split": "confirmation",
+    "structure_fingerprint": "e4a061b702d05061e235d817c7c91374216fcbf54340d2e8a18932b17db3af31"
+  },
+  {
+    "family_id": "family-abafb27d02188651c9b57584",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 76,
+    "split": "confirmation",
+    "structure_fingerprint": "150072cb5dd0f6ebcbb1ce20b80b3964a3390f640222446e5a5fdbc463f2ae6a"
+  },
+  {
+    "family_id": "family-1c416e91d455efa256c291cc",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 6,
+    "split": "confirmation",
+    "structure_fingerprint": "c0dadb080c5e8a5bf0daa662e4207a1344237b8b3ca0cc00d42b8f6edc358d47"
+  },
+  {
+    "family_id": "family-003e1044e4b1a673bb61b9f8",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 9,
+    "split": "confirmation",
+    "structure_fingerprint": "d0e3f4addb345ff7b1df18d8207e323122953d210735223b13f2db318d58bf68"
+  },
+  {
+    "family_id": "family-e3d9bb0103ad5cb7c3780636",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 50,
+    "split": "confirmation",
+    "structure_fingerprint": "e49f0986e1c9779a6b39c920bc073b64f62ad3fddde92375ee7ae74f2b682e49"
+  },
+  {
+    "family_id": "family-b91da4517c79e1bee13d2698",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 35,
+    "split": "confirmation",
+    "structure_fingerprint": "0f60ae699231d1ad1d93ed98516432e1486dfb0f14127f87f4261ada171e0e6f"
+  },
+  {
+    "family_id": "family-96553f9a81ec1b7b662d10ac",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 11,
+    "split": "confirmation",
+    "structure_fingerprint": "21cd3ead021acea6245e73a0eba2cade008d2c61229f4019e6b520084d4963bc"
+  },
+  {
+    "family_id": "family-142be94d50c451f56835154e",
+    "stratum": "chain",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 79,
+    "split": "confirmation",
+    "structure_fingerprint": "b952333c6a3f635e617e96b0fbb08a392a81bf23d212f778887010684d2a7e4d"
+  },
+  {
+    "family_id": "family-17b9a0f0d4b2a7a7aff73303",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 89,
+    "split": "confirmation",
+    "structure_fingerprint": "96331f873244bca459dcd0c0dd4172e1de6442a82df46f769a805dbc01109661"
+  },
+  {
+    "family_id": "family-4bf5d5efece714adf72ec928",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 99,
+    "split": "confirmation",
+    "structure_fingerprint": "e570fa56b72dfe568644646b83753044106ec00e850d538e961e964a4d3d7e34"
+  },
+  {
+    "family_id": "family-23f243cb03eaf2452a41bd00",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 129,
+    "split": "confirmation",
+    "structure_fingerprint": "04cadc5b994bc18fda0efb770a6a8d05c7a703bb2ec41c428932637a7ee3b474"
+  },
+  {
+    "family_id": "family-d940c419962c48b7e96099bc",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 123,
+    "split": "confirmation",
+    "structure_fingerprint": "4b34d1bbb7ec929c4aa98120df1991edec2ee396785ed4b3eed50b13cd9f0647"
+  },
+  {
+    "family_id": "family-e5f3e97741efe3312788a6f1",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 109,
+    "split": "confirmation",
+    "structure_fingerprint": "ff33554053419333950a46c1ac4824ec79869b2dd6f351e9fa687a8323615173"
+  },
+  {
+    "family_id": "family-d22a68b2e4ebe3b17b597e6e",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 105,
+    "split": "confirmation",
+    "structure_fingerprint": "2145c0e20fabbeb1281195270a4201cba606ca900515004c22c77feb63f3b44a"
+  },
+  {
+    "family_id": "family-e15c985c06cf8f1cf9ffdddd",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "draw": 138,
+    "split": "confirmation",
+    "structure_fingerprint": "866fdee2f7a41fb2e55d6a1bf1bf8dd16553ab43659483ff7d4217db2debed6c"
+  },
+  {
+    "family_id": "family-3ebaf88d9919f83a3987214d",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 114,
+    "split": "confirmation",
+    "structure_fingerprint": "aefc0e5414fef848054c5cc2406c0db1a2ed11bdcad0556527a09b6d50e5677f"
+  },
+  {
+    "family_id": "family-cef1b21b47e3fb336d42eacd",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 82,
+    "split": "confirmation",
+    "structure_fingerprint": "4cc380aae66197ca3cf9fae68a977631848574267b07aeaf5add24ac7020bd69"
+  },
+  {
+    "family_id": "family-ca74f051c6231c4bd81101b6",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 87,
+    "split": "confirmation",
+    "structure_fingerprint": "0d181262e42beb498483a7ae85ca194f0d36b3d5fefd4fae612c236c6dc15010"
+  },
+  {
+    "family_id": "family-42a72be36b77f70b1b190b0d",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 103,
+    "split": "confirmation",
+    "structure_fingerprint": "a4692c43863428b166cde9227f9fb0695b872ef527e41fc67774f69836ffd010"
+  },
+  {
+    "family_id": "family-6ea13dc5a2055287a93d3c7d",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "draw": 95,
+    "split": "confirmation",
+    "structure_fingerprint": "88c4d77b5ba76fba41d66fcbaf16379fee7757ef856672214f1f193cbbd7d6a1"
+  },
+  {
+    "family_id": "family-edf2de80a354adb2bc479a51",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 85,
+    "split": "confirmation",
+    "structure_fingerprint": "0269609ea2adc76351709d606c8b2f8b4e3064535b6c4685d4b83b605576d23f"
+  },
+  {
+    "family_id": "family-213cbebbb7c50756b601b927",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 107,
+    "split": "confirmation",
+    "structure_fingerprint": "8f20569a4f50bc9f1606260a905b5823cde0b0d5f4b463d46583f53a8e079cba"
+  },
+  {
+    "family_id": "family-74c2052f5fa7b9f6ca6cf63b",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 84,
+    "split": "confirmation",
+    "structure_fingerprint": "599d2796ee2c0b6c98e12b36cdcd7122dcd3c1a44b84d14b53aae8dd5b060913"
+  },
+  {
+    "family_id": "family-3dbe85f0c4c75a12612b8333",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 113,
+    "split": "confirmation",
+    "structure_fingerprint": "c77c933344a5f8c332a61750f9290a51b0fc17d02fe9d62e52ed36aabc0fff2c"
+  },
+  {
+    "family_id": "family-6fbbb86f3fca2884791d893a",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 102,
+    "split": "confirmation",
+    "structure_fingerprint": "21cfa9aa24bcf64e02ebecaf008d0e9ed2d542d0d5aa23dc6f0f924c5937fc25"
+  },
+  {
+    "family_id": "family-e1e485dcd9276c4bbeb16705",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 120,
+    "split": "confirmation",
+    "structure_fingerprint": "e1e54239ed5c7fa92f3964f83e524ca1f9c36ba0097de9942f2c88b7911af335"
+  },
+  {
+    "family_id": "family-50a2b0f14dc190cff104f880",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 110,
+    "split": "confirmation",
+    "structure_fingerprint": "2f152e5a7dfcc96d1930c0a90ffd395e416eba111cfae44e2970c751f07830cc"
+  },
+  {
+    "family_id": "family-fc7451e900ae749f4e6aa33b",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 90,
+    "split": "confirmation",
+    "structure_fingerprint": "b7d61f097d58420f593f93e8756080b9a92efff5a2c356fb937f7785be29c6af"
+  },
+  {
+    "family_id": "family-ca47b9a58f38798c7a1f12d5",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 93,
+    "split": "confirmation",
+    "structure_fingerprint": "c75733b3e9b88dadcf2d0ed350b80fc86453704044d2d03ca7573575dfd2ce03"
+  },
+  {
+    "family_id": "family-1a56a86a02e21c101a930225",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "draw": 117,
+    "split": "confirmation",
+    "structure_fingerprint": "d218674cd0d4f409d85a9f9b4883d8eb2221cb3d84645d1ce096946c99a6fc56"
+  },
+  {
+    "family_id": "family-ab5abbd37059f8808325d91b",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 121,
+    "split": "confirmation",
+    "structure_fingerprint": "ee5401d51dc92256560fd5afb834a6fba7cd502b75717a5d4b66e8970fa3bfd4"
+  },
+  {
+    "family_id": "family-dd6734233223a87b2a0bdc6a",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 122,
+    "split": "confirmation",
+    "structure_fingerprint": "d2ff863c1d0fe4ece4c324f0c44677005dd38cbe1ba3661f317641f148f915d0"
+  },
+  {
+    "family_id": "family-454496d527d9490bc9a5591e",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 111,
+    "split": "confirmation",
+    "structure_fingerprint": "5e2873de62686e61fe7f968af51f2ab2b994e70cf7f04d59a84643c5286664e3"
+  },
+  {
+    "family_id": "family-5de97619f6f4cf407d46e2b3",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 137,
+    "split": "confirmation",
+    "structure_fingerprint": "e7a0bd658be1f068147ec3be14d6c680685df25b5d5f7c6521e36c94f513b29a"
+  },
+  {
+    "family_id": "family-e4dd150e0415a8fccf896bd7",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 106,
+    "split": "confirmation",
+    "structure_fingerprint": "bfaf7bff6010f9e1628b9cc1381516eefde6e64abcca61e44a76679f6bac0888"
+  },
+  {
+    "family_id": "family-dea454e8a4a931076809fb3f",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 128,
+    "split": "confirmation",
+    "structure_fingerprint": "4448e3deee5e1316ce542823d43dbfc6b049d12d975d6def2c2b09b517ba9ddb"
+  },
+  {
+    "family_id": "family-c79affcd87a3d5eb0bc5a3d4",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 130,
+    "split": "confirmation",
+    "structure_fingerprint": "8e23522c3ffc3ee6eea0897b92914801e045e0ba7289d37dd546b5f15fe31a12"
+  },
+  {
+    "family_id": "family-23b77f292f9d14d630e9fc04",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "draw": 115,
+    "split": "confirmation",
+    "structure_fingerprint": "ac4e44ee7cd9bbad9d5284cba1965f005b15e0e8f649636905241fc4a738baf4"
+  },
+  {
+    "family_id": "family-1e37890b1210d0b3f273b8f0",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 86,
+    "split": "confirmation",
+    "structure_fingerprint": "6e9ffba8ddcac636549a442d3ff82388219387800666e2ea027493327a48e4db"
+  },
+  {
+    "family_id": "family-0f72fe7b9f241ce2c32197ea",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "draw": 140,
+    "split": "confirmation",
+    "structure_fingerprint": "2caa2040f869c6f989ccc4926a4ed44399e26a53b487ded869d3d2f6da017920"
+  },
+  {
+    "family_id": "family-70d4df24dad47baa77b21568",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "draw": 127,
+    "split": "confirmation",
+    "structure_fingerprint": "1b53fe5fc81ef91b33ff07e1534f045104388dee7c092877adeb9e11c844f762"
+  },
+  {
+    "family_id": "family-80752c32ef8c7c7fc1003e77",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "draw": 108,
+    "split": "confirmation",
+    "structure_fingerprint": "170a08995b2a2b123b68d621f4f2b2ca75ae7146777acf97f65f7402ff90b9b4"
+  },
+  {
+    "family_id": "family-9961faa21014f4a66b6d8037",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "draw": 92,
+    "split": "confirmation",
+    "structure_fingerprint": "ff24e4d06f001f92365af37111024b961d8f12041b3845b9ee4521312d92dfcc"
+  },
+  {
+    "family_id": "family-2bde18e5ccbdd29d94ced7e6",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "draw": 96,
+    "split": "confirmation",
+    "structure_fingerprint": "779ddeb9707075405cb70d665ad2846b5204c16ff48e9b54d6cca07aad871dc8"
+  },
+  {
+    "family_id": "family-813558bf715cf19abb301d1e",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 88,
+    "split": "confirmation",
+    "structure_fingerprint": "f7108183a9881e728c0f38772b71a36b17ea0d55e62bd9a365f8b455d453c7fc"
+  },
+  {
+    "family_id": "family-a3356ccbcdd4aba3d171b18c",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 131,
+    "split": "confirmation",
+    "structure_fingerprint": "093c9e82b585a998752f4a5d98c8f5948a34edfc074131afc90b8dbaa3c7dbb0"
+  },
+  {
+    "family_id": "family-b23a8fbad4ea7ed8d1facea2",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 126,
+    "split": "confirmation",
+    "structure_fingerprint": "8a99cc71e29033cbcfad7036c60a1409f2d32b86095e95550b8a39960d2f36a2"
+  },
+  {
+    "family_id": "family-72a4c51488caf6e4ef90ca75",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 81,
+    "split": "confirmation",
+    "structure_fingerprint": "112b996fa0bd0944d2a89a77a1964c0be659a0b41e166386f00c67da5813990c"
+  },
+  {
+    "family_id": "family-6e19eb3dd222f8f91002bea1",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 94,
+    "split": "confirmation",
+    "structure_fingerprint": "1625e8371a3094d43332181e92fd363f3f6847a88d05be00d31f5dcfcdd64e0e"
+  },
+  {
+    "family_id": "family-cf4660ee1ba8fe93260a3ea9",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "draw": 135,
+    "split": "confirmation",
+    "structure_fingerprint": "bc22d71fff0d128af5819e0a77adfa9e4c8f2aa9c3d52f4abd420f7bcbc46fa1"
+  },
+  {
+    "family_id": "family-9fea54e3a388df9b43af3342",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 119,
+    "split": "confirmation",
+    "structure_fingerprint": "fda701d8834f5011d36e3dfc57cbf283d34b6197d19cb56d11c8fd593c8a7b0c"
+  },
+  {
+    "family_id": "family-6b4f297c8a0c597267b99d30",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 139,
+    "split": "confirmation",
+    "structure_fingerprint": "bd8c481155a53c443a3061b5df1b5a3bc80081f66f907b2599f853d04b06419e"
+  },
+  {
+    "family_id": "family-d8cbc8bfd0f0a34f859a131b",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 98,
+    "split": "confirmation",
+    "structure_fingerprint": "d6e7d3af1d798868cb5f893f2180b5b229cee84a940db9b819b72cae5319133a"
+  },
+  {
+    "family_id": "family-3ccb70fd9deae8d046f4ceb4",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "draw": 91,
+    "split": "confirmation",
+    "structure_fingerprint": "82d49e58040aef0ebd03b02ac9aee3d9838f958276853e677dd4de65e8e3c9eb"
+  },
+  {
+    "family_id": "family-834d3db6b981197129f9947c",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "draw": 124,
+    "split": "confirmation",
+    "structure_fingerprint": "9ce8effd229cb2cc39cdc74b86f12d4dbca49504bf40339b128ba180fcacc198"
+  },
+  {
+    "family_id": "family-3e80cc2d19195baed7235a20",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "draw": 134,
+    "split": "confirmation",
+    "structure_fingerprint": "8bab8fda5cde23629250a722adba41206a9e5d872772926daa12b72d17b144af"
+  },
+  {
+    "family_id": "family-7f0050465e6a70a8a272132b",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 125,
+    "split": "confirmation",
+    "structure_fingerprint": "48a78ff5d2523904850a8572be6487091ccdb9a61f10138914c2bac0ff849e7e"
+  },
+  {
+    "family_id": "family-15645864fd0b52bb7f4a7809",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "draw": 104,
+    "split": "confirmation",
+    "structure_fingerprint": "33e7a78f6d70612677e3b7f8554b48fb76684639ac9e4ede0c18b341edc97884"
+  },
+  {
+    "family_id": "family-604d976893d6f6e9ee73e330",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 116,
+    "split": "confirmation",
+    "structure_fingerprint": "b2a7211a22573f1bf36d9655524fa6d4b2447a4d0a7fac975a62dede6159131a"
+  },
+  {
+    "family_id": "family-bc9aff0e9d917d7487c2abf9",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 132,
+    "split": "confirmation",
+    "structure_fingerprint": "7795781f8343231394111d86721708d7c688edaed87fae1762f1fe191a8f4660"
+  },
+  {
+    "family_id": "family-281b2c429479feb8ce503f42",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 112,
+    "split": "confirmation",
+    "structure_fingerprint": "9bcd99653462c8a0a0521e72f105a1caf6ec51ed33c2d3514d27c7d18ee4df01"
+  },
+  {
+    "family_id": "family-d74a52092c34dcfa286726ae",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 118,
+    "split": "confirmation",
+    "structure_fingerprint": "544eaf8b415f431083a5c92c30d186cae8289eef4bde08e7e8adfd9012ba730e"
+  },
+  {
+    "family_id": "family-0937767ba48472a90402c483",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 83,
+    "split": "confirmation",
+    "structure_fingerprint": "75937e0d02b51facccbf2af2d8429671033b687f78d24edc4a004846c1b4bffc"
+  },
+  {
+    "family_id": "family-a5408c6f27cad9d361f2221d",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 100,
+    "split": "confirmation",
+    "structure_fingerprint": "ed19f78e45c980c8d61a3b5adc35f46b4796736ec1b491c380ab03a12ee0f32e"
+  },
+  {
+    "family_id": "family-463c7d6604a376218abd5971",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 101,
+    "split": "confirmation",
+    "structure_fingerprint": "8ddd28a08b053b704993977f84cbb1d6e9f56c1b4a209d35b10e2290241df22c"
+  },
+  {
+    "family_id": "family-3b38566260e84e80573b6fc9",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 136,
+    "split": "confirmation",
+    "structure_fingerprint": "9adca6bd12d1c1262d423e5920348511024084e38fec88315d03df47de4c634d"
+  },
+  {
+    "family_id": "family-e4ff568b86f9fd58218a17be",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 133,
+    "split": "confirmation",
+    "structure_fingerprint": "43580fc25ef42ec2c2c59a1e3d5df0f9b94e2b0c45dee23c47d63f440eccb8a7"
+  },
+  {
+    "family_id": "family-b4bbd610cf394023112e7dc3",
+    "stratum": "multiroute",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "draw": 97,
+    "split": "confirmation",
+    "structure_fingerprint": "a74ccae36ba900f8b9b73c938b0260f1bf3abd7fb33f51c64a881747450bb926"
+  },
+  {
+    "family_id": "family-8ada55c8d3475dd0ef12673b",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 206,
+    "split": "confirmation",
+    "structure_fingerprint": "30803687b4c3af74fb164a129d0cb10b531bf5e4ebbeb5c57e55cb7183dd68e4"
+  },
+  {
+    "family_id": "family-0100143d50c67e4fe6bfc885",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "draw": 157,
+    "split": "confirmation",
+    "structure_fingerprint": "16c057bc2eb01f2668af657b6882eeb85bd0a93639ba586162d2241ed41ec796"
+  },
+  {
+    "family_id": "family-8594f4302b7dceb2c45fac17",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "draw": 143,
+    "split": "confirmation",
+    "structure_fingerprint": "b905c56807c3c5751971041242d71d08bd9b815834afa97c5cb869967a27478a"
+  },
+  {
+    "family_id": "family-afa0c11d4a48e73fb4740419",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 215,
+    "split": "confirmation",
+    "structure_fingerprint": "b0eb1f83f3ae9b7dd98740a893dc5e112dfe2abc251ba71fa20aed462a73a2a4"
+  },
+  {
+    "family_id": "family-fac0ade3ad05c29c4039c49f",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "draw": 174,
+    "split": "confirmation",
+    "structure_fingerprint": "e4992b437a55795c196dd08599057193f90df08b10ee001505abd56cf758a864"
+  },
+  {
+    "family_id": "family-dd6a77db1b191f48fab6cc05",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "draw": 227,
+    "split": "confirmation",
+    "structure_fingerprint": "0f65bfa4b910190630d737167cf05cac3204474613e8dd5659a2bf32032b7d54"
+  },
+  {
+    "family_id": "family-347b7989964588a0ed77a172",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 167,
+    "split": "confirmation",
+    "structure_fingerprint": "c4460bde7ceb0f8870762455d34b2fb80f7eb86d298f99bd102531be8d30c103"
+  },
+  {
+    "family_id": "family-4ab964ddd0fd2d89c1ad7d19",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 166,
+    "split": "confirmation",
+    "structure_fingerprint": "f4460c28b326e5528984045ad9f494ece259890101ccc02ccccd1044b06bb4bd"
+  },
+  {
+    "family_id": "family-df07c3aaa68a169ef19dcbde",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "draw": 230,
+    "split": "confirmation",
+    "structure_fingerprint": "5611bb0b40c9878d1cc6e2deedd6082a871a582121d75b049402bb85522aad98"
+  },
+  {
+    "family_id": "family-4d4c2a32a7fbe03326155c34",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "draw": 200,
+    "split": "confirmation",
+    "structure_fingerprint": "d3b6ac5dba3a25f02bfe5ef6aa8a4905005d4077f0427bb56c11b4546dbd7fb1"
+  },
+  {
+    "family_id": "family-e35e1e9c30a025596fc13957",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "draw": 207,
+    "split": "confirmation",
+    "structure_fingerprint": "f4f810f7824e14ed1871fab180cb805ea9a14e0470e611d68385044044d7dd03"
+  },
+  {
+    "family_id": "family-01f7b990fc771b24f8d4de8f",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 188,
+    "split": "confirmation",
+    "structure_fingerprint": "1d1427112d0c5fe94fb00fe65112b35d9559cef45d70318dcb4851c3342781a6"
+  },
+  {
+    "family_id": "family-06c28419a3c5358dbba92842",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "draw": 173,
+    "split": "confirmation",
+    "structure_fingerprint": "6a26cc840ed67088832761efd4884e7d6d8819cd297a37d8aae35e01280eb9a7"
+  },
+  {
+    "family_id": "family-1efb388fbd12946e7350310a",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 156,
+    "split": "confirmation",
+    "structure_fingerprint": "c6d33ffb10847c1cd292a759fefd6918e937f6038e9e3b4a7ae422808a0d36da"
+  },
+  {
+    "family_id": "family-523596e73bddc3681243f0ba",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 189,
+    "split": "confirmation",
+    "structure_fingerprint": "9f5c269e06c5dfcbcf3e07b9b26c88a05fad1204b35325f9ecf364b7e867401e"
+  },
+  {
+    "family_id": "family-5481861cc7217775b4d9e598",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 155,
+    "split": "confirmation",
+    "structure_fingerprint": "85ead6a1cf373c4acef2cf45b7e2a1bb53ec81eb96b8f87eefdd6dc43a5cf89e"
+  },
+  {
+    "family_id": "family-081e69dcda629f0a06c5a14f",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 175,
+    "split": "confirmation",
+    "structure_fingerprint": "a5124c615140b2943da1283b7c77d860431094b4c40eab9241b1b6302c9b66fd"
+  },
+  {
+    "family_id": "family-07b4bb45d39bc1572ea8f950",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 209,
+    "split": "confirmation",
+    "structure_fingerprint": "eee7b3ddda77390c296e49161564361a6c92a5054192ff266a0dc1c90ac0b703"
+  },
+  {
+    "family_id": "family-2fd5372b69b74872cb7e4049",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "draw": 176,
+    "split": "confirmation",
+    "structure_fingerprint": "94f74174d4e6c8926c1cd795f035ff63be968a6c64bf3db9d0e27b8356c2efac"
+  },
+  {
+    "family_id": "family-af5b7699d39f343d774bfb1d",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 146,
+    "split": "confirmation",
+    "structure_fingerprint": "5fcd2d01d214f092a5d1158100bc7e2b32f7322feb1b9124742b1ba4972c4d5c"
+  },
+  {
+    "family_id": "family-0bb0806c7c9b4b6b8c30d228",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 148,
+    "split": "confirmation",
+    "structure_fingerprint": "935579487dde713eddc6adf774807a9938c993b6668cf9a1da602e3ad0a387e5"
+  },
+  {
+    "family_id": "family-dd89fecc7866b1b0d8da96e1",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 153,
+    "split": "confirmation",
+    "structure_fingerprint": "dafbee28349c4cdd9a8d67ba231025997dd8f83df388add8f5113d172c2b1de9"
+  },
+  {
+    "family_id": "family-be098fc5a6e8cbad1fba793e",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 214,
+    "split": "confirmation",
+    "structure_fingerprint": "d17408533599f99c18c6125c818c067566edeea919afc7faa24e599cc717f424"
+  },
+  {
+    "family_id": "family-a573f3c87bd3eff72f53d9c9",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 228,
+    "split": "confirmation",
+    "structure_fingerprint": "c1c71ab696098e75a40f00223ef23afcef265bfd98b184122899ca35c98b0055"
+  },
+  {
+    "family_id": "family-de94d11fbeeb212d3b19257e",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 180,
+    "split": "confirmation",
+    "structure_fingerprint": "4b04894caae617a2712a87662e24dd5f48e43e727d68bd0a25e901e9e82d3b19"
+  },
+  {
+    "family_id": "family-621c5370fdbb44f40eedcd2b",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "draw": 225,
+    "split": "confirmation",
+    "structure_fingerprint": "1b5d07cf5fb7c3a797ccd072f54006b318e4f64369f7999f8b91c00599480a44"
+  },
+  {
+    "family_id": "family-d65de611670182c2963583dc",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "draw": 160,
+    "split": "confirmation",
+    "structure_fingerprint": "29e419d255d1d26f445d8bc806151947c6147b0f5824b706686e03648a0b80b3"
+  },
+  {
+    "family_id": "family-75bcf52f1152ab3888ad1104",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 150,
+    "split": "confirmation",
+    "structure_fingerprint": "807bfbc95035b5226fb46c300f5e5013bcf51bb25a30d965090a9a1a2b362652"
+  },
+  {
+    "family_id": "family-30edf84a21ad921e58f924d0",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "draw": 235,
+    "split": "confirmation",
+    "structure_fingerprint": "a126df13db690ef56b3536c5772f7d29fdc3f93c3fb12c138e37f9162c7d0427"
+  },
+  {
+    "family_id": "family-0cc744115f9fcb49aaea2f8d",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 190,
+    "split": "confirmation",
+    "structure_fingerprint": "a130dd69a9fc450c18a65810dd67794b61b1967b51180356e6f0ae684d438c2d"
+  },
+  {
+    "family_id": "family-4e7e23dbe624aa0810dfbf4e",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "draw": 221,
+    "split": "confirmation",
+    "structure_fingerprint": "90cc46e10a6a744aff0aee436b7a57567b9ce6f4a0e707d74391fb5bf4b9b959"
+  },
+  {
+    "family_id": "family-f0ac1d6f1695cf51bb5913df",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 204,
+    "split": "confirmation",
+    "structure_fingerprint": "389d09e95b50a4ae9ef2188e20009ff05505aa80f01e8cae6d676e18ec16b252"
+  },
+  {
+    "family_id": "family-f9846db197626a3e08ecd6a7",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 202,
+    "split": "confirmation",
+    "structure_fingerprint": "8b2f80753da0336694cac3dac0d2ae535864c8b97ac22414a02892dfb388a282"
+  },
+  {
+    "family_id": "family-da209c9156f552800e9b1a23",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "draw": 171,
+    "split": "confirmation",
+    "structure_fingerprint": "0495d817b1dad7cacd7dbb221c634e2686ad1ae4e7aceca5a1e9c837f9f7f3da"
+  },
+  {
+    "family_id": "family-ed68cdfb088db07bf3df73fe",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "draw": 199,
+    "split": "confirmation",
+    "structure_fingerprint": "51f21904ae04d13fff744273ff7046072528d5a5cc246e4381e68be13c38b134"
+  },
+  {
+    "family_id": "family-0b53238d426f917445b9fa29",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 162,
+    "split": "confirmation",
+    "structure_fingerprint": "b4a8d485367eb0166ea86d2a82686eb790a49a99ec2e2b8783475bb0f5621e2f"
+  },
+  {
+    "family_id": "family-cb2fe82ac6c891524e435634",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 224,
+    "split": "confirmation",
+    "structure_fingerprint": "f9556e84d4e301df8288930567fc9f33a90082d773d930bc86bf25967e1bf99b"
+  },
+  {
+    "family_id": "family-3940139b6acd627f6761d6d9",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 147,
+    "split": "confirmation",
+    "structure_fingerprint": "2abcd249f2494ff40e5d6cd144bc98810f76e1c2d1d27e556d52c99cc3311f00"
+  },
+  {
+    "family_id": "family-710f657a0eeb2c7ffec9e1d7",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 183,
+    "split": "confirmation",
+    "structure_fingerprint": "cc37574a4f3058f0ca0a0be74fc5942630fd32bf25685d1d6beb0ae6137c224a"
+  },
+  {
+    "family_id": "family-31934a58e6a5e85b68a15d4e",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 184,
+    "split": "confirmation",
+    "structure_fingerprint": "ed784673ee70d4246f976cee34740567902e3c51e14559b8b89bf0614df32b4e"
+  },
+  {
+    "family_id": "family-1eba5dde35ddcdb926ae4571",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "draw": 187,
+    "split": "confirmation",
+    "structure_fingerprint": "c23ae432dca353c0dd23b1d18641d2aefbe17e40ba65cf2261ce03c2cadfeb9e"
+  },
+  {
+    "family_id": "family-38f1e2752e786cbccba8a464",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 233,
+    "split": "confirmation",
+    "structure_fingerprint": "c4bdba6879246fea7385d8f09d55b6591ab3532104cbb0ce919e2bc4b2224f32"
+  },
+  {
+    "family_id": "family-a77fa148dfb96c428409657a",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 172,
+    "split": "confirmation",
+    "structure_fingerprint": "4c4a37735dc5fb3e5ad4d47e8172d66003a04e9be0f43b06d4f55707a9232b51"
+  },
+  {
+    "family_id": "family-5133068271de878d339258f9",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 181,
+    "split": "confirmation",
+    "structure_fingerprint": "3c5ae879396f9d246a875ef8ec9b223926d04fbe99aaee992d740e94f7514d93"
+  },
+  {
+    "family_id": "family-3b65306a566d45fdc6131a1b",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 201,
+    "split": "confirmation",
+    "structure_fingerprint": "46bcfca9488ef62dd708f151fb606adb462d5851bf795b41255ca9548bda5080"
+  },
+  {
+    "family_id": "family-db6ec88d56965316e40f4740",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 169,
+    "split": "confirmation",
+    "structure_fingerprint": "f5de6b0badbb7630466b18fcbaf88e24d138cc31a072a0a27979bc12463ec898"
+  },
+  {
+    "family_id": "family-6bbf660bc2fc27ec50bb331e",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "draw": 144,
+    "split": "confirmation",
+    "structure_fingerprint": "4381738685c0e335b7db2dde8a4ac7ad3b64f2922ae5486a257113a3b895df34"
+  },
+  {
+    "family_id": "family-581e14254057dbd2ca2143d1",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 178,
+    "split": "confirmation",
+    "structure_fingerprint": "37a055d1f4606756bb4a22bee8f70031c3b984d6936ac3bcd59a2d6899e72bae"
+  },
+  {
+    "family_id": "family-0dc798f46641b77a4c8ea66f",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 142,
+    "split": "confirmation",
+    "structure_fingerprint": "293d1dd8e28d4997a223ffa75921a51a2749194f19a8de57b7e6c799beee9581"
+  },
+  {
+    "family_id": "family-df0bc5bdc667872ec5ee3ab4",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 177,
+    "split": "confirmation",
+    "structure_fingerprint": "9f07489981d742977896376a4a2e9c832cffe39f4bdb70294b74095b5f43b01e"
+  },
+  {
+    "family_id": "family-96981fa7d0add43ec587688e",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "draw": 170,
+    "split": "confirmation",
+    "structure_fingerprint": "6507dec6ef5d5003ea81d567751e80bb88bea52eae07582b3b59e31cbfef1790"
+  },
+  {
+    "family_id": "family-c1c6ca44eb645a04ff3524b0",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 145,
+    "split": "confirmation",
+    "structure_fingerprint": "9dfbf5f54b5444230e0016f82b23a988a71e119965d3a72b4daf61cb425d47d1"
+  },
+  {
+    "family_id": "family-839190e353fdc34d2b09fdff",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 211,
+    "split": "confirmation",
+    "structure_fingerprint": "465e236cd9fa710ddfde912046aaf0f40d65cc0028841d6caf73bbec91bfdd99"
+  },
+  {
+    "family_id": "family-cff3c87de973026fd122e8db",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "draw": 213,
+    "split": "confirmation",
+    "structure_fingerprint": "ad3a45a1db9a3dba6c736d6afa72010f2af7a093e2df5cbaf7c8e5501a4597c3"
+  },
+  {
+    "family_id": "family-6759daae85facfc095b81304",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "draw": 229,
+    "split": "confirmation",
+    "structure_fingerprint": "bd5b0d2abf167f87555ede6cf9f872909a01d9628ef55efdb0f5326953cea1d5"
+  },
+  {
+    "family_id": "family-33aa8ff1bcc56573105909ae",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "draw": 196,
+    "split": "confirmation",
+    "structure_fingerprint": "92798d86a5649bdfb5a91c5b149e256ee9307dcde4a551218981797bdd2b4d02"
+  },
+  {
+    "family_id": "family-edbf50d18cf2a3273cc548ae",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 152,
+    "split": "confirmation",
+    "structure_fingerprint": "4dbd560a3d267698db5858e6983a4270b7d8465e72c13dd0ea8fb6906a8124dc"
+  },
+  {
+    "family_id": "family-97a8911fe1f465ea86011aca",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "draw": 210,
+    "split": "confirmation",
+    "structure_fingerprint": "c1dc13206fbca474b752a35f8fc8ad0f0825ba7158316d2a9043465c064c15a1"
+  },
+  {
+    "family_id": "family-4832d57f18c37738c2908a18",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "draw": 208,
+    "split": "confirmation",
+    "structure_fingerprint": "048967c638296a90b9a293ab6767369efc168f81629bc6651de47f84a4573439"
+  },
+  {
+    "family_id": "family-0ec8bb5a1747c7c88d614532",
+    "stratum": "hub",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 218,
+    "split": "confirmation",
+    "structure_fingerprint": "40ea4883d6e86b53c17b24a7bdefb40773d0546132e427fe3da699fe3e5300ad"
+  },
+  {
+    "family_id": "family-e5a1d8077ddd621a9ae7fca4",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 295,
+    "split": "confirmation",
+    "structure_fingerprint": "f5bdcb51a770420188de9eeb24e4f5ef08f516f98d49fdc3b3587d13e2f1db42"
+  },
+  {
+    "family_id": "family-147489966488439bb23427c0",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 282,
+    "split": "confirmation",
+    "structure_fingerprint": "357d7acec97aa04c67c6b3ca07b5312a348864ae21a9bb6273db91c80040f893"
+  },
+  {
+    "family_id": "family-8e1992973f4bb9f96fdae46e",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 285,
+    "split": "confirmation",
+    "structure_fingerprint": "2dd68f297395c0ef31952fca40f2f0c2cfb08ca0d320c699df3b22e49bc9e63f"
+  },
+  {
+    "family_id": "family-4ff39fdb9bd1d37000069f4a",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 243,
+    "split": "confirmation",
+    "structure_fingerprint": "ecb92a929837528840b3a72984022eae182b5d9bfe9facd9ae9bcc2b01e2aeca"
+  },
+  {
+    "family_id": "family-525c1543ee4d3e96f15cc392",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 288,
+    "split": "confirmation",
+    "structure_fingerprint": "ccd4502f1379a5d7c7077e96895e53fd53328b97025fe3ea51e9006b45061b8c"
+  },
+  {
+    "family_id": "family-95e4989b4f234e340b970d16",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 237,
+    "split": "confirmation",
+    "structure_fingerprint": "8b827b18d10b3359e8f0bd8b309ce6518882f4dbfe91ce212741db48872f96f7"
+  },
+  {
+    "family_id": "family-131100120ef8d762813d3caa",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 266,
+    "split": "confirmation",
+    "structure_fingerprint": "1c4857419f4ff4d29927d48259dc53f0cc4fdd12beaa5c58e0eb0d8471564d98"
+  },
+  {
+    "family_id": "family-6fab7f4a3ef47aa95aef9ea3",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 263,
+    "split": "confirmation",
+    "structure_fingerprint": "0045d804d4f408bfe3455e77d4796d9f20c956d671399b2fb82738feb610599b"
+  },
+  {
+    "family_id": "family-93bcdf72838ca8de3bc96e88",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 275,
+    "split": "confirmation",
+    "structure_fingerprint": "7de8df09b52282631b0aa39109490b8017b9ca2969825201ddc879ea36e7bd8f"
+  },
+  {
+    "family_id": "family-9b6b6a2857dc4fdd534ee19f",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "draw": 264,
+    "split": "confirmation",
+    "structure_fingerprint": "82dcf25a50204ce1fcd48ea00e666255827b48fa79b1a0276e62609a56f244f1"
+  },
+  {
+    "family_id": "family-14bfcd72cf88e866919580f9",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 245,
+    "split": "confirmation",
+    "structure_fingerprint": "4138bc4436cb04d10cfa8b8320b705a24b9d460fc33f2fecc156db26c985160f"
+  },
+  {
+    "family_id": "family-bd926850f1a96d27b54e219f",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 284,
+    "split": "confirmation",
+    "structure_fingerprint": "f22bfdec5fdf5a6c1f0e86a831e24bb5d6e15c9890d356452147e2b33bc37ac4"
+  },
+  {
+    "family_id": "family-4e458ed579e4b52dc2b35539",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 239,
+    "split": "confirmation",
+    "structure_fingerprint": "4c7a5c794ce1a7235f59de0c30ef64bb5c9bb19c8eed1debca1ce0951a659cb5"
+  },
+  {
+    "family_id": "family-753a96a5661782fcd91c3ad0",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 257,
+    "split": "confirmation",
+    "structure_fingerprint": "3676c5ec2252cae5fb1eaab3b10c9648b24e3c6cd714126e5f3e7b1793995bb3"
+  },
+  {
+    "family_id": "family-b4ea6fe24c6f4ec3de0bd4b9",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 260,
+    "split": "confirmation",
+    "structure_fingerprint": "e8e11aa3f55bb3678de3dd94d83e2c901003fc5aa7a4429fce1dcaa0a4809818"
+  },
+  {
+    "family_id": "family-3d9b2e0ba76a6825053bbfcb",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 278,
+    "split": "confirmation",
+    "structure_fingerprint": "b40f0dccd63fe1a73bc413386d4dcf4751e38d44f4b31915e34fea3f0b586bc3"
+  },
+  {
+    "family_id": "family-32f0c1008a154c28d4c3e100",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 261,
+    "split": "confirmation",
+    "structure_fingerprint": "6271dee856d9540d6586cadb2e59aad44fe302b985d2bdf516f308ea9b3ceb04"
+  },
+  {
+    "family_id": "family-9ef9892ddfc8ae7fff670d66",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 247,
+    "split": "confirmation",
+    "structure_fingerprint": "5fd97e7231e6b72b45b7ed5d8c8d877e2cfeb498e382d34bcb0c8c3981913840"
+  },
+  {
+    "family_id": "family-057cdace77c652419ca695ac",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 281,
+    "split": "confirmation",
+    "structure_fingerprint": "57f0294814a73a205b479175717a89064f72f8b967a3e0fac09edf964c5c18fe"
+  },
+  {
+    "family_id": "family-9049bf798341e578ac207033",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 254,
+    "split": "confirmation",
+    "structure_fingerprint": "7f79fa1e07c35bc546cfc8e7adc10d02d12289751c9007a0c7f34c57c344bf62"
+  },
+  {
+    "family_id": "family-6c1b08d299398e80c4dce728",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "draw": 240,
+    "split": "confirmation",
+    "structure_fingerprint": "a8fb0e98093310043e9ddc725c7b0caaf781c8a8b9f9bdc651c7f64e9289d2dc"
+  },
+  {
+    "family_id": "family-5efd4cdaf2a45a24c387d8cf",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 273,
+    "split": "confirmation",
+    "structure_fingerprint": "4020f8d30d2f91c923378d89570fd715023f728f63789dfd71a6bbdbc49ff92e"
+  },
+  {
+    "family_id": "family-49630a6eb40a9bea0f5a0807",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 276,
+    "split": "confirmation",
+    "structure_fingerprint": "4674c720bc2c9f459f5f868433309dbcba34a131b6c4e17fe7c2cc5e131c58b1"
+  },
+  {
+    "family_id": "family-72ab7a1f2cb3dcce3a665d04",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 242,
+    "split": "confirmation",
+    "structure_fingerprint": "8072378ae1d4e3cc060b1baf0e06b1cd2589b381947c325cd4370bab80626c94"
+  },
+  {
+    "family_id": "family-88b1db1576cb0b4c6b5d78bd",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 249,
+    "split": "confirmation",
+    "structure_fingerprint": "a72f1b436ef6d0838f5d3fa190f71da7eeb83f62ee0f3a8ec9645e3340d5a5c2"
+  },
+  {
+    "family_id": "family-1b8f5af3643cc0b842997e77",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 259,
+    "split": "confirmation",
+    "structure_fingerprint": "252ea3ee748e2ac7641528bf5c596a30a701b4774826506974fd19a77132eee5"
+  },
+  {
+    "family_id": "family-ff97c4a453452ee9e5d51b5e",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 248,
+    "split": "confirmation",
+    "structure_fingerprint": "4ac53180953d5da6683e331bd03ad418d05bacac4f3625f99f5f2b73b20f889d"
+  },
+  {
+    "family_id": "family-c0079e6330a579c0628e309d",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 252,
+    "split": "confirmation",
+    "structure_fingerprint": "1427d9236921dacc83d1d9d9fa9e969cf0d64ae9af888c7e052e6ec9f29867d3"
+  },
+  {
+    "family_id": "family-da8297d243c3a62f9252ac92",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 268,
+    "split": "confirmation",
+    "structure_fingerprint": "ffb1a666d88685f59b6d4cfc216594a0d3aaa521e487400a692abcbb20d11bbe"
+  },
+  {
+    "family_id": "family-d1fc963119ba02f427d67706",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 236,
+    "split": "confirmation",
+    "structure_fingerprint": "27965a2eb65582e9194a72a9f3e718a76ecdbe2eab661c0583fda4fb0b6d5efd"
+  },
+  {
+    "family_id": "family-bd1bff828a5ac289519a1b6e",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 255,
+    "split": "confirmation",
+    "structure_fingerprint": "003fc971c3a8e300f1c75ae93ad055f30344e67b6f264d310ae48f6fe394de3f"
+  },
+  {
+    "family_id": "family-779565438cde5e4c0775ea85",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 267,
+    "split": "confirmation",
+    "structure_fingerprint": "aa02adf8cf9bef3d754ca62c4b4290209d27de03a35639ea145ff2215b848d87"
+  },
+  {
+    "family_id": "family-d7bc0a1b52f0533aafa9f448",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 289,
+    "split": "confirmation",
+    "structure_fingerprint": "6470933628115143af2e115ebadf6a3e3a83dc85f6133dea29df1123f6b40c1e"
+  },
+  {
+    "family_id": "family-8a535e822572b90416379a8d",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 256,
+    "split": "confirmation",
+    "structure_fingerprint": "262ee51847833da66d2e5435fab973321a884d0856b60c373a7e9f30d406d1ca"
+  },
+  {
+    "family_id": "family-d054ada69d498b19ec6c3ffe",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 250,
+    "split": "confirmation",
+    "structure_fingerprint": "991b6e971f96b5854915dc5035ee996fbfd6b5f10318883507f3f580f740a597"
+  },
+  {
+    "family_id": "family-3c1cd99796c661108564b67b",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 272,
+    "split": "confirmation",
+    "structure_fingerprint": "a11935e5c109cfb84a25c085f34ad304aff680d83c9fa5f493a3c7569cfb3c98"
+  },
+  {
+    "family_id": "family-a5a594edad9ba69d54e8683f",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 241,
+    "split": "confirmation",
+    "structure_fingerprint": "ec4757e318e512bae96f95648dc77b1c3c3d88a6e502c8af1c3c253e48c96bc3"
+  },
+  {
+    "family_id": "family-e891fc0f75ca74a188a16a9a",
+    "stratum": "negative",
+    "edges": [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 270,
+    "split": "confirmation",
+    "structure_fingerprint": "608708301d4c252b33c3292ff533bffbd50a648d35e266eb11de5c10de5e2396"
+  },
+  {
+    "family_id": "family-2f2e171399f127ca202579dc",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 258,
+    "split": "confirmation",
+    "structure_fingerprint": "3e40dd67b3558c66a0d8c09ddc77fa8c3817f42b908b583d1a0168953146bed1"
+  },
+  {
+    "family_id": "family-8a9cdfd82e68d1f61535460c",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "draw": 279,
+    "split": "confirmation",
+    "structure_fingerprint": "00a629029e0ebc932c40ed69b62b0956ef946cafac00cc4822c19859183bf1f0"
+  },
+  {
+    "family_id": "family-066f087b1eb915acb2d59db6",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "draw": 238,
+    "split": "confirmation",
+    "structure_fingerprint": "32912c274677672ed7d3114c739aece88ced9ccda3152b69e08c2a264e046cf7"
+  },
+  {
+    "family_id": "family-760b5e069620174454a24d41",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 265,
+    "split": "confirmation",
+    "structure_fingerprint": "1d4a2c99e508ccffbdc69684681918b12d88e6f74226ee354d74dd35f6ecfd79"
+  },
+  {
+    "family_id": "family-3832af39e428443aca73ba6d",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 283,
+    "split": "confirmation",
+    "structure_fingerprint": "1f95ac0592988e503a1af45dcd6d60205277443921b8503f1929aaa219032a96"
+  },
+  {
+    "family_id": "family-b6e44cc14c316e2b8418765b",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 294,
+    "split": "confirmation",
+    "structure_fingerprint": "cba1bfcc9550694b2ec3998d89667bb7cfd7b6a23c29128e073681256b105fdf"
+  },
+  {
+    "family_id": "family-382f365d5951df5f85b3a1a8",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 269,
+    "split": "confirmation",
+    "structure_fingerprint": "5e16388834d4ccdaa0bb552ec6fdc3a70d87f71f2e35e9a18dac8ade604131c7"
+  },
+  {
+    "family_id": "family-2f75d2251cc99c5934881456",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 253,
+    "split": "confirmation",
+    "structure_fingerprint": "babe5593524dda9c05e301d412ebd606ff5f2fca6a58bc457ef3951b193f98dc"
+  },
+  {
+    "family_id": "family-caf90b51584164e2a1005106",
+    "stratum": "negative",
+    "edges": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 280,
+    "split": "confirmation",
+    "structure_fingerprint": "a2fd7370dd6ed17d64ed9c13ac54917c10ec5fc2ab5e0a8ac668ffcf8f413fa3"
+  },
+  {
+    "family_id": "family-c33cca017bafb88e5966bef1",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 277,
+    "split": "confirmation",
+    "structure_fingerprint": "a75cb3afb45137e7e73998c79fb9104d54c2657aef2cc26cec02223fbde341bc"
+  },
+  {
+    "family_id": "family-a0881513746174a969f972f5",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 286,
+    "split": "confirmation",
+    "structure_fingerprint": "f7814455584e24b0c39d9003ec0c40631ee730256540b932250ec6fe53d2e6a8"
+  },
+  {
+    "family_id": "family-743bff5a4d0566024082b546",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 293,
+    "split": "confirmation",
+    "structure_fingerprint": "e48097a4a05ebc9e5bb328a20774e528495779c461a4f91134bf78cc6bc87a0e"
+  },
+  {
+    "family_id": "family-b18bd877884920918fd022a9",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 262,
+    "split": "confirmation",
+    "structure_fingerprint": "da536e1c482a2587a269c35d759a2785fc9154ab4d7ec2accc688412d12f96c4"
+  },
+  {
+    "family_id": "family-33a7cbc60fe5386593cb0308",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "draw": 244,
+    "split": "confirmation",
+    "structure_fingerprint": "6578a76b85cbb4ed85b1f289b1e57042efd95d13fa057bb1c665fc110e298cda"
+  },
+  {
+    "family_id": "family-be2af68eb9a66dba20c049dd",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "draw": 274,
+    "split": "confirmation",
+    "structure_fingerprint": "1cf8f13e16415f7aeda66cbea3dabff66407a6cf270d731abbc9ac537a7a30fd"
+  },
+  {
+    "family_id": "family-4a350e9880b48eccadf8bb87",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 292,
+    "split": "confirmation",
+    "structure_fingerprint": "64d67a0457f7984dfb8275c661fc24d8c2bd25cf525c6e88e2b5c2f210873930"
+  },
+  {
+    "family_id": "family-b10d7ea0d986b99062cc8524",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "draw": 287,
+    "split": "confirmation",
+    "structure_fingerprint": "877c9a6d5941d0be7a026df2393d74f50f5beb0a019c54b756a4d79f485ecb7c"
+  },
+  {
+    "family_id": "family-2655bffaa6e2ccff26ab80c9",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "draw": 246,
+    "split": "confirmation",
+    "structure_fingerprint": "053106e2f7bc21df4c3f9958264df803a21661a570ddf2c29d16e76a35fa2bae"
+  },
+  {
+    "family_id": "family-9fc180e46619178aa38e1a94",
+    "stratum": "negative",
+    "edges": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 291,
+    "split": "confirmation",
+    "structure_fingerprint": "2f4260d3f6e8c887cf1678b0823a8b3a701aba7d5b8d68d19b9f4313b8df6499"
+  },
+  {
+    "family_id": "family-21f97d790088403cca165157",
+    "stratum": "negative",
+    "edges": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "draw": 271,
+    "split": "confirmation",
+    "structure_fingerprint": "d67252d5e2eac98bcec7e48e65b0503507b6b5454da0e974498a0a075e73608d"
+  },
+  {
+    "family_id": "family-f0b712192bc9f2564c13ace9",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "draw": 290,
+    "split": "confirmation",
+    "structure_fingerprint": "688897097a554998ac8e8f0ae5a6e36ceb0b3ae227705b87002abc510aa3d7bc"
+  },
+  {
+    "family_id": "family-d48ec4e74b86b3debe62320f",
+    "stratum": "negative",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "draw": 251,
+    "split": "confirmation",
+    "structure_fingerprint": "7f248cab844445d7e60dbe950f5c27754b798db549992bc0650eb395f56847fc"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "version": "boundary-confirmation-1",
+  "scope": "Prospective unseen structural cores within authored structured generator; conditional on this generator, not natural language or population IID",
+  "authorization": "USER_TASK_20261026",
+  "generation_seed": 2026102604,
+  "permutation_seed": 2026102605,
+  "bootstrap_seed": 2026102606,
+  "bootstrap_replicates": 10000,
+  "families": 240,
+  "variants": 3,
+  "tasks": 720,
+  "N_per_corpus": 10000,
+  "K": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "primary_K": 16,
+  "methods": [
+    "spindle",
+    "spindle_rank_aware_v1",
+    "spindle_boundary_priority_v3",
+    "spindle_budget_focus_v3",
+    "spindle_candidate_window_v3",
+    "rank_best"
+  ],
+  "method_seed": 0,
+  "deterministic_repetitions": 1,
+  "primary_comparisons": [
+    [
+      "spindle_boundary_priority_v3",
+      "spindle_rank_aware_v1"
+    ],
+    [
+      "spindle_boundary_priority_v3",
+      "rank_best"
+    ]
+  ],
+  "primary_endpoint": "positive reliability-adjusted SR_route_open macro over complete positive tasks; per-stratum task weights fixed",
+  "primary_intervals": "family-cluster stratified paired percentile bootstrap, 97.5% marginal intervals for two co-primary contrasts (Bonferroni familywise 95% target); conditional resampling uncertainty, no population guarantee",
+  "secondary_intervals": "95% pointwise paired family bootstrap for all methods/pairs/K; exploratory multiplicity explicitly unadjusted",
+  "secondary": [
+    "ER_fact_open",
+    "SR_route_proof",
+    "ER_fact_proof",
+    "positive proof success",
+    "negative false submissions",
+    "unique bodies",
+    "queries",
+    "pipeline_seconds",
+    "acquisition_seconds"
+  ],
+  "subgroups": [
+    "stratum",
+    "variant",
+    "stratum_x_variant",
+    "alias",
+    "inverse",
+    "multifact",
+    "copy",
+    "time_shift",
+    "positive_route_count"
+  ],
+  "strata": [
+    "chain",
+    "multiroute",
+    "hub",
+    "negative"
+  ],
+  "family_per_stratum": 60,
+  "unknown_time": "retain NA, never score zero",
+  "failures": "retain first attempt, halt matrix for diagnosis; no replacement tasks or score-selected retry",
+  "resource": {
+    "workers": 4,
+    "worker_memory_limit_bytes": 1610612736,
+    "per_cell_wall_seconds": 180,
+    "total_wall_seconds": 7200,
+    "output_disk_limit_bytes": 6442450944,
+    "external_API_calls": 0,
+    "CI": false
+  },
+  "timing": "shared local processes/caches; descriptive wall times, no isolated speed superiority",
+  "freeze_time": "2026-10-26T02:52:36.208855+00:00",
+  "historical_exclusion_sha256": "271ed0a396007c27d951621d01676e3d73a028a7c2adc40e483c1cdb96b317a6",
+  "source_remote_base": "1d4bde9cd5e6340896fe882ffb48fe14e2491881"
+}
