@@ -29,6 +29,7 @@ class RunnerWitness:
  def capture(self,gate,stage):
   if stage not in ('acquisition','terminal'):raise ValueError('CHECKPOINT_STAGE')
   if not gate.events or stage=='acquisition' and gate.events[-1]['kind']!='phase1_sealed':raise ValueError('SEAL_EVENT_REQUIRED')
+  if hasattr(gate,'flush_checkpoint'):gate.flush_checkpoint()
   payload={'version':'runner-witness-1','identity':self.identity,'stage':stage,'count':len(gate.events),'hash':gate.events[-1]['hash'],
    'source_receipts_hash':digest([e for e in gate.events if e['kind'] in ('exposure','offline_summary_exposure')])}
   return {**payload,'signature':self._key.sign(digest(payload).encode()).hex()}

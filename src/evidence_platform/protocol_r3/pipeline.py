@@ -13,7 +13,7 @@ from .claims import check_interpretation,judged_state
 
 VERSION='integrated-development-7-durable-terminal'
 
-def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,fault=None,attribution_certificate=None,trusted_attribution_hash=None,registry_path=None,public_interpretations=None,summary_registry=None,public_refutations=None,trusted_refutation_hash=None,interpretation_review=None,information_tier='L',_formal_context=None):
+def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,fault=None,attribution_certificate=None,trusted_attribution_hash=None,registry_path=None,public_interpretations=None,summary_registry=None,public_refutations=None,trusted_refutation_hash=None,interpretation_review=None,information_tier='L',_formal_context=None,performance_mode='audit'):
     """reference belongs only to evaluator. Method receives PublicInput and narrow Port.
     fault is trusted development harness injection, not a method-controlled field.
     """
@@ -35,7 +35,12 @@ def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,f
         public=replace(public,refutations_json=json.dumps(public_refutations,sort_keys=True))
     else:negative_targets=[tuple(reference['negative_goals'])] if reference.get('negative_goals') else []
     if information_tier not in ('L','D','S'):raise ValueError('INFORMATION_TIER')
-    gate=ExposureGate(db,K,log_path)
+    if performance_mode not in ('audit','batch','memory'):raise ValueError('PERFORMANCE_LOG_MODE')
+    if _formal_context is not None and performance_mode!='audit':raise PermissionError('FORMAL_REQUIRES_AUDIT_DURABILITY')
+    if performance_mode=='audit':gate=ExposureGate(db,K,log_path)
+    else:
+        from .performance_log import PerformanceExposureGate
+        gate=PerformanceExposureGate(db,K,log_path,performance_mode=performance_mode)
     if information_tier=='S' and summary_registry is not None:
         from .baselines import ReviewedSummaryPort
         port=ReviewedSummaryPort(gate,summary_registry,tier='S')
@@ -157,4 +162,9 @@ def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,f
 def execute(*args,**kwargs):
     """Unchanged development entry point; no caller-supplied formal bypass."""
     if "_formal_context" in kwargs:raise PermissionError("USE_SCOPED_FORMAL_ENTRY")
-    return _execute(*args,**kwargs)
+    result=_execute(*args,**kwargs)
+    mode=kwargs.get('performance_mode','audit')
+    if mode!='audit':
+        result['performance_mode']=mode
+        result['durability']='DEVELOPMENT_ONLY_CHECKPOINT_SYNC_UNSYNCED_TAIL_MAY_BE_LOST'
+    return result
