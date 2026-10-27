@@ -1,0 +1,10 @@
+{
+  "source": "Actual failure returned by the pending tool call, not an experiment log",
+  "date": "2026-10-27",
+  "error": "apply_patch verification failed: Failed to read file to update /workspace/scratch/b51595a2d348/search-cost-20261027/tests/test_search_cost_diagnostics.py: exec-server connection attempt failed: environment registry request failed (409 Conflict, environment_offline): Environment is not connected.",
+  "new_archive_regression_command": "NOT_RUN",
+  "last_completed_full_suite": "532 passed in 77.44s",
+  "package_repair": "Subsequently preserved through Git API; still not runtime-validated",
+  "new_raw_evidence_upload": "FAILED_NO_PRIMARY_TURN_ENVIRONMENT",
+  "no_claim_of_complete_delivery": true
+}

@@ -20,7 +20,7 @@
   "family_archive_bytes": 454990820,
   "raw_member_bytes": 2174990633,
   "full_tests_observed": "532 passed in 77.44s",
-  "archive_fix_regression_result": "UNKNOWN_ENVIRONMENT_LOST",
+  "archive_fix_regression_result": "NOT_RUN_ENVIRONMENT_OFFLINE",
   "no_access_budget_duplicate_billing_or_invalid_submission_violations_observed": true,
   "screen": {
     "eligible": false,
@@ -254,5 +254,6 @@
     "library_file_id": "libfile_5c1266c3c8bc81918bd3d818664f755b",
     "sha256": "bedf03aa274666da9792cc1623dd3caa2fe7b92401a92b7b67ab71603aec7636",
     "restored_saved_original_not_regenerated": true
-  }
+  },
+  "last_tool_failure": "apply_patch verification failed before the regression command: exec-server connection attempt failed, 409 Conflict environment_offline, Environment is not connected."
 }
