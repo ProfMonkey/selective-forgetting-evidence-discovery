@@ -1,0 +1,36 @@
+{
+  "method_code_commit": "c951cb9e41c33b54d3dc6b2bec7bf5947ea242dc",
+  "frozen_plan_sha256": "0d9d5acb19f785cf94bdc2c986e2e1a1d12e6599271c98447127d4c9fb94fd1f",
+  "archives": [
+    {
+      "status": "VERIFIED_ARCHIVE",
+      "sha256": "ea761804a4b1591e1e6be53c558d211c80d9007ff8c2f020bd41901adcd116b9",
+      "files": 487,
+      "bytes": 417224962,
+      "name": "search_cost_development_20261027.zip",
+      "library_file_id": "libfile_bd9f456d85c48191bb51178036ee43fd",
+      "download_url": "https://chatgpt.com/library?file_id=libfile_bd9f456d85c48191bb51178036ee43fd&account_id=personal",
+      "saved": true
+    },
+    {
+      "status": "VERIFIED_ARCHIVE",
+      "sha256": "d40a644a717eda8ce5fc105a83491337fc8775b4999bc32bcaf72f3b48b58948",
+      "files": 4019,
+      "bytes": 214604780,
+      "name": "search_cost_diagnostics_20261027.zip",
+      "library_file_id": "libfile_5213d137a03c8191b03a1f6ba2928400",
+      "download_url": "https://chatgpt.com/library?file_id=libfile_5213d137a03c8191b03a1f6ba2928400&account_id=personal",
+      "saved": true
+    }
+  ],
+  "status": "COMPLETE_ORIGINAL_EVIDENCE_RECOVERED_AND_SAVED",
+  "new_search_runs_in_recovery": 0,
+  "original_cells": 14380,
+  "unknown_time_NA_cells": 20,
+  "proofs": 20457,
+  "full_test_summary": "533 passed in 86.98s",
+  "package_regression": "5 passed in 0.24s",
+  "candidate_eligible": false,
+  "recommendation": "RETAIN_V1_DO_NOT_ADVANCE_CANDIDATE",
+  "parent_before_completion": "6418ff1252debe1f02f645fd6abbe4e131ee689c"
+}

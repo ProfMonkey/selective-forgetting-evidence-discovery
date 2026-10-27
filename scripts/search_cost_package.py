@@ -1,4 +1,4 @@
-"""Delivery repair preserved after environment loss; runtime validation still pending."""
+"""Verified lossless delivery repair: enumerate real logs and fail closed on missing metadata."""
 from pathlib import Path
 import sys,json,hashlib,time
 R=Path(__file__).resolve().parents[1];sys.path[:0]=[str(R/'src'),str(R/'scripts')]

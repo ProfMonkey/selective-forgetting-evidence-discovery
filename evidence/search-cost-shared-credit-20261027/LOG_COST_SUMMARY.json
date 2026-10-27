@@ -1,0 +1,122 @@
+[
+  {
+    "method": "rank_best",
+    "K": 4,
+    "mean_events": 26.166898470097358,
+    "mean_bytes": 11475.179415855355
+  },
+  {
+    "method": "rank_best",
+    "K": 8,
+    "mean_events": 40.496522948539635,
+    "mean_bytes": 18650.934631432545
+  },
+  {
+    "method": "rank_best",
+    "K": 16,
+    "mean_events": 60.22392211404729,
+    "mean_bytes": 31442.668984700973
+  },
+  {
+    "method": "rank_best",
+    "K": 32,
+    "mean_events": 68.37830319888734,
+    "mean_bytes": 35057.15855354659
+  },
+  {
+    "method": "rank_best",
+    "K": 64,
+    "mean_events": 68.37830319888734,
+    "mean_bytes": 35057.15855354659
+  },
+  {
+    "method": "spindle_boundary_priority_v3",
+    "K": 4,
+    "mean_events": 44.94714881780251,
+    "mean_bytes": 25257.72183588317
+  },
+  {
+    "method": "spindle_boundary_priority_v3",
+    "K": 8,
+    "mean_events": 76.5326842837274,
+    "mean_bytes": 46248.24200278164
+  },
+  {
+    "method": "spindle_boundary_priority_v3",
+    "K": 16,
+    "mean_events": 124.6481223922114,
+    "mean_bytes": 80975.00973574408
+  },
+  {
+    "method": "spindle_boundary_priority_v3",
+    "K": 32,
+    "mean_events": 142.6328233657858,
+    "mean_bytes": 94288.57301808067
+  },
+  {
+    "method": "spindle_boundary_priority_v3",
+    "K": 64,
+    "mean_events": 142.6328233657858,
+    "mean_bytes": 94288.57301808067
+  },
+  {
+    "method": "spindle_rank_aware_v1",
+    "K": 4,
+    "mean_events": 41.05146036161335,
+    "mean_bytes": 19648.988873435326
+  },
+  {
+    "method": "spindle_rank_aware_v1",
+    "K": 8,
+    "mean_events": 68.77190542420028,
+    "mean_bytes": 34037.92628650904
+  },
+  {
+    "method": "spindle_rank_aware_v1",
+    "K": 16,
+    "mean_events": 110.38664812239222,
+    "mean_bytes": 56914.89568845619
+  },
+  {
+    "method": "spindle_rank_aware_v1",
+    "K": 32,
+    "mean_events": 126.00834492350486,
+    "mean_bytes": 64283.29485396384
+  },
+  {
+    "method": "spindle_rank_aware_v1",
+    "K": 64,
+    "mean_events": 126.00834492350486,
+    "mean_bytes": 64283.29485396384
+  },
+  {
+    "method": "spindle_shared_credit_v1",
+    "K": 4,
+    "mean_events": 45.05146036161335,
+    "mean_bytes": 21623.670375521557
+  },
+  {
+    "method": "spindle_shared_credit_v1",
+    "K": 8,
+    "mean_events": 76.79694019471488,
+    "mean_bytes": 37964.025034770515
+  },
+  {
+    "method": "spindle_shared_credit_v1",
+    "K": 16,
+    "mean_events": 124.10709318497914,
+    "mean_bytes": 63695.38386648122
+  },
+  {
+    "method": "spindle_shared_credit_v1",
+    "K": 32,
+    "mean_events": 141.6328233657858,
+    "mean_bytes": 72004.2100139082
+  },
+  {
+    "method": "spindle_shared_credit_v1",
+    "K": 64,
+    "mean_events": 141.6328233657858,
+    "mean_bytes": 72004.2100139082
+  }
+]

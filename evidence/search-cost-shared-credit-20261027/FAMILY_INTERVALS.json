@@ -1,0 +1,62 @@
+[
+  {
+    "K": 4,
+    "SR_delta": -0.0004970178926441352,
+    "lower": -0.004666666666666667,
+    "upper": 0.003914278793843877,
+    "families": 240,
+    "applicable_tasks": 503,
+    "bootstrap_repetitions": 10000,
+    "seed": 2026102703,
+    "unit": "family, stratified by original stratum; all variants travel together",
+    "scope": "DESCRIPTIVE_EXPOSED_DEVELOPMENT_NOT_CONFIRMATION"
+  },
+  {
+    "K": 8,
+    "SR_delta": -0.0044731610337972166,
+    "lower": -0.013589323126615996,
+    "upper": 0.004482519920318719,
+    "families": 240,
+    "applicable_tasks": 503,
+    "bootstrap_repetitions": 10000,
+    "seed": 2026102703,
+    "unit": "family, stratified by original stratum; all variants travel together",
+    "scope": "DESCRIPTIVE_EXPOSED_DEVELOPMENT_NOT_CONFIRMATION"
+  },
+  {
+    "K": 16,
+    "SR_delta": -0.0012591119946984758,
+    "lower": -0.006509232776356064,
+    "upper": 0.002816901408450704,
+    "families": 240,
+    "applicable_tasks": 503,
+    "bootstrap_repetitions": 10000,
+    "seed": 2026102703,
+    "unit": "family, stratified by original stratum; all variants travel together",
+    "scope": "DESCRIPTIVE_EXPOSED_DEVELOPMENT_NOT_CONFIRMATION"
+  },
+  {
+    "K": 32,
+    "SR_delta": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "families": 240,
+    "applicable_tasks": 503,
+    "bootstrap_repetitions": 10000,
+    "seed": 2026102703,
+    "unit": "family, stratified by original stratum; all variants travel together",
+    "scope": "DESCRIPTIVE_EXPOSED_DEVELOPMENT_NOT_CONFIRMATION"
+  },
+  {
+    "K": 64,
+    "SR_delta": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "families": 240,
+    "applicable_tasks": 503,
+    "bootstrap_repetitions": 10000,
+    "seed": 2026102703,
+    "unit": "family, stratified by original stratum; all variants travel together",
+    "scope": "DESCRIPTIVE_EXPOSED_DEVELOPMENT_NOT_CONFIRMATION"
+  }
+]

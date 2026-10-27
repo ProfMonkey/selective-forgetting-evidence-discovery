@@ -1,0 +1,4010 @@
+{
+  "scope": "all 2 gain + 2 loss positive-task cases; evaluator-only truth explains misses, never fed to policy",
+  "cases": [
+    {
+      "task_id": "task-9ce70cd384c59b98827a51391fb32e46",
+      "family_id": "family-2a264fea1bb697d2629f298b",
+      "stratum": "chain",
+      "variant": 2,
+      "K": 16,
+      "same_trajectory": false,
+      "new_opened": [
+        "9d97ee2d2331f261f7c83ba0",
+        "04a66268eed24ab55ee2b448",
+        "1c1c76859064c1fb4ec46526",
+        "31579a9f7c8560ca91a13244",
+        "1ec5ecc4e720137d69239d7c",
+        "33696d8171705bc1834cea67",
+        "4f4fb56949572fd45b01c6c9",
+        "c08d2ce260a20102889fba0d",
+        "50312d15d997dd9647d119ad",
+        "0e6ff52eee773d767f7cfc54",
+        "bd78853053ac1a9d8cbcc746",
+        "7032f693e168f1f3bf9d6366",
+        "77327e30db18b5609b4c946e",
+        "79e3ad4579fbed8eb905bc06",
+        "935ab157d2b70469b638d25c",
+        "76ec7d207849649326500edf"
+      ],
+      "v1_opened": [
+        "9d97ee2d2331f261f7c83ba0",
+        "04a66268eed24ab55ee2b448",
+        "1c1c76859064c1fb4ec46526",
+        "31579a9f7c8560ca91a13244",
+        "1ec5ecc4e720137d69239d7c",
+        "33696d8171705bc1834cea67",
+        "4f4fb56949572fd45b01c6c9",
+        "c08d2ce260a20102889fba0d",
+        "50312d15d997dd9647d119ad",
+        "0e6ff52eee773d767f7cfc54",
+        "bd78853053ac1a9d8cbcc746",
+        "77327e30db18b5609b4c946e",
+        "79e3ad4579fbed8eb905bc06",
+        "935ab157d2b70469b638d25c",
+        "6b97441336870f530fbf78a3",
+        "a3d1fa8deb8b8e5c3a16ebf7"
+      ],
+      "new_queries": 12,
+      "v1_queries": 12,
+      "SR_delta": -1.0,
+      "ER_delta": -0.2222222222222222,
+      "new_report": "runs/family-2a264fea1bb697d2629f298b/devcredit-da84a49ae94a3b24fc143da66cfd/report.json",
+      "v1_report": "runs/family-2a264fea1bb697d2629f298b/devcredit-18c1bfd09f773cef21738e5e48f1/report.json",
+      "policies": {
+        "spindle_shared_credit_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0,
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.03055037313432836,
+                "kind": "candidate_selected",
+                "memory_id": "9d97ee2d2331f261f7c83ba0",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 4,
+                  "Efcc99a3f1415c126e6": 7
+                }
+              }
+            },
+            {
+              "event": 15,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "04a66268eed24ab55ee2b448",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 1
+                }
+              }
+            },
+            {
+              "event": 24,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "1c1c76859064c1fb4ec46526",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 1
+                }
+              }
+            },
+            {
+              "event": 33,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "31579a9f7c8560ca91a13244",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 2
+                }
+              }
+            },
+            {
+              "event": 42,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "1ec5ecc4e720137d69239d7c",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 2
+                }
+              }
+            },
+            {
+              "event": 51,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "33696d8171705bc1834cea67",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 3
+                }
+              }
+            },
+            {
+              "event": 60,
+              "native": {
+                "branch_weights": {
+                  "E3649c625fe928b5770": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "4f4fb56949572fd45b01c6c9",
+                "parent_memory_id": "33696d8171705bc1834cea67",
+                "query": "E3649c625fe928b5770",
+                "query_ranks": {
+                  "E3649c625fe928b5770": 2
+                }
+              }
+            },
+            {
+              "event": 69,
+              "native": {
+                "branch_weights": {
+                  "E6e147a456b13063c28": 1.0,
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": true,
+                "fusion_score": 0.030330882352941176,
+                "kind": "candidate_selected",
+                "memory_id": "c08d2ce260a20102889fba0d",
+                "parent_memory_id": "4f4fb56949572fd45b01c6c9",
+                "query": "E6e147a456b13063c28",
+                "query_ranks": {
+                  "E6e147a456b13063c28": 4,
+                  "E8229c7b7f95c139e4b": 8
+                }
+              }
+            },
+            {
+              "event": 75,
+              "native": {
+                "branch_weights": {
+                  "E6e147a456b13063c28": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "50312d15d997dd9647d119ad",
+                "parent_memory_id": "4f4fb56949572fd45b01c6c9",
+                "query": "E6e147a456b13063c28",
+                "query_ranks": {
+                  "E6e147a456b13063c28": 2
+                }
+              }
+            },
+            {
+              "event": 84,
+              "native": {
+                "branch_weights": {
+                  "Ecdda157be246d896a1": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "0e6ff52eee773d767f7cfc54",
+                "parent_memory_id": "50312d15d997dd9647d119ad",
+                "query": "Ecdda157be246d896a1",
+                "query_ranks": {
+                  "Ecdda157be246d896a1": 1
+                }
+              }
+            },
+            {
+              "event": 93,
+              "native": {
+                "branch_weights": {
+                  "E3665dee725db6c717e": 1.0,
+                  "E6e147a456b13063c28": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.031746031746031744,
+                "kind": "candidate_selected",
+                "memory_id": "bd78853053ac1a9d8cbcc746",
+                "parent_memory_id": "4f4fb56949572fd45b01c6c9",
+                "query": "E6e147a456b13063c28",
+                "query_ranks": {
+                  "E3665dee725db6c717e": 3,
+                  "E6e147a456b13063c28": 3
+                }
+              }
+            },
+            {
+              "event": 99,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "7032f693e168f1f3bf9d6366",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 4
+                }
+              }
+            },
+            {
+              "event": 108,
+              "native": {
+                "branch_weights": {
+                  "E3665dee725db6c717e": 1.0
+                },
+                "depth": 4,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "77327e30db18b5609b4c946e",
+                "parent_memory_id": "0e6ff52eee773d767f7cfc54",
+                "query": "E3665dee725db6c717e",
+                "query_ranks": {
+                  "E3665dee725db6c717e": 2
+                }
+              }
+            },
+            {
+              "event": 117,
+              "native": {
+                "branch_weights": {
+                  "E9e760e48ca1b1b42ba": 1.0,
+                  "Ecdda157be246d896a1": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.031746031746031744,
+                "kind": "candidate_selected",
+                "memory_id": "79e3ad4579fbed8eb905bc06",
+                "parent_memory_id": "50312d15d997dd9647d119ad",
+                "query": "Ecdda157be246d896a1",
+                "query_ranks": {
+                  "E9e760e48ca1b1b42ba": 3,
+                  "Ecdda157be246d896a1": 3
+                }
+              }
+            },
+            {
+              "event": 123,
+              "native": {
+                "branch_weights": {
+                  "E9e760e48ca1b1b42ba": 1.0,
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 5,
+                "fairness_turn": false,
+                "fusion_score": 0.030776515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "935ab157d2b70469b638d25c",
+                "parent_memory_id": "77327e30db18b5609b4c946e",
+                "query": "E9e760e48ca1b1b42ba",
+                "query_ranks": {
+                  "E9e760e48ca1b1b42ba": 4,
+                  "Efcc99a3f1415c126e6": 6
+                }
+              }
+            },
+            {
+              "event": 129,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "76ec7d207849649326500edf",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 3
+                }
+              }
+            }
+          ],
+          "credits": [
+            {
+              "event": 12,
+              "native": {
+                "branches": [
+                  "E8229c7b7f95c139e4b",
+                  "Efcc99a3f1415c126e6"
+                ],
+                "current_turns": {
+                  "E8229c7b7f95c139e4b": 1,
+                  "Efcc99a3f1415c126e6": 1
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "9d97ee2d2331f261f7c83ba0",
+                "previous_turns": {
+                  "E8229c7b7f95c139e4b": 0,
+                  "Efcc99a3f1415c126e6": 0
+                },
+                "step": 1
+              }
+            },
+            {
+              "event": 18,
+              "native": {
+                "branches": [
+                  "E8229c7b7f95c139e4b"
+                ],
+                "current_turns": {
+                  "E8229c7b7f95c139e4b": 2
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "04a66268eed24ab55ee2b448",
+                "previous_turns": {
+                  "E8229c7b7f95c139e4b": 1
+                },
+                "step": 2
+              }
+            },
+            {
+              "event": 27,
+              "native": {
+                "branches": [
+                  "Efcc99a3f1415c126e6"
+                ],
+                "current_turns": {
+                  "Efcc99a3f1415c126e6": 3
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "1c1c76859064c1fb4ec46526",
+                "previous_turns": {
+                  "Efcc99a3f1415c126e6": 1
+                },
+                "step": 3
+              }
+            },
+            {
+              "event": 36,
+              "native": {
+                "branches": [
+                  "E8229c7b7f95c139e4b"
+                ],
+                "current_turns": {
+                  "E8229c7b7f95c139e4b": 4
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "31579a9f7c8560ca91a13244",
+                "previous_turns": {
+                  "E8229c7b7f95c139e4b": 2
+                },
+                "step": 4
+              }
+            },
+            {
+              "event": 45,
+              "native": {
+                "branches": [
+                  "Efcc99a3f1415c126e6"
+                ],
+                "current_turns": {
+                  "Efcc99a3f1415c126e6": 5
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "1ec5ecc4e720137d69239d7c",
+                "previous_turns": {
+                  "Efcc99a3f1415c126e6": 3
+                },
+                "step": 5
+              }
+            },
+            {
+              "event": 54,
+              "native": {
+                "branches": [
+                  "Efcc99a3f1415c126e6"
+                ],
+                "current_turns": {
+                  "Efcc99a3f1415c126e6": 6
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "33696d8171705bc1834cea67",
+                "previous_turns": {
+                  "Efcc99a3f1415c126e6": 5
+                },
+                "step": 6
+              }
+            },
+            {
+              "event": 63,
+              "native": {
+                "branches": [
+                  "E3649c625fe928b5770"
+                ],
+                "current_turns": {
+                  "E3649c625fe928b5770": 7
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "4f4fb56949572fd45b01c6c9",
+                "previous_turns": {
+                  "E3649c625fe928b5770": 0
+                },
+                "step": 7
+              }
+            },
+            {
+              "event": 72,
+              "native": {
+                "branches": [
+                  "E6e147a456b13063c28",
+                  "E8229c7b7f95c139e4b"
+                ],
+                "current_turns": {
+                  "E6e147a456b13063c28": 8,
+                  "E8229c7b7f95c139e4b": 8
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "c08d2ce260a20102889fba0d",
+                "previous_turns": {
+                  "E6e147a456b13063c28": 0,
+                  "E8229c7b7f95c139e4b": 4
+                },
+                "step": 8
+              }
+            },
+            {
+              "event": 78,
+              "native": {
+                "branches": [
+                  "E6e147a456b13063c28"
+                ],
+                "current_turns": {
+                  "E6e147a456b13063c28": 9
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "50312d15d997dd9647d119ad",
+                "previous_turns": {
+                  "E6e147a456b13063c28": 8
+                },
+                "step": 9
+              }
+            },
+            {
+              "event": 87,
+              "native": {
+                "branches": [
+                  "Ecdda157be246d896a1"
+                ],
+                "current_turns": {
+                  "Ecdda157be246d896a1": 10
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "0e6ff52eee773d767f7cfc54",
+                "previous_turns": {
+                  "Ecdda157be246d896a1": 0
+                },
+                "step": 10
+              }
+            },
+            {
+              "event": 96,
+              "native": {
+                "branches": [
+                  "E3665dee725db6c717e",
+                  "E6e147a456b13063c28"
+                ],
+                "current_turns": {
+                  "E3665dee725db6c717e": 11,
+                  "E6e147a456b13063c28": 11
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "bd78853053ac1a9d8cbcc746",
+                "previous_turns": {
+                  "E3665dee725db6c717e": 0,
+                  "E6e147a456b13063c28": 9
+                },
+                "step": 11
+              }
+            },
+            {
+              "event": 102,
+              "native": {
+                "branches": [
+                  "Efcc99a3f1415c126e6"
+                ],
+                "current_turns": {
+                  "Efcc99a3f1415c126e6": 12
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "7032f693e168f1f3bf9d6366",
+                "previous_turns": {
+                  "Efcc99a3f1415c126e6": 6
+                },
+                "step": 12
+              }
+            },
+            {
+              "event": 111,
+              "native": {
+                "branches": [
+                  "E3665dee725db6c717e"
+                ],
+                "current_turns": {
+                  "E3665dee725db6c717e": 13
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "77327e30db18b5609b4c946e",
+                "previous_turns": {
+                  "E3665dee725db6c717e": 11
+                },
+                "step": 13
+              }
+            },
+            {
+              "event": 120,
+              "native": {
+                "branches": [
+                  "E9e760e48ca1b1b42ba",
+                  "Ecdda157be246d896a1"
+                ],
+                "current_turns": {
+                  "E9e760e48ca1b1b42ba": 14,
+                  "Ecdda157be246d896a1": 14
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "79e3ad4579fbed8eb905bc06",
+                "previous_turns": {
+                  "E9e760e48ca1b1b42ba": 0,
+                  "Ecdda157be246d896a1": 10
+                },
+                "step": 14
+              }
+            },
+            {
+              "event": 126,
+              "native": {
+                "branches": [
+                  "E9e760e48ca1b1b42ba",
+                  "Efcc99a3f1415c126e6"
+                ],
+                "current_turns": {
+                  "E9e760e48ca1b1b42ba": 15,
+                  "Efcc99a3f1415c126e6": 15
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "935ab157d2b70469b638d25c",
+                "previous_turns": {
+                  "E9e760e48ca1b1b42ba": 14,
+                  "Efcc99a3f1415c126e6": 12
+                },
+                "step": 15
+              }
+            },
+            {
+              "event": 132,
+              "native": {
+                "branches": [
+                  "E8229c7b7f95c139e4b"
+                ],
+                "current_turns": {
+                  "E8229c7b7f95c139e4b": 16
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "76ec7d207849649326500edf",
+                "previous_turns": {
+                  "E8229c7b7f95c139e4b": 8
+                },
+                "step": 16
+              }
+            }
+          ],
+          "missing_required_facts": [
+            "8de77ce9ca88529e6f56ef4d2095589f431d0a2694e21b7d171f5474a639e9e0",
+            "ab47922ff26f321a63b3dfcf50364e1ebc9f855b7a4a2947184352b63c73dd4a"
+          ],
+          "missing_sources": [
+            {
+              "mid": "6b97441336870f530fbf78a3",
+              "already_returned": true
+            },
+            {
+              "mid": "a3d1fa8deb8b8e5c3a16ebf7",
+              "already_returned": true
+            }
+          ]
+        },
+        "spindle_rank_aware_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0,
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.03055037313432836,
+                "kind": "candidate_selected",
+                "memory_id": "9d97ee2d2331f261f7c83ba0",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 4,
+                  "Efcc99a3f1415c126e6": 7
+                }
+              }
+            },
+            {
+              "event": 14,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "04a66268eed24ab55ee2b448",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 1
+                }
+              }
+            },
+            {
+              "event": 22,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "1c1c76859064c1fb4ec46526",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 1
+                }
+              }
+            },
+            {
+              "event": 30,
+              "native": {
+                "branch_weights": {
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "31579a9f7c8560ca91a13244",
+                "parent_memory_id": "",
+                "query": "E8229c7b7f95c139e4b",
+                "query_ranks": {
+                  "E8229c7b7f95c139e4b": 2
+                }
+              }
+            },
+            {
+              "event": 38,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "1ec5ecc4e720137d69239d7c",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 2
+                }
+              }
+            },
+            {
+              "event": 46,
+              "native": {
+                "branch_weights": {
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "33696d8171705bc1834cea67",
+                "parent_memory_id": "",
+                "query": "Efcc99a3f1415c126e6",
+                "query_ranks": {
+                  "Efcc99a3f1415c126e6": 3
+                }
+              }
+            },
+            {
+              "event": 54,
+              "native": {
+                "branch_weights": {
+                  "E3649c625fe928b5770": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "4f4fb56949572fd45b01c6c9",
+                "parent_memory_id": "33696d8171705bc1834cea67",
+                "query": "E3649c625fe928b5770",
+                "query_ranks": {
+                  "E3649c625fe928b5770": 2
+                }
+              }
+            },
+            {
+              "event": 62,
+              "native": {
+                "branch_weights": {
+                  "E6e147a456b13063c28": 1.0,
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": true,
+                "fusion_score": 0.030330882352941176,
+                "kind": "candidate_selected",
+                "memory_id": "c08d2ce260a20102889fba0d",
+                "parent_memory_id": "4f4fb56949572fd45b01c6c9",
+                "query": "E6e147a456b13063c28",
+                "query_ranks": {
+                  "E6e147a456b13063c28": 4,
+                  "E8229c7b7f95c139e4b": 8
+                }
+              }
+            },
+            {
+              "event": 67,
+              "native": {
+                "branch_weights": {
+                  "E6e147a456b13063c28": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "50312d15d997dd9647d119ad",
+                "parent_memory_id": "4f4fb56949572fd45b01c6c9",
+                "query": "E6e147a456b13063c28",
+                "query_ranks": {
+                  "E6e147a456b13063c28": 2
+                }
+              }
+            },
+            {
+              "event": 75,
+              "native": {
+                "branch_weights": {
+                  "Ecdda157be246d896a1": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "0e6ff52eee773d767f7cfc54",
+                "parent_memory_id": "50312d15d997dd9647d119ad",
+                "query": "Ecdda157be246d896a1",
+                "query_ranks": {
+                  "Ecdda157be246d896a1": 1
+                }
+              }
+            },
+            {
+              "event": 83,
+              "native": {
+                "branch_weights": {
+                  "E3665dee725db6c717e": 1.0,
+                  "E6e147a456b13063c28": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.031746031746031744,
+                "kind": "candidate_selected",
+                "memory_id": "bd78853053ac1a9d8cbcc746",
+                "parent_memory_id": "4f4fb56949572fd45b01c6c9",
+                "query": "E6e147a456b13063c28",
+                "query_ranks": {
+                  "E3665dee725db6c717e": 3,
+                  "E6e147a456b13063c28": 3
+                }
+              }
+            },
+            {
+              "event": 88,
+              "native": {
+                "branch_weights": {
+                  "E3665dee725db6c717e": 1.0
+                },
+                "depth": 4,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "77327e30db18b5609b4c946e",
+                "parent_memory_id": "0e6ff52eee773d767f7cfc54",
+                "query": "E3665dee725db6c717e",
+                "query_ranks": {
+                  "E3665dee725db6c717e": 2
+                }
+              }
+            },
+            {
+              "event": 96,
+              "native": {
+                "branch_weights": {
+                  "E9e760e48ca1b1b42ba": 1.0,
+                  "Ecdda157be246d896a1": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.031746031746031744,
+                "kind": "candidate_selected",
+                "memory_id": "79e3ad4579fbed8eb905bc06",
+                "parent_memory_id": "50312d15d997dd9647d119ad",
+                "query": "Ecdda157be246d896a1",
+                "query_ranks": {
+                  "E9e760e48ca1b1b42ba": 3,
+                  "Ecdda157be246d896a1": 3
+                }
+              }
+            },
+            {
+              "event": 101,
+              "native": {
+                "branch_weights": {
+                  "E9e760e48ca1b1b42ba": 1.0,
+                  "Efcc99a3f1415c126e6": 1.0
+                },
+                "depth": 5,
+                "fairness_turn": false,
+                "fusion_score": 0.030776515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "935ab157d2b70469b638d25c",
+                "parent_memory_id": "77327e30db18b5609b4c946e",
+                "query": "E9e760e48ca1b1b42ba",
+                "query_ranks": {
+                  "E9e760e48ca1b1b42ba": 4,
+                  "Efcc99a3f1415c126e6": 6
+                }
+              }
+            },
+            {
+              "event": 106,
+              "native": {
+                "branch_weights": {
+                  "E9e760e48ca1b1b42ba": 1.0
+                },
+                "depth": 5,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "6b97441336870f530fbf78a3",
+                "parent_memory_id": "77327e30db18b5609b4c946e",
+                "query": "E9e760e48ca1b1b42ba",
+                "query_ranks": {
+                  "E9e760e48ca1b1b42ba": 1
+                }
+              }
+            },
+            {
+              "event": 114,
+              "native": {
+                "branch_weights": {
+                  "E2fd6c3b6a790beca8f": 1.0,
+                  "E8229c7b7f95c139e4b": 1.0
+                },
+                "depth": 6,
+                "fairness_turn": true,
+                "fusion_score": 0.0315136476426799,
+                "kind": "candidate_selected",
+                "memory_id": "a3d1fa8deb8b8e5c3a16ebf7",
+                "parent_memory_id": "6b97441336870f530fbf78a3",
+                "query": "E2fd6c3b6a790beca8f",
+                "query_ranks": {
+                  "E2fd6c3b6a790beca8f": 2,
+                  "E8229c7b7f95c139e4b": 5
+                }
+              }
+            }
+          ],
+          "credits": [],
+          "missing_required_facts": [],
+          "missing_sources": []
+        }
+      },
+      "first_policy_divergence": {
+        "step": 12,
+        "new": {
+          "event": 99,
+          "native": {
+            "branch_weights": {
+              "Efcc99a3f1415c126e6": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.015625,
+            "kind": "candidate_selected",
+            "memory_id": "7032f693e168f1f3bf9d6366",
+            "parent_memory_id": "",
+            "query": "Efcc99a3f1415c126e6",
+            "query_ranks": {
+              "Efcc99a3f1415c126e6": 4
+            }
+          }
+        },
+        "v1": {
+          "event": 88,
+          "native": {
+            "branch_weights": {
+              "E3665dee725db6c717e": 1.0
+            },
+            "depth": 4,
+            "fairness_turn": true,
+            "fusion_score": 0.016129032258064516,
+            "kind": "candidate_selected",
+            "memory_id": "77327e30db18b5609b4c946e",
+            "parent_memory_id": "0e6ff52eee773d767f7cfc54",
+            "query": "E3665dee725db6c717e",
+            "query_ranks": {
+              "E3665dee725db6c717e": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task-432ef3602d7cf6bac845346bc5f06758",
+      "family_id": "family-071b50001a5edf68547ebc4e",
+      "stratum": "multiroute",
+      "variant": 2,
+      "K": 16,
+      "same_trajectory": false,
+      "new_opened": [
+        "1231f2a31a04326a3e9efa79",
+        "4d18c8631ea854529fd37769",
+        "1e0175ffa0754296d7f9ab70",
+        "4fbfcdbd5ae1cb664db38c62",
+        "47847c69a59ffe7e02c62c87",
+        "6c5959f2e5cd865e45f22e1d",
+        "6d297c2b292f12a5c8780ce1",
+        "901008d9d533f26d79f3c3f7",
+        "7a9e00b255554716f18395a2",
+        "570ec873a89e9cabd20f0310",
+        "9b1a3bc8955f522382f31f78",
+        "84402973b3e6cb2f946e6a93",
+        "2a9aea67a27f9c11fdc49236",
+        "a25eaaef021a8fdb2b2f008d",
+        "90d2f55fef140aa0b5bfe3c0",
+        "aa1801ae7f53f0bcc6e7e123"
+      ],
+      "v1_opened": [
+        "1231f2a31a04326a3e9efa79",
+        "4d18c8631ea854529fd37769",
+        "1e0175ffa0754296d7f9ab70",
+        "4fbfcdbd5ae1cb664db38c62",
+        "47847c69a59ffe7e02c62c87",
+        "6c5959f2e5cd865e45f22e1d",
+        "6d297c2b292f12a5c8780ce1",
+        "901008d9d533f26d79f3c3f7",
+        "7a9e00b255554716f18395a2",
+        "570ec873a89e9cabd20f0310",
+        "9b1a3bc8955f522382f31f78",
+        "ac834069b527be1cb7e4ae49",
+        "938a3922bfed1f81a8a75d0c",
+        "2a9aea67a27f9c11fdc49236",
+        "a25eaaef021a8fdb2b2f008d",
+        "84402973b3e6cb2f946e6a93"
+      ],
+      "new_queries": 15,
+      "v1_queries": 14,
+      "SR_delta": -0.3333333333333333,
+      "ER_delta": -0.1428571428571429,
+      "new_report": "runs/family-071b50001a5edf68547ebc4e/devcredit-3626b910380578f690af31935e5e/report.json",
+      "v1_report": "runs/family-071b50001a5edf68547ebc4e/devcredit-74b5479649677b1d54ea8afd3663/report.json",
+      "policies": {
+        "spindle_shared_credit_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "1231f2a31a04326a3e9efa79",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 1
+                }
+              }
+            },
+            {
+              "event": 18,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "4d18c8631ea854529fd37769",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 1
+                }
+              }
+            },
+            {
+              "event": 27,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "1e0175ffa0754296d7f9ab70",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 2
+                }
+              }
+            },
+            {
+              "event": 36,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "4fbfcdbd5ae1cb664db38c62",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 2
+                }
+              }
+            },
+            {
+              "event": 45,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "47847c69a59ffe7e02c62c87",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 3
+                }
+              }
+            },
+            {
+              "event": 54,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "6c5959f2e5cd865e45f22e1d",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 3
+                }
+              }
+            },
+            {
+              "event": 63,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "6d297c2b292f12a5c8780ce1",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 4
+                }
+              }
+            },
+            {
+              "event": 72,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "901008d9d533f26d79f3c3f7",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 4
+                }
+              }
+            },
+            {
+              "event": 81,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015384615384615385,
+                "kind": "candidate_selected",
+                "memory_id": "7a9e00b255554716f18395a2",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 5
+                }
+              }
+            },
+            {
+              "event": 90,
+              "native": {
+                "branch_weights": {
+                  "E3e5b6366c32c0d2106": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "570ec873a89e9cabd20f0310",
+                "parent_memory_id": "7a9e00b255554716f18395a2",
+                "query": "E3e5b6366c32c0d2106",
+                "query_ranks": {
+                  "E3e5b6366c32c0d2106": 1
+                }
+              }
+            },
+            {
+              "event": 99,
+              "native": {
+                "branch_weights": {
+                  "E0ae4abc13df55b99aa": 1.0,
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03125763125763126,
+                "kind": "candidate_selected",
+                "memory_id": "9b1a3bc8955f522382f31f78",
+                "parent_memory_id": "570ec873a89e9cabd20f0310",
+                "query": "E0ae4abc13df55b99aa",
+                "query_ranks": {
+                  "E0ae4abc13df55b99aa": 3,
+                  "E0b73d658581002ab1d": 5
+                }
+              }
+            },
+            {
+              "event": 105,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015151515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "84402973b3e6cb2f946e6a93",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 6
+                }
+              }
+            },
+            {
+              "event": 114,
+              "native": {
+                "branch_weights": {
+                  "E0ae4abc13df55b99aa": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "2a9aea67a27f9c11fdc49236",
+                "parent_memory_id": "570ec873a89e9cabd20f0310",
+                "query": "E0ae4abc13df55b99aa",
+                "query_ranks": {
+                  "E0ae4abc13df55b99aa": 1
+                }
+              }
+            },
+            {
+              "event": 123,
+              "native": {
+                "branch_weights": {
+                  "E0ae4abc13df55b99aa": 1.0,
+                  "E7f6181220b961b2259": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.031754032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "a25eaaef021a8fdb2b2f008d",
+                "parent_memory_id": "2a9aea67a27f9c11fdc49236",
+                "query": "E7f6181220b961b2259",
+                "query_ranks": {
+                  "E0ae4abc13df55b99aa": 4,
+                  "E7f6181220b961b2259": 2
+                }
+              }
+            },
+            {
+              "event": 129,
+              "native": {
+                "branch_weights": {
+                  "Eef729f1974014d8534": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "90d2f55fef140aa0b5bfe3c0",
+                "parent_memory_id": "84402973b3e6cb2f946e6a93",
+                "query": "Eef729f1974014d8534",
+                "query_ranks": {
+                  "Eef729f1974014d8534": 2
+                }
+              }
+            },
+            {
+              "event": 138,
+              "native": {
+                "branch_weights": {
+                  "E3e5b6366c32c0d2106": 1.0,
+                  "Ea11f41239bb025002c": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": true,
+                "fusion_score": 0.031754032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "aa1801ae7f53f0bcc6e7e123",
+                "parent_memory_id": "90d2f55fef140aa0b5bfe3c0",
+                "query": "Ea11f41239bb025002c",
+                "query_ranks": {
+                  "E3e5b6366c32c0d2106": 4,
+                  "Ea11f41239bb025002c": 2
+                }
+              }
+            }
+          ],
+          "credits": [
+            {
+              "event": 12,
+              "native": {
+                "branches": [
+                  "E73502f9bd30f8ca848"
+                ],
+                "current_turns": {
+                  "E73502f9bd30f8ca848": 1
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "1231f2a31a04326a3e9efa79",
+                "previous_turns": {
+                  "E73502f9bd30f8ca848": 0
+                },
+                "step": 1
+              }
+            },
+            {
+              "event": 21,
+              "native": {
+                "branches": [
+                  "E0b73d658581002ab1d"
+                ],
+                "current_turns": {
+                  "E0b73d658581002ab1d": 2
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "4d18c8631ea854529fd37769",
+                "previous_turns": {
+                  "E0b73d658581002ab1d": 0
+                },
+                "step": 2
+              }
+            },
+            {
+              "event": 30,
+              "native": {
+                "branches": [
+                  "E73502f9bd30f8ca848"
+                ],
+                "current_turns": {
+                  "E73502f9bd30f8ca848": 3
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "1e0175ffa0754296d7f9ab70",
+                "previous_turns": {
+                  "E73502f9bd30f8ca848": 1
+                },
+                "step": 3
+              }
+            },
+            {
+              "event": 39,
+              "native": {
+                "branches": [
+                  "E0b73d658581002ab1d"
+                ],
+                "current_turns": {
+                  "E0b73d658581002ab1d": 4
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "4fbfcdbd5ae1cb664db38c62",
+                "previous_turns": {
+                  "E0b73d658581002ab1d": 2
+                },
+                "step": 4
+              }
+            },
+            {
+              "event": 48,
+              "native": {
+                "branches": [
+                  "E73502f9bd30f8ca848"
+                ],
+                "current_turns": {
+                  "E73502f9bd30f8ca848": 5
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "47847c69a59ffe7e02c62c87",
+                "previous_turns": {
+                  "E73502f9bd30f8ca848": 3
+                },
+                "step": 5
+              }
+            },
+            {
+              "event": 57,
+              "native": {
+                "branches": [
+                  "E0b73d658581002ab1d"
+                ],
+                "current_turns": {
+                  "E0b73d658581002ab1d": 6
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "6c5959f2e5cd865e45f22e1d",
+                "previous_turns": {
+                  "E0b73d658581002ab1d": 4
+                },
+                "step": 6
+              }
+            },
+            {
+              "event": 66,
+              "native": {
+                "branches": [
+                  "E73502f9bd30f8ca848"
+                ],
+                "current_turns": {
+                  "E73502f9bd30f8ca848": 7
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "6d297c2b292f12a5c8780ce1",
+                "previous_turns": {
+                  "E73502f9bd30f8ca848": 5
+                },
+                "step": 7
+              }
+            },
+            {
+              "event": 75,
+              "native": {
+                "branches": [
+                  "E0b73d658581002ab1d"
+                ],
+                "current_turns": {
+                  "E0b73d658581002ab1d": 8
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "901008d9d533f26d79f3c3f7",
+                "previous_turns": {
+                  "E0b73d658581002ab1d": 6
+                },
+                "step": 8
+              }
+            },
+            {
+              "event": 84,
+              "native": {
+                "branches": [
+                  "E73502f9bd30f8ca848"
+                ],
+                "current_turns": {
+                  "E73502f9bd30f8ca848": 9
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "7a9e00b255554716f18395a2",
+                "previous_turns": {
+                  "E73502f9bd30f8ca848": 7
+                },
+                "step": 9
+              }
+            },
+            {
+              "event": 93,
+              "native": {
+                "branches": [
+                  "E3e5b6366c32c0d2106"
+                ],
+                "current_turns": {
+                  "E3e5b6366c32c0d2106": 10
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "570ec873a89e9cabd20f0310",
+                "previous_turns": {
+                  "E3e5b6366c32c0d2106": 0
+                },
+                "step": 10
+              }
+            },
+            {
+              "event": 102,
+              "native": {
+                "branches": [
+                  "E0ae4abc13df55b99aa",
+                  "E0b73d658581002ab1d"
+                ],
+                "current_turns": {
+                  "E0ae4abc13df55b99aa": 11,
+                  "E0b73d658581002ab1d": 11
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "9b1a3bc8955f522382f31f78",
+                "previous_turns": {
+                  "E0ae4abc13df55b99aa": 0,
+                  "E0b73d658581002ab1d": 8
+                },
+                "step": 11
+              }
+            },
+            {
+              "event": 108,
+              "native": {
+                "branches": [
+                  "E73502f9bd30f8ca848"
+                ],
+                "current_turns": {
+                  "E73502f9bd30f8ca848": 12
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "84402973b3e6cb2f946e6a93",
+                "previous_turns": {
+                  "E73502f9bd30f8ca848": 9
+                },
+                "step": 12
+              }
+            },
+            {
+              "event": 117,
+              "native": {
+                "branches": [
+                  "E0ae4abc13df55b99aa"
+                ],
+                "current_turns": {
+                  "E0ae4abc13df55b99aa": 13
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "2a9aea67a27f9c11fdc49236",
+                "previous_turns": {
+                  "E0ae4abc13df55b99aa": 11
+                },
+                "step": 13
+              }
+            },
+            {
+              "event": 126,
+              "native": {
+                "branches": [
+                  "E0ae4abc13df55b99aa",
+                  "E7f6181220b961b2259"
+                ],
+                "current_turns": {
+                  "E0ae4abc13df55b99aa": 14,
+                  "E7f6181220b961b2259": 14
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "a25eaaef021a8fdb2b2f008d",
+                "previous_turns": {
+                  "E0ae4abc13df55b99aa": 13,
+                  "E7f6181220b961b2259": 0
+                },
+                "step": 14
+              }
+            },
+            {
+              "event": 132,
+              "native": {
+                "branches": [
+                  "Eef729f1974014d8534"
+                ],
+                "current_turns": {
+                  "Eef729f1974014d8534": 15
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "90d2f55fef140aa0b5bfe3c0",
+                "previous_turns": {
+                  "Eef729f1974014d8534": 0
+                },
+                "step": 15
+              }
+            },
+            {
+              "event": 141,
+              "native": {
+                "branches": [
+                  "E3e5b6366c32c0d2106",
+                  "Ea11f41239bb025002c"
+                ],
+                "current_turns": {
+                  "E3e5b6366c32c0d2106": 16,
+                  "Ea11f41239bb025002c": 16
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "aa1801ae7f53f0bcc6e7e123",
+                "previous_turns": {
+                  "E3e5b6366c32c0d2106": 10,
+                  "Ea11f41239bb025002c": 0
+                },
+                "step": 16
+              }
+            }
+          ],
+          "missing_required_facts": [
+            "0de3050a3b4319036406adc79bc58b946545c37b85989b69dd0f2c431b883417",
+            "4dabf372851c0aea104b0fcba9428b6bc5ac75d4c407db3e05e75ff3a52692fa",
+            "de9bdebe2320c6d98735b9912e548cb83532f60699c7041e1de7bd8dfd55e7df"
+          ],
+          "missing_sources": [
+            {
+              "mid": "938a3922bfed1f81a8a75d0c",
+              "already_returned": true
+            },
+            {
+              "mid": "ac834069b527be1cb7e4ae49",
+              "already_returned": true
+            },
+            {
+              "mid": "b3026728229ef03ca92822f2",
+              "already_returned": true
+            }
+          ]
+        },
+        "spindle_rank_aware_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "1231f2a31a04326a3e9efa79",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 1
+                }
+              }
+            },
+            {
+              "event": 17,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "4d18c8631ea854529fd37769",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 1
+                }
+              }
+            },
+            {
+              "event": 25,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "1e0175ffa0754296d7f9ab70",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 2
+                }
+              }
+            },
+            {
+              "event": 33,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "4fbfcdbd5ae1cb664db38c62",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 2
+                }
+              }
+            },
+            {
+              "event": 41,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "47847c69a59ffe7e02c62c87",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 3
+                }
+              }
+            },
+            {
+              "event": 49,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "6c5959f2e5cd865e45f22e1d",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 3
+                }
+              }
+            },
+            {
+              "event": 57,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "6d297c2b292f12a5c8780ce1",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 4
+                }
+              }
+            },
+            {
+              "event": 65,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "901008d9d533f26d79f3c3f7",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 4
+                }
+              }
+            },
+            {
+              "event": 73,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015384615384615385,
+                "kind": "candidate_selected",
+                "memory_id": "7a9e00b255554716f18395a2",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 5
+                }
+              }
+            },
+            {
+              "event": 81,
+              "native": {
+                "branch_weights": {
+                  "E3e5b6366c32c0d2106": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "570ec873a89e9cabd20f0310",
+                "parent_memory_id": "7a9e00b255554716f18395a2",
+                "query": "E3e5b6366c32c0d2106",
+                "query_ranks": {
+                  "E3e5b6366c32c0d2106": 1
+                }
+              }
+            },
+            {
+              "event": 89,
+              "native": {
+                "branch_weights": {
+                  "E0ae4abc13df55b99aa": 1.0,
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03125763125763126,
+                "kind": "candidate_selected",
+                "memory_id": "9b1a3bc8955f522382f31f78",
+                "parent_memory_id": "570ec873a89e9cabd20f0310",
+                "query": "E0ae4abc13df55b99aa",
+                "query_ranks": {
+                  "E0ae4abc13df55b99aa": 3,
+                  "E0b73d658581002ab1d": 5
+                }
+              }
+            },
+            {
+              "event": 94,
+              "native": {
+                "branch_weights": {
+                  "E0b73d658581002ab1d": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015151515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "ac834069b527be1cb7e4ae49",
+                "parent_memory_id": "",
+                "query": "E0b73d658581002ab1d",
+                "query_ranks": {
+                  "E0b73d658581002ab1d": 6
+                }
+              }
+            },
+            {
+              "event": 102,
+              "native": {
+                "branch_weights": {
+                  "E3e5b6366c32c0d2106": 1.0,
+                  "Edf8b6196fde16e3c3d": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.032266458495966696,
+                "kind": "candidate_selected",
+                "memory_id": "938a3922bfed1f81a8a75d0c",
+                "parent_memory_id": "ac834069b527be1cb7e4ae49",
+                "query": "Edf8b6196fde16e3c3d",
+                "query_ranks": {
+                  "E3e5b6366c32c0d2106": 3,
+                  "Edf8b6196fde16e3c3d": 1
+                }
+              }
+            },
+            {
+              "event": 107,
+              "native": {
+                "branch_weights": {
+                  "E0ae4abc13df55b99aa": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "2a9aea67a27f9c11fdc49236",
+                "parent_memory_id": "570ec873a89e9cabd20f0310",
+                "query": "E0ae4abc13df55b99aa",
+                "query_ranks": {
+                  "E0ae4abc13df55b99aa": 1
+                }
+              }
+            },
+            {
+              "event": 115,
+              "native": {
+                "branch_weights": {
+                  "E0ae4abc13df55b99aa": 1.0,
+                  "E7f6181220b961b2259": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.031754032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "a25eaaef021a8fdb2b2f008d",
+                "parent_memory_id": "2a9aea67a27f9c11fdc49236",
+                "query": "E7f6181220b961b2259",
+                "query_ranks": {
+                  "E0ae4abc13df55b99aa": 4,
+                  "E7f6181220b961b2259": 2
+                }
+              }
+            },
+            {
+              "event": 120,
+              "native": {
+                "branch_weights": {
+                  "E73502f9bd30f8ca848": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015151515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "84402973b3e6cb2f946e6a93",
+                "parent_memory_id": "",
+                "query": "E73502f9bd30f8ca848",
+                "query_ranks": {
+                  "E73502f9bd30f8ca848": 6
+                }
+              }
+            }
+          ],
+          "credits": [],
+          "missing_required_facts": [
+            "0de3050a3b4319036406adc79bc58b946545c37b85989b69dd0f2c431b883417",
+            "3304334dda8e8ac25d47db7f3d8fcf740b4ce78a3a3e9b850e948c4f0c1d268b"
+          ],
+          "missing_sources": [
+            {
+              "mid": "aa1801ae7f53f0bcc6e7e123",
+              "already_returned": true
+            },
+            {
+              "mid": "b3026728229ef03ca92822f2",
+              "already_returned": true
+            }
+          ]
+        }
+      },
+      "first_policy_divergence": {
+        "step": 12,
+        "new": {
+          "event": 105,
+          "native": {
+            "branch_weights": {
+              "E73502f9bd30f8ca848": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.015151515151515152,
+            "kind": "candidate_selected",
+            "memory_id": "84402973b3e6cb2f946e6a93",
+            "parent_memory_id": "",
+            "query": "E73502f9bd30f8ca848",
+            "query_ranks": {
+              "E73502f9bd30f8ca848": 6
+            }
+          }
+        },
+        "v1": {
+          "event": 94,
+          "native": {
+            "branch_weights": {
+              "E0b73d658581002ab1d": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.015151515151515152,
+            "kind": "candidate_selected",
+            "memory_id": "ac834069b527be1cb7e4ae49",
+            "parent_memory_id": "",
+            "query": "E0b73d658581002ab1d",
+            "query_ranks": {
+              "E0b73d658581002ab1d": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task-4eaf2441f67c9d0436218a8123e94c69",
+      "family_id": "family-88349be0082d81c818150271",
+      "stratum": "chain",
+      "variant": 2,
+      "K": 16,
+      "same_trajectory": false,
+      "new_opened": [
+        "01beceaead8859b9adef75b3",
+        "2eb4c68ef5449c765e621ec1",
+        "0f21824075062c0b14e3e9e9",
+        "413e43ef294cd5fb9900f210",
+        "575390c96a86ce2b74cc72be",
+        "766ec92663d8afb8be5a530d",
+        "66c531db205b94cb377cb4ac",
+        "85f587a977fa8c23f200cec9",
+        "836c6ab52b6d2926068dfc09",
+        "3d5d2e2488b470d90580d4a6",
+        "86c52ae15c83bb6747cd5187",
+        "aaf120242a4b645f20cdc7a3",
+        "a8b72ab107663f38af1cfc0c",
+        "8537c3dbbbdd70bece2c75f7",
+        "5f755a8b5eec778f448d4bed",
+        "7fd1c8684e960c39e65f1b55"
+      ],
+      "v1_opened": [
+        "01beceaead8859b9adef75b3",
+        "2eb4c68ef5449c765e621ec1",
+        "0f21824075062c0b14e3e9e9",
+        "413e43ef294cd5fb9900f210",
+        "575390c96a86ce2b74cc72be",
+        "766ec92663d8afb8be5a530d",
+        "66c531db205b94cb377cb4ac",
+        "85f587a977fa8c23f200cec9",
+        "836c6ab52b6d2926068dfc09",
+        "3d5d2e2488b470d90580d4a6",
+        "86c52ae15c83bb6747cd5187",
+        "9a2a4391c2c6be7c8400b7d6",
+        "5f755a8b5eec778f448d4bed",
+        "0b1481512d764f2fe15388d9",
+        "7fd1c8684e960c39e65f1b55",
+        "aaf120242a4b645f20cdc7a3"
+      ],
+      "new_queries": 14,
+      "v1_queries": 14,
+      "SR_delta": 0.2,
+      "ER_delta": 0.10000000000000009,
+      "new_report": "runs/family-88349be0082d81c818150271/devcredit-0bc8df807bb504f89cf7a3a9dd74/report.json",
+      "v1_report": "runs/family-88349be0082d81c818150271/devcredit-30c613aeeeb1479b82e3428f0455/report.json",
+      "policies": {
+        "spindle_shared_credit_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "01beceaead8859b9adef75b3",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 1
+                }
+              }
+            },
+            {
+              "event": 18,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "2eb4c68ef5449c765e621ec1",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 1
+                }
+              }
+            },
+            {
+              "event": 27,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "0f21824075062c0b14e3e9e9",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 2
+                }
+              }
+            },
+            {
+              "event": 36,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "413e43ef294cd5fb9900f210",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 2
+                }
+              }
+            },
+            {
+              "event": 42,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "575390c96a86ce2b74cc72be",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 3
+                }
+              }
+            },
+            {
+              "event": 51,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "766ec92663d8afb8be5a530d",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 3
+                }
+              }
+            },
+            {
+              "event": 60,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "66c531db205b94cb377cb4ac",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 4
+                }
+              }
+            },
+            {
+              "event": 69,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "85f587a977fa8c23f200cec9",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 4
+                }
+              }
+            },
+            {
+              "event": 78,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015384615384615385,
+                "kind": "candidate_selected",
+                "memory_id": "836c6ab52b6d2926068dfc09",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 5
+                }
+              }
+            },
+            {
+              "event": 87,
+              "native": {
+                "branch_weights": {
+                  "Eaa517f6ff2d67ceeb2": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "3d5d2e2488b470d90580d4a6",
+                "parent_memory_id": "836c6ab52b6d2926068dfc09",
+                "query": "Eaa517f6ff2d67ceeb2",
+                "query_ranks": {
+                  "Eaa517f6ff2d67ceeb2": 1
+                }
+              }
+            },
+            {
+              "event": 96,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0,
+                  "Ef51325dce8cdf3cb8c": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03125763125763126,
+                "kind": "candidate_selected",
+                "memory_id": "86c52ae15c83bb6747cd5187",
+                "parent_memory_id": "3d5d2e2488b470d90580d4a6",
+                "query": "Ef51325dce8cdf3cb8c",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 5,
+                  "Ef51325dce8cdf3cb8c": 3
+                }
+              }
+            },
+            {
+              "event": 102,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015151515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "aaf120242a4b645f20cdc7a3",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 6
+                }
+              }
+            },
+            {
+              "event": 111,
+              "native": {
+                "branch_weights": {
+                  "E6ae84ca4bccd9bdfdc": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "a8b72ab107663f38af1cfc0c",
+                "parent_memory_id": "aaf120242a4b645f20cdc7a3",
+                "query": "E6ae84ca4bccd9bdfdc",
+                "query_ranks": {
+                  "E6ae84ca4bccd9bdfdc": 1
+                }
+              }
+            },
+            {
+              "event": 120,
+              "native": {
+                "branch_weights": {
+                  "Efa528428da9078b348": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "8537c3dbbbdd70bece2c75f7",
+                "parent_memory_id": "a8b72ab107663f38af1cfc0c",
+                "query": "Efa528428da9078b348",
+                "query_ranks": {
+                  "Efa528428da9078b348": 1
+                }
+              }
+            },
+            {
+              "event": 129,
+              "native": {
+                "branch_weights": {
+                  "E0a73d4488263d8f19e": 1.0,
+                  "Ef51325dce8cdf3cb8c": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03225806451612903,
+                "kind": "candidate_selected",
+                "memory_id": "5f755a8b5eec778f448d4bed",
+                "parent_memory_id": "3d5d2e2488b470d90580d4a6",
+                "query": "Ef51325dce8cdf3cb8c",
+                "query_ranks": {
+                  "E0a73d4488263d8f19e": 2,
+                  "Ef51325dce8cdf3cb8c": 2
+                }
+              }
+            },
+            {
+              "event": 135,
+              "native": {
+                "branch_weights": {
+                  "Eaa517f6ff2d67ceeb2": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": true,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "7fd1c8684e960c39e65f1b55",
+                "parent_memory_id": "836c6ab52b6d2926068dfc09",
+                "query": "Eaa517f6ff2d67ceeb2",
+                "query_ranks": {
+                  "Eaa517f6ff2d67ceeb2": 3
+                }
+              }
+            }
+          ],
+          "credits": [
+            {
+              "event": 12,
+              "native": {
+                "branches": [
+                  "E05d3b215248d773cb7"
+                ],
+                "current_turns": {
+                  "E05d3b215248d773cb7": 1
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "01beceaead8859b9adef75b3",
+                "previous_turns": {
+                  "E05d3b215248d773cb7": 0
+                },
+                "step": 1
+              }
+            },
+            {
+              "event": 21,
+              "native": {
+                "branches": [
+                  "E862c0105f1b6baa72e"
+                ],
+                "current_turns": {
+                  "E862c0105f1b6baa72e": 2
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "2eb4c68ef5449c765e621ec1",
+                "previous_turns": {
+                  "E862c0105f1b6baa72e": 0
+                },
+                "step": 2
+              }
+            },
+            {
+              "event": 30,
+              "native": {
+                "branches": [
+                  "E05d3b215248d773cb7"
+                ],
+                "current_turns": {
+                  "E05d3b215248d773cb7": 3
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "0f21824075062c0b14e3e9e9",
+                "previous_turns": {
+                  "E05d3b215248d773cb7": 1
+                },
+                "step": 3
+              }
+            },
+            {
+              "event": 39,
+              "native": {
+                "branches": [
+                  "E862c0105f1b6baa72e"
+                ],
+                "current_turns": {
+                  "E862c0105f1b6baa72e": 4
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "413e43ef294cd5fb9900f210",
+                "previous_turns": {
+                  "E862c0105f1b6baa72e": 2
+                },
+                "step": 4
+              }
+            },
+            {
+              "event": 45,
+              "native": {
+                "branches": [
+                  "E05d3b215248d773cb7"
+                ],
+                "current_turns": {
+                  "E05d3b215248d773cb7": 5
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "575390c96a86ce2b74cc72be",
+                "previous_turns": {
+                  "E05d3b215248d773cb7": 3
+                },
+                "step": 5
+              }
+            },
+            {
+              "event": 54,
+              "native": {
+                "branches": [
+                  "E862c0105f1b6baa72e"
+                ],
+                "current_turns": {
+                  "E862c0105f1b6baa72e": 6
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "766ec92663d8afb8be5a530d",
+                "previous_turns": {
+                  "E862c0105f1b6baa72e": 4
+                },
+                "step": 6
+              }
+            },
+            {
+              "event": 63,
+              "native": {
+                "branches": [
+                  "E05d3b215248d773cb7"
+                ],
+                "current_turns": {
+                  "E05d3b215248d773cb7": 7
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "66c531db205b94cb377cb4ac",
+                "previous_turns": {
+                  "E05d3b215248d773cb7": 5
+                },
+                "step": 7
+              }
+            },
+            {
+              "event": 72,
+              "native": {
+                "branches": [
+                  "E862c0105f1b6baa72e"
+                ],
+                "current_turns": {
+                  "E862c0105f1b6baa72e": 8
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "85f587a977fa8c23f200cec9",
+                "previous_turns": {
+                  "E862c0105f1b6baa72e": 6
+                },
+                "step": 8
+              }
+            },
+            {
+              "event": 81,
+              "native": {
+                "branches": [
+                  "E05d3b215248d773cb7"
+                ],
+                "current_turns": {
+                  "E05d3b215248d773cb7": 9
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "836c6ab52b6d2926068dfc09",
+                "previous_turns": {
+                  "E05d3b215248d773cb7": 7
+                },
+                "step": 9
+              }
+            },
+            {
+              "event": 90,
+              "native": {
+                "branches": [
+                  "Eaa517f6ff2d67ceeb2"
+                ],
+                "current_turns": {
+                  "Eaa517f6ff2d67ceeb2": 10
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "3d5d2e2488b470d90580d4a6",
+                "previous_turns": {
+                  "Eaa517f6ff2d67ceeb2": 0
+                },
+                "step": 10
+              }
+            },
+            {
+              "event": 99,
+              "native": {
+                "branches": [
+                  "E862c0105f1b6baa72e",
+                  "Ef51325dce8cdf3cb8c"
+                ],
+                "current_turns": {
+                  "E862c0105f1b6baa72e": 11,
+                  "Ef51325dce8cdf3cb8c": 11
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "86c52ae15c83bb6747cd5187",
+                "previous_turns": {
+                  "E862c0105f1b6baa72e": 8,
+                  "Ef51325dce8cdf3cb8c": 0
+                },
+                "step": 11
+              }
+            },
+            {
+              "event": 105,
+              "native": {
+                "branches": [
+                  "E05d3b215248d773cb7"
+                ],
+                "current_turns": {
+                  "E05d3b215248d773cb7": 12
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "aaf120242a4b645f20cdc7a3",
+                "previous_turns": {
+                  "E05d3b215248d773cb7": 9
+                },
+                "step": 12
+              }
+            },
+            {
+              "event": 114,
+              "native": {
+                "branches": [
+                  "E6ae84ca4bccd9bdfdc"
+                ],
+                "current_turns": {
+                  "E6ae84ca4bccd9bdfdc": 13
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "a8b72ab107663f38af1cfc0c",
+                "previous_turns": {
+                  "E6ae84ca4bccd9bdfdc": 0
+                },
+                "step": 13
+              }
+            },
+            {
+              "event": 123,
+              "native": {
+                "branches": [
+                  "Efa528428da9078b348"
+                ],
+                "current_turns": {
+                  "Efa528428da9078b348": 14
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "8537c3dbbbdd70bece2c75f7",
+                "previous_turns": {
+                  "Efa528428da9078b348": 0
+                },
+                "step": 14
+              }
+            },
+            {
+              "event": 132,
+              "native": {
+                "branches": [
+                  "E0a73d4488263d8f19e",
+                  "Ef51325dce8cdf3cb8c"
+                ],
+                "current_turns": {
+                  "E0a73d4488263d8f19e": 15,
+                  "Ef51325dce8cdf3cb8c": 15
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "5f755a8b5eec778f448d4bed",
+                "previous_turns": {
+                  "E0a73d4488263d8f19e": 0,
+                  "Ef51325dce8cdf3cb8c": 11
+                },
+                "step": 15
+              }
+            },
+            {
+              "event": 138,
+              "native": {
+                "branches": [
+                  "Eaa517f6ff2d67ceeb2"
+                ],
+                "current_turns": {
+                  "Eaa517f6ff2d67ceeb2": 16
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "7fd1c8684e960c39e65f1b55",
+                "previous_turns": {
+                  "Eaa517f6ff2d67ceeb2": 10
+                },
+                "step": 16
+              }
+            }
+          ],
+          "missing_required_facts": [
+            "9337d6252582a5b85098fdd003be57b7251334cb22cd492ffeecc7d7b55e3d09",
+            "c9a1ff12896173b3fd355866fe434b430337ac89adc27cd751e8a9062cb44f43"
+          ],
+          "missing_sources": [
+            {
+              "mid": "0b1481512d764f2fe15388d9",
+              "already_returned": true
+            },
+            {
+              "mid": "af6b68820f332082ad71798e",
+              "already_returned": true
+            }
+          ]
+        },
+        "spindle_rank_aware_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "01beceaead8859b9adef75b3",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 1
+                }
+              }
+            },
+            {
+              "event": 17,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "2eb4c68ef5449c765e621ec1",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 1
+                }
+              }
+            },
+            {
+              "event": 25,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "0f21824075062c0b14e3e9e9",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 2
+                }
+              }
+            },
+            {
+              "event": 33,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "413e43ef294cd5fb9900f210",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 2
+                }
+              }
+            },
+            {
+              "event": 38,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "575390c96a86ce2b74cc72be",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 3
+                }
+              }
+            },
+            {
+              "event": 46,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "766ec92663d8afb8be5a530d",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 3
+                }
+              }
+            },
+            {
+              "event": 54,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "66c531db205b94cb377cb4ac",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 4
+                }
+              }
+            },
+            {
+              "event": 62,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "85f587a977fa8c23f200cec9",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 4
+                }
+              }
+            },
+            {
+              "event": 70,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015384615384615385,
+                "kind": "candidate_selected",
+                "memory_id": "836c6ab52b6d2926068dfc09",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 5
+                }
+              }
+            },
+            {
+              "event": 78,
+              "native": {
+                "branch_weights": {
+                  "Eaa517f6ff2d67ceeb2": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "3d5d2e2488b470d90580d4a6",
+                "parent_memory_id": "836c6ab52b6d2926068dfc09",
+                "query": "Eaa517f6ff2d67ceeb2",
+                "query_ranks": {
+                  "Eaa517f6ff2d67ceeb2": 1
+                }
+              }
+            },
+            {
+              "event": 86,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0,
+                  "Ef51325dce8cdf3cb8c": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03125763125763126,
+                "kind": "candidate_selected",
+                "memory_id": "86c52ae15c83bb6747cd5187",
+                "parent_memory_id": "3d5d2e2488b470d90580d4a6",
+                "query": "Ef51325dce8cdf3cb8c",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 5,
+                  "Ef51325dce8cdf3cb8c": 3
+                }
+              }
+            },
+            {
+              "event": 91,
+              "native": {
+                "branch_weights": {
+                  "E862c0105f1b6baa72e": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015151515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "9a2a4391c2c6be7c8400b7d6",
+                "parent_memory_id": "",
+                "query": "E862c0105f1b6baa72e",
+                "query_ranks": {
+                  "E862c0105f1b6baa72e": 6
+                }
+              }
+            },
+            {
+              "event": 99,
+              "native": {
+                "branch_weights": {
+                  "Ef51325dce8cdf3cb8c": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "5f755a8b5eec778f448d4bed",
+                "parent_memory_id": "3d5d2e2488b470d90580d4a6",
+                "query": "Ef51325dce8cdf3cb8c",
+                "query_ranks": {
+                  "Ef51325dce8cdf3cb8c": 2
+                }
+              }
+            },
+            {
+              "event": 107,
+              "native": {
+                "branch_weights": {
+                  "E0a73d4488263d8f19e": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "0b1481512d764f2fe15388d9",
+                "parent_memory_id": "5f755a8b5eec778f448d4bed",
+                "query": "E0a73d4488263d8f19e",
+                "query_ranks": {
+                  "E0a73d4488263d8f19e": 1
+                }
+              }
+            },
+            {
+              "event": 112,
+              "native": {
+                "branch_weights": {
+                  "Eaa517f6ff2d67ceeb2": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "7fd1c8684e960c39e65f1b55",
+                "parent_memory_id": "836c6ab52b6d2926068dfc09",
+                "query": "Eaa517f6ff2d67ceeb2",
+                "query_ranks": {
+                  "Eaa517f6ff2d67ceeb2": 3
+                }
+              }
+            },
+            {
+              "event": 120,
+              "native": {
+                "branch_weights": {
+                  "E05d3b215248d773cb7": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015151515151515152,
+                "kind": "candidate_selected",
+                "memory_id": "aaf120242a4b645f20cdc7a3",
+                "parent_memory_id": "",
+                "query": "E05d3b215248d773cb7",
+                "query_ranks": {
+                  "E05d3b215248d773cb7": 6
+                }
+              }
+            }
+          ],
+          "credits": [],
+          "missing_required_facts": [
+            "49abb5832f2c833f3b60d24d85db71f0cae2fb1af167c087c095619fe10fba72",
+            "5ee703425487aeb9a6d27cb41df756873f728d7e38fdc358cf40df4b510af9c8",
+            "9337d6252582a5b85098fdd003be57b7251334cb22cd492ffeecc7d7b55e3d09"
+          ],
+          "missing_sources": [
+            {
+              "mid": "8537c3dbbbdd70bece2c75f7",
+              "already_returned": true
+            },
+            {
+              "mid": "af6b68820f332082ad71798e",
+              "already_returned": true
+            },
+            {
+              "mid": "a8b72ab107663f38af1cfc0c",
+              "already_returned": false
+            }
+          ]
+        }
+      },
+      "first_policy_divergence": {
+        "step": 12,
+        "new": {
+          "event": 102,
+          "native": {
+            "branch_weights": {
+              "E05d3b215248d773cb7": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.015151515151515152,
+            "kind": "candidate_selected",
+            "memory_id": "aaf120242a4b645f20cdc7a3",
+            "parent_memory_id": "",
+            "query": "E05d3b215248d773cb7",
+            "query_ranks": {
+              "E05d3b215248d773cb7": 6
+            }
+          }
+        },
+        "v1": {
+          "event": 91,
+          "native": {
+            "branch_weights": {
+              "E862c0105f1b6baa72e": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.015151515151515152,
+            "kind": "candidate_selected",
+            "memory_id": "9a2a4391c2c6be7c8400b7d6",
+            "parent_memory_id": "",
+            "query": "E862c0105f1b6baa72e",
+            "query_ranks": {
+              "E862c0105f1b6baa72e": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "task_id": "task-b13595d80ef12ee0677648a657e977b8",
+      "family_id": "family-164573a64cd7833cc8b978f4",
+      "stratum": "multiroute",
+      "variant": 2,
+      "K": 16,
+      "same_trajectory": false,
+      "new_opened": [
+        "54d10b697d0c351ad777e29d",
+        "01a5d752243aa257494b0edb",
+        "02fde4e9d2e767bbbc5bbbaf",
+        "1ea7a8265338c3eb21b71a87",
+        "fde4a1bb01099518fd9dcecb",
+        "12b5190257cde6bf52718829",
+        "048df0069dfdfc84e2fb01a3",
+        "593e88aeff607ab454a328b4",
+        "145c5389ad258e29a50f3a5b",
+        "e870f79615d9d19f1c567a05",
+        "00f47ad2e497a8093facdbc9",
+        "ac82e48e9bdefe4df68e15ea",
+        "f99ca4159a7f2c841796f135",
+        "092fa734862bbe285c0536c3",
+        "72ae07761107862227c08d8e",
+        "f89ca321559b32ed6acfec68"
+      ],
+      "v1_opened": [
+        "54d10b697d0c351ad777e29d",
+        "01a5d752243aa257494b0edb",
+        "02fde4e9d2e767bbbc5bbbaf",
+        "1ea7a8265338c3eb21b71a87",
+        "fde4a1bb01099518fd9dcecb",
+        "12b5190257cde6bf52718829",
+        "048df0069dfdfc84e2fb01a3",
+        "593e88aeff607ab454a328b4",
+        "145c5389ad258e29a50f3a5b",
+        "e870f79615d9d19f1c567a05",
+        "00f47ad2e497a8093facdbc9",
+        "ac82e48e9bdefe4df68e15ea",
+        "f99ca4159a7f2c841796f135",
+        "092fa734862bbe285c0536c3",
+        "72ae07761107862227c08d8e",
+        "928a67680f72e4d901550882"
+      ],
+      "new_queries": 12,
+      "v1_queries": 12,
+      "SR_delta": 0.5,
+      "ER_delta": 0.19999999999999996,
+      "new_report": "runs/family-164573a64cd7833cc8b978f4/devcredit-88b547cce4fef486fce030f7119a/report.json",
+      "v1_report": "runs/family-164573a64cd7833cc8b978f4/devcredit-1fcccf2a5d54574035a8e5eba486/report.json",
+      "policies": {
+        "spindle_shared_credit_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.03125763125763126,
+                "kind": "candidate_selected",
+                "memory_id": "54d10b697d0c351ad777e29d",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 3,
+                  "Ed894c3c38fb6c527aa": 5
+                }
+              }
+            },
+            {
+              "event": 15,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "01a5d752243aa257494b0edb",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 1
+                }
+              }
+            },
+            {
+              "event": 24,
+              "native": {
+                "branch_weights": {
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "02fde4e9d2e767bbbc5bbbaf",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "Ed894c3c38fb6c527aa": 1
+                }
+              }
+            },
+            {
+              "event": 33,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "1ea7a8265338c3eb21b71a87",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 2
+                }
+              }
+            },
+            {
+              "event": 42,
+              "native": {
+                "branch_weights": {
+                  "E8f6a49d5aa829c7be6": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.029709507042253523,
+                "kind": "candidate_selected",
+                "memory_id": "fde4a1bb01099518fd9dcecb",
+                "parent_memory_id": "1ea7a8265338c3eb21b71a87",
+                "query": "E8f6a49d5aa829c7be6",
+                "query_ranks": {
+                  "E8f6a49d5aa829c7be6": 4,
+                  "Ed894c3c38fb6c527aa": 11
+                }
+              }
+            },
+            {
+              "event": 48,
+              "native": {
+                "branch_weights": {
+                  "E8f6a49d5aa829c7be6": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "12b5190257cde6bf52718829",
+                "parent_memory_id": "1ea7a8265338c3eb21b71a87",
+                "query": "E8f6a49d5aa829c7be6",
+                "query_ranks": {
+                  "E8f6a49d5aa829c7be6": 1
+                }
+              }
+            },
+            {
+              "event": 57,
+              "native": {
+                "branch_weights": {
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "048df0069dfdfc84e2fb01a3",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "Ed894c3c38fb6c527aa": 2
+                }
+              }
+            },
+            {
+              "event": 66,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "593e88aeff607ab454a328b4",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 4
+                }
+              }
+            },
+            {
+              "event": 75,
+              "native": {
+                "branch_weights": {
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "145c5389ad258e29a50f3a5b",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "Ed894c3c38fb6c527aa": 3
+                }
+              }
+            },
+            {
+              "event": 84,
+              "native": {
+                "branch_weights": {
+                  "E7dfb0318cca806a6f1": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.030117753623188408,
+                "kind": "candidate_selected",
+                "memory_id": "e870f79615d9d19f1c567a05",
+                "parent_memory_id": "145c5389ad258e29a50f3a5b",
+                "query": "E7dfb0318cca806a6f1",
+                "query_ranks": {
+                  "E7dfb0318cca806a6f1": 4,
+                  "Ed894c3c38fb6c527aa": 9
+                }
+              }
+            },
+            {
+              "event": 90,
+              "native": {
+                "branch_weights": {
+                  "E7dfb0318cca806a6f1": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "00f47ad2e497a8093facdbc9",
+                "parent_memory_id": "145c5389ad258e29a50f3a5b",
+                "query": "E7dfb0318cca806a6f1",
+                "query_ranks": {
+                  "E7dfb0318cca806a6f1": 1
+                }
+              }
+            },
+            {
+              "event": 99,
+              "native": {
+                "branch_weights": {
+                  "E8f6a49d5aa829c7be6": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": true,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "ac82e48e9bdefe4df68e15ea",
+                "parent_memory_id": "1ea7a8265338c3eb21b71a87",
+                "query": "E8f6a49d5aa829c7be6",
+                "query_ranks": {
+                  "E8f6a49d5aa829c7be6": 3
+                }
+              }
+            },
+            {
+              "event": 108,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0,
+                  "E8b4f78ef26e5b13303": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03036576949620428,
+                "kind": "candidate_selected",
+                "memory_id": "f99ca4159a7f2c841796f135",
+                "parent_memory_id": "ac82e48e9bdefe4df68e15ea",
+                "query": "E8b4f78ef26e5b13303",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 9,
+                  "E8b4f78ef26e5b13303": 3
+                }
+              }
+            },
+            {
+              "event": 114,
+              "native": {
+                "branch_weights": {
+                  "E8b4f78ef26e5b13303": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "092fa734862bbe285c0536c3",
+                "parent_memory_id": "ac82e48e9bdefe4df68e15ea",
+                "query": "E8b4f78ef26e5b13303",
+                "query_ranks": {
+                  "E8b4f78ef26e5b13303": 1
+                }
+              }
+            },
+            {
+              "event": 123,
+              "native": {
+                "branch_weights": {
+                  "E3f961b3316bc3af688": 1.0,
+                  "E7dfb0318cca806a6f1": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.03200204813108039,
+                "kind": "candidate_selected",
+                "memory_id": "72ae07761107862227c08d8e",
+                "parent_memory_id": "092fa734862bbe285c0536c3",
+                "query": "E3f961b3316bc3af688",
+                "query_ranks": {
+                  "E3f961b3316bc3af688": 2,
+                  "E7dfb0318cca806a6f1": 3
+                }
+              }
+            },
+            {
+              "event": 129,
+              "native": {
+                "branch_weights": {
+                  "E3f961b3316bc3af688": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.030158730158730156,
+                "kind": "candidate_selected",
+                "memory_id": "f89ca321559b32ed6acfec68",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "E3f961b3316bc3af688": 3,
+                  "Ed894c3c38fb6c527aa": 10
+                }
+              }
+            }
+          ],
+          "credits": [
+            {
+              "event": 12,
+              "native": {
+                "branches": [
+                  "E54c0b4b7b8191377d2",
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "E54c0b4b7b8191377d2": 1,
+                  "Ed894c3c38fb6c527aa": 1
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "54d10b697d0c351ad777e29d",
+                "previous_turns": {
+                  "E54c0b4b7b8191377d2": 0,
+                  "Ed894c3c38fb6c527aa": 0
+                },
+                "step": 1
+              }
+            },
+            {
+              "event": 18,
+              "native": {
+                "branches": [
+                  "E54c0b4b7b8191377d2"
+                ],
+                "current_turns": {
+                  "E54c0b4b7b8191377d2": 2
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "01a5d752243aa257494b0edb",
+                "previous_turns": {
+                  "E54c0b4b7b8191377d2": 1
+                },
+                "step": 2
+              }
+            },
+            {
+              "event": 27,
+              "native": {
+                "branches": [
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "Ed894c3c38fb6c527aa": 3
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "02fde4e9d2e767bbbc5bbbaf",
+                "previous_turns": {
+                  "Ed894c3c38fb6c527aa": 1
+                },
+                "step": 3
+              }
+            },
+            {
+              "event": 36,
+              "native": {
+                "branches": [
+                  "E54c0b4b7b8191377d2"
+                ],
+                "current_turns": {
+                  "E54c0b4b7b8191377d2": 4
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "1ea7a8265338c3eb21b71a87",
+                "previous_turns": {
+                  "E54c0b4b7b8191377d2": 2
+                },
+                "step": 4
+              }
+            },
+            {
+              "event": 45,
+              "native": {
+                "branches": [
+                  "E8f6a49d5aa829c7be6",
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "E8f6a49d5aa829c7be6": 5,
+                  "Ed894c3c38fb6c527aa": 5
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "fde4a1bb01099518fd9dcecb",
+                "previous_turns": {
+                  "E8f6a49d5aa829c7be6": 0,
+                  "Ed894c3c38fb6c527aa": 3
+                },
+                "step": 5
+              }
+            },
+            {
+              "event": 51,
+              "native": {
+                "branches": [
+                  "E8f6a49d5aa829c7be6"
+                ],
+                "current_turns": {
+                  "E8f6a49d5aa829c7be6": 6
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "12b5190257cde6bf52718829",
+                "previous_turns": {
+                  "E8f6a49d5aa829c7be6": 5
+                },
+                "step": 6
+              }
+            },
+            {
+              "event": 60,
+              "native": {
+                "branches": [
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "Ed894c3c38fb6c527aa": 7
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "048df0069dfdfc84e2fb01a3",
+                "previous_turns": {
+                  "Ed894c3c38fb6c527aa": 5
+                },
+                "step": 7
+              }
+            },
+            {
+              "event": 69,
+              "native": {
+                "branches": [
+                  "E54c0b4b7b8191377d2"
+                ],
+                "current_turns": {
+                  "E54c0b4b7b8191377d2": 8
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "593e88aeff607ab454a328b4",
+                "previous_turns": {
+                  "E54c0b4b7b8191377d2": 4
+                },
+                "step": 8
+              }
+            },
+            {
+              "event": 78,
+              "native": {
+                "branches": [
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "Ed894c3c38fb6c527aa": 9
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "145c5389ad258e29a50f3a5b",
+                "previous_turns": {
+                  "Ed894c3c38fb6c527aa": 7
+                },
+                "step": 9
+              }
+            },
+            {
+              "event": 87,
+              "native": {
+                "branches": [
+                  "E7dfb0318cca806a6f1",
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "E7dfb0318cca806a6f1": 10,
+                  "Ed894c3c38fb6c527aa": 10
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "e870f79615d9d19f1c567a05",
+                "previous_turns": {
+                  "E7dfb0318cca806a6f1": 0,
+                  "Ed894c3c38fb6c527aa": 9
+                },
+                "step": 10
+              }
+            },
+            {
+              "event": 93,
+              "native": {
+                "branches": [
+                  "E7dfb0318cca806a6f1"
+                ],
+                "current_turns": {
+                  "E7dfb0318cca806a6f1": 11
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "00f47ad2e497a8093facdbc9",
+                "previous_turns": {
+                  "E7dfb0318cca806a6f1": 10
+                },
+                "step": 11
+              }
+            },
+            {
+              "event": 102,
+              "native": {
+                "branches": [
+                  "E8f6a49d5aa829c7be6"
+                ],
+                "current_turns": {
+                  "E8f6a49d5aa829c7be6": 12
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "ac82e48e9bdefe4df68e15ea",
+                "previous_turns": {
+                  "E8f6a49d5aa829c7be6": 6
+                },
+                "step": 12
+              }
+            },
+            {
+              "event": 111,
+              "native": {
+                "branches": [
+                  "E54c0b4b7b8191377d2",
+                  "E8b4f78ef26e5b13303"
+                ],
+                "current_turns": {
+                  "E54c0b4b7b8191377d2": 13,
+                  "E8b4f78ef26e5b13303": 13
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "f99ca4159a7f2c841796f135",
+                "previous_turns": {
+                  "E54c0b4b7b8191377d2": 8,
+                  "E8b4f78ef26e5b13303": 0
+                },
+                "step": 13
+              }
+            },
+            {
+              "event": 117,
+              "native": {
+                "branches": [
+                  "E8b4f78ef26e5b13303"
+                ],
+                "current_turns": {
+                  "E8b4f78ef26e5b13303": 14
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "092fa734862bbe285c0536c3",
+                "previous_turns": {
+                  "E8b4f78ef26e5b13303": 13
+                },
+                "step": 14
+              }
+            },
+            {
+              "event": 126,
+              "native": {
+                "branches": [
+                  "E3f961b3316bc3af688",
+                  "E7dfb0318cca806a6f1"
+                ],
+                "current_turns": {
+                  "E3f961b3316bc3af688": 15,
+                  "E7dfb0318cca806a6f1": 15
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "72ae07761107862227c08d8e",
+                "previous_turns": {
+                  "E3f961b3316bc3af688": 0,
+                  "E7dfb0318cca806a6f1": 11
+                },
+                "step": 15
+              }
+            },
+            {
+              "event": 132,
+              "native": {
+                "branches": [
+                  "E3f961b3316bc3af688",
+                  "Ed894c3c38fb6c527aa"
+                ],
+                "current_turns": {
+                  "E3f961b3316bc3af688": 16,
+                  "Ed894c3c38fb6c527aa": 16
+                },
+                "kind": "shared_branch_credit",
+                "memory_id": "f89ca321559b32ed6acfec68",
+                "previous_turns": {
+                  "E3f961b3316bc3af688": 15,
+                  "Ed894c3c38fb6c527aa": 10
+                },
+                "step": 16
+              }
+            }
+          ],
+          "missing_required_facts": [],
+          "missing_sources": []
+        },
+        "spindle_rank_aware_v1": {
+          "choices": [
+            {
+              "event": 9,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.03125763125763126,
+                "kind": "candidate_selected",
+                "memory_id": "54d10b697d0c351ad777e29d",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 3,
+                  "Ed894c3c38fb6c527aa": 5
+                }
+              }
+            },
+            {
+              "event": 14,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "01a5d752243aa257494b0edb",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 1
+                }
+              }
+            },
+            {
+              "event": 22,
+              "native": {
+                "branch_weights": {
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "02fde4e9d2e767bbbc5bbbaf",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "Ed894c3c38fb6c527aa": 1
+                }
+              }
+            },
+            {
+              "event": 30,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "1ea7a8265338c3eb21b71a87",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 2
+                }
+              }
+            },
+            {
+              "event": 38,
+              "native": {
+                "branch_weights": {
+                  "E8f6a49d5aa829c7be6": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.029709507042253523,
+                "kind": "candidate_selected",
+                "memory_id": "fde4a1bb01099518fd9dcecb",
+                "parent_memory_id": "1ea7a8265338c3eb21b71a87",
+                "query": "E8f6a49d5aa829c7be6",
+                "query_ranks": {
+                  "E8f6a49d5aa829c7be6": 4,
+                  "Ed894c3c38fb6c527aa": 11
+                }
+              }
+            },
+            {
+              "event": 43,
+              "native": {
+                "branch_weights": {
+                  "E8f6a49d5aa829c7be6": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "12b5190257cde6bf52718829",
+                "parent_memory_id": "1ea7a8265338c3eb21b71a87",
+                "query": "E8f6a49d5aa829c7be6",
+                "query_ranks": {
+                  "E8f6a49d5aa829c7be6": 1
+                }
+              }
+            },
+            {
+              "event": 51,
+              "native": {
+                "branch_weights": {
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.016129032258064516,
+                "kind": "candidate_selected",
+                "memory_id": "048df0069dfdfc84e2fb01a3",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "Ed894c3c38fb6c527aa": 2
+                }
+              }
+            },
+            {
+              "event": 59,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015625,
+                "kind": "candidate_selected",
+                "memory_id": "593e88aeff607ab454a328b4",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 4
+                }
+              }
+            },
+            {
+              "event": 67,
+              "native": {
+                "branch_weights": {
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": false,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "145c5389ad258e29a50f3a5b",
+                "parent_memory_id": "",
+                "query": "Ed894c3c38fb6c527aa",
+                "query_ranks": {
+                  "Ed894c3c38fb6c527aa": 3
+                }
+              }
+            },
+            {
+              "event": 75,
+              "native": {
+                "branch_weights": {
+                  "E7dfb0318cca806a6f1": 1.0,
+                  "Ed894c3c38fb6c527aa": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.030117753623188408,
+                "kind": "candidate_selected",
+                "memory_id": "e870f79615d9d19f1c567a05",
+                "parent_memory_id": "145c5389ad258e29a50f3a5b",
+                "query": "E7dfb0318cca806a6f1",
+                "query_ranks": {
+                  "E7dfb0318cca806a6f1": 4,
+                  "Ed894c3c38fb6c527aa": 9
+                }
+              }
+            },
+            {
+              "event": 80,
+              "native": {
+                "branch_weights": {
+                  "E7dfb0318cca806a6f1": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "00f47ad2e497a8093facdbc9",
+                "parent_memory_id": "145c5389ad258e29a50f3a5b",
+                "query": "E7dfb0318cca806a6f1",
+                "query_ranks": {
+                  "E7dfb0318cca806a6f1": 1
+                }
+              }
+            },
+            {
+              "event": 88,
+              "native": {
+                "branch_weights": {
+                  "E8f6a49d5aa829c7be6": 1.0
+                },
+                "depth": 1,
+                "fairness_turn": true,
+                "fusion_score": 0.015873015873015872,
+                "kind": "candidate_selected",
+                "memory_id": "ac82e48e9bdefe4df68e15ea",
+                "parent_memory_id": "1ea7a8265338c3eb21b71a87",
+                "query": "E8f6a49d5aa829c7be6",
+                "query_ranks": {
+                  "E8f6a49d5aa829c7be6": 3
+                }
+              }
+            },
+            {
+              "event": 96,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0,
+                  "E8b4f78ef26e5b13303": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.03036576949620428,
+                "kind": "candidate_selected",
+                "memory_id": "f99ca4159a7f2c841796f135",
+                "parent_memory_id": "ac82e48e9bdefe4df68e15ea",
+                "query": "E8b4f78ef26e5b13303",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 9,
+                  "E8b4f78ef26e5b13303": 3
+                }
+              }
+            },
+            {
+              "event": 101,
+              "native": {
+                "branch_weights": {
+                  "E8b4f78ef26e5b13303": 1.0
+                },
+                "depth": 2,
+                "fairness_turn": false,
+                "fusion_score": 0.01639344262295082,
+                "kind": "candidate_selected",
+                "memory_id": "092fa734862bbe285c0536c3",
+                "parent_memory_id": "ac82e48e9bdefe4df68e15ea",
+                "query": "E8b4f78ef26e5b13303",
+                "query_ranks": {
+                  "E8b4f78ef26e5b13303": 1
+                }
+              }
+            },
+            {
+              "event": 109,
+              "native": {
+                "branch_weights": {
+                  "E3f961b3316bc3af688": 1.0,
+                  "E7dfb0318cca806a6f1": 1.0
+                },
+                "depth": 3,
+                "fairness_turn": false,
+                "fusion_score": 0.03200204813108039,
+                "kind": "candidate_selected",
+                "memory_id": "72ae07761107862227c08d8e",
+                "parent_memory_id": "092fa734862bbe285c0536c3",
+                "query": "E3f961b3316bc3af688",
+                "query_ranks": {
+                  "E3f961b3316bc3af688": 2,
+                  "E7dfb0318cca806a6f1": 3
+                }
+              }
+            },
+            {
+              "event": 114,
+              "native": {
+                "branch_weights": {
+                  "E54c0b4b7b8191377d2": 1.0
+                },
+                "depth": 0,
+                "fairness_turn": true,
+                "fusion_score": 0.015384615384615385,
+                "kind": "candidate_selected",
+                "memory_id": "928a67680f72e4d901550882",
+                "parent_memory_id": "",
+                "query": "E54c0b4b7b8191377d2",
+                "query_ranks": {
+                  "E54c0b4b7b8191377d2": 5
+                }
+              }
+            }
+          ],
+          "credits": [],
+          "missing_required_facts": [
+            "62a36b53313c09f6189a312776f1818848a64ce0c0be24034c78b25bb290bae4"
+          ],
+          "missing_sources": [
+            {
+              "mid": "f89ca321559b32ed6acfec68",
+              "already_returned": true
+            }
+          ]
+        }
+      },
+      "first_policy_divergence": {
+        "step": 16,
+        "new": {
+          "event": 129,
+          "native": {
+            "branch_weights": {
+              "E3f961b3316bc3af688": 1.0,
+              "Ed894c3c38fb6c527aa": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.030158730158730156,
+            "kind": "candidate_selected",
+            "memory_id": "f89ca321559b32ed6acfec68",
+            "parent_memory_id": "",
+            "query": "Ed894c3c38fb6c527aa",
+            "query_ranks": {
+              "E3f961b3316bc3af688": 3,
+              "Ed894c3c38fb6c527aa": 10
+            }
+          }
+        },
+        "v1": {
+          "event": 114,
+          "native": {
+            "branch_weights": {
+              "E54c0b4b7b8191377d2": 1.0
+            },
+            "depth": 0,
+            "fairness_turn": true,
+            "fusion_score": 0.015384615384615385,
+            "kind": "candidate_selected",
+            "memory_id": "928a67680f72e4d901550882",
+            "parent_memory_id": "",
+            "query": "E54c0b4b7b8191377d2",
+            "query_ranks": {
+              "E54c0b4b7b8191377d2": 5
+            }
+          }
+        }
+      }
+    }
+  ]
+}

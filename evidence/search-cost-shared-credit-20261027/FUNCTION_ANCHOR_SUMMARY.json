@@ -1,0 +1,327 @@
+[
+  {
+    "method": "optimized_boundary",
+    "K": 4,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.06514141666666667,
+      "fill": 3.7770149166666673,
+      "run": 17.83758825,
+      "score": 0.1052379166666667,
+      "add": 1.824669666666667,
+      "reach": 0.022471916666666664,
+      "weight": 0.022953916666666668
+    },
+    "mean_calls": {
+      "refresh_graph": 4.0,
+      "fill": 12.25,
+      "run": 1.0,
+      "score": 41.0,
+      "add": 9.666666666666666,
+      "reach": 8.0,
+      "weight": 49.166666666666664
+    }
+  },
+  {
+    "method": "optimized_boundary",
+    "K": 8,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.1828890833333333,
+      "fill": 6.415925166666667,
+      "run": 30.71986525000001,
+      "score": 0.20573883333333334,
+      "add": 2.8022938333333336,
+      "reach": 0.07543641666666669,
+      "weight": 0.051925
+    },
+    "mean_calls": {
+      "refresh_graph": 8.0,
+      "fill": 35.083333333333336,
+      "run": 1.0,
+      "score": 76.25,
+      "add": 16.666666666666668,
+      "reach": 16.0,
+      "weight": 92.83333333333333
+    }
+  },
+  {
+    "method": "optimized_boundary",
+    "K": 16,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.39686325000000006,
+      "fill": 11.392965583333336,
+      "run": 55.53094350000001,
+      "score": 0.3262185,
+      "add": 5.249902333333333,
+      "reach": 0.17738658333333335,
+      "weight": 0.07206941666666666
+    },
+    "mean_calls": {
+      "refresh_graph": 14.916666666666666,
+      "fill": 101.33333333333333,
+      "run": 1.0,
+      "score": 117.08333333333333,
+      "add": 27.833333333333332,
+      "reach": 29.833333333333332,
+      "weight": 145.5
+    }
+  },
+  {
+    "method": "optimized_boundary",
+    "K": 32,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.8093744999999998,
+      "fill": 11.779167583333333,
+      "run": 61.26499866666666,
+      "score": 0.310444,
+      "add": 4.658774166666667,
+      "reach": 0.24353833333333333,
+      "weight": 0.07664458333333334
+    },
+    "mean_calls": {
+      "refresh_graph": 17.75,
+      "fill": 147.0,
+      "run": 1.0,
+      "score": 127.66666666666667,
+      "add": 32.333333333333336,
+      "reach": 35.5,
+      "weight": 159.16666666666666
+    }
+  },
+  {
+    "method": "optimized_boundary",
+    "K": 64,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.5973434999999999,
+      "fill": 12.243311666666669,
+      "run": 64.14869758333333,
+      "score": 0.3313363333333334,
+      "add": 5.058484166666667,
+      "reach": 0.26743225,
+      "weight": 0.08020624999999999
+    },
+    "mean_calls": {
+      "refresh_graph": 17.75,
+      "fill": 147.0,
+      "run": 1.0,
+      "score": 127.66666666666667,
+      "add": 32.333333333333336,
+      "reach": 35.5,
+      "weight": 159.16666666666666
+    }
+  },
+  {
+    "method": "rank_aware_v1",
+    "K": 4,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.06543116666666668,
+      "fill": 3.6666848333333335,
+      "run": 14.556692083333333,
+      "score": 0.08212075000000002,
+      "weight": 0.005092083333333334,
+      "reach": 0.02286766666666667,
+      "add": 1.728279166666667
+    },
+    "mean_calls": {
+      "refresh_graph": 4.0,
+      "fill": 12.166666666666666,
+      "run": 1.0,
+      "score": 41.166666666666664,
+      "weight": 49.333333333333336,
+      "reach": 8.0,
+      "add": 9.5
+    }
+  },
+  {
+    "method": "rank_aware_v1",
+    "K": 8,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.15929808333333337,
+      "fill": 5.830752,
+      "run": 25.27525491666667,
+      "score": 0.1474146666666667,
+      "weight": 0.008820333333333335,
+      "reach": 0.06647525,
+      "add": 2.5640568333333333
+    },
+    "mean_calls": {
+      "refresh_graph": 8.0,
+      "fill": 35.083333333333336,
+      "run": 1.0,
+      "score": 76.41666666666667,
+      "weight": 93.0,
+      "reach": 16.0,
+      "add": 16.5
+    }
+  },
+  {
+    "method": "rank_aware_v1",
+    "K": 16,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.38917500000000005,
+      "fill": 9.618755833333333,
+      "run": 42.62528483333333,
+      "score": 0.23942283333333333,
+      "weight": 0.013972916666666663,
+      "reach": 0.1767726666666667,
+      "add": 3.7089844166666666
+    },
+    "mean_calls": {
+      "refresh_graph": 14.916666666666666,
+      "fill": 101.25,
+      "run": 1.0,
+      "score": 117.08333333333333,
+      "weight": 145.25,
+      "reach": 29.833333333333332,
+      "add": 27.833333333333332
+    }
+  },
+  {
+    "method": "rank_aware_v1",
+    "K": 32,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.5398655833333333,
+      "fill": 12.246924666666667,
+      "run": 53.504462,
+      "score": 0.3464536666666667,
+      "weight": 0.08429958333333333,
+      "reach": 0.23655125,
+      "add": 5.161586333333334
+    },
+    "mean_calls": {
+      "refresh_graph": 17.75,
+      "fill": 146.91666666666666,
+      "run": 1.0,
+      "score": 127.66666666666667,
+      "weight": 158.91666666666666,
+      "reach": 35.5,
+      "add": 32.333333333333336
+    }
+  },
+  {
+    "method": "rank_aware_v1",
+    "K": 64,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "refresh_graph": 0.567995,
+      "fill": 11.99816825,
+      "run": 52.53362625,
+      "score": 0.2926426666666667,
+      "weight": 0.016034,
+      "reach": 0.23811225000000003,
+      "add": 5.127446166666666
+    },
+    "mean_calls": {
+      "refresh_graph": 17.75,
+      "fill": 146.91666666666666,
+      "run": 1.0,
+      "score": 127.66666666666667,
+      "weight": 158.91666666666666,
+      "reach": 35.5,
+      "add": 32.333333333333336
+    }
+  },
+  {
+    "method": "rank_best",
+    "K": 4,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "<built-in method _heapq.heappush>": 0.003160666666666667,
+      "<built-in method _heapq.heappop>": 0.0017801666666666669,
+      "run": 9.307293916666667,
+      "take": 2.86755075,
+      "add": 1.9860018333333336
+    },
+    "mean_calls": {
+      "<built-in method _heapq.heappush>": 7.916666666666667,
+      "<built-in method _heapq.heappop>": 4.583333333333333,
+      "run": 1.0,
+      "take": 9.75,
+      "add": 9.25
+    }
+  },
+  {
+    "method": "rank_best",
+    "K": 8,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "<built-in method _heapq.heappush>": 0.005443000000000001,
+      "<built-in method _heapq.heappop>": 0.077298,
+      "run": 15.890357916666666,
+      "take": 4.8363778333333345,
+      "add": 3.2583031666666673
+    },
+    "mean_calls": {
+      "<built-in method _heapq.heappush>": 13.416666666666666,
+      "<built-in method _heapq.heappop>": 9.25,
+      "run": 1.0,
+      "take": 17.666666666666668,
+      "add": 17.25
+    }
+  },
+  {
+    "method": "rank_best",
+    "K": 16,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "<built-in method _heapq.heappush>": 0.0077638333333333335,
+      "<built-in method _heapq.heappop>": 0.007082166666666667,
+      "run": 23.791066000000004,
+      "take": 6.268517750000001,
+      "add": 4.996709333333334
+    },
+    "mean_calls": {
+      "<built-in method _heapq.heappush>": 20.0,
+      "<built-in method _heapq.heappop>": 18.25,
+      "run": 1.0,
+      "take": 31.0,
+      "add": 30.25
+    }
+  },
+  {
+    "method": "rank_best",
+    "K": 32,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "<built-in method _heapq.heappush>": 0.009147083333333332,
+      "<built-in method _heapq.heappop>": 0.009128166666666668,
+      "run": 30.183532583333335,
+      "take": 8.027564833333335,
+      "add": 5.60308175
+    },
+    "mean_calls": {
+      "<built-in method _heapq.heappush>": 22.416666666666668,
+      "<built-in method _heapq.heappop>": 22.416666666666668,
+      "run": 1.0,
+      "take": 37.416666666666664,
+      "add": 34.916666666666664
+    }
+  },
+  {
+    "method": "rank_best",
+    "K": 64,
+    "runs": 12,
+    "mean_inclusive_ms": {
+      "<built-in method _heapq.heappush>": 0.010595583333333337,
+      "<built-in method _heapq.heappop>": 0.009316833333333335,
+      "run": 27.57096591666667,
+      "take": 7.156963166666666,
+      "add": 5.698826916666667
+    },
+    "mean_calls": {
+      "<built-in method _heapq.heappush>": 22.416666666666668,
+      "<built-in method _heapq.heappop>": 22.416666666666668,
+      "run": 1.0,
+      "take": 37.416666666666664,
+      "add": 34.916666666666664
+    }
+  }
+]
