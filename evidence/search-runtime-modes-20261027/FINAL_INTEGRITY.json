@@ -1,0 +1,19 @@
+{
+  "verified_deliveries": 8304,
+  "actual_proofs": 11238,
+  "invariant_pairs": 360,
+  "phase_counts": {
+    "./profile": 1080,
+    "attempt1/profile": 1440,
+    "attempt1/timing": 5760,
+    "attempt1/warmup": 24
+  },
+  "rrf_mechanism_verified_pairs": 360,
+  "rrf_calls_saved_per_successful_open": 1,
+  "exact_full_event_mode_repetition_lossless_equivalence": true,
+  "no_duplicate_body_open": true,
+  "permissions_phase_isolation_budgets": true,
+  "pinned_signatures_hash_chains": true,
+  "data_source_binding_unchanged": true,
+  "independent_metrics_replay": true
+}

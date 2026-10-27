@@ -1,0 +1,2057 @@
+[
+  {
+    "method": "optimized_boundary",
+    "mode": "audit",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.05947294824997584,
+      "audit_recording_and_IO_exclusive": 0.002112883000099449,
+      "log_serialization_hash_exclusive": 0.0017448650829976486,
+      "fsync_persistence_exclusive": 0.0175677506666716,
+      "search_core_exclusive": 0.001382976291902575,
+      "retrieval_database_exclusive": 0.0006749715416939731,
+      "body_access_exclusive": 0.0005948335416500564,
+      "ed25519_sign_exclusive": 0.00016069529163094862,
+      "ed25519_verify_exclusive": 0.00025692925003302963
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 44.833333333333336,
+      "log_serialization_hash_exclusive": 134.5,
+      "fsync_persistence_exclusive": 44.833333333333336,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "proof_and_evaluation_self": 0.026540939083333336,
+      "other": 0.056778379583333455,
+      "strategy_other_self": 0.00037395766666666654,
+      "graph_self": 0.00011883237500000004,
+      "rrf_score_self": 4.734429166666668e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "audit",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.026898600833353232,
+      "audit_recording_and_IO_exclusive": 0.003710937874927822,
+      "log_serialization_hash_exclusive": 0.002994530833566008,
+      "fsync_persistence_exclusive": 0.030199444791643753,
+      "search_core_exclusive": 0.0026891769582183165,
+      "retrieval_database_exclusive": 0.001008538833351243,
+      "body_access_exclusive": 0.0012097793332657147,
+      "ed25519_sign_exclusive": 0.00018609645833104574,
+      "ed25519_verify_exclusive": 0.0002757196249945082
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 76.16666666666667,
+      "log_serialization_hash_exclusive": 228.5,
+      "fsync_persistence_exclusive": 76.16666666666667,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.5,
+      "body_access_exclusive": 8.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.0666694187083333,
+      "strategy_other_self": 0.0007395764166666669,
+      "graph_self": 0.00031385379166666674,
+      "proof_and_evaluation_self": 0.0007624012916666675,
+      "rrf_score_self": 9.217483333333336e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "audit",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08343226325000803,
+      "audit_recording_and_IO_exclusive": 0.00613702937472264,
+      "log_serialization_hash_exclusive": 0.005121975208140839,
+      "fsync_persistence_exclusive": 0.05230040425000008,
+      "search_core_exclusive": 0.004837812708823701,
+      "retrieval_database_exclusive": 0.0014581461667546591,
+      "body_access_exclusive": 0.0020448919165877064,
+      "ed25519_sign_exclusive": 0.00018279341667456114,
+      "ed25519_verify_exclusive": 0.00028284399995944415
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 128.5,
+      "log_serialization_hash_exclusive": 385.5,
+      "fsync_persistence_exclusive": 128.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.833333333333334,
+      "body_access_exclusive": 14.458333333333334,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.14282226662499975,
+      "proof_and_evaluation_self": 0.004735984416666662,
+      "strategy_other_self": 0.0013135123749999991,
+      "graph_self": 0.000831222875,
+      "rrf_score_self": 0.00014182654166666663
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "audit",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.1088685697083444,
+      "audit_recording_and_IO_exclusive": 0.007800689832957157,
+      "log_serialization_hash_exclusive": 0.0060625272085322495,
+      "fsync_persistence_exclusive": 0.05875511225028163,
+      "search_core_exclusive": 0.006116957624840325,
+      "retrieval_database_exclusive": 0.00175201445825716,
+      "body_access_exclusive": 0.0024166991667489888,
+      "ed25519_sign_exclusive": 0.00018340950001061174,
+      "ed25519_verify_exclusive": 0.0002670899583373891
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 149.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "fsync_persistence_exclusive": 149.95833333333334,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.17638310270833324,
+      "proof_and_evaluation_self": 0.005046854625000003,
+      "strategy_other_self": 0.0015471190000000002,
+      "graph_self": 0.0012401889583333332,
+      "rrf_score_self": 0.00015829808333333334
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "audit",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10871605091676884,
+      "audit_recording_and_IO_exclusive": 0.007027269750238929,
+      "log_serialization_hash_exclusive": 0.005908807208394744,
+      "fsync_persistence_exclusive": 0.05794824291615441,
+      "search_core_exclusive": 0.005789005291755227,
+      "retrieval_database_exclusive": 0.001691437125051228,
+      "body_access_exclusive": 0.0023407305416659105,
+      "ed25519_sign_exclusive": 0.00023488804165102314,
+      "ed25519_verify_exclusive": 0.0002584811666774082
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 149.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "fsync_persistence_exclusive": 149.95833333333334,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.1728269209583337,
+      "proof_and_evaluation_self": 0.005300371333333332,
+      "strategy_other_self": 0.001492294000000001,
+      "graph_self": 0.0011515337500000002,
+      "rrf_score_self": 0.00014938091666666668
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "batch",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.09203286145841123,
+      "audit_recording_and_IO_exclusive": 0.0015718744166501135,
+      "log_serialization_hash_exclusive": 0.001459683958188407,
+      "search_core_exclusive": 0.0011243518334443554,
+      "retrieval_database_exclusive": 0.0005356148333532929,
+      "body_access_exclusive": 0.00047036075000998306,
+      "fsync_persistence_exclusive": 0.0025681909582904914,
+      "ed25519_sign_exclusive": 0.0001428165000163517,
+      "ed25519_verify_exclusive": 0.00025899162498414324
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 46.833333333333336,
+      "log_serialization_hash_exclusive": 134.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 3.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.05340262587499997,
+      "strategy_other_self": 0.0003168818750000002,
+      "proof_and_evaluation_self": 0.04620260249999993,
+      "graph_self": 9.708941666666667e-05,
+      "rrf_score_self": 4.516416666666668e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "batch",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.024632366208275396,
+      "audit_recording_and_IO_exclusive": 0.002736110208871878,
+      "log_serialization_hash_exclusive": 0.0024478560415559514,
+      "search_core_exclusive": 0.002215454499757167,
+      "retrieval_database_exclusive": 0.0007886601249538217,
+      "body_access_exclusive": 0.000914663541588349,
+      "fsync_persistence_exclusive": 0.003927954749968876,
+      "ed25519_sign_exclusive": 0.00016195500000056504,
+      "ed25519_verify_exclusive": 0.0002624133750259716
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 78.16666666666667,
+      "log_serialization_hash_exclusive": 228.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.5,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 4.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.03583799420833334,
+      "strategy_other_self": 0.0005993647083333334,
+      "graph_self": 0.00025958112500000004,
+      "proof_and_evaluation_self": 0.0006969367916666667,
+      "rrf_score_self": 8.162716666666667e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "batch",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.07978027858330468,
+      "audit_recording_and_IO_exclusive": 0.004462171166721873,
+      "log_serialization_hash_exclusive": 0.00436216170827682,
+      "search_core_exclusive": 0.004936732875080452,
+      "retrieval_database_exclusive": 0.0011257062083037301,
+      "body_access_exclusive": 0.001622851750028076,
+      "fsync_persistence_exclusive": 0.004396872416615831,
+      "ed25519_sign_exclusive": 0.00018866333332804666,
+      "ed25519_verify_exclusive": 0.00026784816669570927
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 130.5,
+      "log_serialization_hash_exclusive": 385.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.833333333333334,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 5.583333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "proof_and_evaluation_self": 0.004813868666666667,
+      "other": 0.08831374270833324,
+      "strategy_other_self": 0.0010616787500000002,
+      "graph_self": 0.001483866083333333,
+      "rrf_score_self": 0.000127774125
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "batch",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10786132433331848,
+      "audit_recording_and_IO_exclusive": 0.004917060791787738,
+      "log_serialization_hash_exclusive": 0.0047951758747899476,
+      "search_core_exclusive": 0.004852771666842652,
+      "retrieval_database_exclusive": 0.0013086221666469555,
+      "body_access_exclusive": 0.0018071616665338297,
+      "fsync_persistence_exclusive": 0.005476120333402908,
+      "ed25519_sign_exclusive": 0.00018740441665462035,
+      "ed25519_verify_exclusive": 0.0002628214583542861
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 6.208333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.1157592913750003,
+      "proof_and_evaluation_self": 0.005382293416666667,
+      "strategy_other_self": 0.0012698165833333337,
+      "graph_self": 0.0009879872500000004,
+      "rrf_score_self": 0.00013240966666666667
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "batch",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10545049887487797,
+      "audit_recording_and_IO_exclusive": 0.004825360833668431,
+      "log_serialization_hash_exclusive": 0.004827883624775116,
+      "search_core_exclusive": 0.005086731833292409,
+      "retrieval_database_exclusive": 0.0013486847084228277,
+      "body_access_exclusive": 0.0018151728749273843,
+      "fsync_persistence_exclusive": 0.004775707583339302,
+      "ed25519_sign_exclusive": 0.0001696863333601565,
+      "ed25519_verify_exclusive": 0.00025478895834870247
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 6.208333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11335436570833303,
+      "proof_and_evaluation_self": 0.005160845875000002,
+      "strategy_other_self": 0.0013754717500000003,
+      "graph_self": 0.0010152625416666669,
+      "rrf_score_self": 0.000140846
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "memory",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.14626491320839818,
+      "audit_recording_and_IO_exclusive": 0.0008786856664452595,
+      "log_serialization_hash_exclusive": 0.0012900379584076898,
+      "search_core_exclusive": 0.001052031208378897,
+      "retrieval_database_exclusive": 0.0005021609166628119,
+      "body_access_exclusive": 0.0004327024167309901,
+      "fsync_persistence_exclusive": 0.0017319755833777133,
+      "ed25519_sign_exclusive": 0.00013242545832288974,
+      "ed25519_verify_exclusive": 0.0002584759999516943
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 46.833333333333336,
+      "log_serialization_hash_exclusive": 134.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.07479496091666664,
+      "strategy_other_self": 0.00028889920833333345,
+      "graph_self": 8.927287500000002e-05,
+      "proof_and_evaluation_self": 0.0772409262916668,
+      "rrf_score_self": 4.374187500000001e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "memory",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.02577443808335526,
+      "audit_recording_and_IO_exclusive": 0.0014820694998528932,
+      "log_serialization_hash_exclusive": 0.00229635950003626,
+      "search_core_exclusive": 0.0020760025834268467,
+      "retrieval_database_exclusive": 0.000762548833326567,
+      "body_access_exclusive": 0.0008480973333651795,
+      "fsync_persistence_exclusive": 0.0023113885832894234,
+      "ed25519_sign_exclusive": 0.0001518226250141197,
+      "ed25519_verify_exclusive": 0.0002650000833455124
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 78.16666666666667,
+      "log_serialization_hash_exclusive": 228.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.5,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.03370809174999984,
+      "strategy_other_self": 0.0005920178749999997,
+      "graph_self": 0.00024292820833333333,
+      "proof_and_evaluation_self": 0.0007259941666666667,
+      "rrf_score_self": 8.567312499999998e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "memory",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.0801135087082893,
+      "audit_recording_and_IO_exclusive": 0.0019957639167766197,
+      "log_serialization_hash_exclusive": 0.003705054250218609,
+      "search_core_exclusive": 0.003839590666473214,
+      "retrieval_database_exclusive": 0.0010014907499661756,
+      "body_access_exclusive": 0.001461886833283188,
+      "fsync_persistence_exclusive": 0.0022936375000123612,
+      "ed25519_sign_exclusive": 0.00016967462502748276,
+      "ed25519_verify_exclusive": 0.000261242416636757
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 130.5,
+      "log_serialization_hash_exclusive": 385.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.833333333333334,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08267566325000003,
+      "proof_and_evaluation_self": 0.004637523208333335,
+      "strategy_other_self": 0.0010069468333333336,
+      "graph_self": 0.000661990875,
+      "rrf_score_self": 0.00022621945833333328
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "memory",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10138601875004838,
+      "audit_recording_and_IO_exclusive": 0.0024338745000894355,
+      "log_serialization_hash_exclusive": 0.00468343158343032,
+      "search_core_exclusive": 0.004468071833438596,
+      "retrieval_database_exclusive": 0.0012739524163881317,
+      "body_access_exclusive": 0.0016935366666928076,
+      "fsync_persistence_exclusive": 0.0019344964999845615,
+      "ed25519_sign_exclusive": 0.0001649673749568592,
+      "ed25519_verify_exclusive": 0.00026536358331933724
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.10398579191666701,
+      "proof_and_evaluation_self": 0.004895241791666665,
+      "strategy_other_self": 0.0011562919166666669,
+      "graph_self": 0.0008771078749999999,
+      "rrf_score_self": 0.000127884125
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "optimized_boundary",
+    "mode": "memory",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.1044511819168387,
+      "audit_recording_and_IO_exclusive": 0.0023612736661770364,
+      "log_serialization_hash_exclusive": 0.004494121375264133,
+      "search_core_exclusive": 0.004826886166730067,
+      "retrieval_database_exclusive": 0.0012776523333570822,
+      "body_access_exclusive": 0.001707022166679432,
+      "fsync_persistence_exclusive": 0.002076911625001306,
+      "ed25519_sign_exclusive": 0.0001776139583095452,
+      "ed25519_verify_exclusive": 0.00026237745831281245
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.10544366058333347,
+      "proof_and_evaluation_self": 0.005582653791666665,
+      "graph_self": 0.0009175375416666667,
+      "strategy_other_self": 0.0014429077916666665,
+      "rrf_score_self": 0.00013796666666666672
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "audit",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.032951072708319394,
+      "audit_recording_and_IO_exclusive": 0.0019307997501698537,
+      "log_serialization_hash_exclusive": 0.0014110689999237518,
+      "fsync_persistence_exclusive": 0.015830352583246093,
+      "search_core_exclusive": 0.0011104455833693312,
+      "retrieval_database_exclusive": 0.0006531054583168346,
+      "body_access_exclusive": 0.000638679208340894,
+      "ed25519_sign_exclusive": 0.0001587823333390285,
+      "ed25519_verify_exclusive": 0.00026716741664737736
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 40.875,
+      "log_serialization_hash_exclusive": 122.625,
+      "fsync_persistence_exclusive": 40.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.043030442541666714,
+      "strategy_other_self": 0.00029858162499999996,
+      "graph_self": 6.642241666666669e-05,
+      "proof_and_evaluation_self": 0.01141041320833333,
+      "rrf_score_self": 4.3056250000000006e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "audit",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.021295789749984806,
+      "audit_recording_and_IO_exclusive": 0.0031346879582656584,
+      "log_serialization_hash_exclusive": 0.0024386870418595663,
+      "fsync_persistence_exclusive": 0.025649782874694438,
+      "search_core_exclusive": 0.002067650958641328,
+      "retrieval_database_exclusive": 0.0009277467916225154,
+      "body_access_exclusive": 0.0011034506250003535,
+      "ed25519_sign_exclusive": 0.00017087016664163457,
+      "ed25519_verify_exclusive": 0.00025745783329019406
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 68.54166666666667,
+      "log_serialization_hash_exclusive": 205.625,
+      "fsync_persistence_exclusive": 68.54166666666667,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.625,
+      "body_access_exclusive": 8.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.05507942679166666,
+      "proof_and_evaluation_self": 0.0006845209166666676,
+      "strategy_other_self": 0.000582044583333333,
+      "graph_self": 0.00011633883333333334,
+      "rrf_score_self": 6.478504166666667e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "audit",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.0689243322916866,
+      "audit_recording_and_IO_exclusive": 0.0052019949998604416,
+      "log_serialization_hash_exclusive": 0.004045715374710805,
+      "fsync_persistence_exclusive": 0.042081559916747814,
+      "search_core_exclusive": 0.0035294142917052795,
+      "retrieval_database_exclusive": 0.0013941245002134413,
+      "body_access_exclusive": 0.0019864020833987675,
+      "ed25519_sign_exclusive": 0.0001813564999793016,
+      "ed25519_verify_exclusive": 0.0002649721250141586
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 113.79166666666667,
+      "log_serialization_hash_exclusive": 341.375,
+      "fsync_persistence_exclusive": 113.79166666666667,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.916666666666666,
+      "body_access_exclusive": 14.458333333333334,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11689833779166618,
+      "proof_and_evaluation_self": 0.004364019791666667,
+      "strategy_other_self": 0.0009996878333333344,
+      "graph_self": 0.0002866940833333332,
+      "rrf_score_self": 9.938387500000002e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "audit",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10268101066666684,
+      "audit_recording_and_IO_exclusive": 0.006094219415966033,
+      "log_serialization_hash_exclusive": 0.005024770875337481,
+      "fsync_persistence_exclusive": 0.047918179333568865,
+      "search_core_exclusive": 0.004376971666952538,
+      "retrieval_database_exclusive": 0.0016289052915681168,
+      "body_access_exclusive": 0.002317673958287969,
+      "ed25519_sign_exclusive": 0.00018925320830476267,
+      "ed25519_verify_exclusive": 0.00026490066667861356
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 132.20833333333334,
+      "log_serialization_hash_exclusive": 396.625,
+      "fsync_persistence_exclusive": 132.20833333333334,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.1528546027083331,
+      "proof_and_evaluation_self": 0.0050382900416666675,
+      "strategy_other_self": 0.0012192771666666667,
+      "graph_self": 0.0005401010000000001,
+      "rrf_score_self": 0.00011111541666666666
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "audit",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.1018702921667322,
+      "audit_recording_and_IO_exclusive": 0.006169527625113839,
+      "log_serialization_hash_exclusive": 0.00474684091628319,
+      "fsync_persistence_exclusive": 0.06146987362515688,
+      "search_core_exclusive": 0.00463814166658949,
+      "retrieval_database_exclusive": 0.0016770959167142034,
+      "body_access_exclusive": 0.002325537666725571,
+      "ed25519_sign_exclusive": 0.0001800712500236538,
+      "ed25519_verify_exclusive": 0.0002709844583156003
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 132.20833333333334,
+      "log_serialization_hash_exclusive": 396.625,
+      "fsync_persistence_exclusive": 132.20833333333334,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.16795429637500045,
+      "proof_and_evaluation_self": 0.0055866491666666735,
+      "strategy_other_self": 0.001237391208333333,
+      "graph_self": 0.0005043093333333334,
+      "rrf_score_self": 0.0001160320416666667
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "batch",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.04495892395830955,
+      "audit_recording_and_IO_exclusive": 0.0014722322916232617,
+      "log_serialization_hash_exclusive": 0.001262738333281277,
+      "search_core_exclusive": 0.000992483625177935,
+      "retrieval_database_exclusive": 0.0005557221249337848,
+      "body_access_exclusive": 0.00048004233336011265,
+      "fsync_persistence_exclusive": 0.002503917833327781,
+      "ed25519_sign_exclusive": 0.00015922999999891849,
+      "ed25519_verify_exclusive": 0.000264048583346721
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 42.875,
+      "log_serialization_hash_exclusive": 122.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 3.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.033789219749999995,
+      "strategy_other_self": 0.00027250304166666654,
+      "proof_and_evaluation_self": 0.018399623583333333,
+      "graph_self": 4.8456499999999986e-05,
+      "rrf_score_self": 3.1848083333333334e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "batch",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.02119321045818386,
+      "audit_recording_and_IO_exclusive": 0.0022310605420064653,
+      "log_serialization_hash_exclusive": 0.001914836624829756,
+      "search_core_exclusive": 0.0017184074582890692,
+      "retrieval_database_exclusive": 0.0007509188332714226,
+      "body_access_exclusive": 0.0008911889583581948,
+      "fsync_persistence_exclusive": 0.0028802201667019744,
+      "ed25519_sign_exclusive": 0.00016601362501470854,
+      "ed25519_verify_exclusive": 0.0003173420833396297
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 70.54166666666667,
+      "log_serialization_hash_exclusive": 205.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.625,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 3.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.030287757625000022,
+      "proof_and_evaluation_self": 0.0006265591666666664,
+      "strategy_other_self": 0.0004786707499999999,
+      "graph_self": 0.00010790320833333333,
+      "rrf_score_self": 6.244983333333335e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "batch",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.07998574199984887,
+      "audit_recording_and_IO_exclusive": 0.003944792666222459,
+      "log_serialization_hash_exclusive": 0.003225882417259148,
+      "search_core_exclusive": 0.0029960824165774134,
+      "retrieval_database_exclusive": 0.001063270666728992,
+      "body_access_exclusive": 0.001542258208265442,
+      "fsync_persistence_exclusive": 0.0046141648333559715,
+      "ed25519_sign_exclusive": 0.00017283150005672118,
+      "ed25519_verify_exclusive": 0.00025784320835479474
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 115.79166666666667,
+      "log_serialization_hash_exclusive": 341.375,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.916666666666666,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 4.708333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08702312137500019,
+      "proof_and_evaluation_self": 0.004575200499999999,
+      "strategy_other_self": 0.0008401074583333332,
+      "graph_self": 0.000284555125,
+      "rrf_score_self": 9.4048e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "batch",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.09246196020837753,
+      "audit_recording_and_IO_exclusive": 0.004214762750279988,
+      "log_serialization_hash_exclusive": 0.004127094624948313,
+      "search_core_exclusive": 0.003785771249766867,
+      "retrieval_database_exclusive": 0.0012715157083865354,
+      "body_access_exclusive": 0.0017703827082489927,
+      "fsync_persistence_exclusive": 0.00432899108330768,
+      "ed25519_sign_exclusive": 0.00017827270837263617,
+      "ed25519_verify_exclusive": 0.00026496587499498975
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 134.20833333333334,
+      "log_serialization_hash_exclusive": 396.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 5.333333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.09882928612500019,
+      "proof_and_evaluation_self": 0.004944223833333334,
+      "strategy_other_self": 0.001049675166666668,
+      "graph_self": 0.00045069291666666677,
+      "rrf_score_self": 0.00010007150000000002
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "batch",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10040983295832955,
+      "audit_recording_and_IO_exclusive": 0.00417592883263751,
+      "log_serialization_hash_exclusive": 0.003729005375343301,
+      "search_core_exclusive": 0.0036365429168180676,
+      "retrieval_database_exclusive": 0.0012501822501841768,
+      "body_access_exclusive": 0.0021569167083536436,
+      "fsync_persistence_exclusive": 0.004268858583335107,
+      "ed25519_sign_exclusive": 0.00017726879164570164,
+      "ed25519_verify_exclusive": 0.0002733115833753648
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 134.20833333333334,
+      "log_serialization_hash_exclusive": 396.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 5.333333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.10519348983333306,
+      "proof_and_evaluation_self": 0.0055408169583333325,
+      "strategy_other_self": 0.0011356270416666668,
+      "graph_self": 0.0003787212500000001,
+      "rrf_score_self": 9.97485e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "memory",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.07531235829173966,
+      "audit_recording_and_IO_exclusive": 0.0008370210412541231,
+      "log_serialization_hash_exclusive": 0.0011390697501762286,
+      "search_core_exclusive": 0.0009543422917677921,
+      "retrieval_database_exclusive": 0.0005631616666619266,
+      "body_access_exclusive": 0.0004584854167622628,
+      "fsync_persistence_exclusive": 0.0020797784583237444,
+      "ed25519_sign_exclusive": 0.00013142391663715594,
+      "ed25519_verify_exclusive": 0.00026820495834082675
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 42.875,
+      "log_serialization_hash_exclusive": 122.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.04653527970833323,
+      "strategy_other_self": 0.00026569129166666676,
+      "proof_and_evaluation_self": 0.03476544125,
+      "graph_self": 4.073770833333333e-05,
+      "rrf_score_self": 3.4767375e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "memory",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.021789788749951338,
+      "audit_recording_and_IO_exclusive": 0.001207999583707912,
+      "log_serialization_hash_exclusive": 0.0018809455831861517,
+      "search_core_exclusive": 0.0016553824998955708,
+      "retrieval_database_exclusive": 0.0008361523333159463,
+      "body_access_exclusive": 0.000852638833293895,
+      "fsync_persistence_exclusive": 0.002355466750003643,
+      "ed25519_sign_exclusive": 0.00015919095834722916,
+      "ed25519_verify_exclusive": 0.0002621386666514051
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 70.54166666666667,
+      "log_serialization_hash_exclusive": 205.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.625,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.029166726958333295,
+      "proof_and_evaluation_self": 0.0006666221666666661,
+      "strategy_other_self": 0.0004685775416666664,
+      "graph_self": 0.000104873625,
+      "rrf_score_self": 5.7784333333333355e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "memory",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.0693101548750595,
+      "audit_recording_and_IO_exclusive": 0.0020659209169290684,
+      "log_serialization_hash_exclusive": 0.0032794286664833785,
+      "search_core_exclusive": 0.0030811567914194407,
+      "retrieval_database_exclusive": 0.0011008012499758024,
+      "body_access_exclusive": 0.0014272793334460705,
+      "fsync_persistence_exclusive": 0.002112446500016555,
+      "ed25519_sign_exclusive": 0.00018041004166965044,
+      "ed25519_verify_exclusive": 0.00025562083334307317
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 115.79166666666667,
+      "log_serialization_hash_exclusive": 341.375,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.916666666666666,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.07200472316666674,
+      "proof_and_evaluation_self": 0.004739886749999999,
+      "strategy_other_self": 0.0008246659166666668,
+      "graph_self": 0.00025920541666666665,
+      "rrf_score_self": 9.8528875e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "memory",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.09733608637510353,
+      "audit_recording_and_IO_exclusive": 0.00207379779171409,
+      "log_serialization_hash_exclusive": 0.0034359567499867203,
+      "search_core_exclusive": 0.003400329666703783,
+      "retrieval_database_exclusive": 0.0011681472916128162,
+      "body_access_exclusive": 0.0016463928748464696,
+      "fsync_persistence_exclusive": 0.002040115500013447,
+      "ed25519_sign_exclusive": 0.0001694192499712699,
+      "ed25519_verify_exclusive": 0.00028751841671237344
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 134.20833333333334,
+      "log_serialization_hash_exclusive": 396.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.09756454779166658,
+      "proof_and_evaluation_self": 0.004970725208333331,
+      "strategy_other_self": 0.0009363680833333335,
+      "graph_self": 0.0003665071666666667,
+      "rrf_score_self": 0.000100986
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_aware_v1",
+    "mode": "memory",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.09657276412489561,
+      "audit_recording_and_IO_exclusive": 0.002130680167065672,
+      "log_serialization_hash_exclusive": 0.0034372663327246755,
+      "search_core_exclusive": 0.004522822125096582,
+      "retrieval_database_exclusive": 0.0011971615417015375,
+      "body_access_exclusive": 0.0016015430418008236,
+      "fsync_persistence_exclusive": 0.0021382420833428264,
+      "ed25519_sign_exclusive": 0.000170090541701029,
+      "ed25519_verify_exclusive": 0.0002561652916881485
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 134.20833333333334,
+      "log_serialization_hash_exclusive": 396.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.0972284295416665,
+      "proof_and_evaluation_self": 0.004958673624999999,
+      "strategy_other_self": 0.0009390635833333331,
+      "graph_self": 0.00141991025,
+      "rrf_score_self": 9.446295833333335e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "audit",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.021990666125030128,
+      "audit_recording_and_IO_exclusive": 0.001295720374978752,
+      "log_serialization_hash_exclusive": 0.0009602186667242071,
+      "fsync_persistence_exclusive": 0.012252537291648954,
+      "search_core_exclusive": 0.0003370919583100355,
+      "retrieval_database_exclusive": 0.00077379841674959,
+      "body_access_exclusive": 0.0005831900832333758,
+      "ed25519_sign_exclusive": 0.000148133833315948,
+      "ed25519_verify_exclusive": 0.0002746388749793975
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 26.166666666666668,
+      "log_serialization_hash_exclusive": 78.5,
+      "fsync_persistence_exclusive": 26.166666666666668,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 5.166666666666667,
+      "body_access_exclusive": 4.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.031737475375000025,
+      "proof_and_evaluation_self": 0.0067653420416666716
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "audit",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.014414610041579104,
+      "audit_recording_and_IO_exclusive": 0.0018350112501934746,
+      "log_serialization_hash_exclusive": 0.0013032342498130827,
+      "fsync_persistence_exclusive": 0.015370215458337574,
+      "search_core_exclusive": 0.0005192690834311028,
+      "retrieval_database_exclusive": 0.0010400098333036567,
+      "body_access_exclusive": 0.0010317596666690558,
+      "ed25519_sign_exclusive": 0.00016151324999214012,
+      "ed25519_verify_exclusive": 0.00027304174998713887
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 40.5,
+      "log_serialization_hash_exclusive": 121.5,
+      "fsync_persistence_exclusive": 40.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 8.416666666666666,
+      "body_access_exclusive": 8.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.03516460041666678,
+      "proof_and_evaluation_self": 0.000442706041666667
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "audit",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.06112435670829086,
+      "audit_recording_and_IO_exclusive": 0.003186198374966883,
+      "log_serialization_hash_exclusive": 0.002033641708266032,
+      "fsync_persistence_exclusive": 0.02608726733342337,
+      "search_core_exclusive": 0.0009400935832483507,
+      "retrieval_database_exclusive": 0.0014621875417143808,
+      "body_access_exclusive": 0.0018559844583686906,
+      "ed25519_sign_exclusive": 0.00017819537502343033,
+      "ed25519_verify_exclusive": 0.001078377291681439
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 61.333333333333336,
+      "log_serialization_hash_exclusive": 184.0,
+      "fsync_persistence_exclusive": 61.333333333333336,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 12.5,
+      "body_access_exclusive": 14.458333333333334,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08878352762499993,
+      "proof_and_evaluation_self": 0.0039056682500000005
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "audit",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08932678270838323,
+      "audit_recording_and_IO_exclusive": 0.003469076583324219,
+      "log_serialization_hash_exclusive": 0.002443573083534526,
+      "fsync_persistence_exclusive": 0.028988932208174372,
+      "search_core_exclusive": 0.0011301952082571158,
+      "retrieval_database_exclusive": 0.0017157923749569666,
+      "body_access_exclusive": 0.00227345141666054,
+      "ed25519_sign_exclusive": 0.00018053708335704263,
+      "ed25519_verify_exclusive": 0.00027005970831813403
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 70.54166666666667,
+      "log_serialization_hash_exclusive": 211.625,
+      "fsync_persistence_exclusive": 70.54166666666667,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 15.041666666666666,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11684254170833368,
+      "proof_and_evaluation_self": 0.0051271775833333375
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "audit",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.0927974873751604,
+      "audit_recording_and_IO_exclusive": 0.003443155125277523,
+      "log_serialization_hash_exclusive": 0.0024376364164121847,
+      "fsync_persistence_exclusive": 0.0304189194167274,
+      "search_core_exclusive": 0.0010417201249121415,
+      "retrieval_database_exclusive": 0.001978975041566855,
+      "body_access_exclusive": 0.0022634877083855067,
+      "ed25519_sign_exclusive": 0.00026700504162135985,
+      "ed25519_verify_exclusive": 0.0002665580832683645
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 70.54166666666667,
+      "log_serialization_hash_exclusive": 211.625,
+      "fsync_persistence_exclusive": 70.54166666666667,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 15.041666666666666,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.12087761074999959,
+      "proof_and_evaluation_self": 0.005759807875000005
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "batch",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.02794288920826678,
+      "audit_recording_and_IO_exclusive": 0.0009757844583665095,
+      "log_serialization_hash_exclusive": 0.0008934108333562563,
+      "search_core_exclusive": 0.0003010117916346644,
+      "retrieval_database_exclusive": 0.0007162015834391392,
+      "body_access_exclusive": 0.0004699664165552046,
+      "fsync_persistence_exclusive": 0.001675172500010073,
+      "ed25519_sign_exclusive": 0.00013577058336030254,
+      "ed25519_verify_exclusive": 0.00025597229168283775
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 28.166666666666668,
+      "log_serialization_hash_exclusive": 78.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 5.166666666666667,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.022408794166666662,
+      "proof_and_evaluation_self": 0.010849497166666661
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "batch",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.014248777583219407,
+      "audit_recording_and_IO_exclusive": 0.0015278138330832765,
+      "log_serialization_hash_exclusive": 0.0011411800420262352,
+      "search_core_exclusive": 0.00046242870824168375,
+      "retrieval_database_exclusive": 0.0009265310833181198,
+      "body_access_exclusive": 0.000910132625051574,
+      "fsync_persistence_exclusive": 0.0026263235833425824,
+      "ed25519_sign_exclusive": 0.00020593025001858223,
+      "ed25519_verify_exclusive": 0.000265635291716156
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 42.5,
+      "log_serialization_hash_exclusive": 121.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 8.416666666666666,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 3.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.021521355416666638,
+      "proof_and_evaluation_self": 0.0004437581249999998
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "batch",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.060439076083364775,
+      "audit_recording_and_IO_exclusive": 0.0022643752500736505,
+      "log_serialization_hash_exclusive": 0.0016759301248612246,
+      "search_core_exclusive": 0.0006897629166549754,
+      "retrieval_database_exclusive": 0.0011997517500124861,
+      "body_access_exclusive": 0.0015690747084230832,
+      "fsync_persistence_exclusive": 0.002742863541641327,
+      "ed25519_sign_exclusive": 0.00017152649995940314,
+      "ed25519_verify_exclusive": 0.00026901679166257964
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 63.333333333333336,
+      "log_serialization_hash_exclusive": 184.0,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 12.5,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 3.2916666666666665,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.06167875458333347,
+      "proof_and_evaluation_self": 0.00420800108333333
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "batch",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08761684433324983,
+      "audit_recording_and_IO_exclusive": 0.0025225061247529843,
+      "log_serialization_hash_exclusive": 0.0019344890834626465,
+      "search_core_exclusive": 0.000786714500236485,
+      "retrieval_database_exclusive": 0.0013536605832579578,
+      "body_access_exclusive": 0.0016812568750594892,
+      "fsync_persistence_exclusive": 0.0032507437916441027,
+      "ed25519_sign_exclusive": 0.00016243391668050813,
+      "ed25519_verify_exclusive": 0.0002708862083125041
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 72.54166666666667,
+      "log_serialization_hash_exclusive": 211.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 15.041666666666666,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 3.5416666666666665,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08666672612500005,
+      "proof_and_evaluation_self": 0.005190153374999998
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "batch",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08775196912501808,
+      "audit_recording_and_IO_exclusive": 0.002537257000028603,
+      "log_serialization_hash_exclusive": 0.002056654500051991,
+      "search_core_exclusive": 0.0008096824582632204,
+      "retrieval_database_exclusive": 0.0014084117083352037,
+      "body_access_exclusive": 0.0017014791666269957,
+      "fsync_persistence_exclusive": 0.002962565666687548,
+      "ed25519_sign_exclusive": 0.00016586933331079004,
+      "ed25519_verify_exclusive": 0.0002594110833532189
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 72.54166666666667,
+      "log_serialization_hash_exclusive": 211.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 15.041666666666666,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 3.5416666666666665,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08721099424999988,
+      "proof_and_evaluation_self": 0.004916334499999993
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "memory",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.04243670399991591,
+      "audit_recording_and_IO_exclusive": 0.0006151047499448244,
+      "log_serialization_hash_exclusive": 0.0006854810418322662,
+      "search_core_exclusive": 0.0002435135417708049,
+      "retrieval_database_exclusive": 0.0006395076666194655,
+      "body_access_exclusive": 0.0004337514166271224,
+      "fsync_persistence_exclusive": 0.001824568041627117,
+      "ed25519_sign_exclusive": 0.00013182983334066498,
+      "ed25519_verify_exclusive": 0.00026555087496641744
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 28.166666666666668,
+      "log_serialization_hash_exclusive": 78.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 5.166666666666667,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.0289084202083333,
+      "proof_and_evaluation_self": 0.018273398166666694
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "memory",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.014637512416745343,
+      "audit_recording_and_IO_exclusive": 0.0008054135414852226,
+      "log_serialization_hash_exclusive": 0.0010683654168038477,
+      "search_core_exclusive": 0.0003984657083719867,
+      "retrieval_database_exclusive": 0.0008557329166099711,
+      "body_access_exclusive": 0.0008145833749798234,
+      "fsync_persistence_exclusive": 0.0017764151249934912,
+      "ed25519_sign_exclusive": 0.0001465438333525526,
+      "ed25519_verify_exclusive": 0.00027692549995587495
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 42.5,
+      "log_serialization_hash_exclusive": 121.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 8.416666666666666,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.01999534945833335,
+      "proof_and_evaluation_self": 0.0004431701250000002
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "memory",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.059107748500148695,
+      "audit_recording_and_IO_exclusive": 0.0011964012081951598,
+      "log_serialization_hash_exclusive": 0.0016294996250868128,
+      "search_core_exclusive": 0.0006607372502192751,
+      "retrieval_database_exclusive": 0.001109723791576774,
+      "body_access_exclusive": 0.0014114547914706084,
+      "fsync_persistence_exclusive": 0.0022636322916487948,
+      "ed25519_sign_exclusive": 0.00016782820832380216,
+      "ed25519_verify_exclusive": 0.0002827879583264803
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 63.333333333333336,
+      "log_serialization_hash_exclusive": 184.0,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 12.5,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.05907727283333336,
+      "proof_and_evaluation_self": 0.003860382958333332
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "memory",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08978892804173218,
+      "audit_recording_and_IO_exclusive": 0.0014006286666491026,
+      "log_serialization_hash_exclusive": 0.0018930324168498676,
+      "search_core_exclusive": 0.0007449250415163533,
+      "retrieval_database_exclusive": 0.0013033927082991188,
+      "body_access_exclusive": 0.0016178947499743874,
+      "fsync_persistence_exclusive": 0.0019931064999999157,
+      "ed25519_sign_exclusive": 0.0001628712500026571,
+      "ed25519_verify_exclusive": 0.0003107759999920745
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 72.54166666666667,
+      "log_serialization_hash_exclusive": 211.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 15.041666666666666,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08566855570833337,
+      "proof_and_evaluation_self": 0.005648330458333336
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "rank_best",
+    "mode": "memory",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08873891629171264,
+      "audit_recording_and_IO_exclusive": 0.001346492416843148,
+      "log_serialization_hash_exclusive": 0.001827354541717341,
+      "search_core_exclusive": 0.0007244227082499796,
+      "retrieval_database_exclusive": 0.001265151999992516,
+      "body_access_exclusive": 0.0016057457915508166,
+      "fsync_persistence_exclusive": 0.002112872416650665,
+      "ed25519_sign_exclusive": 0.00016053541663533602,
+      "ed25519_verify_exclusive": 0.00025239649996440977
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 72.54166666666667,
+      "log_serialization_hash_exclusive": 211.625,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 15.041666666666666,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.0851591482916667,
+      "proof_and_evaluation_self": 0.005262778708333331
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "audit",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.04058245783333329,
+      "audit_recording_and_IO_exclusive": 0.002161438166780272,
+      "log_serialization_hash_exclusive": 0.0017525474997247177,
+      "fsync_persistence_exclusive": 0.017909183541841383,
+      "search_core_exclusive": 0.0013966968749627995,
+      "retrieval_database_exclusive": 0.0006412295833608065,
+      "body_access_exclusive": 0.0006026912916752281,
+      "ed25519_sign_exclusive": 0.00015858995832710812,
+      "ed25519_verify_exclusive": 0.00027153491666354057
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 44.833333333333336,
+      "log_serialization_hash_exclusive": 134.5,
+      "fsync_persistence_exclusive": 44.833333333333336,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.05465088104166654,
+      "strategy_other_self": 0.0004194057500000001,
+      "graph_self": 0.00010987066666666666,
+      "proof_and_evaluation_self": 0.010147085249999998,
+      "rrf_score_self": 4.3592249999999996e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "audit",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.027268352374960614,
+      "audit_recording_and_IO_exclusive": 0.003500000749985096,
+      "log_serialization_hash_exclusive": 0.0029683310415767514,
+      "fsync_persistence_exclusive": 0.030622023166425077,
+      "search_core_exclusive": 0.002441432250075574,
+      "retrieval_database_exclusive": 0.0009460287083887428,
+      "body_access_exclusive": 0.0011216395002027941,
+      "ed25519_sign_exclusive": 0.0001772647083650251,
+      "ed25519_verify_exclusive": 0.0002705232083712872
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 76.16666666666667,
+      "log_serialization_hash_exclusive": 228.5,
+      "fsync_persistence_exclusive": 76.16666666666667,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.5,
+      "body_access_exclusive": 8.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.06687443237500001,
+      "strategy_other_self": 0.0006981392499999999,
+      "graph_self": 0.00028550658333333334,
+      "proof_and_evaluation_self": 0.0007928414583333331,
+      "rrf_score_self": 7.535720833333335e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "audit",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.0838845212500227,
+      "audit_recording_and_IO_exclusive": 0.006000798291267984,
+      "log_serialization_hash_exclusive": 0.005232988375126979,
+      "fsync_persistence_exclusive": 0.0498862294584607,
+      "search_core_exclusive": 0.004847408874951498,
+      "retrieval_database_exclusive": 0.0015598861251646667,
+      "body_access_exclusive": 0.0020263278333345625,
+      "ed25519_sign_exclusive": 0.0001911605416845911,
+      "ed25519_verify_exclusive": 0.00026854487498439994
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 128.5,
+      "log_serialization_hash_exclusive": 385.5,
+      "fsync_persistence_exclusive": 128.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.833333333333334,
+      "body_access_exclusive": 14.458333333333334,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.14107672445833366,
+      "proof_and_evaluation_self": 0.004718790125000003,
+      "strategy_other_self": 0.0013200155416666672,
+      "graph_self": 0.0008585132083333333,
+      "rrf_score_self": 0.00012482912499999998
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "audit",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.11321973341676994,
+      "audit_recording_and_IO_exclusive": 0.0073104874582080965,
+      "log_serialization_hash_exclusive": 0.00616296241697493,
+      "fsync_persistence_exclusive": 0.058538777333543145,
+      "search_core_exclusive": 0.006098932749722508,
+      "retrieval_database_exclusive": 0.0016880594999785596,
+      "body_access_exclusive": 0.0024518491665711886,
+      "ed25519_sign_exclusive": 0.00018050808330372092,
+      "ed25519_verify_exclusive": 0.00028145920830032384
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 149.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "fsync_persistence_exclusive": 149.95833333333334,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.17917853591666633,
+      "proof_and_evaluation_self": 0.005692367125000004,
+      "strategy_other_self": 0.0015286331666666665,
+      "rrf_score_self": 0.00014810508333333334,
+      "graph_self": 0.001292320458333333
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "audit",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.11226353366667279,
+      "audit_recording_and_IO_exclusive": 0.006974359958481576,
+      "log_serialization_hash_exclusive": 0.006271106374517406,
+      "fsync_persistence_exclusive": 0.058510366541923986,
+      "search_core_exclusive": 0.006237308291465145,
+      "retrieval_database_exclusive": 0.0017046707084678776,
+      "body_access_exclusive": 0.0023980310418399617,
+      "ed25519_sign_exclusive": 0.0001841197499838169,
+      "ed25519_verify_exclusive": 0.00027583704164158007
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 149.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "fsync_persistence_exclusive": 149.95833333333334,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.17835730504166705,
+      "proof_and_evaluation_self": 0.005478788666666662,
+      "strategy_other_self": 0.0015627619166666666,
+      "graph_self": 0.0012110472500000001,
+      "rrf_score_self": 0.00013544183333333336
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "batch",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.04286420754167845,
+      "audit_recording_and_IO_exclusive": 0.0015666634999244404,
+      "log_serialization_hash_exclusive": 0.001518109625019785,
+      "search_core_exclusive": 0.0013417973750999106,
+      "retrieval_database_exclusive": 0.0006349027082990233,
+      "body_access_exclusive": 0.0004832129166156089,
+      "fsync_persistence_exclusive": 0.002316528624997242,
+      "ed25519_sign_exclusive": 0.0001339601250075854,
+      "ed25519_verify_exclusive": 0.0002701451250383495
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 46.833333333333336,
+      "log_serialization_hash_exclusive": 134.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 3.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.038509707208333334,
+      "strategy_other_self": 0.00039605816666666666,
+      "graph_self": 0.0002625322916666668,
+      "proof_and_evaluation_self": 0.011832137833333338,
+      "rrf_score_self": 3.867887500000001e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "batch",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.02687526666661218,
+      "audit_recording_and_IO_exclusive": 0.0027699735834498065,
+      "log_serialization_hash_exclusive": 0.002498291041727422,
+      "search_core_exclusive": 0.0024508259166585353,
+      "retrieval_database_exclusive": 0.0007815136665196102,
+      "body_access_exclusive": 0.0009564204583322559,
+      "fsync_persistence_exclusive": 0.0032672271666645734,
+      "ed25519_sign_exclusive": 0.00017212304169333947,
+      "ed25519_verify_exclusive": 0.00027628754169957875
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 78.16666666666667,
+      "log_serialization_hash_exclusive": 228.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.5,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 4.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.037730826,
+      "strategy_other_self": 0.0005923114583333331,
+      "graph_self": 0.0002696540833333333,
+      "proof_and_evaluation_self": 0.000760654916666667,
+      "rrf_score_self": 7.228195833333334e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "batch",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08074375795830709,
+      "audit_recording_and_IO_exclusive": 0.004431936041517777,
+      "log_serialization_hash_exclusive": 0.004237850750096565,
+      "search_core_exclusive": 0.004090695291589934,
+      "retrieval_database_exclusive": 0.0011267910418268912,
+      "body_access_exclusive": 0.0017038732500130511,
+      "fsync_persistence_exclusive": 0.004796239583328088,
+      "ed25519_sign_exclusive": 0.0001870315833703747,
+      "ed25519_verify_exclusive": 0.00028462204164725335
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 130.5,
+      "log_serialization_hash_exclusive": 385.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.833333333333334,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 5.583333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08956561779166651,
+      "proof_and_evaluation_self": 0.0046284261666666646,
+      "strategy_other_self": 0.0010411883333333336,
+      "graph_self": 0.000762236291666667,
+      "rrf_score_self": 0.00010733341666666666
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "batch",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10257992633340034,
+      "audit_recording_and_IO_exclusive": 0.004867365291772785,
+      "log_serialization_hash_exclusive": 0.004846199708604597,
+      "search_core_exclusive": 0.004839424957954937,
+      "retrieval_database_exclusive": 0.0013466377084985954,
+      "body_access_exclusive": 0.0019428955831604828,
+      "fsync_persistence_exclusive": 0.005426027458317624,
+      "ed25519_sign_exclusive": 0.00017146683328898385,
+      "ed25519_verify_exclusive": 0.0002497437499944984
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 6.208333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11186294654166577,
+      "proof_and_evaluation_self": 0.004866276333333337,
+      "strategy_other_self": 0.0012333730833333336,
+      "graph_self": 0.0009630472500000003,
+      "rrf_score_self": 0.00011232795833333334
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "batch",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10966506054161111,
+      "audit_recording_and_IO_exclusive": 0.004796394041951165,
+      "log_serialization_hash_exclusive": 0.004751681208176706,
+      "search_core_exclusive": 0.004829306041614245,
+      "retrieval_database_exclusive": 0.0012998538333211702,
+      "body_access_exclusive": 0.001833283749997842,
+      "fsync_persistence_exclusive": 0.005075556541621988,
+      "ed25519_sign_exclusive": 0.00016740304169123496,
+      "ed25519_verify_exclusive": 0.0002583496250091836
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 6.208333333333333,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11665816820833334,
+      "proof_and_evaluation_self": 0.006042934375000004,
+      "strategy_other_self": 0.0012189438333333332,
+      "graph_self": 0.0009793850000000006,
+      "rrf_score_self": 0.00011558083333333332
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "memory",
+    "K": 4,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.07949827266675887,
+      "audit_recording_and_IO_exclusive": 0.0008474419999231486,
+      "log_serialization_hash_exclusive": 0.0012865884167183594,
+      "search_core_exclusive": 0.0011150334582907817,
+      "retrieval_database_exclusive": 0.0005386878334168917,
+      "body_access_exclusive": 0.0004764399999809636,
+      "fsync_persistence_exclusive": 0.0020808411666450866,
+      "ed25519_sign_exclusive": 0.0001298854583069442,
+      "ed25519_verify_exclusive": 0.00026477924995068253
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 46.833333333333336,
+      "log_serialization_hash_exclusive": 134.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 3.9166666666666665,
+      "body_access_exclusive": 4.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.058253116000000105,
+      "strategy_other_self": 0.0002986810000000001,
+      "graph_self": 9.56180416666667e-05,
+      "proof_and_evaluation_self": 0.027463650916666676,
+      "rrf_score_self": 3.578037500000002e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "memory",
+    "K": 8,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.024914617874903417,
+      "audit_recording_and_IO_exclusive": 0.0014487077080881743,
+      "log_serialization_hash_exclusive": 0.0023925583752581283,
+      "search_core_exclusive": 0.0020347819583813966,
+      "retrieval_database_exclusive": 0.0007733836249883552,
+      "body_access_exclusive": 0.0009202384582446635,
+      "fsync_persistence_exclusive": 0.0022309084583582717,
+      "ed25519_sign_exclusive": 0.00014922862502923331,
+      "ed25519_verify_exclusive": 0.00026420029172413706
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 78.16666666666667,
+      "log_serialization_hash_exclusive": 228.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 6.5,
+      "body_access_exclusive": 8.0,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.033018518291666646,
+      "strategy_other_self": 0.0005424120416666665,
+      "graph_self": 0.00023934629166666674,
+      "proof_and_evaluation_self": 0.0007126749166666669,
+      "rrf_score_self": 7.122375e-05
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "memory",
+    "K": 16,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.08322843937501527,
+      "audit_recording_and_IO_exclusive": 0.002258084791625,
+      "log_serialization_hash_exclusive": 0.004305474916852366,
+      "search_core_exclusive": 0.004185476874956369,
+      "retrieval_database_exclusive": 0.0011775630001504094,
+      "body_access_exclusive": 0.0017512025413755812,
+      "fsync_persistence_exclusive": 0.003787223625010938,
+      "ed25519_sign_exclusive": 0.0001697516666846847,
+      "ed25519_verify_exclusive": 0.0002670479583362824
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 130.5,
+      "log_serialization_hash_exclusive": 385.5,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 10.833333333333334,
+      "body_access_exclusive": 14.458333333333334,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.08864171124999999,
+      "proof_and_evaluation_self": 0.004732128750000001,
+      "strategy_other_self": 0.0010802983749999989,
+      "graph_self": 0.0008645085833333334,
+      "rrf_score_self": 0.00011549795833333331
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "memory",
+    "K": 32,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.10905287750004315,
+      "audit_recording_and_IO_exclusive": 0.0024626406669862413,
+      "log_serialization_hash_exclusive": 0.0047087413750072455,
+      "search_core_exclusive": 0.0049251449998261405,
+      "retrieval_database_exclusive": 0.0012905932915619662,
+      "body_access_exclusive": 0.0017247077915764446,
+      "fsync_persistence_exclusive": 0.0019452862083255695,
+      "ed25519_sign_exclusive": 0.00016847712502491655,
+      "ed25519_verify_exclusive": 0.0003199509999755416
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11119090262500049,
+      "proof_and_evaluation_self": 0.005362844000000002,
+      "strategy_other_self": 0.0012084712916666668,
+      "graph_self": 0.0011129849166666669,
+      "rrf_score_self": 0.00010943466666666665
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  },
+  {
+    "method": "lossless_boundary",
+    "mode": "memory",
+    "K": 64,
+    "n": 24,
+    "exclusive_mean_seconds": {
+      "public_evaluation_runner": 0.1085038730416746,
+      "audit_recording_and_IO_exclusive": 0.0024113507083901218,
+      "log_serialization_hash_exclusive": 0.004597719833337048,
+      "search_core_exclusive": 0.004554142333432765,
+      "retrieval_database_exclusive": 0.0012340936249396843,
+      "body_access_exclusive": 0.001764105874959417,
+      "fsync_persistence_exclusive": 0.0025229184166353966,
+      "ed25519_sign_exclusive": 0.00017235224996170473,
+      "ed25519_verify_exclusive": 0.00025418175003248206
+    },
+    "span_calls_mean": {
+      "audit_recording_and_IO_exclusive": 151.95833333333334,
+      "log_serialization_hash_exclusive": 449.875,
+      "search_core_exclusive": 1.0,
+      "retrieval_database_exclusive": 13.375,
+      "body_access_exclusive": 16.75,
+      "fsync_persistence_exclusive": 2.0,
+      "ed25519_sign_exclusive": 2.0,
+      "ed25519_verify_exclusive": 2.0
+    },
+    "self_function_partition_mean_seconds": {
+      "other": 0.11046130329166638,
+      "proof_and_evaluation_self": 0.005455096000000004,
+      "strategy_other_self": 0.0011442558750000007,
+      "graph_self": 0.0009573466666666666,
+      "rrf_score_self": 0.00011096745833333332
+    },
+    "warning": "Self-time partition is a separate view, not additive to spans; cumulative anchors overlap and are not summed."
+  }
+]

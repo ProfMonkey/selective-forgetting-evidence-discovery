@@ -1,0 +1,7 @@
+{
+  "rows": 5760,
+  "paired_invariants": 360,
+  "all_full_events_queries_open_order_SR_ER_proofs_receipts_stops_equal": true,
+  "all_independently_replayed": true,
+  "loss_tolerant_candidates": 0
+}

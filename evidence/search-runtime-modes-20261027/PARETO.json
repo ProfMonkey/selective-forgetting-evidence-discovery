@@ -1,0 +1,227 @@
+[
+  {
+    "mode": "audit",
+    "K": 4,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 0.18518518518518517,
+        "mean_seconds": 0.018860270322908452
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "audit",
+    "K": 8,
+    "point_estimate_frontier": [
+      {
+        "method": "optimized_boundary",
+        "SR": 0.4537037037037037,
+        "mean_seconds": 0.04748031087500474
+      },
+      {
+        "method": "rank_aware_v1",
+        "SR": 0.4351851851851852,
+        "mean_seconds": 0.04094560538540767
+      },
+      {
+        "method": "rank_best",
+        "SR": 0.3333333333333333,
+        "mean_seconds": 0.026261519833357266
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "audit",
+    "K": 16,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_aware_v1",
+        "SR": 0.9444444444444444,
+        "mean_seconds": 0.08456544615624277
+      },
+      {
+        "method": "rank_best",
+        "SR": 0.8888888888888888,
+        "mean_seconds": 0.05703046887499615
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "audit",
+    "K": 32,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 1.0,
+        "mean_seconds": 0.07075787553125441
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "audit",
+    "K": 64,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 1.0,
+        "mean_seconds": 0.07045133790624665
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "batch",
+    "K": 4,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 0.18518518518518517,
+        "mean_seconds": 0.010058610385411745
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "batch",
+    "K": 8,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_aware_v1",
+        "SR": 0.4351851851851852,
+        "mean_seconds": 0.017823514625002684
+      },
+      {
+        "method": "rank_best",
+        "SR": 0.3333333333333333,
+        "mean_seconds": 0.011575865656238212
+      },
+      {
+        "method": "lossless_boundary",
+        "SR": 0.4537037037037037,
+        "mean_seconds": 0.01938058094790307
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "batch",
+    "K": 16,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_aware_v1",
+        "SR": 0.9444444444444444,
+        "mean_seconds": 0.04228180479167776
+      },
+      {
+        "method": "rank_best",
+        "SR": 0.8888888888888888,
+        "mean_seconds": 0.03378377630208481
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "batch",
+    "K": 32,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 1.0,
+        "mean_seconds": 0.046190308093756016
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "batch",
+    "K": 64,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 1.0,
+        "mean_seconds": 0.04666698832291397
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "memory",
+    "K": 4,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 0.18518518518518517,
+        "mean_seconds": 0.012310268718752107
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "memory",
+    "K": 8,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_aware_v1",
+        "SR": 0.4351851851851852,
+        "mean_seconds": 0.01563396048959002
+      },
+      {
+        "method": "rank_best",
+        "SR": 0.3333333333333333,
+        "mean_seconds": 0.010568170604161745
+      },
+      {
+        "method": "lossless_boundary",
+        "SR": 0.4537037037037037,
+        "mean_seconds": 0.016815401833336335
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "memory",
+    "K": 16,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_aware_v1",
+        "SR": 0.9444444444444444,
+        "mean_seconds": 0.037050313760400876
+      },
+      {
+        "method": "rank_best",
+        "SR": 0.8888888888888888,
+        "mean_seconds": 0.03178851155207477
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "memory",
+    "K": 32,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 1.0,
+        "mean_seconds": 0.044350260010408725
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  },
+  {
+    "mode": "memory",
+    "K": 64,
+    "point_estimate_frontier": [
+      {
+        "method": "rank_best",
+        "SR": 1.0,
+        "mean_seconds": 0.04350959146873853
+      }
+    ],
+    "scope": "EXPOSED_DEVELOPMENT_DESCRIPTIVE_ONLY_NO_DEFAULT_SELECTION"
+  }
+]

@@ -1,0 +1,12 @@
+# Observed environment for the runtime study; no model or paid-service runtime.
+setuptools==84.1.0
+pytest==8.3.5
+networkx==3.4.2
+numpy==2.3.5
+scipy==1.17.0
+cryptography==50.0.2
+cffi==2.1.1
+pycparser==3.12
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0

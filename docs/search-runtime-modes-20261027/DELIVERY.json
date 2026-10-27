@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE",
+  "repository": "ProfMonkey/selective-forgetting-evidence-discovery",
+  "branch": "work/search-runtime-modes-20261027",
+  "base_commit": "5017d4a2743a5d9ad6aa6784bb5e742db4c28c69",
+  "source_freeze_commit": "7754544425ddb276fdf4c89ad51fce52759e183f",
+  "scope": "EXPOSED_DEVELOPMENT_COST_AND_EQUIVALENCE_ONLY",
+  "archives": [
+    {
+      "status": "VERIFIED_ARCHIVE",
+      "sha256": "77a9a7948bc8218480de7a152ba4c3407d8d32e2747814f0a9b8f3fa136cc078",
+      "files": 33248,
+      "bytes": 182750085,
+      "name": "search_runtime_modes_profiles_20261027.zip",
+      "package_seconds": 28.19209884499969,
+      "library_file_id": "libfile_0d8c9503a3488191865c20f6beacb0be",
+      "file_id": "file_00000000505c81fbaef59b83f0238d78",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_0d8c9503a3488191865c20f6beacb0be&account_id=personal"
+    },
+    {
+      "status": "VERIFIED_ARCHIVE",
+      "sha256": "0ac153b3942749e0284191ad790af4cb0cf3250422ff4ae0ad2d06945cc49551",
+      "files": 64109,
+      "bytes": 266583831,
+      "name": "search_runtime_modes_timings_20261027.zip",
+      "package_seconds": 46.885151670999676,
+      "library_file_id": "libfile_48ce815bdde88191a97cf2084a20874d",
+      "file_id": "file_00000000003c81f8807beeb707d180b8",
+      "library_url": "https://chatgpt.com/library?file_id=libfile_48ce815bdde88191a97cf2084a20874d&account_id=personal"
+    }
+  ],
+  "results": {
+    "timed_cells": 5760,
+    "warmups": 24,
+    "corrected_profile_cells": 1440,
+    "retained_initial_profile_cells": 1080,
+    "all_verified_deliveries": 8304,
+    "actual_verified_proofs": 11238,
+    "all_full_events_queries_open_sequence_metrics_proofs_equal": true
+  },
+  "tests": {
+    "full_suite_passed": 574,
+    "full_suite_seconds": 100.99,
+    "subsequent_packaging_regressions_passed": 2,
+    "lint_passed": true
+  },
+  "conclusions": {
+    "K16_audit_execute_ms": 94.314,
+    "K16_batch_execute_ms": 48.404,
+    "K16_memory_execute_ms": 43.521,
+    "K16_full_accepted_batch_reduction_percent": 38.06,
+    "K16_full_accepted_memory_reduction_percent": 42.9,
+    "rrf_total_time_improvement": "NOT_ESTABLISHED",
+    "B_class": "NOT_AUTHORIZED_NOT_IMPLEMENTED",
+    "formal_recommendation": "existing_boundary_v3_with_original_audit_durability"
+  },
+  "run_source_inventory": "evidence/search-runtime-modes-20261027/FINAL_SOURCE_INVENTORY_V2.json",
+  "dependency_reproduction_addendum": "docs/search-runtime-modes-20261027/ENVIRONMENT.md",
+  "dependency_lock": "requirements-runtime-modes-20261027.lock",
+  "reproduction": "docs/search-runtime-modes-20261027/REPRODUCE.md",
+  "failures": "docs/search-runtime-modes-20261027/FAILURES.md",
+  "report": "docs/search-runtime-modes-20261027/REPORT.md",
+  "raw_task_results": "each archive: artifacts/search-runtime-modes-20261027/analysis/TASK_RESULTS.csv",
+  "publication_constraints": {
+    "no_paid_calls": true,
+    "no_PR_or_merge": true,
+    "no_CI": true,
+    "no_original_logs_data_or_methods_overwritten": true
+  }
+}
