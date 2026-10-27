@@ -48,3 +48,15 @@ def test_rank_best_reconstruction_does_not_double_count_real_logged_queries(tmp_
     assert cost['counts']['queries']==result['retrieval_calls']==1
     assert cost['counts']['heap_pops']==1
     db.close()
+
+def test_delivery_enumerates_actual_jsonl_progress_and_fails_closed_if_missing(tmp_path):
+    import pytest
+    from scripts.search_cost_package import collect_development_entries
+    run=tmp_path/'experiment/run';run.mkdir(parents=True)
+    for name in ['ROWS.json','COMPLETE.json','EXECUTION.json','PROGRESS.jsonl']:(run/name).write_text('unit fixture')
+    for name in ['raw','rows']:(run/name).mkdir()
+    entries=collect_development_entries(run,tmp_path)
+    assert 'experiment/run/PROGRESS.jsonl' in entries
+    assert 'experiment/run/PROGRESS.json' not in entries
+    (run/'PROGRESS.jsonl').unlink()
+    with pytest.raises(ValueError,match='MISSING_DEVELOPMENT_METADATA'):collect_development_entries(run,tmp_path)

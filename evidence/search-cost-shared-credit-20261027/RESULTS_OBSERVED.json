@@ -1,0 +1,258 @@
+{
+  "status": "EXPERIMENT_COMPLETE_AND_AUDITED_RAW_DELIVERY_INTERRUPTED",
+  "source": "Transcription of actually returned tool output before environment loss; not a substitute for original rows or logs.",
+  "precision": "SR/ER usually printed to 7 decimals, means to 3 decimals. Exact K16 candidate/v1 SR and screening delta separately retained. No synthetic per-task records.",
+  "repository": "ProfMonkey/selective-forgetting-evidence-discovery",
+  "parent_commit": "3804bb7c05f110b9c13a87121fb5e13d8c2efe08",
+  "frozen_code_commit": "c951cb9e41c33b54d3dc6b2bec7bf5947ea242dc",
+  "frozen_plan_sha256": "0d9d5acb19f785cf94bdc2c986e2e1a1d12e6599271c98447127d4c9fb94fd1f",
+  "families": 240,
+  "planned_tasks": 720,
+  "executable_tasks": 719,
+  "positive_SR_applicable_tasks": 503,
+  "planned_cells": 14400,
+  "executed_and_replayed_cells": 14380,
+  "unknown_time_NA_cells": 20,
+  "experiment_seconds": 442.44962188599993,
+  "proofs_verified": 20457,
+  "final_delivery_hash_checks": 14380,
+  "final_family_archive_hash_checks": 240,
+  "family_archive_bytes": 454990820,
+  "raw_member_bytes": 2174990633,
+  "full_tests_observed": "532 passed in 77.44s",
+  "archive_fix_regression_result": "UNKNOWN_ENVIRONMENT_LOST",
+  "no_access_budget_duplicate_billing_or_invalid_submission_violations_observed": true,
+  "screen": {
+    "eligible": false,
+    "K16_candidate_SR": 0.9393543500899366,
+    "K16_v1_SR": 0.940613462084635,
+    "K16_delta": -0.0012591119946984142,
+    "K4_and_K8_max_2pp_decline_checks": "PASS",
+    "applicable_stratum_variant_all_K_max_10pp_decline_checks": "PASS",
+    "only_failed_condition": "K16_STRICT_SR_IMPROVEMENT",
+    "worst_subgroup": {
+      "stratum": "hub",
+      "variant": 1,
+      "K": 8,
+      "candidate_SR": 0.7148148148148148,
+      "v1_SR": 0.7666666666666666,
+      "delta": -0.051851851851851816,
+      "n": 45
+    },
+    "recommendation": "RETAIN_V1_DO_NOT_ADVANCE_THIS_CANDIDATE_TO_CONFIRMATION"
+  },
+  "K16_pair_counts": {
+    "improved": 2,
+    "declined": 2,
+    "equal": 499
+  },
+  "K16_family_bootstrap": {
+    "point_difference": -0.0012591119946984758,
+    "lower": -0.006509232776356064,
+    "upper": 0.002816901408450704,
+    "families": 240,
+    "repetitions": 10000,
+    "seed": 2026102703,
+    "scope": "DESCRIPTIVE_DEVELOPMENT_ONLY"
+  },
+  "changed_open_query_trajectories": 1170,
+  "paired_executable_task_budgets": 3595,
+  "rounded_method_budget_aggregates": [
+    {
+      "method": "spindle_boundary_priority_v3",
+      "K": 4,
+      "SR": 0.1695257,
+      "ER": 0.3393757,
+      "mean_queries": 3.994,
+      "mean_opens": 3.999,
+      "mean_execute_ms": 83.829
+    },
+    {
+      "method": "spindle_boundary_priority_v3",
+      "K": 8,
+      "SR": 0.4928571,
+      "ER": 0.6797682,
+      "mean_queries": 6.631,
+      "mean_opens": 7.953,
+      "mean_execute_ms": 54.041
+    },
+    {
+      "method": "spindle_boundary_priority_v3",
+      "K": 16,
+      "SR": 0.9485657,
+      "ER": 0.9776055,
+      "mean_queries": 11.033,
+      "mean_opens": 13.715,
+      "mean_execute_ms": 98.657
+    },
+    {
+      "method": "spindle_boundary_priority_v3",
+      "K": 32,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 13.186,
+      "mean_opens": 15.624,
+      "mean_execute_ms": 130.486
+    },
+    {
+      "method": "spindle_boundary_priority_v3",
+      "K": 64,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 13.186,
+      "mean_opens": 15.624,
+      "mean_execute_ms": 115.352
+    },
+    {
+      "method": "spindle_rank_aware_v1",
+      "K": 4,
+      "SR": 0.1633295,
+      "ER": 0.333529,
+      "mean_queries": 4.038,
+      "mean_opens": 3.999,
+      "mean_execute_ms": 73.619
+    },
+    {
+      "method": "spindle_rank_aware_v1",
+      "K": 8,
+      "SR": 0.4678737,
+      "ER": 0.65339,
+      "mean_queries": 6.702,
+      "mean_opens": 7.953,
+      "mean_execute_ms": 46.563
+    },
+    {
+      "method": "spindle_rank_aware_v1",
+      "K": 16,
+      "SR": 0.940613462084635,
+      "ER": 0.9756364,
+      "mean_queries": 11.036,
+      "mean_opens": 13.715,
+      "mean_execute_ms": 85.476
+    },
+    {
+      "method": "spindle_rank_aware_v1",
+      "K": 32,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 13.186,
+      "mean_opens": 15.624,
+      "mean_execute_ms": 99.305
+    },
+    {
+      "method": "spindle_rank_aware_v1",
+      "K": 64,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 13.186,
+      "mean_opens": 15.624,
+      "mean_execute_ms": 100.731
+    },
+    {
+      "method": "rank_best",
+      "K": 4,
+      "SR": 0.1160892,
+      "ER": 0.3146747,
+      "mean_queries": 5.135,
+      "mean_opens": 4,
+      "mean_execute_ms": 68.083
+    },
+    {
+      "method": "rank_best",
+      "K": 8,
+      "SR": 0.3499811,
+      "ER": 0.6409758,
+      "mean_queries": 8.416,
+      "mean_opens": 7.992,
+      "mean_execute_ms": 29.442
+    },
+    {
+      "method": "rank_best",
+      "K": 16,
+      "SR": 0.9463978,
+      "ER": 0.984186,
+      "mean_queries": 12.503,
+      "mean_opens": 13.933,
+      "mean_execute_ms": 56.865
+    },
+    {
+      "method": "rank_best",
+      "K": 32,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 14.743,
+      "mean_opens": 15.95,
+      "mean_execute_ms": 67.798
+    },
+    {
+      "method": "rank_best",
+      "K": 64,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 14.743,
+      "mean_opens": 15.95,
+      "mean_execute_ms": 67.249
+    },
+    {
+      "method": "spindle_shared_credit_v1",
+      "K": 4,
+      "SR": 0.1628325,
+      "ER": 0.3294795,
+      "mean_queries": 4.038,
+      "mean_opens": 3.999,
+      "mean_execute_ms": 77.294
+    },
+    {
+      "method": "spindle_shared_credit_v1",
+      "K": 8,
+      "SR": 0.4634005,
+      "ER": 0.6492821,
+      "mean_queries": 6.72,
+      "mean_opens": 7.953,
+      "mean_execute_ms": 50.579
+    },
+    {
+      "method": "spindle_shared_credit_v1",
+      "K": 16,
+      "SR": 0.9393543500899366,
+      "ER": 0.9748088,
+      "mean_queries": 11.039,
+      "mean_opens": 13.715,
+      "mean_execute_ms": 93.638
+    },
+    {
+      "method": "spindle_shared_credit_v1",
+      "K": 32,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 13.186,
+      "mean_opens": 15.624,
+      "mean_execute_ms": 108.54
+    },
+    {
+      "method": "spindle_shared_credit_v1",
+      "K": 64,
+      "SR": 1,
+      "ER": 1,
+      "mean_queries": 13.186,
+      "mean_opens": 15.624,
+      "mean_execute_ms": 110.867
+    }
+  ],
+  "known_unavailable_files": {
+    "workspace": "/workspace/scratch/b51595a2d348/search-cost-20261027",
+    "rows": "artifacts/search-cost-20261027/development-attempt0/ROWS.json",
+    "raw_family_zips": "artifacts/search-cost-20261027/development-attempt0/raw/*.zip",
+    "full_summary": "artifacts/search-cost-20261027/DEVELOPMENT_SUMMARY.json",
+    "subgroups": "evidence/search-cost-shared-credit-20261027/SUBGROUP_RESULTS.csv",
+    "task_csv": "artifacts/search-cost-20261027/TASK_RESULTS.csv",
+    "final_integrity": "artifacts/search-cost-20261027/FINAL_INTEGRITY.json",
+    "full_test_log": "/workspace/scratch/b51595a2d348/cost-full-tests-final.log"
+  },
+  "archive_status": "First package attempt failed before creating an archive (PROGRESS.json vs actual PROGRESS.jsonl); fix validation and upload interrupted. No new experiment evidence bundle was successfully saved to Library.",
+  "historical_source": {
+    "library_file_id": "libfile_5c1266c3c8bc81918bd3d818664f755b",
+    "sha256": "bedf03aa274666da9792cc1623dd3caa2fe7b92401a92b7b67ab71603aec7636",
+    "restored_saved_original_not_regenerated": true
+  }
+}
