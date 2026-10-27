@@ -1,0 +1,8 @@
+{
+  "original_archive_sha256": "bedf03aa274666da9792cc1623dd3caa2fe7b92401a92b7b67ab71603aec7636",
+  "verified_extracted_members": 24346,
+  "local_prior_copy_sha256": "a2c876df3213ba3f87d2a6672f686005d953c2308aae770d9f9402d573c0861c",
+  "prior_copy_status": "BAD_ZIP_NOT_USED_PRESERVED",
+  "original_input": "/workspace/scratch/b51595a2d348/cost-original-evidence/extracted",
+  "recovery": "MATERIALIZED_SAVED_ORIGINAL_NOT_REGENERATED"
+}

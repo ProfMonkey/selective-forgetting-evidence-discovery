@@ -1,0 +1,8 @@
+{
+  "accepted_commit": "3804bb7c05f110b9c13a87121fb5e13d8c2efe08",
+  "copied_verified_blobs": 909,
+  "missing_nonexecuted_historical_bundles": 2,
+  "old_archive_sha256": "a2c876df3213ba3f87d2a6672f686005d953c2308aae770d9f9402d573c0861c",
+  "raw_directory": "/workspace/scratch/b51595a2d348/runtime-optimization/artifacts/runtime-acceptance-20261026",
+  "historical_raw_is_read_only_input": true
+}

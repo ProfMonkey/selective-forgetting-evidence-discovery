@@ -1,0 +1,1824 @@
+{
+  "duplicate_retrieval": {
+    "task_id": "task-d9a81bf5ad9ed9fd03c5001272615a95",
+    "family_id": "family-06481484c5fa3e553e909153",
+    "stratum": "multiroute",
+    "variant": 2,
+    "K": 32,
+    "stop": "OBSERVED_FRONTIER_EXHAUSTED",
+    "counts": {
+      "branches": 21,
+      "queries": 22,
+      "first_pages": 21,
+      "retrieved_hits": 66,
+      "duplicate_hit_occurrences": 43,
+      "already_opened_hit_occurrences": 20,
+      "zero_novel_id_queries": 19,
+      "empty_queries": 1,
+      "only_opened_ids_queries": 13,
+      "opens": 23,
+      "new_canonical_facts": 23,
+      "new_navigation_edges": 24,
+      "new_navigation_relations": 23,
+      "zero_new_fact_opens": 0,
+      "zero_new_edge_opens": 0,
+      "pagination_pages": 1,
+      "unique_returned_ids": 23,
+      "cross_query_overlapping_ids": 23,
+      "cross_query_extra_memberships": 43,
+      "retrieved_not_opened": 0,
+      "candidate_selections": 23,
+      "graph_rebuilds": 0,
+      "graph_build_edge_ops": 0,
+      "graph_traversal_edge_ops": 0,
+      "buffer_pops": 66,
+      "heap_pushes": 32,
+      "heap_pops": 32,
+      "already_opened_buffer_skips": 34,
+      "already_opened_heap_skips": 9,
+      "post_all_positive_routes_opens": 9,
+      "post_all_positive_routes_queries": 10,
+      "post_joint_all_applicable_routes_opens": 9,
+      "post_joint_all_applicable_routes_queries": 10,
+      "post_one_positive_route_opens": 9,
+      "post_one_positive_route_queries": 10
+    },
+    "positive_applicable": true,
+    "first_all_positive_event": 53,
+    "first_any_positive_event": 53,
+    "first_joint_event": 53,
+    "duplicate_rate": 0.6515151515151515,
+    "zero_novel_pages": [
+      {
+        "seq": 9,
+        "query": "Eaa0d23d058e498e66e",
+        "returned": 9,
+        "already_opened": 1
+      },
+      {
+        "seq": 10,
+        "query": "Eb1b22ab79fd33ed5cf",
+        "returned": 12,
+        "already_opened": 1
+      },
+      {
+        "seq": 14,
+        "query": "Ed77658849a418d280b",
+        "returned": 2,
+        "already_opened": 1
+      },
+      {
+        "seq": 18,
+        "query": "Zd77658849a418d280b3c",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 22,
+        "query": "Z8021ecb14f1af0cbd2c8",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 30,
+        "query": "E8021ecb14f1af0cbd2",
+        "returned": 2,
+        "already_opened": 1
+      },
+      {
+        "seq": 38,
+        "query": "Zaa0d23d058e498e66e24",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 42,
+        "query": "Z7ce4bcd5061453f7d842",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 50,
+        "query": "E8ae7aa640fcafc09a8",
+        "returned": 2,
+        "already_opened": 1
+      },
+      {
+        "seq": 58,
+        "query": "Zfb9673a5b0299b760a0d",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 62,
+        "query": "Z858ccbf06d284b29bace",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 66,
+        "query": "Zc2180f3bc2e503da5013",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 70,
+        "query": "Zb1b22ab79fd33ed5cf2f",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 74,
+        "query": "Z379924b04ba295714508",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 78,
+        "query": "Z724f683bc58571442c85",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 82,
+        "query": "Eb59b4ac613efe34ef0",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 86,
+        "query": "Z8ae7aa640fcafc09a809",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 90,
+        "query": "Zb59b4ac613efe34ef01b",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 91,
+        "query": "Eaa0d23d058e498e66e reaches Eb1b22ab79fd33ed5cf",
+        "returned": 0,
+        "already_opened": 0
+      }
+    ],
+    "zero_fact_opens": [],
+    "score_steps": [],
+    "branches": [
+      {
+        "seq": 3,
+        "query": "Eaa0d23d058e498e66e reaches Eb1b22ab79fd33ed5cf",
+        "depth": 0
+      },
+      {
+        "seq": 7,
+        "query": "Eaa0d23d058e498e66e",
+        "depth": 1
+      },
+      {
+        "seq": 8,
+        "query": "Eb1b22ab79fd33ed5cf",
+        "depth": 1
+      },
+      {
+        "seq": 13,
+        "query": "Ed77658849a418d280b",
+        "depth": 2
+      },
+      {
+        "seq": 17,
+        "query": "Zd77658849a418d280b3c",
+        "depth": 2
+      },
+      {
+        "seq": 21,
+        "query": "Z8021ecb14f1af0cbd2c8",
+        "depth": 2
+      },
+      {
+        "seq": 25,
+        "query": "E858ccbf06d284b29ba",
+        "depth": 2
+      },
+      {
+        "seq": 29,
+        "query": "E8021ecb14f1af0cbd2",
+        "depth": 3
+      },
+      {
+        "seq": 37,
+        "query": "Zaa0d23d058e498e66e24",
+        "depth": 2
+      },
+      {
+        "seq": 41,
+        "query": "Z7ce4bcd5061453f7d842",
+        "depth": 2
+      },
+      {
+        "seq": 45,
+        "query": "E379924b04ba2957145",
+        "depth": 3
+      },
+      {
+        "seq": 49,
+        "query": "E8ae7aa640fcafc09a8",
+        "depth": 4
+      },
+      {
+        "seq": 57,
+        "query": "Zfb9673a5b0299b760a0d",
+        "depth": 2
+      },
+      {
+        "seq": 61,
+        "query": "Z858ccbf06d284b29bace",
+        "depth": 2
+      },
+      {
+        "seq": 65,
+        "query": "Zc2180f3bc2e503da5013",
+        "depth": 2
+      },
+      {
+        "seq": 69,
+        "query": "Zb1b22ab79fd33ed5cf2f",
+        "depth": 1
+      },
+      {
+        "seq": 73,
+        "query": "Z379924b04ba295714508",
+        "depth": 2
+      },
+      {
+        "seq": 77,
+        "query": "Z724f683bc58571442c85",
+        "depth": 1
+      },
+      {
+        "seq": 81,
+        "query": "Eb59b4ac613efe34ef0",
+        "depth": 2
+      },
+      {
+        "seq": 85,
+        "query": "Z8ae7aa640fcafc09a809",
+        "depth": 2
+      },
+      {
+        "seq": 89,
+        "query": "Zb59b4ac613efe34ef01b",
+        "depth": 2
+      }
+    ],
+    "exposures": [
+      {
+        "seq": 5,
+        "mid": "8ac46cf162d87945bd7204b9",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 11,
+        "mid": "09e81a2e0c84536959c8a040",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 15,
+        "mid": "03a18549c05b59acf8ca0cec",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 19,
+        "mid": "3ae49638989da9cd4a78ad35",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 23,
+        "mid": "0fd7a350b30dc9b93b2c96cc",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 27,
+        "mid": "08223fb9063ca61e8423ca8c",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 31,
+        "mid": "fb2c8a209b3a35c5c1bea3c5",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 33,
+        "mid": "53a245e93613000e7e586330",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 35,
+        "mid": "4e21f65e29507b06c8b7c8d8",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 39,
+        "mid": "2cbc66bc1fba11b3711b1a24",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 43,
+        "mid": "5a71e6b494274bd08ce4536e",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 47,
+        "mid": "220182689f2324520fca6b6b",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 51,
+        "mid": "4077ff05de23535287829cca",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 53,
+        "mid": "ed5f383123124816451de0e2",
+        "new_facts": 1,
+        "new_edges": 2
+      },
+      {
+        "seq": 55,
+        "mid": "62d3ecbfdf5fef5c12e75932",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 59,
+        "mid": "7c851cd4b4b1a73cb154db77",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 63,
+        "mid": "5170735b4c05c9def34e866f",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 67,
+        "mid": "96937e15fd83607d493f57c4",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 71,
+        "mid": "6aab5c70bad9267f5737db53",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 75,
+        "mid": "e111a9598e6351c1045e326f",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 79,
+        "mid": "6d48f3a952245a4bb0033d76",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 83,
+        "mid": "93f587184ac4139d48846c55",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 87,
+        "mid": "f7d803e7db639dae02ad09c0",
+        "new_facts": 1,
+        "new_edges": 1
+      }
+    ],
+    "report": "/workspace/scratch/b51595a2d348/cost-original-evidence/extracted/timing/timing-task-d9a81bf5ad9ed9fd03c5001272615a95-rank_best-K32-r0/report.json",
+    "log_sha256": "96bb0920404b8983cff4b2ff774981056f2ed95900e5da63a72e070dda344497",
+    "method": "rank_best",
+    "repetition": 0,
+    "execute_wall": 0.052642427000137104,
+    "acquisition_seconds": 0.03214356799981033,
+    "evaluation_after_acquisition_seconds": 0.020001330000013695,
+    "SR": 1.0,
+    "ER": 1.0
+  },
+  "repeated_candidate_scoring": {
+    "task_id": "task-24c5dfc0d6946310839b2cb4d3e59a12",
+    "family_id": "family-02470151b689e6408dc4dc85",
+    "stratum": "negative",
+    "variant": 2,
+    "K": 32,
+    "stop": "frontier_exhausted",
+    "counts": {
+      "branches": 19,
+      "queries": 19,
+      "first_pages": 19,
+      "retrieved_hits": 47,
+      "duplicate_hit_occurrences": 23,
+      "already_opened_hit_occurrences": 19,
+      "zero_novel_id_queries": 13,
+      "empty_queries": 0,
+      "only_opened_ids_queries": 12,
+      "rrf_score_calls": 256,
+      "rrf_terms": 265,
+      "available_candidates_scanned": 266,
+      "live_membership_upper_bound": 1809,
+      "fairness_selections": 6,
+      "opens": 24,
+      "new_canonical_facts": 24,
+      "new_navigation_edges": 25,
+      "new_navigation_relations": 24,
+      "zero_new_fact_opens": 0,
+      "zero_new_edge_opens": 0,
+      "parsed_relation_triples": 24,
+      "unique_returned_ids": 24,
+      "cross_query_overlapping_ids": 23,
+      "cross_query_extra_memberships": 23,
+      "retrieved_not_opened": 0,
+      "candidate_selections": 24,
+      "graph_rebuilds": 25,
+      "graph_build_edge_ops": 317,
+      "graph_traversal_edge_ops": 347,
+      "post_all_positive_routes_opens": 0,
+      "post_all_positive_routes_queries": 0,
+      "post_joint_all_applicable_routes_opens": 23,
+      "post_joint_all_applicable_routes_queries": 17,
+      "post_one_positive_route_opens": 0,
+      "post_one_positive_route_queries": 0
+    },
+    "positive_applicable": false,
+    "first_all_positive_event": null,
+    "first_any_positive_event": null,
+    "first_joint_event": 10,
+    "duplicate_rate": 0.48936170212765956,
+    "zero_novel_pages": [
+      {
+        "seq": 25,
+        "query": "Zf8b028235d9cbfe134d6",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 49,
+        "query": "Z7e71ab8c97af2c126cb5",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 93,
+        "query": "Zfe05a99a6cd66a68501e",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 101,
+        "query": "Z1e4dee2528a565df9679",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 109,
+        "query": "Z77f09b69f8a94fff78eb",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 117,
+        "query": "E9f76e5ba50eccbfe79",
+        "returned": 4,
+        "already_opened": 3
+      },
+      {
+        "seq": 130,
+        "query": "Z0f226c8b40c03d1e0f4a",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 138,
+        "query": "Z3fa58111f989948af5b8",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 146,
+        "query": "Zd19929a8c1a700d947d4",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 154,
+        "query": "Z1fc0ef1e20bfbfbb79d9",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 162,
+        "query": "Zf06cbf152c127f9b6e0e",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 170,
+        "query": "Z9f76e5ba50eccbfe791f",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 178,
+        "query": "Zb94bca94f1497ec3b2da",
+        "returned": 1,
+        "already_opened": 1
+      }
+    ],
+    "zero_fact_opens": [],
+    "score_steps": [
+      {
+        "seq": 9,
+        "selected": "3123f262bbae9dede0389d9f",
+        "eligible": 18,
+        "available": 18,
+        "score_calls": 19,
+        "terms": 22
+      },
+      {
+        "seq": 14,
+        "selected": "a39536b1cf01e321a30594c1",
+        "eligible": 17,
+        "available": 17,
+        "score_calls": 18,
+        "terms": 20
+      },
+      {
+        "seq": 19,
+        "selected": "0e8f4dace3197fda5a1afb76",
+        "eligible": 16,
+        "available": 16,
+        "score_calls": 17,
+        "terms": 17
+      },
+      {
+        "seq": 27,
+        "selected": "269f1117810e6d16fa82b273",
+        "eligible": 8,
+        "available": 15,
+        "score_calls": 9,
+        "terms": 9
+      },
+      {
+        "seq": 35,
+        "selected": "19465ecdbeb6e301414af399",
+        "eligible": 17,
+        "available": 17,
+        "score_calls": 18,
+        "terms": 18
+      },
+      {
+        "seq": 43,
+        "selected": "29ae1b3855a3d47ffa26250d",
+        "eligible": 17,
+        "available": 17,
+        "score_calls": 18,
+        "terms": 18
+      },
+      {
+        "seq": 51,
+        "selected": "45e2a3efd8030a11f62a2148",
+        "eligible": 16,
+        "available": 16,
+        "score_calls": 17,
+        "terms": 17
+      },
+      {
+        "seq": 56,
+        "selected": "53e8079b1450ca9ab62ee80b",
+        "eligible": 7,
+        "available": 15,
+        "score_calls": 8,
+        "terms": 8
+      },
+      {
+        "seq": 64,
+        "selected": "3de9b20b68824fbb4eedd3cf",
+        "eligible": 15,
+        "available": 15,
+        "score_calls": 16,
+        "terms": 16
+      },
+      {
+        "seq": 72,
+        "selected": "f18320343788baf7e382c86e",
+        "eligible": 15,
+        "available": 15,
+        "score_calls": 16,
+        "terms": 18
+      },
+      {
+        "seq": 77,
+        "selected": "687e920a5f1dfc0843cd2f38",
+        "eligible": 14,
+        "available": 14,
+        "score_calls": 15,
+        "terms": 15
+      },
+      {
+        "seq": 82,
+        "selected": "6af8d67cb623ed8f640c2ff5",
+        "eligible": 1,
+        "available": 13,
+        "score_calls": 2,
+        "terms": 2
+      },
+      {
+        "seq": 87,
+        "selected": "41c8e0650033d168a6e42ea2",
+        "eligible": 12,
+        "available": 12,
+        "score_calls": 13,
+        "terms": 13
+      },
+      {
+        "seq": 95,
+        "selected": "7a5b13bbd8c92a90181d7b0c",
+        "eligible": 11,
+        "available": 11,
+        "score_calls": 12,
+        "terms": 12
+      },
+      {
+        "seq": 103,
+        "selected": "6ead5f0710c30f7d0d0289ba",
+        "eligible": 10,
+        "available": 10,
+        "score_calls": 11,
+        "terms": 11
+      },
+      {
+        "seq": 111,
+        "selected": "8fe83bbb52ea2c64caf6be61",
+        "eligible": 5,
+        "available": 9,
+        "score_calls": 6,
+        "terms": 6
+      },
+      {
+        "seq": 119,
+        "selected": "acf6a427327867308cfade79",
+        "eligible": 8,
+        "available": 8,
+        "score_calls": 9,
+        "terms": 11
+      },
+      {
+        "seq": 124,
+        "selected": "7a836aeafa1cabdddff1ed55",
+        "eligible": 7,
+        "available": 7,
+        "score_calls": 8,
+        "terms": 8
+      },
+      {
+        "seq": 132,
+        "selected": "93a3b726d618e5fa47f9f81c",
+        "eligible": 6,
+        "available": 6,
+        "score_calls": 7,
+        "terms": 7
+      },
+      {
+        "seq": 140,
+        "selected": "c3d766fe0c46e92577ba407f",
+        "eligible": 2,
+        "available": 5,
+        "score_calls": 3,
+        "terms": 3
+      },
+      {
+        "seq": 148,
+        "selected": "9ae96a71f8f42b642d2bddf4",
+        "eligible": 4,
+        "available": 4,
+        "score_calls": 5,
+        "terms": 5
+      },
+      {
+        "seq": 156,
+        "selected": "abec917b1af5a10de07e8fbc",
+        "eligible": 3,
+        "available": 3,
+        "score_calls": 4,
+        "terms": 4
+      },
+      {
+        "seq": 164,
+        "selected": "c9c341d1052f0b587004ea4e",
+        "eligible": 2,
+        "available": 2,
+        "score_calls": 3,
+        "terms": 3
+      },
+      {
+        "seq": 172,
+        "selected": "dda8d5abbc5986a4c2c76c87",
+        "eligible": 1,
+        "available": 1,
+        "score_calls": 2,
+        "terms": 2
+      }
+    ],
+    "branches": [
+      {
+        "seq": 3,
+        "query": "E1fc0ef1e20bfbfbb79",
+        "depth": 0
+      },
+      {
+        "seq": 4,
+        "query": "E1e4dee2528a565df96",
+        "depth": 0
+      },
+      {
+        "seq": 23,
+        "query": "Zf8b028235d9cbfe134d6",
+        "depth": 1
+      },
+      {
+        "seq": 31,
+        "query": "E7e71ab8c97af2c126c",
+        "depth": 1
+      },
+      {
+        "seq": 39,
+        "query": "Efe05a99a6cd66a6850",
+        "depth": 2
+      },
+      {
+        "seq": 47,
+        "query": "Z7e71ab8c97af2c126cb5",
+        "depth": 1
+      },
+      {
+        "seq": 60,
+        "query": "E77f09b69f8a94fff78",
+        "depth": 1
+      },
+      {
+        "seq": 68,
+        "query": "Ef8b028235d9cbfe134",
+        "depth": 2
+      },
+      {
+        "seq": 91,
+        "query": "Zfe05a99a6cd66a68501e",
+        "depth": 1
+      },
+      {
+        "seq": 99,
+        "query": "Z1e4dee2528a565df9679",
+        "depth": 1
+      },
+      {
+        "seq": 107,
+        "query": "Z77f09b69f8a94fff78eb",
+        "depth": 1
+      },
+      {
+        "seq": 115,
+        "query": "E9f76e5ba50eccbfe79",
+        "depth": 1
+      },
+      {
+        "seq": 128,
+        "query": "Z0f226c8b40c03d1e0f4a",
+        "depth": 1
+      },
+      {
+        "seq": 136,
+        "query": "Z3fa58111f989948af5b8",
+        "depth": 1
+      },
+      {
+        "seq": 144,
+        "query": "Zd19929a8c1a700d947d4",
+        "depth": 1
+      },
+      {
+        "seq": 152,
+        "query": "Z1fc0ef1e20bfbfbb79d9",
+        "depth": 1
+      },
+      {
+        "seq": 160,
+        "query": "Zf06cbf152c127f9b6e0e",
+        "depth": 1
+      },
+      {
+        "seq": 168,
+        "query": "Z9f76e5ba50eccbfe791f",
+        "depth": 1
+      },
+      {
+        "seq": 176,
+        "query": "Zb94bca94f1497ec3b2da",
+        "depth": 1
+      }
+    ],
+    "exposures": [
+      {
+        "seq": 10,
+        "mid": "3123f262bbae9dede0389d9f",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 15,
+        "mid": "a39536b1cf01e321a30594c1",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 20,
+        "mid": "0e8f4dace3197fda5a1afb76",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 28,
+        "mid": "269f1117810e6d16fa82b273",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 36,
+        "mid": "19465ecdbeb6e301414af399",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 44,
+        "mid": "29ae1b3855a3d47ffa26250d",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 52,
+        "mid": "45e2a3efd8030a11f62a2148",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 57,
+        "mid": "53e8079b1450ca9ab62ee80b",
+        "new_facts": 1,
+        "new_edges": 2
+      },
+      {
+        "seq": 65,
+        "mid": "3de9b20b68824fbb4eedd3cf",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 73,
+        "mid": "f18320343788baf7e382c86e",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 78,
+        "mid": "687e920a5f1dfc0843cd2f38",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 83,
+        "mid": "6af8d67cb623ed8f640c2ff5",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 88,
+        "mid": "41c8e0650033d168a6e42ea2",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 96,
+        "mid": "7a5b13bbd8c92a90181d7b0c",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 104,
+        "mid": "6ead5f0710c30f7d0d0289ba",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 112,
+        "mid": "8fe83bbb52ea2c64caf6be61",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 120,
+        "mid": "acf6a427327867308cfade79",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 125,
+        "mid": "7a836aeafa1cabdddff1ed55",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 133,
+        "mid": "93a3b726d618e5fa47f9f81c",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 141,
+        "mid": "c3d766fe0c46e92577ba407f",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 149,
+        "mid": "9ae96a71f8f42b642d2bddf4",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 157,
+        "mid": "abec917b1af5a10de07e8fbc",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 165,
+        "mid": "c9c341d1052f0b587004ea4e",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 173,
+        "mid": "dda8d5abbc5986a4c2c76c87",
+        "new_facts": 1,
+        "new_edges": 1
+      }
+    ],
+    "report": "/workspace/scratch/b51595a2d348/cost-original-evidence/extracted/timing/timing-task-24c5dfc0d6946310839b2cb4d3e59a12-rank_aware_v1-K32-r0/report.json",
+    "log_sha256": "9854c299fc18eb43dc9cfd4479124343e456578f3ff7058968884b888b42e0c4",
+    "method": "rank_aware_v1",
+    "repetition": 0,
+    "execute_wall": 0.12913280099996882,
+    "acquisition_seconds": 0.07484941200004869,
+    "evaluation_after_acquisition_seconds": 0.053695593999918856,
+    "SR": null,
+    "ER": null
+  },
+  "post_all_route_search": {
+    "task_id": "task-190f50ad553625a40bbbf42ec2e1824d",
+    "family_id": "family-0277fb4fe3c0a3c243371bd9",
+    "stratum": "multiroute",
+    "variant": 2,
+    "K": 32,
+    "stop": "frontier_exhausted",
+    "counts": {
+      "branches": 20,
+      "queries": 20,
+      "first_pages": 20,
+      "retrieved_hits": 44,
+      "duplicate_hit_occurrences": 22,
+      "already_opened_hit_occurrences": 18,
+      "zero_novel_id_queries": 15,
+      "empty_queries": 0,
+      "only_opened_ids_queries": 14,
+      "rrf_score_calls": 198,
+      "rrf_terms": 207,
+      "available_candidates_scanned": 215,
+      "live_membership_upper_bound": 1734,
+      "fairness_selections": 5,
+      "opens": 22,
+      "new_canonical_facts": 22,
+      "new_navigation_edges": 23,
+      "new_navigation_relations": 22,
+      "zero_new_fact_opens": 0,
+      "zero_new_edge_opens": 0,
+      "parsed_relation_triples": 22,
+      "unique_returned_ids": 22,
+      "cross_query_overlapping_ids": 22,
+      "cross_query_extra_memberships": 22,
+      "retrieved_not_opened": 0,
+      "candidate_selections": 22,
+      "graph_rebuilds": 23,
+      "graph_build_edge_ops": 273,
+      "graph_traversal_edge_ops": 405,
+      "post_all_positive_routes_opens": 14,
+      "post_all_positive_routes_queries": 12,
+      "post_joint_all_applicable_routes_opens": 14,
+      "post_joint_all_applicable_routes_queries": 12,
+      "post_one_positive_route_opens": 17,
+      "post_one_positive_route_queries": 14
+    },
+    "positive_applicable": true,
+    "first_all_positive_event": 63,
+    "first_any_positive_event": 42,
+    "first_joint_event": 63,
+    "duplicate_rate": 0.5,
+    "zero_novel_pages": [
+      {
+        "seq": 15,
+        "query": "Z27a3dae0a318ac5ea9c6",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 23,
+        "query": "Zf02decf078136a8e5aff",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 39,
+        "query": "E936ae2a452651fe41d",
+        "returned": 2,
+        "already_opened": 1
+      },
+      {
+        "seq": 52,
+        "query": "Z16d8c2307fcd0961236a",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 73,
+        "query": "Ef02decf078136a8e5a",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 81,
+        "query": "Z9b05e7086a64bc8979a4",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 107,
+        "query": "Z436436485c58578c9fb2",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 115,
+        "query": "Z719c8406c9dbd880c448",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 123,
+        "query": "E16d8c2307fcd096123",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 131,
+        "query": "Zb645b32e8c5eb2642d75",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 139,
+        "query": "Z0e9161cfe4b094c444d7",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 147,
+        "query": "Z52c2d218e55f0b47607d",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 155,
+        "query": "Z12bb949da1127e4c3d1d",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 163,
+        "query": "Ze3f6bd4f448d3a79990b",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 171,
+        "query": "Z936ae2a452651fe41d88",
+        "returned": 1,
+        "already_opened": 1
+      }
+    ],
+    "zero_fact_opens": [],
+    "score_steps": [
+      {
+        "seq": 9,
+        "selected": "08026e3b5f036dcc7a41aa7f",
+        "eligible": 16,
+        "available": 16,
+        "score_calls": 17,
+        "terms": 17
+      },
+      {
+        "seq": 17,
+        "selected": "13590a8c78fa86d713228729",
+        "eligible": 15,
+        "available": 15,
+        "score_calls": 16,
+        "terms": 16
+      },
+      {
+        "seq": 25,
+        "selected": "177cf3ad45ddc8f19ffb187b",
+        "eligible": 14,
+        "available": 14,
+        "score_calls": 15,
+        "terms": 15
+      },
+      {
+        "seq": 33,
+        "selected": "24d6591176ce5e4f12139e66",
+        "eligible": 2,
+        "available": 15,
+        "score_calls": 3,
+        "terms": 3
+      },
+      {
+        "seq": 41,
+        "selected": "a13f281fdff08d0757f5cccc",
+        "eligible": 14,
+        "available": 14,
+        "score_calls": 15,
+        "terms": 17
+      },
+      {
+        "seq": 46,
+        "selected": "1ab2f7fed150f9fd94de3661",
+        "eligible": 13,
+        "available": 13,
+        "score_calls": 14,
+        "terms": 14
+      },
+      {
+        "seq": 54,
+        "selected": "5132d8778922bed25826add8",
+        "eligible": 12,
+        "available": 12,
+        "score_calls": 13,
+        "terms": 13
+      },
+      {
+        "seq": 62,
+        "selected": "d2dcf3d3b486594316bb3450",
+        "eligible": 4,
+        "available": 14,
+        "score_calls": 5,
+        "terms": 7
+      },
+      {
+        "seq": 67,
+        "selected": "49baab7783fc907cdd247267",
+        "eligible": 13,
+        "available": 13,
+        "score_calls": 14,
+        "terms": 14
+      },
+      {
+        "seq": 75,
+        "selected": "5477763e04833422abc25e9a",
+        "eligible": 12,
+        "available": 12,
+        "score_calls": 13,
+        "terms": 13
+      },
+      {
+        "seq": 83,
+        "selected": "8a1f3bfbfa1c4f350e4e3f38",
+        "eligible": 11,
+        "available": 11,
+        "score_calls": 12,
+        "terms": 12
+      },
+      {
+        "seq": 91,
+        "selected": "9a2c29609a012244504bd9f7",
+        "eligible": 3,
+        "available": 11,
+        "score_calls": 4,
+        "terms": 7
+      },
+      {
+        "seq": 96,
+        "selected": "dfc8266555987517b11b4fef",
+        "eligible": 10,
+        "available": 10,
+        "score_calls": 11,
+        "terms": 13
+      },
+      {
+        "seq": 101,
+        "selected": "5e0130d4598a9e08f2fff2d9",
+        "eligible": 9,
+        "available": 9,
+        "score_calls": 10,
+        "terms": 10
+      },
+      {
+        "seq": 109,
+        "selected": "8bb1b1a4042b089544ec15e1",
+        "eligible": 8,
+        "available": 8,
+        "score_calls": 9,
+        "terms": 9
+      },
+      {
+        "seq": 117,
+        "selected": "e1d7faa1353c612645811edc",
+        "eligible": 1,
+        "available": 7,
+        "score_calls": 2,
+        "terms": 2
+      },
+      {
+        "seq": 125,
+        "selected": "777aee049dae91cad2b3c6dd",
+        "eligible": 6,
+        "available": 6,
+        "score_calls": 7,
+        "terms": 7
+      },
+      {
+        "seq": 133,
+        "selected": "8445fc7859a20ff008a3c71c",
+        "eligible": 5,
+        "available": 5,
+        "score_calls": 6,
+        "terms": 6
+      },
+      {
+        "seq": 141,
+        "selected": "adfc83a26f5d0fe3ed084f8d",
+        "eligible": 4,
+        "available": 4,
+        "score_calls": 5,
+        "terms": 5
+      },
+      {
+        "seq": 149,
+        "selected": "fa5f2c536ad5b7c30cdfc3f5",
+        "eligible": 1,
+        "available": 3,
+        "score_calls": 2,
+        "terms": 2
+      },
+      {
+        "seq": 157,
+        "selected": "bc2d5f0eb431592a52713e4e",
+        "eligible": 2,
+        "available": 2,
+        "score_calls": 3,
+        "terms": 3
+      },
+      {
+        "seq": 165,
+        "selected": "e1044e734038a382485da8f6",
+        "eligible": 1,
+        "available": 1,
+        "score_calls": 2,
+        "terms": 2
+      }
+    ],
+    "branches": [
+      {
+        "seq": 3,
+        "query": "E27a3dae0a318ac5ea9",
+        "depth": 0
+      },
+      {
+        "seq": 4,
+        "query": "E0e9161cfe4b094c444",
+        "depth": 0
+      },
+      {
+        "seq": 13,
+        "query": "Z27a3dae0a318ac5ea9c6",
+        "depth": 1
+      },
+      {
+        "seq": 21,
+        "query": "Zf02decf078136a8e5aff",
+        "depth": 1
+      },
+      {
+        "seq": 29,
+        "query": "E52c2d218e55f0b4760",
+        "depth": 1
+      },
+      {
+        "seq": 37,
+        "query": "E936ae2a452651fe41d",
+        "depth": 2
+      },
+      {
+        "seq": 50,
+        "query": "Z16d8c2307fcd0961236a",
+        "depth": 1
+      },
+      {
+        "seq": 58,
+        "query": "Eb645b32e8c5eb2642d",
+        "depth": 1
+      },
+      {
+        "seq": 71,
+        "query": "Ef02decf078136a8e5a",
+        "depth": 2
+      },
+      {
+        "seq": 79,
+        "query": "Z9b05e7086a64bc8979a4",
+        "depth": 1
+      },
+      {
+        "seq": 87,
+        "query": "E436436485c58578c9f",
+        "depth": 2
+      },
+      {
+        "seq": 105,
+        "query": "Z436436485c58578c9fb2",
+        "depth": 1
+      },
+      {
+        "seq": 113,
+        "query": "Z719c8406c9dbd880c448",
+        "depth": 1
+      },
+      {
+        "seq": 121,
+        "query": "E16d8c2307fcd096123",
+        "depth": 3
+      },
+      {
+        "seq": 129,
+        "query": "Zb645b32e8c5eb2642d75",
+        "depth": 1
+      },
+      {
+        "seq": 137,
+        "query": "Z0e9161cfe4b094c444d7",
+        "depth": 1
+      },
+      {
+        "seq": 145,
+        "query": "Z52c2d218e55f0b47607d",
+        "depth": 1
+      },
+      {
+        "seq": 153,
+        "query": "Z12bb949da1127e4c3d1d",
+        "depth": 1
+      },
+      {
+        "seq": 161,
+        "query": "Ze3f6bd4f448d3a79990b",
+        "depth": 1
+      },
+      {
+        "seq": 169,
+        "query": "Z936ae2a452651fe41d88",
+        "depth": 1
+      }
+    ],
+    "exposures": [
+      {
+        "seq": 10,
+        "mid": "08026e3b5f036dcc7a41aa7f",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 18,
+        "mid": "13590a8c78fa86d713228729",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 26,
+        "mid": "177cf3ad45ddc8f19ffb187b",
+        "new_facts": 1,
+        "new_edges": 2
+      },
+      {
+        "seq": 34,
+        "mid": "24d6591176ce5e4f12139e66",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 42,
+        "mid": "a13f281fdff08d0757f5cccc",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 47,
+        "mid": "1ab2f7fed150f9fd94de3661",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 55,
+        "mid": "5132d8778922bed25826add8",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 63,
+        "mid": "d2dcf3d3b486594316bb3450",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 68,
+        "mid": "49baab7783fc907cdd247267",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 76,
+        "mid": "5477763e04833422abc25e9a",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 84,
+        "mid": "8a1f3bfbfa1c4f350e4e3f38",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 92,
+        "mid": "9a2c29609a012244504bd9f7",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 97,
+        "mid": "dfc8266555987517b11b4fef",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 102,
+        "mid": "5e0130d4598a9e08f2fff2d9",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 110,
+        "mid": "8bb1b1a4042b089544ec15e1",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 118,
+        "mid": "e1d7faa1353c612645811edc",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 126,
+        "mid": "777aee049dae91cad2b3c6dd",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 134,
+        "mid": "8445fc7859a20ff008a3c71c",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 142,
+        "mid": "adfc83a26f5d0fe3ed084f8d",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 150,
+        "mid": "fa5f2c536ad5b7c30cdfc3f5",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 158,
+        "mid": "bc2d5f0eb431592a52713e4e",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 166,
+        "mid": "e1044e734038a382485da8f6",
+        "new_facts": 1,
+        "new_edges": 1
+      }
+    ],
+    "report": "/workspace/scratch/b51595a2d348/cost-original-evidence/extracted/timing/timing-task-190f50ad553625a40bbbf42ec2e1824d-rank_aware_v1-K32-r0/report.json",
+    "log_sha256": "811b19ce1c178cad1ce0e95050aaa6e97ee84637c0c3caf020a52208957cefd5",
+    "method": "rank_aware_v1",
+    "repetition": 0,
+    "execute_wall": 0.0936963519998244,
+    "acquisition_seconds": 0.05878120400006992,
+    "evaluation_after_acquisition_seconds": 0.03427115799991043,
+    "SR": 1.0,
+    "ER": 1.0
+  },
+  "unproductive_fact_opens": {
+    "task_id": "task-e46e9ae155d631304aea277dd87bc79d",
+    "family_id": "family-0240a766bd0cc4ea17f3dcbe",
+    "stratum": "chain",
+    "variant": 1,
+    "K": 8,
+    "stop": "budget_reached",
+    "counts": {
+      "branches": 8,
+      "queries": 8,
+      "first_pages": 8,
+      "retrieved_hits": 20,
+      "duplicate_hit_occurrences": 7,
+      "already_opened_hit_occurrences": 6,
+      "zero_novel_id_queries": 5,
+      "empty_queries": 0,
+      "only_opened_ids_queries": 5,
+      "rrf_score_calls": 63,
+      "rrf_terms": 65,
+      "available_candidates_scanned": 62,
+      "live_membership_upper_bound": 255,
+      "fairness_selections": 2,
+      "opens": 8,
+      "new_canonical_facts": 7,
+      "new_navigation_edges": 7,
+      "new_navigation_relations": 7,
+      "zero_new_fact_opens": 1,
+      "zero_new_edge_opens": 1,
+      "parsed_relation_triples": 8,
+      "unique_returned_ids": 13,
+      "cross_query_overlapping_ids": 7,
+      "cross_query_extra_memberships": 7,
+      "retrieved_not_opened": 5,
+      "candidate_selections": 8,
+      "graph_rebuilds": 8,
+      "graph_build_edge_ops": 28,
+      "graph_traversal_edge_ops": 21,
+      "post_all_positive_routes_opens": 0,
+      "post_all_positive_routes_queries": 0,
+      "post_joint_all_applicable_routes_opens": 0,
+      "post_joint_all_applicable_routes_queries": 0,
+      "post_one_positive_route_opens": 0,
+      "post_one_positive_route_queries": 0
+    },
+    "positive_applicable": true,
+    "first_all_positive_event": null,
+    "first_any_positive_event": null,
+    "first_joint_event": null,
+    "duplicate_rate": 0.35,
+    "zero_novel_pages": [
+      {
+        "seq": 20,
+        "query": "Z45030aa33bf5f0b92e11",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 28,
+        "query": "Z64c0cf3fa4d186d1c849",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 36,
+        "query": "Zc632ff2c96f533b37e90",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 44,
+        "query": "Z5f982e954e774c845891",
+        "returned": 1,
+        "already_opened": 1
+      },
+      {
+        "seq": 52,
+        "query": "Zd307dc3ded18c6f5be90",
+        "returned": 1,
+        "already_opened": 1
+      }
+    ],
+    "zero_fact_opens": [
+      {
+        "seq": 63,
+        "mid": "b00ac8e40b8e4b0482a9cdce"
+      }
+    ],
+    "score_steps": [
+      {
+        "seq": 9,
+        "selected": "142838966e008475b2a12374",
+        "eligible": 11,
+        "available": 11,
+        "score_calls": 12,
+        "terms": 12
+      },
+      {
+        "seq": 14,
+        "selected": "21aec7c4c258b2abe7b7fb9c",
+        "eligible": 10,
+        "available": 10,
+        "score_calls": 11,
+        "terms": 11
+      },
+      {
+        "seq": 22,
+        "selected": "4a488571e509df068e9c7cc7",
+        "eligible": 9,
+        "available": 9,
+        "score_calls": 10,
+        "terms": 10
+      },
+      {
+        "seq": 30,
+        "selected": "96d747cf2ddd74278d714373",
+        "eligible": 4,
+        "available": 8,
+        "score_calls": 5,
+        "terms": 5
+      },
+      {
+        "seq": 38,
+        "selected": "87b8d0debd52ad89799b30bd",
+        "eligible": 7,
+        "available": 7,
+        "score_calls": 8,
+        "terms": 8
+      },
+      {
+        "seq": 46,
+        "selected": "ffe100077c0be9fef185efb5",
+        "eligible": 6,
+        "available": 6,
+        "score_calls": 7,
+        "terms": 7
+      },
+      {
+        "seq": 54,
+        "selected": "4b8ee66f5a5405862ce95173",
+        "eligible": 5,
+        "available": 5,
+        "score_calls": 6,
+        "terms": 6
+      },
+      {
+        "seq": 62,
+        "selected": "b00ac8e40b8e4b0482a9cdce",
+        "eligible": 3,
+        "available": 6,
+        "score_calls": 4,
+        "terms": 6
+      }
+    ],
+    "branches": [
+      {
+        "seq": 3,
+        "query": "E5f982e954e774c8458",
+        "depth": 0
+      },
+      {
+        "seq": 4,
+        "query": "E48cccb44fdf80170d0",
+        "depth": 0
+      },
+      {
+        "seq": 18,
+        "query": "Z45030aa33bf5f0b92e11",
+        "depth": 1
+      },
+      {
+        "seq": 26,
+        "query": "Z64c0cf3fa4d186d1c849",
+        "depth": 1
+      },
+      {
+        "seq": 34,
+        "query": "Zc632ff2c96f533b37e90",
+        "depth": 1
+      },
+      {
+        "seq": 42,
+        "query": "Z5f982e954e774c845891",
+        "depth": 1
+      },
+      {
+        "seq": 50,
+        "query": "Zd307dc3ded18c6f5be90",
+        "depth": 1
+      },
+      {
+        "seq": 58,
+        "query": "Ed307dc3ded18c6f5be",
+        "depth": 1
+      }
+    ],
+    "exposures": [
+      {
+        "seq": 10,
+        "mid": "142838966e008475b2a12374",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 15,
+        "mid": "21aec7c4c258b2abe7b7fb9c",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 23,
+        "mid": "4a488571e509df068e9c7cc7",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 31,
+        "mid": "96d747cf2ddd74278d714373",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 39,
+        "mid": "87b8d0debd52ad89799b30bd",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 47,
+        "mid": "ffe100077c0be9fef185efb5",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 55,
+        "mid": "4b8ee66f5a5405862ce95173",
+        "new_facts": 1,
+        "new_edges": 1
+      },
+      {
+        "seq": 63,
+        "mid": "b00ac8e40b8e4b0482a9cdce",
+        "new_facts": 0,
+        "new_edges": 0
+      }
+    ],
+    "report": "/workspace/scratch/b51595a2d348/cost-original-evidence/extracted/timing/timing-task-e46e9ae155d631304aea277dd87bc79d-rank_aware_v1-K8-r0/report.json",
+    "log_sha256": "2368021ace45ac209ba0699cc1633884db5e42fb572e9d9d4ccefe8e0dd3b528",
+    "method": "rank_aware_v1",
+    "repetition": 0,
+    "execute_wall": 0.03735465999989174,
+    "acquisition_seconds": 0.02962781799988079,
+    "evaluation_after_acquisition_seconds": 0.007034519000171713,
+    "SR": 0.0,
+    "ER": 0.14285714285714285
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "groups": [
+    {
+      "method": "optimized_boundary",
+      "K": 4,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 58.43703487502694,
+        "audit_recording_and_IO_exclusive": 1.3825457916709638,
+        "log_serialization_hash_exclusive": 1.1291516249514189,
+        "fsync_persistence_exclusive": 15.592176666681704,
+        "search_core_exclusive": 0.658631624996057,
+        "retrieval_database_exclusive": 0.559105374999073,
+        "body_access_exclusive": 0.3360112500179942,
+        "ed25519_sign_exclusive": 0.1444855833199199,
+        "ed25519_verify_exclusive": 0.2395402499928423
+      },
+      "mean_execute_ms": 78.47868304165691
+    },
+    {
+      "method": "optimized_boundary",
+      "K": 8,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 11.107332541660261,
+        "audit_recording_and_IO_exclusive": 2.2600055832479407,
+        "log_serialization_hash_exclusive": 1.930185958438339,
+        "fsync_persistence_exclusive": 25.100117749872197,
+        "search_core_exclusive": 1.2416955417033175,
+        "retrieval_database_exclusive": 0.722953833346196,
+        "body_access_exclusive": 0.6264617083691822,
+        "ed25519_sign_exclusive": 0.13204975002167885,
+        "ed25519_verify_exclusive": 0.24477875000172844
+      },
+      "mean_execute_ms": 43.36558141666084
+    },
+    {
+      "method": "optimized_boundary",
+      "K": 16,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 32.68145641669662,
+        "audit_recording_and_IO_exclusive": 4.330363666890473,
+        "log_serialization_hash_exclusive": 3.727871624955507,
+        "fsync_persistence_exclusive": 44.15719733322968,
+        "search_core_exclusive": 2.682286208388026,
+        "retrieval_database_exclusive": 1.1619247498941832,
+        "body_access_exclusive": 1.4940757916453624,
+        "ed25519_sign_exclusive": 0.15006079163034278,
+        "ed25519_verify_exclusive": 0.22698687500148176
+      },
+      "mean_execute_ms": 90.61222345833168
+    },
+    {
+      "method": "optimized_boundary",
+      "K": 32,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 45.72490254166913,
+        "audit_recording_and_IO_exclusive": 4.541298250264465,
+        "log_serialization_hash_exclusive": 4.08847108332111,
+        "fsync_persistence_exclusive": 47.72351908304984,
+        "search_core_exclusive": 2.715066041706867,
+        "retrieval_database_exclusive": 1.3233220416329534,
+        "body_access_exclusive": 1.3028740000133137,
+        "ed25519_sign_exclusive": 0.15180604167142064,
+        "ed25519_verify_exclusive": 0.23511841667793001
+      },
+      "mean_execute_ms": 107.80637750000703
+    },
+    {
+      "method": "optimized_boundary",
+      "K": 64,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 44.89119704174508,
+        "audit_recording_and_IO_exclusive": 4.536477416697456,
+        "log_serialization_hash_exclusive": 4.0741467917560685,
+        "fsync_persistence_exclusive": 49.58783262500314,
+        "search_core_exclusive": 2.707803666533929,
+        "retrieval_database_exclusive": 1.3024426250183296,
+        "body_access_exclusive": 1.3349363749597387,
+        "ed25519_sign_exclusive": 0.1480388749778664,
+        "ed25519_verify_exclusive": 0.23710029165139682
+      },
+      "mean_execute_ms": 108.81997570834301
+    },
+    {
+      "method": "rank_aware_v1",
+      "K": 4,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 75.97122733334061,
+        "audit_recording_and_IO_exclusive": 1.3271717084582708,
+        "log_serialization_hash_exclusive": 0.9815160416479785,
+        "fsync_persistence_exclusive": 13.402783208306346,
+        "search_core_exclusive": 0.5551961666014904,
+        "retrieval_database_exclusive": 0.5659204583423616,
+        "body_access_exclusive": 0.32835737497786494,
+        "ed25519_sign_exclusive": 0.13575649998642803,
+        "ed25519_verify_exclusive": 0.29328337501037066
+      },
+      "mean_execute_ms": 93.56121216667172
+    },
+    {
+      "method": "rank_aware_v1",
+      "K": 8,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 9.337007125016802,
+        "audit_recording_and_IO_exclusive": 2.3912094165628637,
+        "log_serialization_hash_exclusive": 1.6782977082764698,
+        "fsync_persistence_exclusive": 25.483492208384934,
+        "search_core_exclusive": 1.0148910833294167,
+        "retrieval_database_exclusive": 0.7602590417263855,
+        "body_access_exclusive": 0.6267674583758284,
+        "ed25519_sign_exclusive": 0.14458145833392186,
+        "ed25519_verify_exclusive": 0.24438033333259077
+      },
+      "mean_execute_ms": 41.68088583333921
+    },
+    {
+      "method": "rank_aware_v1",
+      "K": 16,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 29.94841924999984,
+        "audit_recording_and_IO_exclusive": 3.3779728335190384,
+        "log_serialization_hash_exclusive": 2.6382321248850835,
+        "fsync_persistence_exclusive": 39.669106999966175,
+        "search_core_exclusive": 1.6838198749553612,
+        "retrieval_database_exclusive": 1.1466707500365676,
+        "body_access_exclusive": 1.1314043749403406,
+        "ed25519_sign_exclusive": 0.15622766667888754,
+        "ed25519_verify_exclusive": 0.24204775000669088
+      },
+      "mean_execute_ms": 79.99390162498798
+    },
+    {
+      "method": "rank_aware_v1",
+      "K": 32,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 40.63920016670863,
+        "audit_recording_and_IO_exclusive": 3.9523508328376997,
+        "log_serialization_hash_exclusive": 2.99947950040765,
+        "fsync_persistence_exclusive": 42.22349779177156,
+        "search_core_exclusive": 2.0564105000365394,
+        "retrieval_database_exclusive": 1.3445683749940447,
+        "body_access_exclusive": 1.3381847082740705,
+        "ed25519_sign_exclusive": 0.15808966665531443,
+        "ed25519_verify_exclusive": 0.23981083332576722
+      },
+      "mean_execute_ms": 94.95159237501127
+    },
+    {
+      "method": "rank_aware_v1",
+      "K": 64,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 40.3827166249755,
+        "audit_recording_and_IO_exclusive": 4.016732125090054,
+        "log_serialization_hash_exclusive": 3.1865635415944857,
+        "fsync_persistence_exclusive": 41.91462183330922,
+        "search_core_exclusive": 2.035642958479874,
+        "retrieval_database_exclusive": 1.30915558326213,
+        "body_access_exclusive": 1.3490510832904572,
+        "ed25519_sign_exclusive": 0.15292154166009672,
+        "ed25519_verify_exclusive": 0.24798837500365303
+      },
+      "mean_execute_ms": 94.59539366666547
+    },
+    {
+      "method": "rank_best",
+      "K": 4,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 148.91948712500871,
+        "audit_recording_and_IO_exclusive": 0.9103603334352783,
+        "log_serialization_hash_exclusive": 0.5620390000207939,
+        "fsync_persistence_exclusive": 9.817312916638343,
+        "search_core_exclusive": 0.17561812492772333,
+        "retrieval_database_exclusive": 0.6536907500134248,
+        "body_access_exclusive": 0.3267373749717232,
+        "ed25519_sign_exclusive": 0.13837474999907803,
+        "ed25519_verify_exclusive": 0.28642841665297664
+      },
+      "mean_execute_ms": 161.79004879166806
+    },
+    {
+      "method": "rank_best",
+      "K": 8,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 6.175752416685516,
+        "audit_recording_and_IO_exclusive": 1.2258870415564616,
+        "log_serialization_hash_exclusive": 0.8213395001111697,
+        "fsync_persistence_exclusive": 13.978945708335763,
+        "search_core_exclusive": 0.28164070839883,
+        "retrieval_database_exclusive": 0.9657532500000343,
+        "body_access_exclusive": 0.693026666605571,
+        "ed25519_sign_exclusive": 0.12084316666024127,
+        "ed25519_verify_exclusive": 0.24470262498255124
+      },
+      "mean_execute_ms": 24.507891083336137
+    },
+    {
+      "method": "rank_best",
+      "K": 16,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 25.80664016663074,
+        "audit_recording_and_IO_exclusive": 1.9278528335130811,
+        "log_serialization_hash_exclusive": 1.2694760832564118,
+        "fsync_persistence_exclusive": 22.430301333220843,
+        "search_core_exclusive": 0.48116920829481086,
+        "retrieval_database_exclusive": 1.1969201666820102,
+        "body_access_exclusive": 1.0504354583673603,
+        "ed25519_sign_exclusive": 0.18508454167450358,
+        "ed25519_verify_exclusive": 0.2698086250347842
+      },
+      "mean_execute_ms": 54.61768841667455
+    },
+    {
+      "method": "rank_best",
+      "K": 32,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 36.97573870833537,
+        "audit_recording_and_IO_exclusive": 2.1849842499695646,
+        "log_serialization_hash_exclusive": 1.5363558333708245,
+        "fsync_persistence_exclusive": 23.860936166694085,
+        "search_core_exclusive": 0.5760050833885089,
+        "retrieval_database_exclusive": 1.3835418749674016,
+        "body_access_exclusive": 1.224759208284354,
+        "ed25519_sign_exclusive": 0.156054916648903,
+        "ed25519_verify_exclusive": 0.23991308334340525
+      },
+      "mean_execute_ms": 68.13828912500242
+    },
+    {
+      "method": "rank_best",
+      "K": 64,
+      "runs": 24,
+      "mean_ms": {
+        "public_evaluation_runner": 35.03282112498122,
+        "audit_recording_and_IO_exclusive": 2.2354887916312314,
+        "log_serialization_hash_exclusive": 1.4785117916981487,
+        "fsync_persistence_exclusive": 23.899298583231143,
+        "search_core_exclusive": 0.6047198751038726,
+        "retrieval_database_exclusive": 1.39447570833795,
+        "body_access_exclusive": 1.2547069166686242,
+        "ed25519_sign_exclusive": 0.14650383334450603,
+        "ed25519_verify_exclusive": 0.23504862501037374
+      },
+      "mean_execute_ms": 66.28157525000707
+    }
+  ],
+  "partition": "Mutually exclusive wall spans sum to measured execute; includes wrapper overhead. Public evaluator includes setup, reference evaluation, assembly, verification, metric calculation outside spans. Logging residual includes open/write/flush, event construction, lock/stat; fsync and canonicalization excluded. Crypto spans delegate original Ed25519 sign/verify."
+}

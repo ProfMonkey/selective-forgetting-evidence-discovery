@@ -1,0 +1,27 @@
+{
+  "scope": "DEVELOPMENT_ONLY_NOT_CONFIRMATION",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "factor": "first-page admission cadence for newly discovered branches",
+      "rule": "seed endpoints unchanged; admit at most one new branch every second body selection, immediate fallback if no candidates",
+      "evidence": "K16 v1: 6.42/10.92 queries return zero novel IDs; unknown future query yield cannot be certified before retrieval",
+      "decision": "NOT_IMPLEMENTED: indirect quality basis and querying more is not the dominant measured cost"
+    },
+    {
+      "id": "H2",
+      "factor": "fairness last-service credit only",
+      "rule": "after a legal shared body open, set last-service turn for all already-returned branches supporting that candidate; preserve origin opens/stale, RRF, retrieval and guards",
+      "evidence": "K16 v1 17/82 fair turns force a branch already served through shared bodies; credit correction changes 12 one-step selections",
+      "decision": "SELECTED: observed-only actionable debt-accounting mechanism, no new threshold"
+    },
+    {
+      "id": "H3",
+      "factor": "candidate score recomputation schedule only",
+      "rule": "event-driven exact RRF refresh and per-query/global priority queues; preserve exact scoring and tie order",
+      "evidence": "K16 approximately 119 RRF calls per 14.46 opens, but score anchor is under 0.2% of profiled time",
+      "decision": "NOT_IMPLEMENTED: limited measured upside; implementation efficiency rather than a new search-policy contribution"
+    }
+  ],
+  "rejected_shortcut": "An observed single proof is not all reference routes. Offline all-route completion is not an online stopping oracle."
+}

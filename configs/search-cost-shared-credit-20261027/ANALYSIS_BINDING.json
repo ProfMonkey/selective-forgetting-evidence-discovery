@@ -1,0 +1,8 @@
+{
+  "frozen_plan_sha256": "0d9d5acb19f785cf94bdc2c986e2e1a1d12e6599271c98447127d4c9fb94fd1f",
+  "source_hashes": {
+    "scripts/search_cost_analyze.py": "425d39662ac4b062a491a4fc20dac0ae04ee252e8e5cb66b305671574ff5e3ae",
+    "tests/test_search_cost_screen.py": "369e77769a3062a9071b692f79411e65210bfcc42e44e8cab68d3a8d8eb8d3dd"
+  },
+  "timing": "before first candidate result"
+}
