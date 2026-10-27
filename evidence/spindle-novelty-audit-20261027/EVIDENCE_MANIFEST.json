@@ -1,0 +1,62 @@
+[
+  {
+    "file": "AUDIT_REANALYSIS_COMPLETION.json",
+    "bytes": 322,
+    "sha256": "39c45311f9753bd0f657e1b5d4e8d5f9c97577ff941a1ae41226589cb7e1e63a"
+  },
+  {
+    "file": "CASE_SELECTION.json",
+    "bytes": 3633,
+    "sha256": "6393c37ac1b6f5fb52763979eff571141d1bc54fef97065d0cf537bd409996b9"
+  },
+  {
+    "file": "CONFIRMATION_ARCHIVE_VERIFICATION.json",
+    "bytes": 919,
+    "sha256": "000b920614933977d9ef8700266618d033868a24ca8c2bcc315eeb351649f4dc"
+  },
+  {
+    "file": "DECISION_RECHECK.json",
+    "bytes": 36437,
+    "sha256": "6a384c1102af76290355de5da6d9ba6791a846f0f5bd3585a7cd046b692b73cc"
+  },
+  {
+    "file": "DECISION_WITNESSES.json",
+    "bytes": 37009,
+    "sha256": "efd03b25ca0e9c9e9be2335ed7772c60f96e325f8c1ef2efee7914e2630b3a38"
+  },
+  {
+    "file": "EXTERNAL_CODE_BINDING.json",
+    "bytes": 1690,
+    "sha256": "38caf5b7c2ea30cfa9acf2534ab6feed51ab1a244178cf454efa9c274176f16a"
+  },
+  {
+    "file": "K8_K16_TRANSITIONS.json",
+    "bytes": 1006,
+    "sha256": "7fe8bc1d2d62029eccb3d97b669c267ffb7501c3ed27801aff8b80180b3e4ad0"
+  },
+  {
+    "file": "PAIRED_FEATURE_GROUPS.json",
+    "bytes": 144133,
+    "sha256": "05285de2cf6c91a3e8bc198b93f5a5ab6be16d7309c7927262e79a1b1b030df4"
+  },
+  {
+    "file": "PAIRED_TASKS.csv",
+    "bytes": 1748792,
+    "sha256": "92a606352fb3fb8142efcaeebc3f9465145c1bbc2dcb5702c591c1765c381ead"
+  },
+  {
+    "file": "PAPER_PDF_HASHES.json",
+    "bytes": 555,
+    "sha256": "a9fe5be155ead1c56d6e43cb390a3266e8384fa33915797f83bd3b9c31b483ad"
+  },
+  {
+    "file": "SOURCE_READ_BINDING.json",
+    "bytes": 5830,
+    "sha256": "8320a2dc7ef41efba56398ba13ac48ed11a92a94c387aaa0e60620eb90fbbe4f"
+  },
+  {
+    "file": "TRACE_WITNESSES.json",
+    "bytes": 2608044,
+    "sha256": "b3574d67d8cae364757d48edac682ee516e4221f8d90e2905ba596a9c45c3223"
+  }
+]

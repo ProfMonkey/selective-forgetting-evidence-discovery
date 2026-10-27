@@ -1,0 +1,109 @@
+[
+  {
+    "cohort": "development",
+    "task_id": "task-06664d859b95e77c11e4480ac8066430",
+    "reasons": [
+      "boundary_K8_win_v1",
+      "boundary_alias_K8_win"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "development",
+    "task_id": "task-209e77cef166d7f83a776a61a7501ee6",
+    "reasons": [
+      "boundary_K8_win_v1",
+      "boundary_alias_K8_win"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "development",
+    "task_id": "task-08770208cb6ef4c9e4f47bd9b5a6fe4f",
+    "reasons": [
+      "boundary_K16_loss_rankbest"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "development",
+    "task_id": "task-0cbcbf0dd943750d7551957a00365512",
+    "reasons": [
+      "boundary_K16_loss_rankbest"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "development",
+    "task_id": "task-0bf4a63682ac8db3e289d819b63ce998",
+    "reasons": [
+      "boundary_K8_loss_hub"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "development",
+    "task_id": "task-5cfdc2fcedf2113ec43997291fd6528e",
+    "reasons": [
+      "boundary_K8_loss_hub"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-04ec82c9ac724fd05e6b9b9787e83250",
+    "reasons": [
+      "boundary_K8_win_v1"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-0e301eaabec4e4f54ad69e7eb1637a33",
+    "reasons": [
+      "boundary_K8_win_v1",
+      "boundary_alias_K8_win"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-29178a1bb4c673c4e8b8c5d55eb52c5c",
+    "reasons": [
+      "boundary_K16_loss_rankbest"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-3aaaf2dc205c7fb908a8a43f034fe61b",
+    "reasons": [
+      "boundary_K16_loss_rankbest"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-02f6bf0bf738bd26edf6b756f44010a5",
+    "reasons": [
+      "boundary_K8_loss_hub"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-9b9872899d4750f5f8574613102b97a4",
+    "reasons": [
+      "boundary_K8_loss_hub"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "task_id": "task-3119618d2034692279dd28378da574c1",
+    "reasons": [
+      "boundary_alias_K8_win"
+    ],
+    "rule": "first two lexicographic IDs per post hoc criterion; diagnostic cases, not random or prevalence estimates"
+  }
+]

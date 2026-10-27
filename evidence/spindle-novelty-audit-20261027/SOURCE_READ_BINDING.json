@@ -1,0 +1,125 @@
+{
+  "base_commit": "78ba6a359c9c0ab5b7630ea147e9735c5f21be23",
+  "records": [
+    {
+      "path": "src/evidence_platform/methods/spindle_scheduling_v3.py",
+      "git_blob_sha": "b60698c83413c16d8d1f9816ca89bada6ba66335",
+      "expected_latest_blob": "b60698c83413c16d8d1f9816ca89bada6ba66335",
+      "matches_latest": true,
+      "sha256": "c5c37d93ca62c9429b7a200c26d0d64ab67eea31dbef2c3935551979b170f908"
+    },
+    {
+      "path": "src/evidence_platform/methods/spindle_rank_aware.py",
+      "git_blob_sha": "ba48c899eb7447539c9f71267c7f1e0d34bb7114",
+      "expected_latest_blob": "ba48c899eb7447539c9f71267c7f1e0d34bb7114",
+      "matches_latest": true,
+      "sha256": "601c9148d7740817880ba61bcda82c975dc54353a65ed5e4a2555901f48afb47"
+    },
+    {
+      "path": "src/evidence_platform/methods/spindle.py",
+      "git_blob_sha": "5458521b0ef7498db28943d050faf875bdbc8cfd",
+      "expected_latest_blob": "5458521b0ef7498db28943d050faf875bdbc8cfd",
+      "matches_latest": true,
+      "sha256": "f51e17d513a8f900059947f563659c255acfe4177fc3e790734df6e9fed5a90c"
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/access.py",
+      "git_blob_sha": "f2a6ebc1cbe2c96419c197ae41a6ead0d2614171",
+      "expected_latest_blob": "f2a6ebc1cbe2c96419c197ae41a6ead0d2614171",
+      "matches_latest": true,
+      "sha256": "7a898e3d5683690fb0961c552b2334b925133ce9b5edffb6ee26e861fdbaf130"
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/baselines.py",
+      "git_blob_sha": "db92315b9f62f300dc2faf06c7c0c11aa3d72662",
+      "expected_latest_blob": "db92315b9f62f300dc2faf06c7c0c11aa3d72662",
+      "matches_latest": true,
+      "sha256": "f98dabb1538326dc5f79466635701dfe7fbd790ad5e65dcc9d46c244099dfa0c"
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/legacy_bridge.py",
+      "git_blob_sha": "c00440a5665b258c5048ac55d959826098f74ab4",
+      "expected_latest_blob": "c00440a5665b258c5048ac55d959826098f74ab4",
+      "matches_latest": true,
+      "sha256": "d3820d938c09fd4047c9645e47eb94e6e8ce3916a221c6daceacd4b304f845ca"
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/evaluation.py",
+      "git_blob_sha": "1cee298bc9565e9a92f6b65c06f4bf604343442e",
+      "expected_latest_blob": "1cee298bc9565e9a92f6b65c06f4bf604343442e",
+      "matches_latest": true,
+      "sha256": "854901838ab0d5f2074ed4da884f7b17d1160f2c0846b7d5a123ab4ebbfdb5d4"
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/provenance_metrics.py",
+      "git_blob_sha": "0f1f996a06feae16281016d6c94252deeac7797c",
+      "expected_latest_blob": "0f1f996a06feae16281016d6c94252deeac7797c",
+      "matches_latest": true,
+      "sha256": "ec65c419760fbfcfbb6ca4dcbe3153c75b67b4f82c19df52c9dc64c9e8af7f73"
+    },
+    {
+      "path": "src/evidence_platform/protocol_r3/witness.py",
+      "git_blob_sha": "9901bac6bf3f2ffdf83f69713cb75c05f458bdf2",
+      "expected_latest_blob": "3f1b738a03945308727d5a94e566dadb3f4f8f00",
+      "matches_latest": false,
+      "sha256": "6a1c297ceb8ff5ce2670f5d9db8194d1c374e42798b470703053b8773a751f64"
+    },
+    {
+      "path": "src/evidence_platform/contracts/terminology.md",
+      "git_blob_sha": "71154d284f11dbe5e8a6feece7a4517e42deea4f",
+      "expected_latest_blob": "71154d284f11dbe5e8a6feece7a4517e42deea4f",
+      "matches_latest": true,
+      "sha256": "68bc53e3c47e1d21e4f159025833a032dfeafb44d020d5271b45c509e51d3ca4"
+    },
+    {
+      "path": "docs/boundary-v3-confirmation-20261026/RESULTS.md",
+      "git_blob_sha": "2d85fee4b20129f7679c42eba27dba076cdfda34",
+      "expected_latest_blob": "2d85fee4b20129f7679c42eba27dba076cdfda34",
+      "matches_latest": true,
+      "sha256": "3a08464bab2370b644f5866c4a7a93090f5600348e76583807c45f3544222bc0"
+    },
+    {
+      "path": "docs/boundary-v3-confirmation-20261026/PRIMARY_RESULTS.json",
+      "git_blob_sha": "7ab247060b28313b3c01f9f87e09a8546ff8f860",
+      "expected_latest_blob": "7ab247060b28313b3c01f9f87e09a8546ff8f860",
+      "matches_latest": true,
+      "sha256": "781d7f13870f222c46e1fe9881d2d0f1c105ce1566f253075fabe45a5c1bdbfe"
+    },
+    {
+      "path": "docs/boundary-v3-confirmation-20261026/VALIDATION.json",
+      "git_blob_sha": "8d3381eae0fdd07832dfc36c71f7ecfdb77a6b9c",
+      "expected_latest_blob": "8d3381eae0fdd07832dfc36c71f7ecfdb77a6b9c",
+      "matches_latest": true,
+      "sha256": "91c9060202126444a38e391c83970fdf04d2443e73ae651f53c193010cdc2763"
+    },
+    {
+      "path": "docs/all-methods-20261024/STRONG_PAPER_BASELINE_REPORT.md",
+      "git_blob_sha": "8dc7a69f09cc0856d2f207a964aefc2185d76d99",
+      "expected_latest_blob": "8dc7a69f09cc0856d2f207a964aefc2185d76d99",
+      "matches_latest": true,
+      "sha256": "619bdea6521336dd88b09715aeac4ccb176730972aeb097057e58973df72753c"
+    },
+    {
+      "path": "configs/confirmation-20261026/PROSPECTIVE_PLAN.json",
+      "git_blob_sha": "34ff33c99de9684b5cdcfdbde1ec253f582dc951",
+      "expected_latest_blob": "34ff33c99de9684b5cdcfdbde1ec253f582dc951",
+      "matches_latest": true,
+      "sha256": "853974e5c785e8302e86d7d794011d1b72f3f9249eb84e86f64cee9ef5ec3ba2"
+    },
+    {
+      "path": "scripts/search_cost_diagnose.py",
+      "git_blob_sha": "73da59d2a40c9a7ae7b947e550ae8be46e523ab3",
+      "expected_latest_blob": "73da59d2a40c9a7ae7b947e550ae8be46e523ab3",
+      "matches_latest": true,
+      "sha256": "a348c21bf02fd34bfd51c7f4f382177f5d07bdbe98958442c793875d6fdc322d"
+    },
+    {
+      "path": "scripts/confirmation_analyze.py",
+      "git_blob_sha": "db8018ac4ea2edfb2696f9a38e52ef4b7ac93d57",
+      "expected_latest_blob": "db8018ac4ea2edfb2696f9a38e52ef4b7ac93d57",
+      "matches_latest": true,
+      "sha256": "730ba1163d644f0f3b0f8ebb3c61c343c258bf3cee4354ea32d9a87ee40acced"
+    }
+  ],
+  "legacy_signature_verifier": "capture-only performance flush change in latest; verification code unchanged"
+}

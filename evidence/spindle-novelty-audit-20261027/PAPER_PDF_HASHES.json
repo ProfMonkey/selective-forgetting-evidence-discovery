@@ -1,0 +1,22 @@
+[
+  {
+    "file": "CROG.pdf",
+    "bytes": 1001154,
+    "sha256": "3b31a1a4b5b302fe001d9e2ca5f594dde1f310ccbda96af97d79b334005e9ee9"
+  },
+  {
+    "file": "GraphSU.pdf",
+    "bytes": 1294125,
+    "sha256": "cb4eb69f6845258b269554e862c40d2d8511dfcddc8b053f41ac3153d2f2b812"
+  },
+  {
+    "file": "GONE.pdf",
+    "bytes": 4840486,
+    "sha256": "59761f040c2c176b265f817579f63f9a8cb6b2d237e88a3e9ec49c3cbbe4a790"
+  },
+  {
+    "file": "LMLM_audit.pdf",
+    "bytes": 998651,
+    "sha256": "2844f80a5e176ef642b3d0c41825a0a269cafc622bf67caf7d8dbb62e7a05bee"
+  }
+]

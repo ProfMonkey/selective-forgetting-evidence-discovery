@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "StonyBrookNLP/ircot",
+    "path": "commaqa/inference/participant_qa.py",
+    "commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+    "blob_sha": "cabbbd26ef14db3413eddec0247a5e5c731e94f1",
+    "sha256": "2e7e1e69509abc48483a1a656bd1e0fa97eff8692ad83cb11b962771a47a6eef",
+    "local_cache": "novelty-audit-inputs/code-ircot.py"
+  },
+  {
+    "repo": "DataArcTech/ToG",
+    "path": "ToG/main_wiki.py",
+    "commit": "7ccbb92e17579f934bb778386230de47eca0ab67",
+    "blob_sha": "354f08ba671ce2c12e28b975b7cb95bffb7802a6",
+    "sha256": "4b6f15362b6ff4c9675165dc3349ae036fcb0d047329e81c35e85d9fe70d2af5",
+    "local_cache": "novelty-audit-inputs/code-ToG.py"
+  },
+  {
+    "repo": "DataArcTech/ToG-2",
+    "path": "ToG-2/main_tog2.py",
+    "commit": "1906be62b8f234612b8f1d18d652b9280a056353",
+    "blob_sha": "c22f52164e9fff42c45bcb39af1e80cbb0cccad3",
+    "sha256": "472cb960473311d78134a111e0a5667bf4e7f3e847d4c981657bf9263ed1195f",
+    "local_cache": "novelty-audit-inputs/code-ToG-2.py"
+  },
+  {
+    "repo": "OSU-NLP-Group/HippoRAG",
+    "path": "src/hipporag/HippoRAG.py",
+    "commit": "d5c8329422e0a0b834a15874545cb6a74b4f9b26",
+    "blob_sha": "c836d03332af9b3303a62add859b247005847dc6",
+    "sha256": "3935854368bb11e960323c31fb3cc67bee9e393079ce522711586d5e643bdb46",
+    "local_cache": "novelty-audit-inputs/code-HippoRAG.py"
+  },
+  {
+    "repo": "HKUDS/LightRAG",
+    "path": "lightrag/operate.py",
+    "commit": "aaebfe1bb8d55deb6a4304d357a3bf4c92fcd40a",
+    "blob_sha": "910802339139b0344920c1e589913f0251f05525",
+    "sha256": "176585e3f686574ab98657b666982302ce47d58229baacb529ef601bd6799326",
+    "local_cache": "novelty-audit-inputs/code-LightRAG.py"
+  }
+]

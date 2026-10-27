@@ -1,0 +1,14 @@
+{
+  "cohorts": {
+    "development": 720,
+    "confirmation_exposed": 720
+  },
+  "paired_rows": 10060,
+  "feature_groups": 420,
+  "selected_cases": 13,
+  "signed_logs_checked": 78,
+  "all_selected_metrics_recomputed": true,
+  "search_executions": 0,
+  "formal_performance_experiments": 0,
+  "confirmation_retuning": false
+}

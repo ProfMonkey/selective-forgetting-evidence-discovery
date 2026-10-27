@@ -1,0 +1,53 @@
+[
+  {
+    "cohort": "development",
+    "control": "spindle_rank_aware_v1",
+    "K8_to_K16": {
+      "tie->tie": 450,
+      "loss->tie": 14,
+      "win->tie": 32,
+      "tie->win": 5,
+      "tie->loss": 1,
+      "win->win": 1
+    }
+  },
+  {
+    "cohort": "development",
+    "control": "rank_best",
+    "K8_to_K16": {
+      "tie->tie": 304,
+      "tie->loss": 16,
+      "win->tie": 140,
+      "tie->win": 14,
+      "loss->tie": 22,
+      "loss->loss": 1,
+      "win->loss": 3,
+      "win->win": 3
+    }
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "control": "spindle_rank_aware_v1",
+    "K8_to_K16": {
+      "tie->tie": 451,
+      "win->tie": 29,
+      "loss->tie": 14,
+      "tie->win": 5,
+      "tie->loss": 3,
+      "win->win": 1
+    }
+  },
+  {
+    "cohort": "confirmation_exposed",
+    "control": "rank_best",
+    "K8_to_K16": {
+      "tie->tie": 298,
+      "tie->win": 23,
+      "win->tie": 141,
+      "tie->loss": 15,
+      "win->win": 5,
+      "loss->tie": 20,
+      "loss->loss": 1
+    }
+  }
+]
