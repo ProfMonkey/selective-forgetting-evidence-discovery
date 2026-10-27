@@ -16,8 +16,9 @@ from current_benchmark import RULES
 
 OUT = R/'artifacts/search-runtime-modes-20261027'
 DATA = R.parent/'cost-data'
-METHODS = ['optimized_boundary', 'rank_aware_v1', 'rank_best']
+METHODS = ['optimized_boundary', 'rank_aware_v1', 'rank_best', 'lossless_boundary']
 MODES = ['audit', 'batch', 'memory']
+PLAN = OUT/'PLAN_V2.json'
 
 def put(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -26,7 +27,7 @@ def put(path, value):
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def prepare():
-    OUT.mkdir(parents=True, exist_ok=False)
+    OUT.mkdir(parents=True, exist_ok=True)
     old = json.loads((R.parent/'cost-original-evidence/extracted/PLAN.json').read_text())
     tasks = json.loads((DATA/'TASKS.json').read_text())
     selected = [t for t in tasks if t['task_id'] in old['task_ids']]
@@ -36,7 +37,7 @@ def prepare():
         scope='EXPOSED_DEVELOPMENT_RUNTIME_ONLY_NO_GENERALIZATION', task_ids=old['task_ids'],
         families=sorted({t['family_id'] for t in selected}), K=[4,8,16,32,64],
         methods=METHODS, modes=MODES, seed=0, repetitions=4, warmups=2,
-        order='rotate 9 method/mode cells by task+budget; reverse on odd repetition; single pinned worker',
+        order='rotate 12 method/mode cells by task+budget; reverse on odd repetition; single pinned worker',
         batch_events=32, memory_flush='signed acquisition and terminal checkpoints',
         audit='unchanged original ExposureGate event fsync',
         resource=dict(max_wall_seconds=7200,max_output_bytes=6*1024**3,workers=1,paid_calls=0),
@@ -47,8 +48,8 @@ def prepare():
         timing='exclusive span profile separate from uninstrumented paired execute; assembly and reference scoring public evaluator; commit delivery and replay separate',
         intervals='family paired differences; descriptive only; cluster bootstrap seed2026102704 10000',
         freeze_utc=time.time())
-    put(OUT/'PLAN.json',plan)
-    print('FROZEN',sha(OUT/'PLAN.json'),flush=True)
+    put(PLAN,plan)
+    print('FROZEN',sha(PLAN),flush=True)
 
 def validate(plan):
     for name,expected in plan['source_hashes'].items(): assert sha(R/name)==expected, name
@@ -61,12 +62,21 @@ def run_cell(out,t,truth,name,mode,K,rep,profile=False):
     corpus=DATA/(t['corpus']+'.sqlite')
     db=sqlite3.connect('file:'+str(corpus.resolve())+'?mode=ro',uri=True)
     g=Fact(**t['goal']);ref=reference(t,truth[t['task_id']])
-    identity=dict(run_id=case.name,task_id=t['task_id'],method=name,config_hash=digest([name,mode,K]),data_hash=sha(corpus),protocol_hash=sha(OUT/'PLAN.json'))
+    identity=dict(run_id=case.name,task_id=t['task_id'],method=name,config_hash=digest([name,mode,K]),data_hash=sha(corpus),protocol_hash=sha(PLAN))
     reg=dict(version='public-refutations-1',target_hash=digest([asdict(g)]),rule_fingerprint=RULES.fingerprint,claims=[dict(id='negative-point',scope='point',goals=[asdict(replace(g,polarity=-1))])])
-    method=h.make(name)
+    if name=='lossless_boundary':
+        from evidence_platform.methods.spindle_lossless_rrf import SpindleLosslessRRF
+        from evidence_platform.protocol_r3.legacy_bridge import MultiFactBridge
+        method=MultiFactBridge('spindle');method.native=SpindleLosslessRRF(mode='boundary',fact_decoder=method.decode)
+    else:method=h.make(name)
     meter=SpanMeter();undo=[];prof=cProfile.Profile() if profile else None
     if profile:
         undo=install(meter)
+        from evidence_platform.protocol_r3 import performance_log
+        for obj,attr in [(performance_log.PerformanceExposureGate,'event'),(performance_log.PerformanceExposureGate,'flush_checkpoint')]:
+            fn=getattr(obj,attr);undo.append((obj,attr,fn));setattr(obj,attr,meter.wrap('audit_recording_and_IO_exclusive',fn))
+        fn=performance_log.digest;undo.append((performance_log,'digest',fn))
+        performance_log.digest=meter.wrap('log_serialization_hash_exclusive',fn,lambda:'audit_recording_and_IO_exclusive' in meter.stack)
         method.run=meter.wrap('search_core_exclusive',method.run)
         prof.enable();meter.start()
     start=time.perf_counter()
@@ -95,10 +105,10 @@ def run_cell(out,t,truth,name,mode,K,rep,profile=False):
     return row
 
 def run(phase):
-    plan=json.loads((OUT/'PLAN.json').read_text());validate(plan)
+    plan=json.loads(PLAN.read_text());validate(plan)
     if hasattr(os,'sched_getaffinity'):os.sched_setaffinity(0,{min(os.sched_getaffinity(0))})
     out=OUT/phase;out.mkdir(exist_ok=False)
-    put(out/'ENVIRONMENT.json',dict(python=sys.version,platform=platform.platform(),affinity=list(os.sched_getaffinity(0)),pid=os.getpid(),plan_sha256=sha(OUT/'PLAN.json')))
+    put(out/'ENVIRONMENT.json',dict(python=sys.version,platform=platform.platform(),affinity=list(os.sched_getaffinity(0)),pid=os.getpid(),plan_sha256=sha(PLAN)))
     tasks={t['task_id']:t for t in json.loads((DATA/'TASKS.json').read_text())}
     truth=json.loads((DATA/'TRUTH.json').read_text());rows=[];pairs={}
     try:
@@ -116,7 +126,7 @@ def run(phase):
                     if rep%2:cells.reverse()
                     for name,mode in cells:
                         row=run_cell(out,tasks[tid],truth,name,mode,K,rep,profile=phase=='profile')
-                        key=(tid,name,K)
+                        key=(tid,'optimized_boundary' if name=='lossless_boundary' else name,K)
                         assert pairs.setdefault(key,row['invariant_hash'])==row['invariant_hash'],'MODE_OR_REPETITION_CHANGED_OUTPUT'
                         rows.append(row)
                     with (out/'PROGRESS.jsonl').open('a') as f:f.write(json.dumps(dict(rep=rep,task_id=tid,K=K,rows=len(rows)))+'\n')
