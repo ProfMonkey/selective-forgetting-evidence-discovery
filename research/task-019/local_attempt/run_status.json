@@ -1,0 +1,12 @@
+{
+  "status": "BLOCKED_IMPORT",
+  "exit_code": 2,
+  "production_validation": null,
+  "task_count_compared": 0,
+  "differences": [],
+  "unsupported": [],
+  "limitations": ["Production package imports unavailable in this runtime; no production output generated."],
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "796f55b6f02b4936a0a63ddac06138a88ffe309581762cdc5f076222857558a1",
+  "artifact_hashes_sha256": "ef429a30ba55662d5fb2467f34aefcc67f89efb40fccf2fc34656ba798cb7e0d"
+}

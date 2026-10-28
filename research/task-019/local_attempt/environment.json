@@ -1,0 +1,15 @@
+{
+  "task": "019",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.41",
+  "command": "python research/task-019/run_production_truth_audit.py",
+  "actual_exit_code": 2,
+  "status": "BLOCKED_IMPORT",
+  "clone_attempt": "git clone https://github.com/ProfMonkey/selective-forgetting-evidence-discovery.git",
+  "clone_error": "Could not resolve host: github.com",
+  "production_output_generated": false,
+  "production_source_available_locally": false,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "796f55b6f02b4936a0a63ddac06138a88ffe309581762cdc5f076222857558a1",
+  "artifact_hashes_sha256": "ef429a30ba55662d5fb2467f34aefcc67f89efb40fccf2fc34656ba798cb7e0d"
+}

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/task019/research/task-019/run_production_truth_audit.py", line 62, in main
+    from src.evidence_platform import generator
+ModuleNotFoundError: No module named 'src.evidence_platform'
