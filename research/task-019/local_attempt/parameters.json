@@ -4,6 +4,6 @@
   "shard_size": 1000,
   "generation_mode": "throughput",
   "purpose": "interface_acceptance",
-  "identifier_key_commitment": "synthetic-test-key-commitment-only",
+  "identifier_key_commitment": "30b6ecd8af9ea7ac2d397acff8370c49113673bd9d16cf45810e4c76b420ab1e",
   "production_commit": "060b1aa59813a06befdee814406c329cf683cf7e"
 }
