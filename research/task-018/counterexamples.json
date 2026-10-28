@@ -1,0 +1,30 @@
+{
+  "validator_gap_missing_alternative": {
+    "rules": {"transitive_relations": ["link"]},
+    "facts": [
+      {"record_id": "r_direct", "subject": "a", "relation": "link", "object": "b"},
+      {"record_id": "r_left", "subject": "a", "relation": "link", "object": "x"},
+      {"record_id": "r_right", "subject": "x", "relation": "link", "object": "b"}
+    ],
+    "goal": {"subject": "a", "relation": "link", "object": "b"},
+    "independent_complete_minimal_supports": [["r_direct"], ["r_left", "r_right"]],
+    "claimed_incomplete_truth": {"supports": [["r_direct"]], "gold_memory_ids": ["r_direct"]},
+    "production_schema_predicate": "set(gold_memory_ids) == union(supports)",
+    "schema_predicate_result": "PASS despite missing support family member",
+    "meaning": "Demonstrates validator insufficiency, not a discovered omission in the existing 12 hand-declared templates."
+  },
+  "indistinguishable_worlds": {
+    "query": "link(a,b)",
+    "world_W1": [{"record_id": "d", "fact": "link(a,b)"}],
+    "world_W2": [
+      {"record_id": "d", "fact": "link(a,b)"},
+      {"record_id": "l", "fact": "link(a,x)", "hidden_from_transcript": true},
+      {"record_id": "r", "fact": "link(x,b)", "hidden_from_transcript": true}
+    ],
+    "observed_transcript_in_both": [{"opened_record_id": "d", "fact": "link(a,b)"}],
+    "minimal_supports_W1": [["d"]],
+    "minimal_supports_W2": [["d"], ["l", "r"]],
+    "assumptions": ["the access interface does not certify a complete record universe", "l and r are not returned in the observed transcript", "rules allow link transitivity"],
+    "meaning": "A complete-set label cannot be both sound and informative in both worlds from the same transcript; abstention remains safe."
+  }
+}

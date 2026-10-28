@@ -1,0 +1,27 @@
+{
+  "generator_template_shapes": {
+    "alias": {"expected_minimal_supports": 1, "record_count": 7, "status": "PASS"},
+    "alternative": {"expected_minimal_supports": 2, "record_count": 8, "status": "PASS"},
+    "contradiction": {"expected_minimal_supports": 1, "record_count": 6, "status": "PASS"},
+    "cycle": {"expected_minimal_supports": 1, "record_count": 7, "status": "PASS"},
+    "direct": {"expected_minimal_supports": 1, "record_count": 5, "status": "PASS"},
+    "false_meeting": {"expected_minimal_supports": 0, "record_count": 6, "status": "PASS"},
+    "missing": {"expected_minimal_supports": 0, "record_count": 5, "status": "PASS"},
+    "multi_end": {"expected_minimal_supports": 1, "record_count": 7, "status": "PASS"},
+    "multi_hop": {"expected_minimal_supports": 1, "record_count": 6, "status": "PASS"},
+    "redundant": {"expected_minimal_supports": 2, "record_count": 8, "status": "PASS"},
+    "reverse": {"expected_minimal_supports": 1, "record_count": 6, "status": "PASS"},
+    "same_name": {"expected_minimal_supports": 0, "record_count": 8, "status": "PASS"}
+  },
+  "graph_exhaustion": {
+    "comparison": "subset-enumeration vs simple-path enumeration",
+    "graphs": 512,
+    "ordered_nonreflexive_targets": 3072,
+    "status": "PASS",
+    "subset_target_checks": 118098
+  },
+  "python": "stdlib-only",
+  "suite": "task-018-independent-finite-oracle",
+  "unit_tests": 17,
+  "unit_test_status": "PASS"
+}

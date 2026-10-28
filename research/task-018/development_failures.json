@@ -1,0 +1,21 @@
+[
+  {
+    "test": "test_cycle_cannot_create_empty_or_spurious_support",
+    "stage": "initial local development run",
+    "failure_class": "incorrect expectation in newly added research test; not a production failure",
+    "minimal_input": {
+      "records": {
+        "ab": [{"subject": "a", "relation": "link", "object": "b"}],
+        "bc": [{"subject": "b", "relation": "link", "object": "c"}],
+        "ca": [{"subject": "c", "relation": "link", "object": "a"}]
+      },
+      "goal": {"subject": "a", "relation": "link", "object": "a"},
+      "rule": "link is transitive"
+    },
+    "original_expectation": "No support for link(a,a)",
+    "observed_result": "The oracle correctly derived a non-empty support {ab,bc,ca} through transitivity.",
+    "root_cause": "The test conflated the draft rule's ban on empty-path/unrooted self-proof with a ban on a non-empty, source-grounded cycle derivation.",
+    "fix": "The regression now requires exactly the three-edge non-empty support; empty-path support remains excluded.",
+    "retest": "python -m unittest -v; 17 tests passed, 0 failed; exhaustive graph audit PASS"
+  }
+]

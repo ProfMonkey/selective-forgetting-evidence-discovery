@@ -1,0 +1,22 @@
+test_alias_chain_keeps_every_required_alias_premise ... ok
+test_alias_is_an_explicit_costed_premise ... ok
+test_all_supporting_subsets_contain_minimal_ones ... ok
+test_all_twelve_generator_template_shapes ... ok
+test_conjunction_requires_all_goals_and_shared_multifact_record_is_valid ... ok
+test_context_and_unknown_time_do_not_support_goal ... ok
+test_contradiction_does_not_explode_or_erase_positive_support ... ok
+test_conversion_rule_is_explicit ... ok
+test_cycle_cannot_create_empty_or_spurious_support ... ok
+test_duplicate_sources_are_distinct_record_supports_not_new_fact_routes ... ok
+test_exhaustive_all_three_node_directed_graphs ... ok
+test_half_open_time_boundary_and_gap ... ok
+test_inclusion_minimal_is_not_shortest ... ok
+test_inverse_mapping_is_explicit_and_directional ... ok
+test_shape_only_truth_validator_cannot_prove_completeness ... ok
+test_transitive_temporal_intersection_requires_nonempty_overlap ... ok
+test_two_minimal_routes_share_an_intermediate_fact ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.896s
+
+OK
