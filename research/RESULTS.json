@@ -21,7 +21,5 @@
     "subset_target_checks": 118098
   },
   "python": "stdlib-only",
-  "suite": "task-018-independent-finite-oracle",
-  "unit_tests": 17,
-  "unit_test_status": "PASS"
+  "suite": "task-018-independent-finite-oracle"
 }
