@@ -1,0 +1,18 @@
+{
+  "scope": "Archived proof receipt premises cross-checked against immutable report.jsonl exposure events; all confirmation family archives.",
+  "counts": {
+    "proof_files": 21540,
+    "submitted_proofs": 29756,
+    "receipts": 29756,
+    "receipt_premises": 86803,
+    "check_event_hash_total": 86803,
+    "check_source_mid_total": 86803,
+    "check_phase_total": 86803,
+    "check_component_total": 86803,
+    "check_span_boundary_total": 86803,
+    "check_span_valid_json_fact_total": 86803,
+    "check_premise_fact_hash_total": 86803
+  },
+  "errors": {},
+  "interpretation": "All receipt-to-event links matched. Combined with semantic_proof_audit.json, this checks archived proof provenance and rule-tree consistency, not omitted inference rules or external truth."
+}
