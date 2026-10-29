@@ -25,6 +25,21 @@ class RemainingClaimsTests(unittest.TestCase):
   self.assertTrue(d['interpretations'][0]['positive_supported']);self.assertFalse(d['interpretations'][1]['positive_supported'])
   self.assertEqual(check_interpretation(m,[self.p])['status'],'AMBIGUOUS')
   with self.assertRaises(ValueError):diagnose_interpretations(m,[self.p],self.r,trusted_manifest_hash='forged')
+ def test_R13_manifest_rejects_unrecognized_fields_and_malformed_alternatives(self):
+  base={'version':'public-interpretations-1','parser_version':'p1','adjudication_reason':'fixed before search','alternatives':[{'id':'p','goals':[asdict(self.p)]}]}
+  for bad in [
+   {**base,'SR_route_proof':1},
+   {**base,'alternatives':[{'id':'p','goals':[asdict(self.p)],'gold_routes':[]}]},
+   {**base,'alternatives':[{'id':'p','goals':[asdict(self.p)]},{'id':'p','goals':[asdict(self.q)]}]},
+   {**base,'alternatives':[{'id':'p','goals':[asdict(self.p)],'negative_definition_id':'not-p'}]},
+   {**base,'status':'MAGIC'}
+  ]:
+   with self.subTest(bad=bad),self.assertRaises(ValueError):check_interpretation(bad,[self.p])
+ def test_R13_unknown_manifest_is_still_schema_checked(self):
+  bad={'version':'public-interpretations-1','parser_version':'p1','adjudication_reason':'unresolved','status':'UNKNOWN','alternatives':[{'id':'p','goals':[asdict(self.p)],'gold_routes':[]}]}
+  with self.assertRaisesRegex(ValueError,'ALTERNATIVE_SCHEMA'):check_interpretation(bad,[])
+  good={'version':'public-interpretations-1','parser_version':'p1','adjudication_reason':'unresolved','status':'UNKNOWN'}
+  self.assertEqual(check_interpretation(good,[])['status'],'UNKNOWN')
  def test_R13_public_selection_fixed_and_unknown(self):
   m={'version':'public-interpretations-1','parser_version':'manual-fixture-1','adjudication_reason':'explicit development fixture','alternatives':[{'id':'p','goals':[asdict(self.p)]},{'id':'q','goals':[asdict(self.q)]}],'public_selected_id':'q'}
   self.assertEqual(check_interpretation(m,[self.q])['selected_id'],'q')

@@ -16,17 +16,37 @@ def judged_state(positive,negative,*,ambiguous=False):
 
 def check_interpretation(manifest,goals):
     if manifest is None:return {'status':'EXPLICIT_SINGLE','selected_id':'implicit-explicit-goals','manifest_hash':None,'parser_version':'structured-goals-1','adjudication_reason':'explicit canonical goals supplied'}
+    if not isinstance(manifest,dict):raise ValueError('INTERPRETATION_SCHEMA')
+    allowed={'version','parser_version','adjudication_reason','alternatives','public_selected_id','status'}
+    if set(manifest)-allowed:raise ValueError('INTERPRETATION_SCHEMA')
     if manifest.get('version')!='public-interpretations-1':raise ValueError('INTERPRETATION_VERSION')
     if not manifest.get('parser_version') or not manifest.get('adjudication_reason'):raise ValueError('INTERPRETATION_PARSE_PROVENANCE_REQUIRED')
+    status=manifest.get('status')
+    if status not in (None,'UNKNOWN','AMBIGUOUS'):raise ValueError('INTERPRETATION_STATUS')
     alternatives=manifest.get('alternatives',[])
-    if manifest.get('status')=='UNKNOWN':return {'status':'UNKNOWN','selected_id':None,'manifest_hash':digest(manifest)}
-    if not alternatives or len({x['id'] for x in alternatives})!=len(alternatives):raise ValueError('INTERPRETATION_SET')
+    if not isinstance(alternatives,list):raise ValueError('INTERPRETATION_SET')
+    ids=set()
     for row in alternatives:
-        if not row.get('goals'):raise ValueError('EMPTY_INTERPRETATION')
-        for fact in row['goals']:Fact(**fact)
+        if not isinstance(row,dict) or set(row)-{'id','goals','explicit_negative_goals','negative_definition_id'}:raise ValueError('INTERPRETATION_ALTERNATIVE_SCHEMA')
+        if not isinstance(row.get('id'),str) or not row['id'] or row['id'] in ids:raise ValueError('INTERPRETATION_SET')
+        ids.add(row['id'])
+        if not isinstance(row.get('goals'),list) or not row['goals']:raise ValueError('EMPTY_INTERPRETATION')
+        for fact in row['goals']:
+            if not isinstance(fact,dict):raise ValueError('INTERPRETATION_GOAL_SCHEMA')
+            Fact(**fact)
+        neg=row.get('explicit_negative_goals')
+        if neg is not None:
+            if not isinstance(neg,list) or not neg or not row.get('negative_definition_id'):raise ValueError('EXPLICIT_NEGATIVE_DEFINITION_REQUIRED')
+            for fact in neg:
+                if not isinstance(fact,dict):raise ValueError('INTERPRETATION_NEGATIVE_SCHEMA')
+                Fact(**fact)
+        elif row.get('negative_definition_id') is not None:
+            raise ValueError('EXPLICIT_NEGATIVE_DEFINITION_REQUIRED')
+    if status=='UNKNOWN':return {'status':'UNKNOWN','selected_id':None,'manifest_hash':digest(manifest)}
+    if not alternatives:raise ValueError('INTERPRETATION_SET')
     selected=manifest.get('public_selected_id')
     if selected is None:
-        return {'status':'AMBIGUOUS' if len(alternatives)>1 else 'EXPLICIT_SINGLE','selected_id':alternatives[0]['id'] if len(alternatives)==1 else None,'manifest_hash':digest(manifest)} if len(alternatives)>1 else _selected(manifest,alternatives[0],goals)
+        return {'status':'AMBIGUOUS','selected_id':None,'manifest_hash':digest(manifest)} if len(alternatives)>1 else _selected(manifest,alternatives[0],goals)
     options=[r for r in alternatives if r['id']==selected]
     if len(options)!=1:raise ValueError('PUBLIC_SELECTION_NOT_IN_SET')
     return _selected(manifest,options[0],goals)
