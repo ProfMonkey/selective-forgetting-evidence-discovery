@@ -1,0 +1,33 @@
+{
+  "reference_commit": "060b1aa59813a06befdee814406c329cf683cf7e",
+  "production_source_blobs_verified": {
+    "src/evidence_platform/generator.py": "66b1c2af1cb770523053425b935f0bfc2d135af3",
+    "src/evidence_platform/dataset_audit.py": "0e17d314bb029fdefc43d5fc849e4bedba61f69e",
+    "src/evidence_platform/contracts/schemas.py": "d9ed14be8f3f415e54ea5e17565c495063ee97e8",
+    "src/evidence_platform/util.py": "ffabf6ad0d79eff70f5044df08830d2f2a6f8158",
+    "src/evidence_platform/controlled_generator.py": "25ab3437010b335669762bca8c4a4d795bff0124"
+  },
+  "generation": {
+    "memory_count": 1000,
+    "task_count": 36,
+    "generation_mode": "throughput",
+    "purpose": "interface_acceptance",
+    "production_validate": "PASS"
+  },
+  "independent_oracle": {
+    "task_count": 36,
+    "related_memory_records": 237,
+    "subsets_checked": 4416,
+    "support_set_mismatches": 0,
+    "semantics_scope": [
+      "directed link reachability",
+      "alias equivalence",
+      "inverse_link reversal"
+    ],
+    "limitations": [
+      "not all D01 rules",
+      "not all production configurations",
+      "not real-world data completeness"
+    ]
+  }
+}

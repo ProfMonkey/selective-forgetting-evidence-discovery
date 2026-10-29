@@ -1,0 +1,19 @@
+{
+  "outer_archives": 5,
+  "outer_archive_sha256_matches": 5,
+  "inner_family_archives_expected": 240,
+  "inner_family_archives_found": 240,
+  "inner_archive_hash_mismatches": 0,
+  "planned_slots": 21600,
+  "executed_replayed": 21540,
+  "not_applicable_unknown_time": 60,
+  "report_jsonl_streams": 21540,
+  "event_records": 2188460,
+  "event_chain_errors": 0,
+  "report_log_sha256_mismatches": 0,
+  "terminal_checkpoint_mismatches": 0,
+  "registration_row_report_identity_mismatches": 0,
+  "reported_metric_mismatches": 0,
+  "na_reason": "NOT_APPLICABLE_UNKNOWN_TIME in 2 family archives, 30 cells each",
+  "note": "Raw event streams are stored as report.jsonl inside family ZIPs, not as events.jsonl."
+}
