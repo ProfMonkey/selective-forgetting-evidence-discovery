@@ -42,9 +42,14 @@ def check_interpretation(manifest,goals):
                 Fact(**fact)
         elif row.get('negative_definition_id') is not None:
             raise ValueError('EXPLICIT_NEGATIVE_DEFINITION_REQUIRED')
-    if status=='UNKNOWN':return {'status':'UNKNOWN','selected_id':None,'manifest_hash':digest(manifest)}
-    if not alternatives:raise ValueError('INTERPRETATION_SET')
     selected=manifest.get('public_selected_id')
+    if status=='UNKNOWN':
+        if selected is not None:raise ValueError('UNKNOWN_WITH_PUBLIC_SELECTION')
+        return {'status':'UNKNOWN','selected_id':None,'manifest_hash':digest(manifest)}
+    if not alternatives:raise ValueError('INTERPRETATION_SET')
+    if status=='AMBIGUOUS':
+        if selected is not None or len(alternatives)<2:raise ValueError('AMBIGUITY_SELECTION_CONTRADICTION')
+        return {'status':'AMBIGUOUS','selected_id':None,'manifest_hash':digest(manifest)}
     if selected is None:
         return {'status':'AMBIGUOUS','selected_id':None,'manifest_hash':digest(manifest)} if len(alternatives)>1 else _selected(manifest,alternatives[0],goals)
     options=[r for r in alternatives if r['id']==selected]

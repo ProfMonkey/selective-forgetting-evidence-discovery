@@ -40,6 +40,17 @@ class RemainingClaimsTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'ALTERNATIVE_SCHEMA'):check_interpretation(bad,[])
   good={'version':'public-interpretations-1','parser_version':'p1','adjudication_reason':'unresolved','status':'UNKNOWN'}
   self.assertEqual(check_interpretation(good,[])['status'],'UNKNOWN')
+ def test_R13_status_cannot_contradict_selection_or_alternative_count(self):
+  base={'version':'public-interpretations-1','parser_version':'p1','adjudication_reason':'fixed before search','alternatives':[{'id':'p','goals':[asdict(self.p)]}]}
+  for bad in [
+   {**base,'status':'UNKNOWN','public_selected_id':'p'},
+   {**base,'status':'AMBIGUOUS','public_selected_id':'p'},
+   {**base,'status':'AMBIGUOUS'},
+   {**base,'status':'AMBIGUOUS','alternatives':[{'id':'p','goals':[asdict(self.p)]},{'id':'q','goals':[asdict(self.q)]}],'public_selected_id':'q'}
+  ]:
+   with self.subTest(bad=bad),self.assertRaises(ValueError):check_interpretation(bad,[self.p])
+  valid={**base,'status':'AMBIGUOUS','alternatives':[{'id':'p','goals':[asdict(self.p)]},{'id':'q','goals':[asdict(self.q)]}]}
+  self.assertEqual(check_interpretation(valid,[self.p])['status'],'AMBIGUOUS')
  def test_R13_public_selection_fixed_and_unknown(self):
   m={'version':'public-interpretations-1','parser_version':'manual-fixture-1','adjudication_reason':'explicit development fixture','alternatives':[{'id':'p','goals':[asdict(self.p)]},{'id':'q','goals':[asdict(self.q)]}],'public_selected_id':'q'}
   self.assertEqual(check_interpretation(m,[self.q])['selected_id'],'q')

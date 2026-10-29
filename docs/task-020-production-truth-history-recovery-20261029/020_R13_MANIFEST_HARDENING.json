@@ -1,22 +1,20 @@
 {
   "date": "2026-10-29",
-  "change": "R13 structured interpretation manifest schema hardening",
-  "base_commit": "9be9c076c4d454ce29f16a1491c61987dd721720",
+  "change": "R13 interpretation manifest schema and state consistency hardening",
+  "base_commit": "21a5fece25d32384b8a9eaeeaefd2f44e2254fdd",
   "files_changed": [
     "src/evidence_platform/protocol_r3/claims.py",
     "tests/r3/test_followup_rules.py"
   ],
   "checks_added": [
-    "unknown top-level fields rejected",
-    "unrecognized row fields rejected",
+    "unknown fields rejected",
     "duplicate IDs rejected",
-    "negative goals and definition must be paired",
-    "invalid status rejected",
-    "UNKNOWN manifests still schema-checked"
+    "malformed negative-claim definitions rejected",
+    "UNKNOWN manifest schema checked",
+    "UNKNOWN cannot have public_selected_id",
+    "AMBIGUOUS requires at least two alternatives and no public selection"
   ],
   "runtime_verification": "NOT_RUN_ON_THIS_COMMIT",
-  "reason": "No executable checkout available in current environment; source/test blobs were available through GitHub connector only.",
-  "remaining": "Natural-language parser completeness and trusted pre-search interpretation adjudication remain unproven.",
   "ci_runs": 0,
   "formal_experiment": false,
   "main_modified": false,
