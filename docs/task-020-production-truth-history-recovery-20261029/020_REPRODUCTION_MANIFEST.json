@@ -1,0 +1,61 @@
+{
+  "task": "020",
+  "repository": "ProfMonkey/selective-forgetting-evidence-discovery",
+  "branch": "work/task-020-production-truth-history-recovery-20261029",
+  "requested_base_commit": "56df087f036a24a7fea19dc1d3df53b1a7ba0290",
+  "baseline_restore_commit": "009b47e342657c7c1dba438f58f1e0de0b97026b",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.41"
+  },
+  "local_input": {
+    "path": "/mnt/data/task018-full-research-package.zip",
+    "sha256": "e2a8c7e9b03116eea72ff31c9e3de7afed86673777b0fe82629f0e1cccb3ed5c",
+    "zip_entries": 23,
+    "contains_production_source": false,
+    "contains_task019_runner": false
+  },
+  "source_identity": {
+    "remote_production_generator_git_blob_sha": "66b1c2af1cb770523053425b935f0bfc2d135af3",
+    "remote_independent_oracle_git_blob_sha": "d5427a61e31b2f56714edfb34f531afaafca914b",
+    "local_oracle_git_hash_object": "d5427a61e31b2f56714edfb34f531afaafca914b"
+  },
+  "actual_commands": [
+    {
+      "command": "python -m unittest discover -s research/task-018 -v",
+      "exit_code": 0,
+      "result": "17 tests passed in 4.179 seconds",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7d6f0fcbf3b4f2ebbffc31f5515b4ee47151e302c975e696c9441b83a200a658"
+    },
+    {
+      "command": "python -c 'from src.evidence_platform import generator'",
+      "exit_code": 1,
+      "result": "BLOCKED_IMPORT: ModuleNotFoundError: No module named 'src.evidence_platform'",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8e58236f8c2845234cbff418776825a67798ce81a3a9ce6264c242c66f73f778"
+    },
+    {
+      "command": "git clone --no-checkout https://github.com/ProfMonkey/selective-forgetting-evidence-discovery.git /tmp/task020-clone",
+      "exit_code": 128,
+      "result": "BLOCKED_NETWORK: Could not resolve host: github.com",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "b9f3c151cd5f755dc38ac60da9630e2bd7a935a00b0154b7cb16c7917c7859f9"
+    }
+  ],
+  "production_truth_audit": {
+    "status": "NOT_COMPLETED",
+    "production_generator_invoked": false,
+    "production_dataset_created": false,
+    "task_comparisons_completed": 0,
+    "reason": "The available local archive does not include the production source package; outbound GitHub clone is blocked. No substitute implementation was used."
+  },
+  "historical_log_recovery": {
+    "status": "NOT_RECOVERED",
+    "original_archives_found": 0,
+    "original_events_jsonl_found": 0,
+    "original_archive_sha256_recomputed": 0,
+    "event_level_audit_completed": false
+  },
+  "github_actions_triggered": false
+}

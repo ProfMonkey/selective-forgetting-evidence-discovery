@@ -1,0 +1,5 @@
+e2a8c7e9b03116eea72ff31c9e3de7afed86673777b0fe82629f0e1cccb3ed5c  /mnt/data/task018-full-research-package.zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  production-import.stdout.txt (empty)
+8e58236f8c2845234cbff418776825a67798ce81a3a9ce6264c242c66f73f778  production-import.stderr.txt
+b9f3c151cd5f755dc38ac60da9630e2bd7a935a00b0154b7cb16c7917c7859f9  git-clone.stderr.txt
+7d6f0fcbf3b4f2ebbffc31f5515b4ee47151e302c975e696c9441b83a200a658  oracle-test-run.stderr.txt
