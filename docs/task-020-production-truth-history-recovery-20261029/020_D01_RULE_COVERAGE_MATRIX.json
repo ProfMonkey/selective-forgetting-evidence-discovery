@@ -1,0 +1,275 @@
+{
+  "audit_date": "2026-10-29",
+  "repository": "ProfMonkey/selective-forgetting-evidence-discovery",
+  "source_matrix": {
+    "path": "configs/formal-preparation/RULE_CONFORMANCE_MATRIX.json",
+    "blob_sha": "3f32550fca92fa877e8f867e025a112f797ce803",
+    "ref": "91330f64a16ae0ef3675198112277de3a2b1df99"
+  },
+  "interpretation": "R00 is a versioning/publication meta-rule; R01-R16 are the 16 substantive rules. Existing formal package remains DRAFT_PENDING_FORMAL_APPROVAL.",
+  "existing_conclusion_counts": {
+    "通过（仅结构化开发契约）": 12,
+    "部分通过": 5
+  },
+  "local_test_execution": {
+    "python": "3.13.5",
+    "tests_r3": {
+      "passed": 220,
+      "failed": 0
+    },
+    "tests_root": {
+      "passed": 8,
+      "failed": 0
+    },
+    "combined": {
+      "passed": 228,
+      "failed": 0
+    },
+    "warnings": [
+      "ResourceWarning for unclosed SQLite connections appeared during R3 tests"
+    ],
+    "ci_runs": 0
+  },
+  "verified_local_source_blob_matches": [
+    {
+      "path": "src/evidence_platform/protocol_r3/path_truth.py",
+      "sha": "57bd910457de48aa4ca3f440e191071b628bb719"
+    },
+    {
+      "path": "tests/r3/test_preparation.py",
+      "sha": "c805dcfc440c137480eb7174947108ccac8289a6"
+    },
+    {
+      "path": "tests/r3/test_followup_rules.py",
+      "sha": "866fd00d8924014db04fedc7603cd7a60cad89c4"
+    },
+    {
+      "path": "tests/r3/test_contracts.py",
+      "sha": "8ce22f115fb45dc72e170e0ac2bd84c3d8faae8a"
+    },
+    {
+      "path": "tests/test_platform.py",
+      "sha": "7741ec1d5cf42de05b8cc2de2bc2c72be9193850"
+    }
+  ],
+  "historical_proof_tree_rules_checked": [
+    "SOURCE",
+    "R03",
+    "R04",
+    "R05"
+  ],
+  "rules": [
+    {
+      "rule_id": "D01-R00",
+      "title": "规则版本固定与公开",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/Rules.fingerprint; evaluation.verify_proof",
+      "named_tests": "test_R00_wrong_rule_fingerprint",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R01",
+      "title": "只使用显式、有限、单调规则",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/Rules,closure,assemble; oracle.py/entails",
+      "named_tests": "test_R01_monotonic_finite_no_explosion",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R02",
+      "title": "目标的合取子目标必须全部满足",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/Rules,closure,assemble; oracle.py/entails",
+      "named_tests": "test_R02_missing_conjunct / test_10_interval_and_conjunction",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R03",
+      "title": "关系传递只按类型授权",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/Rules,closure,assemble; oracle.py/entails",
+      "named_tests": "test_01_type",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": true,
+      "proof_tree_scope": "Observed in archived confirmation proof trees; independently checked in bounded audit",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R04",
+      "title": "反向关系必须显式声明",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/unary; oracle.entails",
+      "named_tests": "test_11_inverse_conversion",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": true,
+      "proof_tree_scope": "Observed in archived confirmation proof trees; independently checked in bounded audit",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R05",
+      "title": "别名仅按显式、可追溯证据建立",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/consequences(alias); access.sources; receipts.bind_receipts",
+      "named_tests": "test_03_alias",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": true,
+      "proof_tree_scope": "Observed in archived confirmation proof trees; independently checked in bounded audit",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R06",
+      "title": "关系类型转换只按明示规则",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/unary; oracle.entails",
+      "named_tests": "test_11_inverse_conversion",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R07",
+      "title": "目标时点的有效期约束",
+      "existing_conclusion": "部分通过",
+      "implementation": "core.py/combine,goal_options; time_codec.py; oracle.entails",
+      "named_tests": "test_R07_second_domain_point_boundary; time codec checks: test_09_time, test_21_time_timezone_date, test_22_dst",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "秒级点由[t,t+1)测试；原生instant目标、模糊时间与完整元数据未接入。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R08",
+      "title": "区间目标必须有完整时间覆盖",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/combine,goal_options; time_codec.py; oracle.entails",
+      "named_tests": "test_10_interval_and_conjunction",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R09",
+      "title": "时间未知不自动等于全时段有效",
+      "existing_conclusion": "部分通过",
+      "implementation": "core.py/combine,goal_options; time_codec.py; oracle.entails",
+      "named_tests": "test_09_time; test_09_time, test_21_time_timezone_date, test_22_dst",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "unknown/timeless分离已测；明确无界端点及关系字典授权未完整实现。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R10",
+      "title": "证明必须非空并有证据根基",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/Rules,closure,assemble; oracle.py/entails",
+      "named_tests": "test_R10_no_source_proof / test_13_cycle_empty",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R11",
+      "title": "循环不能自我证明",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "core.py/Rules,closure,assemble; oracle.py/entails",
+      "named_tests": "test_R11_cycle_has_no_arbitrary_support",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R12",
+      "title": "正向与显式反向主张分开推导",
+      "existing_conclusion": "部分通过",
+      "implementation": "evaluation.support_state; development atomic +/- proofs",
+      "named_tests": "test_12_conflict",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "原子目标正反分开且冲突不使正证明失效；合取反驳规则未定义，不取所有子目标反向作为默认。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R13",
+      "title": "目标歧义必须显式处理",
+      "existing_conclusion": "部分通过",
+      "implementation": "evaluation.support_state(ambiguous flag) only",
+      "named_tests": "test_12_conflict (state only)",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "只能接收外部ambiguous标志；未实现目标多解释集合、裁决和条件证明接口。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R14",
+      "title": "记录级包含关系最小性",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "oracle.minimal_routes,minimal_record_supports; evaluation.verify_proof",
+      "named_tests": "test_R14_inclusion_minimal_not_shortest / test_20_record_minimality",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R15",
+      "title": "记录最小性与事实路线最小性分开",
+      "existing_conclusion": "通过（仅结构化开发契约）",
+      "implementation": "oracle.minimal_routes,minimal_record_supports; evaluation.verify_proof",
+      "named_tests": "test_02_sources / test_20_record_minimality",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构化开发域通过；正式关系/解析/版本包仍待批准与真实数据验收。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    },
+    {
+      "rule_id": "D01-R16",
+      "title": "来源与文本跨度必须可追溯",
+      "existing_conclusion": "部分通过",
+      "implementation": "receipts.bind_receipts,verify_submission; access.exposure events",
+      "named_tests": "test_R16_receipt_exact_span_and_wrong_goal",
+      "existing_evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+      "known_gap": "结构JSON实际片段凭据已接入新pilot；旧方法/S摘要凭据与独立可信封存未完整接入。",
+      "proof_tree_observed": false,
+      "proof_tree_scope": "Not observed in archived submitted proof trees; no proof-tree semantic claim",
+      "formal_package_status": "DRAFT_PENDING_FORMAL_APPROVAL"
+    }
+  ],
+  "no_changes": {
+    "production_algorithm": true,
+    "frozen_dataset": true,
+    "metrics": true,
+    "historical_results": true,
+    "formal_approval": true
+  },
+  "remaining_gate": "This is a comprehensive coverage/gap audit and local test execution, not formal closure of all D01 rules or authorization to start a new confirmation experiment."
+}
