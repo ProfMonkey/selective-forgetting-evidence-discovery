@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-29",
+  "baseline": "91330f64a16ae0ef3675198112277de3a2b1df99",
+  "execution": {
+    "python": "3.13.5",
+    "r3_unittest": {
+      "passed": 220,
+      "failed": 0
+    },
+    "targeted_pytest": {
+      "passed": 90,
+      "subtests_passed": 29,
+      "failed": 0
+    },
+    "root_platform": {
+      "passed": 8,
+      "failed": 0
+    },
+    "whole_repository_pytest": {
+      "state": "TIMED_OUT",
+      "timeout_seconds": 300,
+      "approximate_progress_percent": 61
+    },
+    "resource_warnings": [
+      "SQLite connections unclosed during some tests"
+    ]
+  },
+  "verified_blob_matches": [
+    [
+      "src/evidence_platform/protocol_r3/core.py",
+      "3346befe05ae9e6ae8776e19bfec285f1daf40de"
+    ],
+    [
+      "src/evidence_platform/protocol_r3/time_codec.py",
+      "a2505e678df6c4ea5d9a1637035ee5200cbd65d3"
+    ],
+    [
+      "src/evidence_platform/protocol_r3/claims.py",
+      "f89c5acbbd92d25e36ee052fd190d33160cb7eb2"
+    ],
+    [
+      "src/evidence_platform/protocol_r3/oracle.py",
+      "82c89538a56c0c77cdf144a8d29d1f1331414824"
+    ],
+    [
+      "tests/r3/test_preparation.py",
+      "c805dcfc440c137480eb7174947108ccac8289a6"
+    ],
+    [
+      "tests/r3/test_followup_rules.py",
+      "866fd00d8924014db04fedc7603cd7a60cad89c4"
+    ],
+    [
+      "tests/r3/test_p0_conformance.py",
+      "2149eecf2954fe0203bfad6bc882ea5a13bb1fe6"
+    ],
+    [
+      "tests/r3/test_gminus_interval.py",
+      "d98ef95dd917c5f948e09672b12f24dc0d08799b"
+    ],
+    [
+      "tests/r3/test_final_operations.py",
+      "b89ce0e6d201c3e6b877889f9c0c24234b1f0a09"
+    ],
+    [
+      "tests/r3/test_final_summary_reviews.py",
+      "ef12a6d515e753542943f91cb0ddcb7f59a531bb"
+    ]
+  ],
+  "findings": {
+    "R07": "Structured UTC-second instant and calendar date behavior passes targeted tests; natural-language time parsing and complete metadata contract remain absent.",
+    "R09": "Concrete gap: generic oracle permits timeless facts without relation-level authorization; unbounded interval endpoints also lack relation-level authorization. Needs fail-closed code change and fixture updates.",
+    "R12": "Explicit refutation and interval-counterexample tests pass within bounded scope; D01 package not formally approved.",
+    "R13": "Structured interpretation manifest, pinning and ambiguity tests pass; no general parser completeness guarantee.",
+    "R16": "Source spans and configured summary review receipts pass targeted tests; no universal natural-language entailment verifier."
+  },
+  "no_changes": {
+    "production_algorithm": true,
+    "formal_approval": true,
+    "frozen_benchmark": true,
+    "metrics": true,
+    "historical_results": true,
+    "ci_triggered": false,
+    "formal_confirmation_run": false
+  },
+  "decision": "Not complete. First concrete repair is R09 relation-level authorization. Whole-suite pytest timed out; no full-suite pass claimed."
+}
