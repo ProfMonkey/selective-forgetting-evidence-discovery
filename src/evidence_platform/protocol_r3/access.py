@@ -131,11 +131,24 @@ class ExposureGate:
         return text
 
     def verify_log(self,events=None):
+        """Verify chain and, when configured, the actual durable file bytes."""
+        expected=self.events
+        supplied=expected if events is None else events
         previous='GENESIS'
-        for i,e in enumerate(self.events if events is None else events,1):
-            body={k:v for k,v in e.items() if k!='hash'}
-            if e.get('seq')!=i or e.get('previous')!=previous or digest(body)!=e.get('hash'):return False
-            previous=e['hash']
-        # Compare with externally retained terminal hash/length, detecting tail loss.
-        if events is not None and (len(events)!=len(self.events) or previous!=(self.events[-1]['hash'] if self.events else 'GENESIS')):return False
-        return True
+        try:
+            for i,e in enumerate(supplied,1):
+                if not isinstance(e,dict):return False
+                body={k:v for k,v in e.items() if k!='hash'}
+                if e.get('seq')!=i or e.get('previous')!=previous or digest(body)!=e.get('hash'):return False
+                previous=e['hash']
+            if len(supplied)!=len(expected) or supplied!=expected:return False
+            if self.log_path is not None:
+                raw=open(self.log_path,'rb').read()
+                if len(raw)!=self._byte_count:return False
+                lines=raw.splitlines()
+                if len(lines)!=len(expected):return False
+                persisted=[json.loads(line.decode('utf-8')) for line in lines]
+                if persisted!=expected:return False
+            return True
+        except (OSError,UnicodeError,ValueError,TypeError,json.JSONDecodeError):
+            return False

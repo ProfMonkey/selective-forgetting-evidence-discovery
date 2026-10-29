@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-30",
+  "base_commit": "cc2fa6955eb037e22d66ace3e23546e9d787b2e5",
+  "finding": "verify_log previously checked in-memory events only and did not read configured durable log file on normal call",
+  "changes": [
+    "verify_log validates chain and persisted bytes",
+    "verify_submission rejects invalid durable log before receipt verification",
+    "regression tests cover truncation and mutation"
+  ],
+  "runtime_verification": "NOT_RUN",
+  "ci_runs": 0,
+  "heldout_used": false,
+  "formal_experiment": false,
+  "main_modified": false
+}

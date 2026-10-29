@@ -140,5 +140,15 @@ class AdditionalTests(unittest.TestCase):
    g.log_path=Path(d)/'events.jsonl';g.open('m');g.seal(['m'])
    events=[json.loads(x) for x in g.log_path.read_text().splitlines()]
    self.assertTrue(g.verify_log(events))
+   raw=g.log_path.read_bytes()
+   g.log_path.write_bytes(raw[:-1])
+   self.assertFalse(g.verify_log())
+   g.log_path.write_bytes(raw)
+   self.assertTrue(g.verify_log())
+   tampered=raw.replace(b'"phase":"acquisition"',b'"phase":"forged_____"',1)
+   g.log_path.write_bytes(tampered)
+   self.assertFalse(g.verify_log())
+   g.log_path.write_bytes(raw)
+   self.assertTrue(g.verify_log())
 
 if __name__=='__main__':unittest.main()

@@ -25,6 +25,7 @@ def bind_receipts(proof,gate,*,summary_registry=None):
     return {'proof_hash':digest(proof.wire()),'premises':receipts}
 
 def verify_submission(proof,receipts,gate,goals,rules,record_truth=None,*,summary_registry=None):
+    if not gate.verify_log():raise ValueError('UNTRUSTED_ACCESS_LOG')
     if proof.goals!=tuple(goals):raise ValueError('WRONG_SUBMISSION_TARGET')
     # Bound malicious/cyclic trees before recursive old development verifier.
     def bounded(node,ancestors=(),depth=0):
