@@ -13,7 +13,7 @@ class TimeRegressions(unittest.TestCase):
   self.assertFalse(assemble([q],[a],{a.key:'m'},Rules())[0])
  def test_timeless_placeholder_does_not_block_combination(self):
   a=Fact('A','r','X',start=0,end=1,time_kind='timeless');b=Fact('X','r','B',start=10,end=20,time_kind='timeless')
-  q=Fact('A','r','B',start=30,end=40);r=Rules(frozenset({'r'}))
+  q=Fact('A','r','B',start=30,end=40);r=Rules(frozenset({'r'}),timeless_relations=frozenset({'r'}))
   self.assertTrue(entails([a,b],[q],r));self.assertEqual(len(minimal_routes([a,b],[q],r)),1)
   self.assertEqual(len(assemble([q],[a,b],{a.key:'a',b.key:'b'},r)[0]),1)
  def test_no_default_seal_trust(self):

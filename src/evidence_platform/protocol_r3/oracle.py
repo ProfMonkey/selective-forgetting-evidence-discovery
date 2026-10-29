@@ -1,20 +1,24 @@
 """Independent small-core scalar saturation + exhaustive subsets, no assembler calls."""
 from itertools import combinations
-from .core import Fact
+from .core import Fact, time_authorized
 
 
 def entails(facts,goals,rules):
     # Scalar tuples deliberately independent of provenance propagation/antichains.
-    if not goals or any(g.time_kind=='unknown' for g in goals):return False
-    known={(f.subject,f.relation,f.object,f.polarity,float('-inf') if f.start is None else f.start,float('inf') if f.end is None else f.end,f.context,f.time_kind) for f in facts if f.time_kind!='unknown'}
+    if not goals or any(not time_authorized(g,rules) for g in goals):return False
+    known={(f.subject,f.relation,f.object,f.polarity,float('-inf') if f.start is None else f.start,float('inf') if f.end is None else f.end,f.context,f.time_kind) for f in facts if time_authorized(f,rules)}
     while True:
         added=set()
         for a in list(known):
             s,r,o,p,l,u,c,t=a
+            def permitted(rel,lo,hi,kind):
+                if kind=='timeless':return rel in rules.timeless_relations
+                if (lo==float('-inf') or hi==float('inf')) and rel not in rules.unbounded_relations:return False
+                return True
             for x,y in rules.inverse:
-                if r==x:added.add((o,y,s,p,l,u,c,t))
+                if r==x and permitted(y,l,u,t):added.add((o,y,s,p,l,u,c,t))
             for x,y in rules.conversions:
-                if r==x:added.add((s,y,o,p,l,u,c,t))
+                if r==x and permitted(y,l,u,t):added.add((s,y,o,p,l,u,c,t))
             for b in list(known):
                 bs,br,bo,bp,bl,bu,bc,bt=b
                 if c!=bc:continue
@@ -24,12 +28,12 @@ def entails(facts,goals,rules):
                 if t==bt=='timeless':lo,hi=0,1
                 if lo>=hi:continue
                 kind='timeless' if t==bt=='timeless' else 'interval'
-                if r==br and r in rules.transitive and o==bs and p==bp==1:
+                if r==br and r in rules.transitive and o==bs and p==bp==1 and permitted(r,lo,hi,kind):
                     added.add((s,r,bo,1,lo,hi,c,kind))
                 if rules.alias and r=='alias' and p==1 and br!='alias':
                     for old,new in ((s,o),(o,s)):
-                        if bs==old:added.add((new,br,bo,bp,lo,hi,c,kind))
-                        if bo==old:added.add((bs,br,new,bp,lo,hi,c,kind))
+                        if bs==old and permitted(br,lo,hi,kind):added.add((new,br,bo,bp,lo,hi,c,kind))
+                        if bo==old and permitted(br,lo,hi,kind):added.add((bs,br,new,bp,lo,hi,c,kind))
         if added<=known:break
         known|=added
     for g in goals:

@@ -49,11 +49,15 @@ class Rules:
     conversions: tuple[tuple[str,str], ...] = ()
     alias: bool = True
     interval_coverage: frozenset[str] = frozenset()
-    version: str = 'development-typed-rules-2-timefix'
+    version: str = 'development-typed-rules-3-explicit-time-authorization'
+    # R09 fail-closed allowlists. Empty by default: timeless or unbounded time
+    # is not licensed merely because a fact encodes it that way.
+    timeless_relations: frozenset[str] = frozenset()
+    unbounded_relations: frozenset[str] = frozenset()
 
     @property
     def fingerprint(self):
-        return digest({'transitive':sorted(self.transitive),'inverse':self.inverse,'conversions':self.conversions,'alias':self.alias,'coverage':sorted(self.interval_coverage),'version':self.version})
+        return digest({'transitive':sorted(self.transitive),'inverse':self.inverse,'conversions':self.conversions,'alias':self.alias,'coverage':sorted(self.interval_coverage),'timeless_relations':sorted(self.timeless_relations),'unbounded_relations':sorted(self.unbounded_relations),'version':self.version})
 
 
 @dataclass(frozen=True)
@@ -85,6 +89,13 @@ class Proof:
 
 class LimitReached(RuntimeError):
     pass
+
+
+def time_authorized(f,rules):
+    if f.time_kind=='unknown':return False
+    if f.time_kind=='timeless':return f.relation in rules.timeless_relations
+    if (f.start is None or f.end is None) and f.relation not in rules.unbounded_relations:return False
+    return True
 
 
 def combine(a,b,relation,subject,object_,polarity=None):
@@ -128,6 +139,7 @@ def closure(facts,rules,*,max_operations=100000,deadline=None):
     operations=0
     def add(f,leaves,step):
         nonlocal operations
+        if not time_authorized(f,rules):return False
         operations+=1
         if operations>max_operations or deadline is not None and time.monotonic()>deadline:
             raise LimitReached('ASSEMBLY_COMPUTE_LIMIT')
@@ -138,7 +150,7 @@ def closure(facts,rules,*,max_operations=100000,deadline=None):
         entries[leaves]=step
         return True
     for f in facts:
-        if f.time_kind!='unknown':add(f,frozenset([f.key]),Step(f,'SOURCE'))
+        if time_authorized(f,rules):add(f,frozenset([f.key]),Step(f,'SOURCE'))
     changed=True
     while changed:
         changed=False
@@ -153,7 +165,7 @@ def closure(facts,rules,*,max_operations=100000,deadline=None):
 
 def goal_options(goal,nodes,rules):
     options=[]
-    if goal.time_kind=='unknown':return options
+    if not time_authorized(goal,rules):return options
     for f,entries in nodes.items():
         if f.covers(goal):options.extend((leaves,step) for leaves,step in entries.items())
     if goal.time_kind=='interval' and goal.relation in rules.interval_coverage:

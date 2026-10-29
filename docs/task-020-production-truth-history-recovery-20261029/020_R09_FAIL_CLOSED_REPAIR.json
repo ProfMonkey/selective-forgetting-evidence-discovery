@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-29",
+  "repair": "R09 explicit relation-level time authorization",
+  "status": "DEVELOPMENT_REPAIR_TESTED",
+  "rules_fields": {
+    "timeless_relations": {
+      "default": [],
+      "purpose": "Allow only explicitly authorized relations to use timeless facts/goals"
+    },
+    "unbounded_relations": {
+      "default": [],
+      "purpose": "Allow only explicitly authorized relations to use interval facts/goals with a missing endpoint"
+    }
+  },
+  "fingerprint_includes_both_fields": true,
+  "enforcement": [
+    "core closure source facts",
+    "core closure derived facts",
+    "core goal options",
+    "independent oracle source facts",
+    "independent oracle goals",
+    "independent oracle derived transitive/inverse/conversion/alias facts"
+  ],
+  "tests": {
+    "python": "3.13.5",
+    "r3_pytest": {
+      "passed": 240,
+      "subtests_passed": 42,
+      "failed": 0
+    },
+    "targeted_before_full_r3": {
+      "passed": 101,
+      "subtests_passed": 29,
+      "failed": 0
+    },
+    "full_repo": {
+      "status": "TIMED_OUT",
+      "timeout_seconds": 300,
+      "approximate_progress_percent": 61
+    },
+    "selected_root_tests": {
+      "status": "TIMED_OUT",
+      "timeout_seconds": 300
+    },
+    "ci_runs": 0
+  },
+  "remaining": {
+    "R07": "Structured time codec only; no general natural-language time parser",
+    "R09": "Relation catalog/evidence and formal integration still needed",
+    "R12": "Scoped interval-refutation tests pass; full cross-rule coverage absent",
+    "R13": "Structured manifests/pinned review; no parser completeness guarantee",
+    "R16": "Configured source-span/summary receipt paths only; no universal NL entailment verifier"
+  },
+  "no_changes": {
+    "main": true,
+    "formal_approval": true,
+    "frozen_benchmark": true,
+    "historical_logs": true,
+    "historical_metrics": true,
+    "search_method": true,
+    "formal_experiment": true
+  }
+}

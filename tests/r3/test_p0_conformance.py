@@ -48,7 +48,10 @@ class D01Acceptance(unittest.TestCase):
  def test_R09_unknown_and_timeless(self):
   self.assertFalse(entails([replace(self.a,time_kind='unknown')],[self.a],Rules()))
   self.assertFalse(entails([self.a],[replace(self.a,time_kind='unknown')],Rules()))
-  self.assertTrue(entails([replace(self.a,time_kind='timeless')],[replace(self.a,start=1000,end=1001)],Rules()))
+  timeless=replace(self.a,time_kind='timeless');target=replace(self.a,start=1000,end=1001)
+  self.assertFalse(entails([timeless],[target],Rules()))
+  licensed=Rules(timeless_relations=frozenset({'r'}))
+  self.assertTrue(entails([timeless],[target],licensed))
  def test_R10_nonempty_grounding(self):
   self.assertFalse(entails([],[self.q],self.r));self.assertFalse(minimal_routes([],[self.q],self.r))
   g,ps=self.proofs([self.q]);self.assertTrue(verify_proof(ps[0],g,self.r).supported)
@@ -82,9 +85,27 @@ class D01Acceptance(unittest.TestCase):
 class TimeAndAttributionAcceptance(unittest.TestCase):
  def test_unbounded_independent_expected(self):
   a=Fact('A','r','B',start=None,end=20);q=replace(a,start=-1000000,end=0)
-  self.assertTrue(a.covers(q));self.assertTrue(entails([a],[q],Rules()))
-  self.assertFalse(entails([replace(a,start=0)],[q],Rules()))
-  q=replace(a,start=None,end=None);self.assertFalse(entails([a],[q],Rules()))
+  self.assertTrue(a.covers(q));self.assertFalse(entails([a],[q],Rules()))
+  licensed=Rules(unbounded_relations=frozenset({'r'}))
+  self.assertTrue(entails([a],[q],licensed))
+  self.assertFalse(entails([replace(a,start=0)],[q],licensed))
+  full=Fact('A','r','B',start=None,end=None);self.assertTrue(entails([full],[full],licensed))
+  self.assertFalse(entails([full],[full],Rules()))
+ def test_R09_relation_level_time_authorization_and_fingerprint(self):
+  unbounded=Fact('A','r','B',start=None,end=20)
+  target=Fact('A','s','B',start=None,end=20)
+  source_rules=Rules(conversions=(('r','s'),),unbounded_relations=frozenset({'r'}))
+  self.assertFalse(entails([unbounded],[target],source_rules))
+  self.assertFalse(assemble([target],[unbounded],{unbounded.key:'m'},source_rules)[0])
+  licensed=Rules(conversions=(('r','s'),),unbounded_relations=frozenset({'r','s'}))
+  self.assertTrue(entails([unbounded],[target],licensed))
+  self.assertNotEqual(source_rules.fingerprint,licensed.fingerprint)
+  timeless=Fact('A','r','B',time_kind='timeless')
+  timeless_target=Fact('A','s','B',time_kind='timeless')
+  self.assertFalse(entails([timeless],[timeless_target],Rules(conversions=(('r','s'),),timeless_relations=frozenset({'r'}))))
+  both=Rules(conversions=(('r','s'),),timeless_relations=frozenset({'r','s'}))
+  self.assertTrue(entails([timeless],[timeless_target],both))
+
  def test_codec_calendar_DST_and_unknown(self):
   v=fact_fields('calendar_date',start='2024-03-10',zone='America/New_York');self.assertEqual(v['end']-v['start'],23*3600)
   with self.assertRaises(TimeUnjudged):instant('2024-11-03T01:30:00','America/New_York')
@@ -93,7 +114,7 @@ class TimeAndAttributionAcceptance(unittest.TestCase):
   with self.assertRaises(TimeUnjudged):fact_fields('interval',start=0)
  def test_timeless_independent_verifier(self):
   a=Fact('A','r','X',time_kind='timeless',start=0,end=1);b=Fact('X','r','B',time_kind='timeless',start=50,end=60);q=Fact('A','r','B',start=100,end=101)
-  g=gate_for({'a':[a],'b':[b]});g.open('a');g.open('b');g.seal(['a','b']);r=Rules(frozenset({'r'}));p=assemble([q],g.candidate_facts(),g.source_map(),r)[0][0]
+  g=gate_for({'a':[a],'b':[b]});g.open('a');g.open('b');g.seal(['a','b']);r=Rules(frozenset({'r'}),timeless_relations=frozenset({'r'}));p=assemble([q],g.candidate_facts(),g.source_map(),r)[0][0]
   self.assertTrue(verify_proof(p,g,r).supported)
  def test_multiorigin_partial_fact_requires_certificate(self):
   a=Fact('A','r','B');z=Fact('Z','noise','Y');rec={'merged':[a,z]};g=gate_for(rec)
