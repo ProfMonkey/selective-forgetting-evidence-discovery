@@ -3,6 +3,7 @@ Transport integrity is distinct from research success, including signed failures
 """
 import os,json,hashlib,sqlite3,zipfile
 from pathlib import Path
+from .core import digest
 
 def sha(b):return hashlib.sha256(b).hexdigest()
 def syncdir(p):
@@ -18,7 +19,7 @@ def verify_event_chain(events):
  previous='GENESIS'
  if not isinstance(events,list) or not events:raise ValueError('DELIVERY_EMPTY_LOG')
  for index,event in enumerate(events,1):
-  if not isinstance(event,dict):raise ValueError('DELIVERY_EVENT_SCHEMA')
+  if not isinstance(event,dict) or not {'seq','phase','kind','previous','hash'}<=set(event):raise ValueError('DELIVERY_EVENT_SCHEMA')
   body={k:v for k,v in event.items() if k!='hash'}
   if event.get('seq')!=index or event.get('previous')!=previous or digest(body)!=event.get('hash'):
    raise ValueError('DELIVERY_EVENT_CHAIN')
@@ -30,6 +31,7 @@ def commit_delivery(log_path,report_path,report):
  if dest.exists():raise FileExistsError('NO_HISTORY_OVERWRITE')
  raw=log.read_bytes()
  if sha(raw)!=report['log_sha256']:raise ValueError('DELIVERY_LOG_HASH')
+ if not raw:raise ValueError('DELIVERY_EMPTY_LOG')
  if not raw.endswith(b'\n'):raise ValueError('DELIVERY_TERMINAL_INCOMPLETE')
  try:events=[json.loads(x) for x in raw.splitlines()]
  except (UnicodeError,ValueError,TypeError) as exc:raise ValueError('DELIVERY_EVENT_JSON') from exc

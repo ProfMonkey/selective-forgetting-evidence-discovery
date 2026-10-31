@@ -150,7 +150,7 @@ class AdditionalTests(unittest.TestCase):
    # Reordering JSON keys preserves parsed event objects and byte length,
    # but must not pass the byte-for-byte durable-log contract.
    first=json.loads(raw.splitlines()[0])
-   reordered=(json.dumps(dict(reversed(list(first.items()))),separators=(',',':'))+'\\n').encode()
+   reordered=(json.dumps(dict(reversed(list(first.items()))))+'\n').encode()
    self.assertEqual(len(reordered),len(raw.splitlines(keepends=True)[0]))
    g.log_path.write_bytes(reordered+b''.join(raw.splitlines(keepends=True)[1:]))
    self.assertFalse(g.verify_log())

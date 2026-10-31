@@ -151,7 +151,7 @@ class ExposureGate:
                 raw=open(self.log_path,'rb').read()
                 if len(raw)!=self._byte_count:return False
                 if expected and not raw.endswith(b'\n'):return False
-                canonical=b''.join((json.dumps(e,sort_keys=True)+'\\n').encode('utf-8') for e in expected)
+                canonical=b''.join((json.dumps(e,sort_keys=True)+'\n').encode('utf-8') for e in expected)
                 if raw!=canonical:return False
             return True
         except (OSError,UnicodeError,ValueError,TypeError,json.JSONDecodeError):

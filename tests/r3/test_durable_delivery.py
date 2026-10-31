@@ -5,7 +5,7 @@ from evidence_platform.protocol_r3.durable_delivery import commit_delivery
 def event_bytes(*,seq=1,previous='GENESIS',kind='event'):
  body={'seq':seq,'phase':'acquisition','kind':kind,'previous':previous}
  body['hash']=hashlib.sha256(json.dumps(body,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
- return (json.dumps(body,sort_keys=True)+'\\n').encode(),body
+ return (json.dumps(body,sort_keys=True)+'\n').encode(),body
 
 class DurableDeliveryTests(unittest.TestCase):
  def test_reject_truncated_after_signed_checkpoint(self):
