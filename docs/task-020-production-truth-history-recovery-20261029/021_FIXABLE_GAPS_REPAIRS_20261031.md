@@ -3,7 +3,7 @@
 Date: 2026-10-31  
 Branch: `work/task-020-production-truth-history-recovery-20261029`  
 Starting commit: `eab6d1ae881b82be1c1a3fbc83a4af97075adb06`  
-Current implementation commit at report creation: `0aeb5d6c069760d0344fb533c9c012d9c23414c0`
+Latest implementation commit at this update: `3665bad5ed5048ec3ccca4847c10f2851e3e312f`
 
 ## Scope
 
@@ -36,6 +36,8 @@ It now reconstructs the exact canonical JSONL bytes from the in-memory events an
 The performance writer now marks itself failed if file creation, parent-directory fsync, path binding, or external-mutation checks raise an OS error. Subsequent writes are rejected with `LOG_WRITER_FAILED`; the writer cannot continue from an ambiguous partially initialized state.
 
 ### 4. Runner registry publication is atomic and durable
+A further static review found that a failure in the final containing-directory fsync could occur after the complete registry name had been published. The failure handler now attempts to unlink that published name and sync the directory again. A dedicated regression test injects failure at this post-publication sync point and checks that rollback leaves neither the registry name nor a pending file. This is best-effort rollback: if the filesystem continues failing directory syncs, durable state cannot be guaranteed by software alone.
+
 
 The runner public-key registry now:
 - durably records newly created parent-directory entries;
@@ -50,7 +52,7 @@ The redundant `os` import was removed from `pipeline.py`.
 
 The checked-in workflow referenced `requirements-test.lock`, but that file was absent from the branch tree. This would make both CI jobs fail during dependency installation before tests could start.
 
-Added the missing pinned lock using the repository's already-recorded versions for setuptools, pytest, cryptography, cffi, pycparser, NumPy, SciPy, scikit-learn and NetworkX. The setuptools pin matches `pyproject.toml`'s build-system requirement. The workflow itself was not run.
+Added the missing pinned lock using the repository's already-recorded versions for setuptools, pytest, cryptography, cffi, pycparser, NumPy, SciPy, scikit-learn and NetworkX. The setuptools pin matches `pyproject.toml`'s build-system requirement. The workflow itself was not run. The lock file was checked against the workflow path and the exact build-system setuptools pin.
 
 ## Regression coverage added or strengthened
 
@@ -61,7 +63,8 @@ Added the missing pinned lock using the repository's already-recorded versions f
 - same-length JSON key reorder rejected by durable-log verification;
 - performance writer remains poisoned after injected initial directory-sync failure;
 - runner registry success test checks key binding, 0600 permissions and absence of temporary files;
-- injected registry directory-sync failure must not publish a partial registry or leave a pending file.
+- injected registry directory-sync failure before publication must not leave a registry or pending file;
+- injected final directory-sync failure after publication exercises rollback of the published registry name.
 
 ## Verification status — important
 
