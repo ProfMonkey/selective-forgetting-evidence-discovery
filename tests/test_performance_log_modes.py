@@ -153,3 +153,14 @@ def test_sync_schedule(tmp_path, monkeypatch, mode):
         g.flush_checkpoint()
         assert len(syncs)=={'batch':3,'memory':1}[mode]
         assert len(inspect_prefix(g.log_path)['events'])==65
+
+
+def test_writer_poisoned_when_initial_directory_sync_fails(tmp_path, monkeypatch):
+    g = gate(tmp_path, 'memory')
+    def fail(fd):
+        raise OSError('injected directory sync failure')
+    monkeypatch.setattr(os, 'fsync', fail)
+    with pytest.raises(OSError, match='injected directory sync failure'):
+        g.event('first')
+    with pytest.raises(OSError, match='LOG_WRITER_FAILED'):
+        g.event('must_not_continue')

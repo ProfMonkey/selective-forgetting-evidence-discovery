@@ -10,7 +10,7 @@ def event_bytes(*,seq=1,previous='GENESIS',kind='event'):
 class DurableDeliveryTests(unittest.TestCase):
  def test_reject_truncated_after_signed_checkpoint(self):
   with tempfile.TemporaryDirectory() as t:
-   p=Path(t);raw=b'{"hash":"seal"}\n';(p/'log').write_bytes(raw);r={'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':2,'hash':'terminal'}}}
+   p=Path(t);raw,event=event_bytes();(p/'log').write_bytes(raw);r={'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':2,'hash':'terminal'}}}
    with self.assertRaisesRegex(ValueError,'TERMINAL_INCOMPLETE'):commit_delivery(p/'log',p/'report',r)
    self.assertFalse((p/'report').exists())
  def test_no_history_overwrite(self):
