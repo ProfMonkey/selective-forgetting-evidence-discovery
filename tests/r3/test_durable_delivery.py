@@ -39,7 +39,7 @@ class DurableDeliveryTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as t:
    p=Path(t);raw,event=event_bytes()
    parsed=json.loads(raw)
-   reordered=(json.dumps(dict(reversed(list(parsed.items())))+'\\n').encode())
+   reordered=(json.dumps(dict(reversed(list(parsed.items()))))+'\\n').encode()
    self.assertEqual(len(reordered),len(raw))
    (p/'log').write_bytes(reordered)
    r={'log_sha256':hashlib.sha256(reordered).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':event['hash']}}}
