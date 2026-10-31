@@ -1,5 +1,5 @@
 """Versioned end-to-end DEVELOPMENT runner; never authorizes formal experiments."""
-import copy,json,time,os
+import copy,json,time,os,os
 from dataclasses import replace,asdict
 from .core import assemble,digest
 from .baselines import Port
@@ -49,7 +49,13 @@ def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,f
     if registry_path is not None:
         from pathlib import Path
         rp=Path(registry_path);rp.parent.mkdir(parents=True,exist_ok=True)
-        with rp.open('x') as f:json.dump({'public_key':w.public_key,'identity':identity},f,sort_keys=True)
+        fd=os.open(str(rp),os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
+        with os.fdopen(fd,'w') as f:
+            json.dump({'public_key':w.public_key,'identity':identity},f,sort_keys=True)
+            f.flush();os.fsync(f.fileno())
+        parent_fd=os.open(str(rp.parent),os.O_RDONLY)
+        try:os.fsync(parent_fd)
+        finally:os.close(parent_fd)
         rp.chmod(0o600)
     t=time.monotonic();phase1=Phase();phase2=Phase();seal=None;terminal=None;search_view=None;proofs=[];receipts=[];verdicts=[];stop=None
     if interpretation_review is not None:
