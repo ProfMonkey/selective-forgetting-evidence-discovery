@@ -3,7 +3,7 @@
 Date: 2026-10-31  
 Branch: `work/task-020-production-truth-history-recovery-20261029`  
 Starting commit: `eab6d1ae881b82be1c1a3fbc83a4af97075adb06`  
-Latest implementation commit at this update: `3665bad5ed5048ec3ccca4847c10f2851e3e312f`
+Latest implementation commit at this update: `8e1ed520e949203363153f25af3fc9bf9254ccef`
 
 ## Scope
 
@@ -48,6 +48,12 @@ The runner public-key registry now:
 
 The redundant `os` import was removed from `pipeline.py`.
 
+### 6. Event envelope fields can no longer be overridden by event payloads
+
+A further source audit found that both audit and development performance writers built event envelopes using a dictionary merge in which caller-supplied `**data` could overwrite reserved fields such as `seq`, `phase`, `kind` or `previous`. Although downstream chain verification would reject many such streams, the writer itself should never emit a caller-forged envelope.
+
+Both writers now reject any payload containing a reserved envelope key with `RESERVED_EVENT_FIELD`, before appending an event. Tests cover all five reserved keys for the audit writer and all three logging modes, and verify the next valid event still starts at sequence 1 with GENESIS as its predecessor.
+
 ### 5. CI dependency lock restored
 
 The checked-in workflow referenced `requirements-test.lock`, but that file was absent from the branch tree. This would make both CI jobs fail during dependency installation before tests could start.
@@ -64,7 +70,8 @@ Added the missing pinned lock using the repository's already-recorded versions f
 - performance writer remains poisoned after injected initial directory-sync failure;
 - runner registry success test checks key binding, 0600 permissions and absence of temporary files;
 - injected registry directory-sync failure before publication must not leave a registry or pending file;
-- injected final directory-sync failure after publication exercises rollback of the published registry name.
+- injected final directory-sync failure after publication exercises rollback of the published registry name;
+- caller attempts to override any reserved event-envelope field are rejected by audit, batch and memory writers.
 
 ## Verification status — important
 
