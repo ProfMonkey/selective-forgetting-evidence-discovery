@@ -29,7 +29,12 @@ class ExposureGate:
                 path=str(self.log_path)
                 if self._bound_path is None:
                     if self.events:raise OSError('CANNOT_BIND_LOG_AFTER_UNPERSISTED_EVENTS')
-                    fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd);self._bound_path=path
+                    fd=os.open(path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd)
+                    # Persist the new directory entry as well as later file contents.
+                    parent=os.open(os.path.dirname(os.path.abspath(path)) or '.',os.O_RDONLY)
+                    try:os.fsync(parent)
+                    finally:os.close(parent)
+                    self._bound_path=path
                 if path!=self._bound_path or os.stat(path).st_size!=self._byte_count:raise OSError('LOG_EXTERNAL_MUTATION')
                 raw=(json.dumps(body,sort_keys=True)+'\n').encode('utf-8')
                 with open(path,'ab') as f:
@@ -145,6 +150,7 @@ class ExposureGate:
             if self.log_path is not None:
                 raw=open(self.log_path,'rb').read()
                 if len(raw)!=self._byte_count:return False
+                if expected and not raw.endswith(b'\\n'):return False
                 lines=raw.splitlines()
                 if len(lines)!=len(expected):return False
                 persisted=[json.loads(line.decode('utf-8')) for line in lines]

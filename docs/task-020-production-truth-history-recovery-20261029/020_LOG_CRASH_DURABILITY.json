@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-31",
+  "base_commit": "e5fa47f4a746caf83f387c256e7f159efc446337",
+  "findings": [
+    "missing final JSONL newline could still parse",
+    "directory entry creation was not fsynced"
+  ],
+  "changes": [
+    "fsync parent directory after exclusive file creation",
+    "reject non-newline-terminated nonempty persisted log",
+    "add regression for final newline truncation"
+  ],
+  "runtime_verification": "NOT_RUN",
+  "ci_runs": 0,
+  "formal_experiment": false,
+  "heldout_used": false,
+  "main_modified": false
+}
