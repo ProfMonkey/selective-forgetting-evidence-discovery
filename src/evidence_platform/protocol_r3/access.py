@@ -150,7 +150,7 @@ class ExposureGate:
             if self.log_path is not None:
                 raw=open(self.log_path,'rb').read()
                 if len(raw)!=self._byte_count:return False
-                if expected and not raw.endswith(b'\\n'):return False
+                if expected and not raw.endswith(b'\n'):return False
                 lines=raw.splitlines()
                 if len(lines)!=len(expected):return False
                 persisted=[json.loads(line.decode('utf-8')) for line in lines]

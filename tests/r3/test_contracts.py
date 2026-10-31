@@ -143,7 +143,7 @@ class AdditionalTests(unittest.TestCase):
    raw=g.log_path.read_bytes()
    g.log_path.write_bytes(raw[:-1])
    self.assertFalse(g.verify_log())
-   g.log_path.write_bytes(raw[:-1].rstrip(b'\\n'))
+   g.log_path.write_bytes(raw[:-1].rstrip(b'\n'))
    self.assertFalse(g.verify_log())
    g.log_path.write_bytes(raw)
    self.assertTrue(g.verify_log())
