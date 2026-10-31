@@ -59,17 +59,27 @@ def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,f
             try:os.fsync(parent_fd)
             finally:os.close(parent_fd)
         fd,tmp=tempfile.mkstemp(prefix=rp.name+'.',suffix='.pending',dir=str(rp.parent))
+        published=False
         try:
             os.fchmod(fd,0o600)
             with os.fdopen(fd,'w',encoding='utf-8') as f:
                 json.dump({'public_key':w.public_key,'identity':identity},f,sort_keys=True)
                 f.flush();os.fsync(f.fileno())
             os.link(tmp,rp)
+            published=True
             os.unlink(tmp)
             parent_fd=os.open(str(rp.parent),os.O_RDONLY)
             try:os.fsync(parent_fd)
             finally:os.close(parent_fd)
         except BaseException:
+            if published:
+                try:rp.unlink()
+                except FileNotFoundError:pass
+                try:
+                    parent_fd=os.open(str(rp.parent),os.O_RDONLY)
+                    try:os.fsync(parent_fd)
+                    finally:os.close(parent_fd)
+                except OSError:pass
             try:os.close(fd)
             except OSError:pass
             try:os.unlink(tmp)

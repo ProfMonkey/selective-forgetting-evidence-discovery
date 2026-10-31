@@ -60,3 +60,19 @@ class PublicRefutationPipelineTests(unittest.TestCase):
    registry=Path(d)/'nested'/'keys'/'registry.json'
    self.assertFalse(registry.exists())
    self.assertEqual([x.name for x in registry.parent.iterdir() if x.name.endswith('.pending')],[])
+
+
+ def test_runner_registry_final_directory_sync_failure_rolls_back_publication(self):
+  with tempfile.TemporaryDirectory() as d:
+   calls=[]
+   def fail_after_publish(fd):
+    calls.append(fd)
+    if len(calls)==4:
+     raise OSError('injected final directory sync failure')
+   with patch('os.fsync',side_effect=fail_after_publish):
+    with self.assertRaisesRegex(OSError,'injected final directory sync failure'):
+     self.run_case(registry=True,registry_root=d)
+   registry=Path(d)/'nested'/'keys'/'registry.json'
+   self.assertFalse(registry.exists())
+   self.assertEqual([x.name for x in registry.parent.iterdir() if x.name.endswith('.pending')],[])
+   self.assertEqual(len(calls),5)
