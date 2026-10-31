@@ -62,6 +62,9 @@ class PerformanceExposureGate(ExposureGate):
         if os.getpid() != self._writer_pid:
             raise OSError('SINGLE_WRITER_PROCESS_REQUIRED')
         with self._writer_lock:
+            reserved = {'seq', 'phase', 'kind', 'previous', 'hash'}
+            if reserved.intersection(data):
+                raise ValueError('RESERVED_EVENT_FIELD')
             if self._failed:
                 raise OSError('LOG_WRITER_FAILED')
             self._check_file()

@@ -164,3 +164,17 @@ def test_writer_poisoned_when_initial_directory_sync_fails(tmp_path, monkeypatch
         g.event('first')
     with pytest.raises(OSError, match='LOG_WRITER_FAILED'):
         g.event('must_not_continue')
+
+
+@pytest.mark.parametrize('mode', ['audit','batch','memory'])
+def test_event_envelope_fields_cannot_be_overridden(tmp_path, mode):
+    g=gate(tmp_path,mode)
+    for field,value in [('seq',99),('phase','forged'),('kind','forged'),('previous','FORGED'),('hash','FORGED')]:
+        with pytest.raises(ValueError,match='RESERVED_EVENT_FIELD'):
+            g.event('retrieval',**{field:value})
+    assert g.events == []
+    event=g.event('retrieval',query='safe')
+    assert event['seq']==1 and event['previous']=='GENESIS'
+    if mode!='audit':
+        g.flush_checkpoint()
+    assert g.verify_log()

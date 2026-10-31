@@ -23,6 +23,8 @@ class ExposureGate:
             self._writer_lock=threading.RLock();self._writer_pid=os.getpid();self._bound_path=None;self._byte_count=0
         if os.getpid()!=self._writer_pid:raise OSError('SINGLE_WRITER_PROCESS_REQUIRED')
         with self._writer_lock:
+            reserved={'seq','phase','kind','previous','hash'}
+            if reserved.intersection(data):raise ValueError('RESERVED_EVENT_FIELD')
             body={'seq':len(self.events)+1,'phase':self.phase,'kind':kind,'previous':self.events[-1]['hash'] if self.events else 'GENESIS',**data}
             body['hash']=digest(body)
             if self.log_path:

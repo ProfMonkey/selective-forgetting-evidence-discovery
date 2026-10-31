@@ -14,6 +14,16 @@ def gate_for(records,budget=64):
  g=ExposureGate(d,budget);g.authorized.update(records);return g
 
 class Tests(unittest.TestCase):
+ def test_event_envelope_fields_cannot_be_overridden(self):
+  g=ExposureGate(None,4)
+  for field,value in [('seq',99),('phase','forged'),('kind','forged'),('previous','FORGED'),('hash','FORGED')]:
+   with self.assertRaisesRegex(ValueError,'RESERVED_EVENT_FIELD'):
+    g.event('retrieval',**{field:value})
+  self.assertEqual(g.events,[])
+  event=g.event('retrieval',query='safe')
+  self.assertEqual(event['seq'],1)
+  self.assertEqual(event['previous'],'GENESIS')
+
  def setUp(self):
   self.a=Fact('A','r','X');self.b=Fact('X','r','B');self.q=Fact('A','r','B');self.r=Rules(frozenset({'r'}))
  def make(self,records,r=None,goals=None):
