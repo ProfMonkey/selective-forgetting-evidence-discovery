@@ -14,13 +14,28 @@ def newfile(p,b):
   if f.write(b)!=len(b):raise OSError('SHORT_WRITE')
   f.flush();os.fsync(f.fileno())
  syncdir(Path(p).parent)
+def verify_event_chain(events):
+ previous='GENESIS'
+ if not isinstance(events,list) or not events:raise ValueError('DELIVERY_EMPTY_LOG')
+ for index,event in enumerate(events,1):
+  if not isinstance(event,dict):raise ValueError('DELIVERY_EVENT_SCHEMA')
+  body={k:v for k,v in event.items() if k!='hash'}
+  if event.get('seq')!=index or event.get('previous')!=previous or digest(body)!=event.get('hash'):
+   raise ValueError('DELIVERY_EVENT_CHAIN')
+  previous=event['hash']
+ return previous
+
 def commit_delivery(log_path,report_path,report):
  log=Path(log_path);dest=Path(report_path)
  if dest.exists():raise FileExistsError('NO_HISTORY_OVERWRITE')
  raw=log.read_bytes()
  if sha(raw)!=report['log_sha256']:raise ValueError('DELIVERY_LOG_HASH')
- events=[json.loads(x) for x in raw.splitlines()];terminal=report['checkpoints']['terminal']
- if not raw.endswith(b'\n') or len(events)!=terminal['count'] or events[-1]['hash']!=terminal['hash']:raise ValueError('DELIVERY_TERMINAL_INCOMPLETE')
+ if not raw.endswith(b'\n'):raise ValueError('DELIVERY_TERMINAL_INCOMPLETE')
+ try:events=[json.loads(x) for x in raw.splitlines()]
+ except (UnicodeError,ValueError,TypeError) as exc:raise ValueError('DELIVERY_EVENT_JSON') from exc
+ terminal=report['checkpoints']['terminal']
+ terminal_hash=verify_event_chain(events)
+ if len(events)!=terminal['count'] or terminal_hash!=terminal['hash']:raise ValueError('DELIVERY_TERMINAL_INCOMPLETE')
  # Legacy callers remain readable; new integrated runs have explicit run_terminal.
  if report.get('version','').startswith('integrated') and events[-1]['kind']!='run_terminal':raise ValueError('EXPLICIT_TERMINAL_REQUIRED')
  if report.get('version','').startswith('integrated'):

@@ -29,14 +29,18 @@ class PerformanceExposureGate(ExposureGate):
         if self._bound_path is None:
             if self.events:
                 raise OSError('CANNOT_BIND_LOG_AFTER_UNPERSISTED_EVENTS')
-            fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
-            os.close(fd)
-            parent = os.open(os.path.dirname(os.path.abspath(path)) or '.', os.O_RDONLY)
             try:
-                os.fsync(parent)
-            finally:
-                os.close(parent)
-            self._bound_path = path
+                fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+                os.close(fd)
+                parent = os.open(os.path.dirname(os.path.abspath(path)) or '.', os.O_RDONLY)
+                try:
+                    os.fsync(parent)
+                finally:
+                    os.close(parent)
+                self._bound_path = path
+            except OSError:
+                self._failed = True
+                raise
         if path != self._bound_path or os.stat(path).st_size != self._byte_count:
             raise OSError('LOG_EXTERNAL_MUTATION')
 

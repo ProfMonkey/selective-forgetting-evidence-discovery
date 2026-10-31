@@ -147,6 +147,14 @@ class AdditionalTests(unittest.TestCase):
    self.assertFalse(g.verify_log())
    g.log_path.write_bytes(raw)
    self.assertTrue(g.verify_log())
+   # Reordering JSON keys preserves parsed event objects and byte length,
+   # but must not pass the byte-for-byte durable-log contract.
+   first=json.loads(raw.splitlines()[0])
+   reordered=(json.dumps(dict(reversed(list(first.items()))),separators=(',',':'))+'\\n').encode()
+   self.assertEqual(len(reordered),len(raw.splitlines(keepends=True)[0]))
+   g.log_path.write_bytes(reordered+b''.join(raw.splitlines(keepends=True)[1:]))
+   self.assertFalse(g.verify_log())
+   g.log_path.write_bytes(raw)
    tampered=raw.replace(b'"phase":"acquisition"',b'"phase":"forged_____"',1)
    g.log_path.write_bytes(tampered)
    self.assertFalse(g.verify_log())

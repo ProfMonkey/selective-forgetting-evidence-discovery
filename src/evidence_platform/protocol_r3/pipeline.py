@@ -1,5 +1,5 @@
 """Versioned end-to-end DEVELOPMENT runner; never authorizes formal experiments."""
-import copy,json,time,os,os
+import copy,json,time,os
 from dataclasses import replace,asdict
 from .core import assemble,digest
 from .baselines import Port
@@ -47,16 +47,34 @@ def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,f
     else:port=Port(gate)
     w=RunnerWitness(identity)
     if registry_path is not None:
+        import tempfile
         from pathlib import Path
-        rp=Path(registry_path);rp.parent.mkdir(parents=True,exist_ok=True)
-        fd=os.open(str(rp),os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
-        with os.fdopen(fd,'w') as f:
-            json.dump({'public_key':w.public_key,'identity':identity},f,sort_keys=True)
-            f.flush();os.fsync(f.fileno())
-        parent_fd=os.open(str(rp.parent),os.O_RDONLY)
-        try:os.fsync(parent_fd)
-        finally:os.close(parent_fd)
-        rp.chmod(0o600)
+        rp=Path(registry_path)
+        missing=[];cursor=rp.parent
+        while not cursor.exists():
+            missing.append(cursor);cursor=cursor.parent
+        rp.parent.mkdir(parents=True,exist_ok=True)
+        for directory in reversed(missing):
+            parent_fd=os.open(str(directory.parent),os.O_RDONLY)
+            try:os.fsync(parent_fd)
+            finally:os.close(parent_fd)
+        fd,tmp=tempfile.mkstemp(prefix=rp.name+'.',suffix='.pending',dir=str(rp.parent))
+        try:
+            os.fchmod(fd,0o600)
+            with os.fdopen(fd,'w',encoding='utf-8') as f:
+                json.dump({'public_key':w.public_key,'identity':identity},f,sort_keys=True)
+                f.flush();os.fsync(f.fileno())
+            os.link(tmp,rp)
+            os.unlink(tmp)
+            parent_fd=os.open(str(rp.parent),os.O_RDONLY)
+            try:os.fsync(parent_fd)
+            finally:os.close(parent_fd)
+        except BaseException:
+            try:os.close(fd)
+            except OSError:pass
+            try:os.unlink(tmp)
+            except FileNotFoundError:pass
+            raise
     t=time.monotonic();phase1=Phase();phase2=Phase();seal=None;terminal=None;search_view=None;proofs=[];receipts=[];verdicts=[];stop=None
     if interpretation_review is not None:
         from .claims import check_reviewed_interpretation
