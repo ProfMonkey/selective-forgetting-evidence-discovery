@@ -46,6 +46,12 @@ The runner public-key registry now:
 
 The redundant `os` import was removed from `pipeline.py`.
 
+### 5. CI dependency lock restored
+
+The checked-in workflow referenced `requirements-test.lock`, but that file was absent from the branch tree. This would make both CI jobs fail during dependency installation before tests could start.
+
+Added the missing pinned lock using the repository's already-recorded versions for setuptools, pytest, cryptography, cffi, pycparser, NumPy, SciPy, scikit-learn and NetworkX. The setuptools pin matches `pyproject.toml`'s build-system requirement. The workflow itself was not run.
+
 ## Regression coverage added or strengthened
 
 - malformed event chain rejected even if the supplied terminal hash matches;
