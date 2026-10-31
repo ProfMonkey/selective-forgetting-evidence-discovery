@@ -1,0 +1,65 @@
+{
+  "task": "020",
+  "date": "2026-10-31",
+  "branch": "work/task-020-production-truth-history-recovery-20261029",
+  "base_commit": "9ff0c66b3aa9998e705b2e755b2c561a4e8b9035",
+  "status": "historical_recovery_and_bounded_audits_pass; research_and_paper_not_submission_ready",
+  "historical_recovery": {
+    "outer_archives_hash_matched": 5,
+    "inner_family_archives": 240,
+    "inner_hash_mismatches": 0,
+    "planned_slots": 21600,
+    "replayed": 21540,
+    "explicit_na": 60,
+    "event_records": 2188460,
+    "event_chain_errors": 0,
+    "metric_mismatches": 0
+  },
+  "proof_audit": {
+    "proof_files": 21540,
+    "submitted_proofs": 29756,
+    "receipts": 29756,
+    "proof_nodes": 152634,
+    "receipt_premises": 86803,
+    "receipt_linkage_errors": 0,
+    "rule_scope": [
+      "SOURCE",
+      "R03",
+      "R04",
+      "R05"
+    ]
+  },
+  "production_truth": {
+    "status": "BOUNDED_PASS",
+    "memory_records": 1000,
+    "tasks": 36,
+    "subsets_checked": 4416,
+    "mismatches": 0,
+    "rule_scope": [
+      "directed link reachability",
+      "alias equivalence",
+      "inverse_link reversal"
+    ]
+  },
+  "protocol_gaps": {
+    "R07": "structured temporal codec tested; natural-language time parser absent",
+    "R09": "development fail-closed allowlists added; versioned relation authorization catalog and production migration absent",
+    "R12": "bounded explicit refutation checks; full D01 cross-rule certification absent",
+    "R13": "structured manifests/pinned review; parser completeness absent",
+    "R16": "configured source/summary receipt pathways only; no universal natural-language entailment verifier"
+  },
+  "runtime": {
+    "R09_r3_suite": "240 passed, 42 subtests",
+    "whole_repository_suite": "not certified; prior timeout",
+    "latest_durability_patch_tests": "NOT_RUN",
+    "sqlite_resource_warnings": "known cleanup"
+  },
+  "publication": {
+    "ccf_c_submission_ready": false,
+    "algorithm_superiority_established": false,
+    "recommended_framing": "auditable support-family discovery and evaluation under partial observation and unique-body access budgets"
+  },
+  "ci_runs": 0,
+  "main_modified": false,
+  "heldout_rerun": false
+}
