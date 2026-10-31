@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-31",
+  "base_commit": "1c19a9ace7c3436121ca28d9b967770e1c273af6",
+  "findings": [
+    "performance log creation lacked parent-directory fsync",
+    "runner public-key registry creation lacked file and parent-directory fsync"
+  ],
+  "changes": [
+    "fsync parent directory for performance log creation",
+    "fsync runner registry file and parent directory before proceeding",
+    "add batch/memory checkpoint and truncated-tail regression"
+  ],
+  "runtime_tests": "NOT_RUN",
+  "ci_runs": 0,
+  "heldout_access": false,
+  "formal_experiment": false,
+  "main_modified": false
+}

@@ -154,3 +154,27 @@ class AdditionalTests(unittest.TestCase):
    self.assertTrue(g.verify_log())
 
 if __name__=='__main__':unittest.main()
+
+
+class PerformanceLogDurabilityTests(unittest.TestCase):
+ def test_27_performance_modes_checkpoint_and_prefix(self):
+  import tempfile
+  from evidence_platform.protocol_r3.performance_log import PerformanceExposureGate,inspect_prefix
+  for mode in ('batch','memory'):
+   with tempfile.TemporaryDirectory() as d:
+    db=gate_for({'m':[Fact('A','r','B')]}).db
+    path=Path(d)/'events.jsonl'
+    g=PerformanceExposureGate(db,4,path,performance_mode=mode)
+    g.event('test_event',value=1)
+    if mode=='memory':
+     self.assertEqual(path.read_bytes(),b'')
+    g.flush_checkpoint()
+    result=inspect_prefix(path)
+    self.assertTrue(result['complete_bytes'])
+    self.assertEqual(len(result['events']),1)
+    self.assertEqual(result['tail_bytes'],0)
+    original=path.read_bytes()
+    path.write_bytes(original[:-1])
+    damaged=inspect_prefix(path)
+    self.assertFalse(damaged['complete_bytes'])
+    self.assertFalse(damaged['run_success'])
