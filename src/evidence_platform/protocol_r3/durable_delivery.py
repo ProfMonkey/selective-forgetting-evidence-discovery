@@ -37,6 +37,8 @@ def commit_delivery(log_path,report_path,report):
  except (UnicodeError,ValueError,TypeError) as exc:raise ValueError('DELIVERY_EVENT_JSON') from exc
  terminal=report['checkpoints']['terminal']
  terminal_hash=verify_event_chain(events)
+ canonical=b''.join((json.dumps(event,sort_keys=True)+'\n').encode('utf-8') for event in events)
+ if raw!=canonical:raise ValueError('DELIVERY_NONCANONICAL_LOG')
  if len(events)!=terminal['count'] or terminal_hash!=terminal['hash']:raise ValueError('DELIVERY_TERMINAL_INCOMPLETE')
  # Legacy callers remain readable; new integrated runs have explicit run_terminal.
  if report.get('version','').startswith('integrated') and events[-1]['kind']!='run_terminal':raise ValueError('EXPLICIT_TERMINAL_REQUIRED')
