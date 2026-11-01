@@ -35,11 +35,13 @@ def replay(report_path,db,ref,pinpath):
    for line in e['content'].splitlines():f=Fact(**json.loads(line));gate.facts[f.key]=f;gate.sources.setdefault(f.key,set()).add(e['mid'])
   if e['kind']=='phase1_sealed':gate.candidates=set(e['candidates'])
  assert len(gate.opened)<=r['K'] and gate.candidates<=gate.opened
+ rw=r['rules'];rules=Rules(frozenset(rw['transitive']),tuple(map(tuple,rw['inverse'])),tuple(map(tuple,rw['conversions'])),rw['alias'],frozenset(rw['interval_coverage']),rw['version'],frozenset(rw.get('timeless_relations',[])),frozenset(rw.get('unbounded_relations',[])))
+ if rules.fingerprint!=r['rule_fingerprint']:raise ValueError('REPLAY_RULE_FINGERPRINT_REQUIRES_FROZEN_SOURCE')
  def tree(w):return Step(Fact(**w['conclusion']),w['rule'],tuple(tree(x) for x in w['children']))
  actual=[p for e in events if e['kind']=='proof_submission' for p in e['proofs']];assert actual==r['submitted_proofs'];proofs=[]
  for p,rc in zip(actual,r['receipts']):
-  q=Proof(tuple(Fact(**f) for f in p['goals']),tuple(Fact(**f) for f in p['premises']),p['source_for_fact'],tuple(tree(x) for x in p['roots']),p['rule_fingerprint']);v=verify_submission(q,rc,gate,q.goals,RULES if r['rule_version']==RULES.version else Rules(frozenset({'link'}),version='diagnostic-explicit-point-link-1'),ref['records']);assert v.supported and v.minimal_fact;proofs.append(q)
- rw=r['rules'];rules=Rules(frozenset(rw['transitive']),tuple(map(tuple,rw['inverse'])),tuple(map(tuple,rw['conversions'])),rw['alias'],frozenset(rw['interval_coverage']),rw['version']);goals=[Fact(**f) for f in r['public_goals']]
+  q=Proof(tuple(Fact(**f) for f in p['goals']),tuple(Fact(**f) for f in p['premises']),p['source_for_fact'],tuple(tree(x) for x in p['roots']),p['rule_fingerprint']);v=verify_submission(q,rc,gate,q.goals,rules,ref['records']);assert v.supported and v.minimal_fact;proofs.append(q)
+ goals=[Fact(**f) for f in r['public_goals']]
  for pol,target in [('positive',goals),('negative',[replace(goals[0],polarity=-1)])]:
   if r['metrics'].get(pol,{}).get('status')=='BLOCKED_NEGATIVE_CLAIM_UNSPECIFIED':continue
   calc=coverage(gate,[p for p in proofs if p.goals==tuple(target)],target,rules,ref[pol]['routes'],truth_complete=ref[pol]['complete'],record_truth=ref['records'])

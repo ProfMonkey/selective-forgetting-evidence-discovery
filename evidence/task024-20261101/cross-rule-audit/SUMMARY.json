@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "catalog_hash": "1a1d8ccc1103786347b20ad3ccaad034fae7d2b2087470761b0db5b70f0ae413",
+  "rule_fingerprint": "14492845012794599a81ce8fa11dc696d1a8f59826a1bb6021fd08e6abf5275f",
+  "positive_and_negative_cross_rule_cases": 768,
+  "support_family_cases": 6,
+  "support_family_subset_candidates": 4608,
+  "differences": 0,
+  "seconds": 0.6133984319999399,
+  "independent_oracle_sha256": "917016bbd42f268d615d729b292ffc5911d7b62fa01fca8101663570fd6b2c67",
+  "scope": "Exhaustive subsets of one declared 8-atom grammar plus six bounded support-family cases. Not all bounded graphs or all D01 domains.",
+  "formal_experiment_authorized": false
+}

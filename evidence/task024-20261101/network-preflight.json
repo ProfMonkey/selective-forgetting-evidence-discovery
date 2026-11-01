@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://huggingface.co/google/flan-t5-base/resolve/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/config.json",
+    "status": 200,
+    "sample_bytes": 200
+  },
+  {
+    "url": "https://pypi.org/simple/transformers/",
+    "status": 200,
+    "sample_bytes": 200
+  }
+]

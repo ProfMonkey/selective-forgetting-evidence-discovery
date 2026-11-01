@@ -1,0 +1,24 @@
+{
+  "status": "PASS_REAL_OFFICIAL_PARTICIPANT_WORKFLOW",
+  "model_calls": 10,
+  "opened": 3,
+  "queries": 10,
+  "stop": "NATIVE_EXIT_CONTROLLER",
+  "generations": [
+    "Bristol is the capital city of England. Mira Vale was born in Bristol. So the answer is Bristol.",
+    "The capital city of England is Bristol. Mira Vale was born in Bristol. So the answer is: Bristol.",
+    "The capital city of England is Bristol. So the answer is: Bristol.",
+    "The capital city of England is Bristol. So the answer is: Bristol.",
+    "The capital city of England is Bristol. So the answer is: Bristol.",
+    "The capital city of England is Bristol. So the answer is: Bristol.",
+    "The capital city of England is Bristol. So the answer is: Bristol.",
+    "The author of Lantern Road was born in Bristol. So the answer is: Bristol.",
+    "The author of Lantern Road was born in Bristol. So the answer is: Bristol.",
+    "The author of Lantern Road was born in Bristol. So the answer is: Bristol."
+  ],
+  "log_verified": true,
+  "seconds": 37.96024037300049,
+  "peak_rss_bytes": 1650515968,
+  "native_full_ES_CLI_benchmark_reproduced": false,
+  "natural_language_gold_standard_validated": false
+}

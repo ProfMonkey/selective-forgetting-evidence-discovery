@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/70f39fba867e/repo/scripts/task024_ircot_pilot.py", line 172, in main
+    report = execute_in_scope(db, PublicInput(task['id'], task['query'], tuple(task['endpoints'])), [goal], method,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/structured_scope.py", line 149, in execute_in_scope
+    report = execute(db, public, goals, rules_for(catalog), method, K, seed, identity,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/pipeline.py", line 202, in execute
+    result=_execute(*args,**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/pipeline.py", line 101, in _execute
+    result=method.run(public,port,K,seed);stop=result['stop'];gate.seal(result['candidates'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/scripts/task024_ircot_pilot.py", line 148, in run
+    return super().run(task, port, K, seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/native_ircot.py", line 158, in run
+    state = self.cot.query(state)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/vendor/ircot/ircot.py", line 841, in query
+    output_text_scores = self.generator.generate_text_sequence(prompt)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/native_ircot.py", line 71, in generate_text_sequence
+    return [(adapter.generator(prompt=prompt, source_ids=sources, seed=adapter.seed,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: main.<locals>.official_generator() got an unexpected keyword argument 'port'

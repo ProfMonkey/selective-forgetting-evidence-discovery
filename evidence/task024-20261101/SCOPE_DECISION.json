@@ -1,0 +1,15 @@
+{
+  "decision": "ADOPTED_FOR_PROSPECTIVE_STRUCTURED_DEVELOPMENT",
+  "authority": "User message: 继续，你自己来; following explicit structured-scope approval question",
+  "catalog_sha256": "a185d8543c100c4a4c2e9c76cea0000522d33b6ed16e98f58dbf07ea54315536",
+  "global_D01_status_changed": false,
+  "formal_experiment_authorization_changed": false,
+  "historical_experiment_labels_changed": false,
+  "excluded_scope": [
+    "general_natural_language",
+    "real_world_completeness",
+    "timeless_or_unbounded_time",
+    "all_D01_domains",
+    "formal_experiment_admission"
+  ]
+}

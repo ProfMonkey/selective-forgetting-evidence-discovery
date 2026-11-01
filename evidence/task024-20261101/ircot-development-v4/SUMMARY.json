@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETED_DEVELOPMENT",
+  "planned_cells": 20,
+  "executed_cells": 20,
+  "model_calls": 24,
+  "seconds": 104.04021849199944,
+  "peak_rss_bytes": 1952624640,
+  "phase_failures": 0,
+  "full_native_paper_reproduction": false,
+  "formal_admission": false,
+  "superiority_claim": false
+}

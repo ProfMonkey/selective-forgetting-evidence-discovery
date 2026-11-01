@@ -1,0 +1,9 @@
+{
+  "filename": "task024-runtime-and-baseline-evidence.zip",
+  "bytes": 7043512,
+  "sha256": "cb0d4246e34adc8932bb72837d9ba347fe7b98d3947690f319fc43c34a41ce49",
+  "members": 641,
+  "zip_crc_verified": true,
+  "weights_included": false,
+  "weights_reproducible_from_pinned_official_source": true
+}

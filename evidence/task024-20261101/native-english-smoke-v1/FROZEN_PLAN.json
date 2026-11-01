@@ -1,0 +1,17 @@
+{
+  "scope": "AUTHORED_ENGLISH_QA_OFFICIAL_PARTICIPANT_SMOKE_ONLY",
+  "documents": {
+    "book-note": "Lantern Road was written by Mira Vale.",
+    "author-note": "Mira Vale was born in Bristol.",
+    "distractor": "The annual festival in Oxford takes place in July."
+  },
+  "question": "In which city was the author of Lantern Road born?",
+  "K": 16,
+  "seed": 0,
+  "render": false,
+  "official_commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+  "native_full_ES_CLI_benchmark": false,
+  "real_world_gold_standard": false,
+  "max_new_tokens": 128,
+  "input_context_cap": 4096
+}

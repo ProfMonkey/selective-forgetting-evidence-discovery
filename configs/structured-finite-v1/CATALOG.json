@@ -1,0 +1,25 @@
+{
+  "version": "structured-finite-v1",
+  "source_kind": "AUTHORED_PRENORMALIZED_STRUCTURED_FACTS",
+  "time_domain": "UTC_INTEGER_SECOND_HALF_OPEN_FINITE",
+  "fact_relations": ["link", "inverse_link", "alias", "edge"],
+  "goal_relations": ["link"],
+  "transitive": ["link"],
+  "inverse": [["inverse_link", "link"]],
+  "conversions": [["edge", "link"]],
+  "alias": true,
+  "interval_coverage": ["link"],
+  "timeless_relations": [],
+  "unbounded_relations": [],
+  "relation_evidence": {
+    "link": "Declared synthetic directed relation; positive composition only, not arbitrary real-world employment/location transitivity.",
+    "inverse_link": "Declared reversed encoding of link, preserving context/polarity/time.",
+    "edge": "Declared synthetic type conversion to link, preserving direction/context/polarity/time.",
+    "alias": "Explicit positive equivalence evidence authorizes endpoint substitution within its context/time; no name-based inference."
+  },
+  "interpretation_contract": "EXHAUSTIVE_RELATIVE_TO_DECLARED_STRUCTURED_ANNOTATION_ONLY",
+  "source_contract": "EXACT_JSON_FACT_LINES_UNICODE_CODEPOINT_SPANS",
+  "negative_contract": "EXPLICIT_REGISTERED_CLAIMS_OR_UNIVERSAL_COUNTEREXAMPLE_ONLY",
+  "scope_decision": "USER_DELEGATED_CHOICE_20261101_CONTINUE_YOU_DECIDE",
+  "not_certified": ["general_natural_language", "real_world_completeness", "timeless_or_unbounded_time", "all_D01_domains", "formal_experiment_admission"]
+}

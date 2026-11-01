@@ -1,0 +1,56 @@
+...........F                                                             [100%]
+=================================== FAILURES ===================================
+_______ test_r09_explicit_time_authorizations_survive_report_and_replay ________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-14/test_r09_explicit_time_authori0')
+
+    def test_r09_explicit_time_authorizations_survive_report_and_replay(tmp_path):
+        from evidence_platform.protocol_r3.core import Rules
+        from evidence_platform.protocol_r3.pipeline import execute
+        from evidence_platform.protocol_r3.baselines import PublicInput
+        from evidence_platform.protocol_r3.durable_delivery import commit_delivery
+        from test_followup_rules import gate_for
+        from current_matrix import replay
+        goal = Fact('A', 'link', 'B', start=0, end=1)
+        premise = replace(goal, time_kind='timeless')
+        rules = Rules(version='r09-explicit-roundtrip-test', timeless_relations=frozenset({'link'}))
+        gate = gate_for({'m': [premise]})
+        class Method:
+            def run(self, task, port, K, seed):
+                port.search('A'); port.open('m')
+                return {'candidates': ['m'], 'stop': 'done'}
+        ref = {'records': {'m': [premise]}, 'groups': {'m': 'm'},
+               'positive': {'complete': True, 'ids': {'m'}, 'routes': [frozenset({premise.key})]},
+               'negative': {'complete': True, 'ids': set(), 'routes': []}}
+        identity = dict(run_id='r09-roundtrip', task_id='q', method='fixture', config_hash='c', data_hash='d', protocol_hash='p')
+        try:
+>           result = execute(gate.db, PublicInput('q', 'A reaches B', ('A', 'B')), [goal], rules, Method(), 1, 0,
+                             identity, ref, str(tmp_path / 'report.jsonl'), registry_path=tmp_path / 'registry.json')
+
+tests/r3/test_structured_scope.py:148: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/evidence_platform/protocol_r3/pipeline.py:202: in execute
+    result=_execute(*args,**kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+db = <sqlite3.Connection object at 0x7f4b7c3b6f20>
+public = PublicInput(task_id='q', query='A reaches B', endpoints=('A', 'B'), refutations_json=None)
+goals = [Fact(subject='A', relation='link', object='B', polarity=1, start=0, end=1, context='development', time_kind='interval')]
+rules = Rules(transitive=frozenset(), inverse=(), conversions=(), alias=True, interval_coverage=frozenset(), version='r09-explicit-roundtrip-test', timeless_relations=frozenset({'link'}), unbounded_relations=frozenset())
+method = <test_structured_scope.test_r09_explicit_time_authorizations_survive_report_and_replay.<locals>.Method object at 0x7f4b7c421bb0>
+K = 1, seed = 0
+identity = {'config_hash': 'c', 'data_hash': 'd', 'method': 'fixture', 'protocol_hash': 'p', ...}
+reference = {'groups': {'m': 'm'}, 'negative': {'complete': True, 'ids': set(), 'routes': []}, 'positive': {'complete': True, 'ids...t(subject='A', relation='link', object='B', polarity=1, start=0, end=1, context='development', time_kind='timeless')]}}
+log_path = '/tmp/pytest-of-root/pytest-14/test_r09_explicit_time_authori0/report.jsonl'
+
+    def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,fault=None,attribution_certificate=None,trusted_attribution_hash=None,registry_path=None,public_interpretations=None,summary_registry=None,public_refutations=None,trusted_refutation_hash=None,interpretation_review=None,information_tier='L',_formal_context=None,performance_mode='audit'):
+        """reference belongs only to evaluator. Method receives PublicInput and narrow Port.
+        fault is trusted development harness injection, not a method-controlled field.
+        """
+>       if _formal_context is None and reference.get('split')!='development':raise ValueError('DEVELOPMENT_ONLY_INPUT')
+E       ValueError: DEVELOPMENT_ONLY_INPUT
+
+src/evidence_platform/protocol_r3/pipeline.py:20: ValueError
+=========================== short test summary info ============================
+FAILED tests/r3/test_structured_scope.py::test_r09_explicit_time_authorizations_survive_report_and_replay
+1 failed, 11 passed in 0.17s

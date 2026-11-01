@@ -1,0 +1,76 @@
+{
+  "base_commit": "a25d1ace813490f05c17236d20939e0662fc51dd",
+  "scope": "STRUCTURED_DEVELOPMENT_ONLY",
+  "software_tests": {
+    "passed": 650,
+    "failed": 0,
+    "exit_code": 0,
+    "log": "full-tests-final.log"
+  },
+  "cross_rule_audit": {
+    "status": "PASS",
+    "catalog_hash": "1a1d8ccc1103786347b20ad3ccaad034fae7d2b2087470761b0db5b70f0ae413",
+    "rule_fingerprint": "14492845012794599a81ce8fa11dc696d1a8f59826a1bb6021fd08e6abf5275f",
+    "positive_and_negative_cross_rule_cases": 768,
+    "support_family_cases": 6,
+    "support_family_subset_candidates": 4608,
+    "differences": 0,
+    "seconds": 0.6133984319999399,
+    "independent_oracle_sha256": "917016bbd42f268d615d729b292ffc5911d7b62fa01fca8101663570fd6b2c67",
+    "scope": "Exhaustive subsets of one declared 8-atom grammar plus six bounded support-family cases. Not all bounded graphs or all D01 domains.",
+    "formal_experiment_authorized": false
+  },
+  "accepted_budget_run": "ircot-development-v4",
+  "budget_run_summary": {
+    "status": "COMPLETED_DEVELOPMENT",
+    "planned_cells": 20,
+    "executed_cells": 20,
+    "model_calls": 24,
+    "seconds": 104.04021849199944,
+    "peak_rss_bytes": 1952624640,
+    "phase_failures": 0,
+    "full_native_paper_reproduction": false,
+    "formal_admission": false,
+    "superiority_claim": false
+  },
+  "run_ids_unique_across_attempts": true,
+  "full_src_inventory_unchanged_during_accepted_budget_run": true,
+  "local_model_calls_in_accepted_budget_run": 24,
+  "input_tokens": 27756,
+  "output_tokens": 488,
+  "accepted_english_smoke": "native-english-smoke-v1",
+  "english_workflow_summary": {
+    "status": "PASS_REAL_OFFICIAL_PARTICIPANT_WORKFLOW",
+    "model_calls": 10,
+    "opened": 3,
+    "queries": 10,
+    "stop": "NATIVE_EXIT_CONTROLLER",
+    "generations": [
+      "Bristol is the capital city of England. Mira Vale was born in Bristol. So the answer is Bristol.",
+      "The capital city of England is Bristol. Mira Vale was born in Bristol. So the answer is: Bristol.",
+      "The capital city of England is Bristol. So the answer is: Bristol.",
+      "The capital city of England is Bristol. So the answer is: Bristol.",
+      "The capital city of England is Bristol. So the answer is: Bristol.",
+      "The capital city of England is Bristol. So the answer is: Bristol.",
+      "The capital city of England is Bristol. So the answer is: Bristol.",
+      "The author of Lantern Road was born in Bristol. So the answer is: Bristol.",
+      "The author of Lantern Road was born in Bristol. So the answer is: Bristol.",
+      "The author of Lantern Road was born in Bristol. So the answer is: Bristol."
+    ],
+    "log_verified": true,
+    "seconds": 37.96024037300049,
+    "peak_rss_bytes": 1650515968,
+    "native_full_ES_CLI_benchmark_reproduced": false,
+    "natural_language_gold_standard_validated": false
+  },
+  "English_semantic_gold_pass": false,
+  "superseded_attempts": {
+    "ircot-development-v1": "oracle core limit failure; no completion",
+    "ircot-development-v2": "model callback TypeError; two completed retrieval cells retained",
+    "ircot-development-v3": "completed development but reused pre-v4 run IDs; not accepted final run set"
+  },
+  "paid_external_API_calls": 0,
+  "formal_admission": false,
+  "paper_submission_ready": false,
+  "python": "3.12.14"
+}

@@ -1,0 +1,10 @@
+{
+  "repository": "StonyBrookNLP/ircot",
+  "commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+  "path": "commaqa/inference/ircot.py",
+  "git_blob_sha": "a7afac56aac53f9f1ae66a9a5a315e6263bcc4e1",
+  "read_via_connected_github": true,
+  "local_vendor_matches": true,
+  "license": "Apache-2.0",
+  "native_full_CLI_ES_benchmark_reproduced": false
+}

@@ -1,0 +1,6 @@
+{
+  "source": "https://huggingface.co/google/flan-t5-base/resolve/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/README.md",
+  "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "license_declaration": "license: apache-2.0",
+  "model_card_sha256": "b6fb54f6831f3677f537cdb83d6f822e8705d203c605a9ec4c8192bda5a89828"
+}

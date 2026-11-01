@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/oracle.py", line 61, in minimal_routes
+    try:return routes(unique,goals,rules)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/path_truth.py", line 9, in routes
+    if len(goals)!=1 or rules.inverse or rules.conversions or rules.interval_coverage:raise ValueError('UNSUPPORTED_PATH_DOMAIN')
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: UNSUPPORTED_PATH_DOMAIN
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/70f39fba867e/repo/scripts/task024_ircot_pilot.py", line 172, in main
+    report = execute_in_scope(db, PublicInput(task['id'], task['query'], tuple(task['endpoints'])), [goal], method,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/structured_scope.py", line 135, in execute_in_scope
+    report = execute(db, public, goals, rules_for(catalog), method, K, seed, identity,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/pipeline.py", line 202, in execute
+    result=_execute(*args,**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/pipeline.py", line 119, in _execute
+    reference['negative']=reference_for_alternatives(reference['records'],negative_targets,rules,reference.get('negative',{}).get('complete',False))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/refutation_scoring.py", line 24, in reference_for_alternatives
+    routes,ids,flag=_reference_cache(key,tuple(tuple(t) for t in targets),rules,complete)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/refutation_scoring.py", line 19, in _reference_cache
+    result=_uncached_reference_for_alternatives(dict(records),targets,rules,complete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/refutation_scoring.py", line 10, in _uncached_reference_for_alternatives
+    routes.update(minimal_routes(facts,target,rules));supports.update(minimal_record_supports(records,target,rules))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/70f39fba867e/repo/src/evidence_platform/protocol_r3/oracle.py", line 62, in minimal_routes
+    except (ValueError,TypeError):raise ValueError('INCOMPLETE_TRUTH_CORE_LIMIT')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: INCOMPLETE_TRUTH_CORE_LIMIT
