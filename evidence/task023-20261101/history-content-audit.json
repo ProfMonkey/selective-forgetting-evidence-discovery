@@ -1,0 +1,87 @@
+{
+  "K16_descriptive_means": {
+    "rank_best:ER": {
+      "mean": 0.975442439160133,
+      "n": 503
+    },
+    "rank_best:SR": {
+      "mean": 0.9287939032471836,
+      "n": 503
+    },
+    "rank_best:proof_SR": {
+      "mean": 0.9287939032471836,
+      "n": 503
+    },
+    "spindle:ER": {
+      "mean": 0.954090966466712,
+      "n": 503
+    },
+    "spindle:SR": {
+      "mean": 0.8822398939695162,
+      "n": 503
+    },
+    "spindle:proof_SR": {
+      "mean": 0.8822398939695162,
+      "n": 503
+    },
+    "spindle_boundary_priority_v3:ER": {
+      "mean": 0.9753301977457046,
+      "n": 503
+    },
+    "spindle_boundary_priority_v3:SR": {
+      "mean": 0.9433399602385686,
+      "n": 503
+    },
+    "spindle_boundary_priority_v3:proof_SR": {
+      "mean": 0.9433399602385686,
+      "n": 503
+    },
+    "spindle_budget_focus_v3:ER": {
+      "mean": 0.9670284211039678,
+      "n": 503
+    },
+    "spindle_budget_focus_v3:SR": {
+      "mean": 0.9209741550695825,
+      "n": 503
+    },
+    "spindle_budget_focus_v3:proof_SR": {
+      "mean": 0.9209741550695825,
+      "n": 503
+    },
+    "spindle_candidate_window_v3:ER": {
+      "mean": 0.9685147412781607,
+      "n": 503
+    },
+    "spindle_candidate_window_v3:SR": {
+      "mean": 0.9161696487740225,
+      "n": 503
+    },
+    "spindle_candidate_window_v3:proof_SR": {
+      "mean": 0.9161696487740225,
+      "n": 503
+    },
+    "spindle_rank_aware_v1:ER": {
+      "mean": 0.9729957914848572,
+      "n": 503
+    },
+    "spindle_rank_aware_v1:SR": {
+      "mean": 0.9350563286944996,
+      "n": 503
+    },
+    "spindle_rank_aware_v1:proof_SR": {
+      "mean": 0.9350563286944996,
+      "n": 503
+    }
+  },
+  "counts": {
+    "events": 2188460,
+    "evidence_inventory_files": 36568,
+    "explicit_NA": 60,
+    "family_archives": 240,
+    "planned_rows": 21600,
+    "streams": 21540,
+    "verified_checkpoint_signatures": 43080
+  },
+  "scope": "Original archived bytes, chain/signatures/identity/budget/row-report consistency; no new search runs or independent metric truth claim.",
+  "status": "PASS"
+}

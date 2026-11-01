@@ -2,11 +2,16 @@ import json,hashlib,os,sqlite3
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import pytest
+from test_durable_delivery import event_bytes
+
+def valid_log(path):
+ raw,event=event_bytes();path.write_bytes(raw)
+ return {"log_sha256":hashlib.sha256(raw).hexdigest(),"checkpoints":{"terminal":{"count":1,"hash":event["hash"]}}}
 
 @pytest.mark.parametrize('operation',['write','flush','close'])
 def test_real_file_wrapper_io_failure_not_success(tmp_path,monkeypatch,operation):
  from evidence_platform.protocol_r3.durable_delivery import commit_delivery,verify_delivery
- p=tmp_path/'events.jsonl';p.write_text('{"hash":"h"}\n');r={'log_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'h'}}};q=tmp_path/'report.json';original=Path.open
+ p=tmp_path/'events.jsonl';r=valid_log(p);q=tmp_path/'report.json';original=Path.open
  class Broken:
   def __init__(self,f):self.f=f
   def __enter__(self):return self

@@ -1,0 +1,113 @@
+{
+  "artifact_hashes_sha256": "44ffea72e51bb7af498b58eb3b2078f33b5faf1a1258b730c771b6405ca98ca9",
+  "candidate_selection": "Whole-corpus undirected components over admitted inferential relations; independent of declared related_memory_ids.",
+  "differences": [],
+  "enumerated_subsets": 462,
+  "exit_code": 0,
+  "generated_manifest": {
+    "config_sha256": "e5f1e3c09f7526a75e252dd8b614c4337641849ad6501b6a06445882f4d27781",
+    "generation_mode": "throughput",
+    "independent_variables": {
+      "entity_identifier_scheme": "private_keyed_sha256",
+      "nesting": "record prefix with identical seed, mode and private identifier key; task set grows only in throughput",
+      "noise_policy": "fixed local blocks; throughput only",
+      "private_identifier_key_commitment": "30b6ecd8af9ea7ac2d397acff8370c49113673bd9d16cf45810e4c76b420ab1e",
+      "public_hub_density": "2 noninferential per task, split-specific"
+    },
+    "memory_count": 1000,
+    "purpose": "interface_acceptance",
+    "schema_version": "schema_v0.2.4",
+    "seed": 20261029,
+    "shard_size_count": 1000,
+    "shards": [
+      {
+        "filename": "mem-000000.jsonl",
+        "memory_count": 1000,
+        "schema_version": "schema_v0.2.4",
+        "sha256": "0d3ec015eb644470c7bf62c27df0a64fc4e38775a174e6a83333e0382255e438",
+        "shard_seed": 264477681728049
+      }
+    ],
+    "split_audit_sha256": "5b298f0f516df847f1c5f130cb176d441e4927fe460ef1ef092df0685c0f4a33",
+    "task_count": 36,
+    "task_files": {
+      "tasks.jsonl": "198b8848d3a0a32468ceeb21ff7914f36eb4fa0d0caf56e1f290e3d1ae38f412",
+      "truth.jsonl": "73bdda1e18b8c94cd968b057c5ec11f70faa2e265bf602ec386a649327724184"
+    },
+    "task_splits": {
+      "development": [
+        "t_6cf93244081848b8fd97aded",
+        "t_6012be3f46b2e2076eb4597b",
+        "t_5d8dfefd5728e35bc6e7b7a5",
+        "t_15bd5e0faf319ba2d9ba7a26",
+        "t_cbb1c59605ddd2cf53afaa98",
+        "t_16d2d075661b4d3c3f578b1b",
+        "t_f94f9b76ae03a355e46f75f3",
+        "t_3649744968e0bb6351e6c3c1",
+        "t_4503649df96e94f3b97df753",
+        "t_44d6bc11dc98922d4b4fc506",
+        "t_c0ab53f5cec26e39bf865a62",
+        "t_a388a92268c3b0e2d05fb1ab"
+      ],
+      "heldout_test": [
+        "t_ec586dba7b6d1fc53bdee209",
+        "t_15f60a28dd5e8ef843cf2cf6",
+        "t_7f244757ccde30870a0921ca",
+        "t_3bdd90f51b2d0db9cf3f662b",
+        "t_dc228d2161a827e0f530c6d3",
+        "t_7b3eb583dd480fdf86ac34f1",
+        "t_6ff73d918f63828921f46040",
+        "t_472b3ca72e781305ca8bb097",
+        "t_c1fbc813bc40a48aa33ef4f4",
+        "t_f0b1c86c566d8da5d9e2b9fe",
+        "t_1cf85cd089f4cd48fae40f51",
+        "t_197b21d442dd00f4ed10e96e"
+      ],
+      "validation": [
+        "t_5cd009cb5e91fa4960f3dfbd",
+        "t_6253a2086378845bb8fe3270",
+        "t_17e620c1eb35b4a53e552c13",
+        "t_9aa3ff64782d3ca30ad9e8b9",
+        "t_10c97a3c3e6c1072d087223f",
+        "t_f7d6644b20d834ccc7d7d940",
+        "t_41de838375191ab19de55ff6",
+        "t_ff062836ec14a4d0db0da4af",
+        "t_f607d0ab8b431f1df845bba7",
+        "t_df44439744f99d0e8b6cedec",
+        "t_7c89b21e796e8a5950807ef7",
+        "t_162f99561cc3d0f8f8098443"
+      ]
+    },
+    "truth_scope": "recoverable=exists positive support subset; related_facts_conflicted and full_context_recoverable separate; candidate verification remains nonmonotonic.",
+    "versions": {
+      "access": "access_v0.2.4",
+      "dataset": "dataset_v0.2.4",
+      "generator": "generator_v0.2.4",
+      "index": "index_v0.2.4",
+      "metric": "metric_v0.2.4",
+      "schema": "schema_v0.2.4",
+      "template": "template_v0.2.4",
+      "truth": "truth_v0.2.4",
+      "verifier": "verifier_v0.2.4"
+    }
+  },
+  "limitations": [
+    "Synthetic interface-acceptance data only; not a confirmation experiment.",
+    "Oracle completeness is limited to its explicit finite rule fragment and structured decoder; free text is not interpreted."
+  ],
+  "production_validation": {
+    "memory_count": 1000,
+    "task_count": 36,
+    "validation": "full_streaming_hash_schema_sequence"
+  },
+  "source_sha256": {
+    "generator": "b147ade3cf303062801c403d97689f485c64de5b305495df789e05c3815deb2e",
+    "independent_oracle": "746821169c9b21aa1e8db9b776c332bf6beccf1418f8fd4b97050e7a13c68f5e"
+  },
+  "status": "COMPLETED",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "task_count_compared": 36,
+  "unstructured_rows_outside_decoder": 763,
+  "unsupported": []
+}

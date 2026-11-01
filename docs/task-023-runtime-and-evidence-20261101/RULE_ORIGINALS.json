@@ -1,0 +1,67 @@
+[
+  {
+    "rule_id": "D01-R07",
+    "title": "目标时点的有效期约束",
+    "source": "014.txt P060 and following paragraph; 015 F1-F6; 016-r3 §2.1",
+    "original": "拟议规则：对于时点目标 q(t)，每条作为必要前提的事实都必须在目标时点 t 有效，且规则允许这些前提在同一目标解释下组合。",
+    "approval": "D01=B retained; specific rule package DRAFT_PENDING_FORMAL_APPROVAL per current user instruction",
+    "implementation": "core.py/combine,goal_options; time_codec.py; oracle.entails",
+    "tests": "test_R07_second_domain_point_boundary; time codec checks: test_09_time, test_21_time_timezone_date, test_22_dst",
+    "evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+    "conclusion": "部分通过",
+    "gap": "秒级点由[t,t+1)测试；原生instant目标、模糊时间与完整元数据未接入。",
+    "repair": "保留已过契约；补上缺口对应实现、独立反例与正式配置哈希后再验收。"
+  },
+  {
+    "rule_id": "D01-R09",
+    "title": "时间未知不自动等于全时段有效",
+    "source": "014.txt P072 and following paragraph; 015 F1-F6; 016-r3 §2.1",
+    "original": "拟议规则：若事实缺少必要时间信息，除非规则明确规定该类事实为无时间限制且数据有依据，否则不能将其视为覆盖任意目标时点或区间。",
+    "approval": "D01=B retained; specific rule package DRAFT_PENDING_FORMAL_APPROVAL per current user instruction",
+    "implementation": "core.py/combine,goal_options; time_codec.py; oracle.entails",
+    "tests": "test_09_time; test_09_time, test_21_time_timezone_date, test_22_dst",
+    "evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+    "conclusion": "部分通过",
+    "gap": "unknown/timeless分离已测；明确无界端点及关系字典授权未完整实现。",
+    "repair": "保留已过契约；补上缺口对应实现、独立反例与正式配置哈希后再验收。"
+  },
+  {
+    "rule_id": "D01-R12",
+    "title": "正向与显式反向主张分开推导",
+    "source": "014.txt P090 and following paragraph; 015 F1-F6; 016-r3 §2.1",
+    "original": "拟议规则：对目标 q 建立正向支持族 G+(q)，对规则中显式定义的反向主张建立 G−(q)；不因 G+ 为空就自动构造 G−，也不因两者并存而推出任意结论。",
+    "approval": "D01=B retained; specific rule package DRAFT_PENDING_FORMAL_APPROVAL per current user instruction",
+    "implementation": "evaluation.support_state; development atomic +/- proofs",
+    "tests": "test_12_conflict",
+    "evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+    "conclusion": "部分通过",
+    "gap": "原子目标正反分开且冲突不使正证明失效；合取反驳规则未定义，不取所有子目标反向作为默认。",
+    "repair": "保留已过契约；补上缺口对应实现、独立反例与正式配置哈希后再验收。"
+  },
+  {
+    "rule_id": "D01-R13",
+    "title": "目标歧义必须显式处理",
+    "source": "014.txt P096 and following paragraph; 015 F1-F6; 016-r3 §2.1",
+    "original": "拟议规则：若公开目标存在多个合理解释，须按预先固定的解析规则保留解释集合或标记 AMBIGUOUS；只有在公开条件指定某解释时，才可把该解释作为唯一目标提交无条件证明。",
+    "approval": "D01=B retained; specific rule package DRAFT_PENDING_FORMAL_APPROVAL per current user instruction",
+    "implementation": "evaluation.support_state(ambiguous flag) only",
+    "tests": "test_12_conflict (state only)",
+    "evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+    "conclusion": "部分通过",
+    "gap": "只能接收外部ambiguous标志；未实现目标多解释集合、裁决和条件证明接口。",
+    "repair": "保留已过契约；补上缺口对应实现、独立反例与正式配置哈希后再验收。"
+  },
+  {
+    "rule_id": "D01-R16",
+    "title": "来源与文本跨度必须可追溯",
+    "source": "014.txt P114 and following paragraph; 015 F1-F6; 016-r3 §2.1",
+    "original": "拟议规则：每个原始前提必须映射到 source_record_id 与文本跨度；派生事实必须保留所依赖的源记录集合与 rule_id。隐藏或未合法暴露的来源不能作为在线证明的有效前提。",
+    "approval": "D01=B retained; specific rule package DRAFT_PENDING_FORMAL_APPROVAL per current user instruction",
+    "implementation": "receipts.bind_receipts,verify_submission; access.exposure events",
+    "tests": "test_R16_receipt_exact_span_and_wrong_goal",
+    "evidence": "artifacts/preparation-dev/unit-tests-final.txt (46 checks total; no full-D01 certification)",
+    "conclusion": "部分通过",
+    "gap": "结构JSON实际片段凭据已接入新pilot；旧方法/S摘要凭据与独立可信封存未完整接入。",
+    "repair": "保留已过契约；补上缺口对应实现、独立反例与正式配置哈希后再验收。"
+  }
+]

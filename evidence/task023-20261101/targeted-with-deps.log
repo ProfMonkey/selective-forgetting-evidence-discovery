@@ -1,0 +1,255 @@
+.........................F.....F............FFF......................... [ 87%]
+...FFF.FFF                                                               [100%]
+=================================== FAILURES ===================================
+____________ Tests.test_event_envelope_fields_cannot_be_overridden _____________
+
+self = <test_contracts.Tests testMethod=test_event_envelope_fields_cannot_be_overridden>
+
+    def test_event_envelope_fields_cannot_be_overridden(self):
+     g=ExposureGate(None,4)
+     for field,value in [('seq',99),('phase','forged'),('kind','forged'),('previous','FORGED'),('hash','FORGED')]:
+      with self.assertRaisesRegex(ValueError,'RESERVED_EVENT_FIELD'):
+>      g.event('retrieval',**{field:value})
+E      TypeError: ExposureGate.event() got multiple values for argument 'kind'
+
+tests/r3/test_contracts.py:21: TypeError
+________________ AdditionalTests.test_26_log_persistent_replay _________________
+
+self = <test_contracts.AdditionalTests testMethod=test_26_log_persistent_replay>
+
+    def test_26_log_persistent_replay(self):
+     import tempfile
+     a=Fact('A','r','B');g=gate_for({'m':[a]})
+     with tempfile.TemporaryDirectory() as d:
+      g.log_path=Path(d)/'events.jsonl';g.open('m');g.seal(['m'])
+      events=[json.loads(x) for x in g.log_path.read_text().splitlines()]
+      self.assertTrue(g.verify_log(events))
+      raw=g.log_path.read_bytes()
+      g.log_path.write_bytes(raw[:-1])
+      self.assertFalse(g.verify_log())
+      g.log_path.write_bytes(raw[:-1].rstrip(b'\n'))
+      self.assertFalse(g.verify_log())
+      g.log_path.write_bytes(raw)
+      self.assertTrue(g.verify_log())
+      # Reordering JSON keys preserves parsed event objects and byte length,
+      # but must not pass the byte-for-byte durable-log contract.
+      first=json.loads(raw.splitlines()[0])
+      reordered=(json.dumps(dict(reversed(list(first.items()))))+'\n').encode()
+      self.assertEqual(len(reordered),len(raw.splitlines(keepends=True)[0]))
+      g.log_path.write_bytes(reordered+b''.join(raw.splitlines(keepends=True)[1:]))
+      self.assertFalse(g.verify_log())
+      g.log_path.write_bytes(raw)
+      tampered=raw.replace(b'"phase":"acquisition"',b'"phase":"forged_____"',1)
+      g.log_path.write_bytes(tampered)
+>     self.assertFalse(g.verify_log())
+E     AssertionError: True is not false
+
+tests/r3/test_contracts.py:170: AssertionError
+________ test_process_kill_durable_checkpoint_and_truncated_tail[audit] ________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_process_kill_durable_chec0')
+mode = 'audit'
+
+    @pytest.mark.parametrize('mode', ['audit', 'batch', 'memory'])
+    def test_process_kill_durable_checkpoint_and_truncated_tail(tmp_path, mode):
+        path = tmp_path / 'child.jsonl'
+        code = '''
+    import os,sys
+    from evidence_platform.protocol_r3.access import ExposureGate
+    from evidence_platform.protocol_r3.performance_log import PerformanceExposureGate
+    p,mode=sys.argv[1:]
+    g=ExposureGate(None,4,p) if mode=='audit' else PerformanceExposureGate(None,4,p,performance_mode=mode)
+    g.event('phase1_sealed',opened=[],candidates=[])
+    if mode!='audit':g.flush_checkpoint()
+    print('checkpoint',flush=True)
+    sys.stdin.readline()
+    g.event('tail',x='uncheckpointed')
+    print('tail',flush=True)
+    sys.stdin.readline()
+    '''
+        child = subprocess.Popen([sys.executable, '-c', code, str(path), mode], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True)
+        try:
+>           assert child.stdout.readline().strip() == 'checkpoint'
+E           AssertionError: assert '' == 'checkpoint'
+E             
+E             - checkpoint
+
+tests/test_performance_log_modes.py:52: AssertionError
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+ModuleNotFoundError: No module named 'evidence_platform'
+________ test_process_kill_durable_checkpoint_and_truncated_tail[batch] ________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_process_kill_durable_chec1')
+mode = 'batch'
+
+    @pytest.mark.parametrize('mode', ['audit', 'batch', 'memory'])
+    def test_process_kill_durable_checkpoint_and_truncated_tail(tmp_path, mode):
+        path = tmp_path / 'child.jsonl'
+        code = '''
+    import os,sys
+    from evidence_platform.protocol_r3.access import ExposureGate
+    from evidence_platform.protocol_r3.performance_log import PerformanceExposureGate
+    p,mode=sys.argv[1:]
+    g=ExposureGate(None,4,p) if mode=='audit' else PerformanceExposureGate(None,4,p,performance_mode=mode)
+    g.event('phase1_sealed',opened=[],candidates=[])
+    if mode!='audit':g.flush_checkpoint()
+    print('checkpoint',flush=True)
+    sys.stdin.readline()
+    g.event('tail',x='uncheckpointed')
+    print('tail',flush=True)
+    sys.stdin.readline()
+    '''
+        child = subprocess.Popen([sys.executable, '-c', code, str(path), mode], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True)
+        try:
+>           assert child.stdout.readline().strip() == 'checkpoint'
+E           AssertionError: assert '' == 'checkpoint'
+E             
+E             - checkpoint
+
+tests/test_performance_log_modes.py:52: AssertionError
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+ModuleNotFoundError: No module named 'evidence_platform'
+_______ test_process_kill_durable_checkpoint_and_truncated_tail[memory] ________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_process_kill_durable_chec2')
+mode = 'memory'
+
+    @pytest.mark.parametrize('mode', ['audit', 'batch', 'memory'])
+    def test_process_kill_durable_checkpoint_and_truncated_tail(tmp_path, mode):
+        path = tmp_path / 'child.jsonl'
+        code = '''
+    import os,sys
+    from evidence_platform.protocol_r3.access import ExposureGate
+    from evidence_platform.protocol_r3.performance_log import PerformanceExposureGate
+    p,mode=sys.argv[1:]
+    g=ExposureGate(None,4,p) if mode=='audit' else PerformanceExposureGate(None,4,p,performance_mode=mode)
+    g.event('phase1_sealed',opened=[],candidates=[])
+    if mode!='audit':g.flush_checkpoint()
+    print('checkpoint',flush=True)
+    sys.stdin.readline()
+    g.event('tail',x='uncheckpointed')
+    print('tail',flush=True)
+    sys.stdin.readline()
+    '''
+        child = subprocess.Popen([sys.executable, '-c', code, str(path), mode], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True)
+        try:
+>           assert child.stdout.readline().strip() == 'checkpoint'
+E           AssertionError: assert '' == 'checkpoint'
+E             
+E             - checkpoint
+
+tests/test_performance_log_modes.py:52: AssertionError
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+ModuleNotFoundError: No module named 'evidence_platform'
+__________________________ test_sync_schedule[audit] ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_sync_schedule_audit_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fbcc68390a0>
+mode = 'audit'
+
+    @pytest.mark.parametrize('mode', ['audit','batch','memory'])
+    def test_sync_schedule(tmp_path, monkeypatch, mode):
+        syncs=[]
+        monkeypatch.setattr(os,'fsync',lambda fd:syncs.append(fd))
+        g=gate(tmp_path,mode)
+        for i in range(65):g.event('tick',index=i)
+>       assert len(syncs)=={'audit':65,'batch':2,'memory':0}[mode]
+E       assert 66 == 65
+E        +  where 66 = len([11, 11, 11, 11, 11, 11, ...])
+
+tests/test_performance_log_modes.py:151: AssertionError
+__________________________ test_sync_schedule[batch] ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_sync_schedule_batch_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fbcc683acc0>
+mode = 'batch'
+
+    @pytest.mark.parametrize('mode', ['audit','batch','memory'])
+    def test_sync_schedule(tmp_path, monkeypatch, mode):
+        syncs=[]
+        monkeypatch.setattr(os,'fsync',lambda fd:syncs.append(fd))
+        g=gate(tmp_path,mode)
+        for i in range(65):g.event('tick',index=i)
+>       assert len(syncs)=={'audit':65,'batch':2,'memory':0}[mode]
+E       assert 3 == 2
+E        +  where 3 = len([11, 11, 11])
+
+tests/test_performance_log_modes.py:151: AssertionError
+__________________________ test_sync_schedule[memory] __________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_sync_schedule_memory_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fbcc6a0fa10>
+mode = 'memory'
+
+    @pytest.mark.parametrize('mode', ['audit','batch','memory'])
+    def test_sync_schedule(tmp_path, monkeypatch, mode):
+        syncs=[]
+        monkeypatch.setattr(os,'fsync',lambda fd:syncs.append(fd))
+        g=gate(tmp_path,mode)
+        for i in range(65):g.event('tick',index=i)
+>       assert len(syncs)=={'audit':65,'batch':2,'memory':0}[mode]
+E       assert 1 == 0
+E        +  where 1 = len([11])
+
+tests/test_performance_log_modes.py:151: AssertionError
+____________ test_event_envelope_fields_cannot_be_overridden[audit] ____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_event_envelope_fields_can0')
+mode = 'audit'
+
+    @pytest.mark.parametrize('mode', ['audit','batch','memory'])
+    def test_event_envelope_fields_cannot_be_overridden(tmp_path, mode):
+        g=gate(tmp_path,mode)
+        for field,value in [('seq',99),('phase','forged'),('kind','forged'),('previous','FORGED'),('hash','FORGED')]:
+            with pytest.raises(ValueError,match='RESERVED_EVENT_FIELD'):
+>               g.event('retrieval',**{field:value})
+E               TypeError: ExposureGate.event() got multiple values for argument 'kind'
+
+tests/test_performance_log_modes.py:174: TypeError
+____________ test_event_envelope_fields_cannot_be_overridden[batch] ____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_event_envelope_fields_can1')
+mode = 'batch'
+
+    @pytest.mark.parametrize('mode', ['audit','batch','memory'])
+    def test_event_envelope_fields_cannot_be_overridden(tmp_path, mode):
+        g=gate(tmp_path,mode)
+        for field,value in [('seq',99),('phase','forged'),('kind','forged'),('previous','FORGED'),('hash','FORGED')]:
+            with pytest.raises(ValueError,match='RESERVED_EVENT_FIELD'):
+>               g.event('retrieval',**{field:value})
+E               TypeError: PerformanceExposureGate.event() got multiple values for argument 'kind'
+
+tests/test_performance_log_modes.py:174: TypeError
+___________ test_event_envelope_fields_cannot_be_overridden[memory] ____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_event_envelope_fields_can2')
+mode = 'memory'
+
+    @pytest.mark.parametrize('mode', ['audit','batch','memory'])
+    def test_event_envelope_fields_cannot_be_overridden(tmp_path, mode):
+        g=gate(tmp_path,mode)
+        for field,value in [('seq',99),('phase','forged'),('kind','forged'),('previous','FORGED'),('hash','FORGED')]:
+            with pytest.raises(ValueError,match='RESERVED_EVENT_FIELD'):
+>               g.event('retrieval',**{field:value})
+E               TypeError: PerformanceExposureGate.event() got multiple values for argument 'kind'
+
+tests/test_performance_log_modes.py:174: TypeError
+=========================== short test summary info ============================
+FAILED tests/r3/test_contracts.py::Tests::test_event_envelope_fields_cannot_be_overridden
+FAILED tests/r3/test_contracts.py::AdditionalTests::test_26_log_persistent_replay
+FAILED tests/test_performance_log_modes.py::test_process_kill_durable_checkpoint_and_truncated_tail[audit]
+FAILED tests/test_performance_log_modes.py::test_process_kill_durable_checkpoint_and_truncated_tail[batch]
+FAILED tests/test_performance_log_modes.py::test_process_kill_durable_checkpoint_and_truncated_tail[memory]
+FAILED tests/test_performance_log_modes.py::test_sync_schedule[audit] - asser...
+FAILED tests/test_performance_log_modes.py::test_sync_schedule[batch] - asser...
+FAILED tests/test_performance_log_modes.py::test_sync_schedule[memory] - asse...
+FAILED tests/test_performance_log_modes.py::test_event_envelope_fields_cannot_be_overridden[audit]
+FAILED tests/test_performance_log_modes.py::test_event_envelope_fields_cannot_be_overridden[batch]
+FAILED tests/test_performance_log_modes.py::test_event_envelope_fields_cannot_be_overridden[memory]
+11 failed, 71 passed in 0.41s

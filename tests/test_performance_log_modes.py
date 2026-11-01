@@ -3,6 +3,7 @@ import os
 import subprocess
 import sys
 import sqlite3
+import stat
 from types import SimpleNamespace
 
 import pytest
@@ -24,6 +25,7 @@ def test_exact_event_bytes_and_checkpoints(tmp_path, mode):
     a, b = gate(tmp_path, 'audit'), gate(tmp_path, mode)
     for i in range(70):
         assert a.event('retrieval', query=str(i), ids=[str(i)]) == b.event('retrieval', query=str(i), ids=[str(i)])
+        assert b.verify_log()  # Includes the explicit uncheckpointed RAM tail.
     b.flush_checkpoint()
     assert a.events == b.events
     assert a.log_path.read_bytes() == b.log_path.read_bytes()
@@ -145,13 +147,15 @@ def test_formal_rejects_relaxed_durability(mode):
 @pytest.mark.parametrize('mode', ['audit','batch','memory'])
 def test_sync_schedule(tmp_path, monkeypatch, mode):
     syncs=[]
-    monkeypatch.setattr(os,'fsync',lambda fd:syncs.append(fd))
+    monkeypatch.setattr(os,'fsync',lambda fd:syncs.append('directory' if stat.S_ISDIR(os.fstat(fd).st_mode) else 'file'))
     g=gate(tmp_path,mode)
     for i in range(65):g.event('tick',index=i)
-    assert len(syncs)=={'audit':65,'batch':2,'memory':0}[mode]
+    assert syncs.count('directory') == 1
+    assert syncs.count('file')=={'audit':65,'batch':2,'memory':0}[mode]
     if mode!='audit':
         g.flush_checkpoint()
-        assert len(syncs)=={'batch':3,'memory':1}[mode]
+        assert syncs.count('directory') == 1
+        assert syncs.count('file')=={'batch':3,'memory':1}[mode]
         assert len(inspect_prefix(g.log_path)['events'])==65
 
 

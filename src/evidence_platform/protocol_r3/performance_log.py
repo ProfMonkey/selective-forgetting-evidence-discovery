@@ -58,7 +58,7 @@ class PerformanceExposureGate(ExposureGate):
             self._failed = True
             raise
 
-    def event(self, kind, **data):
+    def event(self, kind, /, **data):
         if os.getpid() != self._writer_pid:
             raise OSError('SINGLE_WRITER_PROCESS_REQUIRED')
         with self._writer_lock:
@@ -94,6 +94,28 @@ class PerformanceExposureGate(ExposureGate):
             self._write(bytes(self._pending), sync=True)
             self._pending.clear()
             self._unsynced_events = 0
+
+    def verify_log(self, events=None):
+        """Validate persisted bytes plus the explicitly uncheckpointed RAM tail."""
+        if self._failed:
+            return False
+        supplied = self.events if events is None else events
+        previous = 'GENESIS'
+        try:
+            for index, event in enumerate(supplied, 1):
+                body = {k: v for k, v in event.items() if k != 'hash'}
+                if event.get('seq') != index or event.get('previous') != previous or digest(body) != event.get('hash'):
+                    return False
+                previous = event['hash']
+            if supplied != self.events:
+                return False
+            if self.log_path is None:
+                return True  # Already validated immutable acquisition snapshot.
+            raw = Path(self.log_path).read_bytes()
+            canonical = b''.join((json.dumps(e, sort_keys=True) + '\n').encode('utf-8') for e in self.events)
+            return len(raw) == self._byte_count and raw + bytes(self._pending) == canonical
+        except (OSError, ValueError, TypeError, AttributeError):
+            return False
 
 
 def inspect_prefix(path):

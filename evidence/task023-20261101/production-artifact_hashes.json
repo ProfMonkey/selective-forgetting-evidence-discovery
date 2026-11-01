@@ -1,0 +1,11 @@
+{
+  "dataset/checkpoint.json": "7bcd3667f93b9c15b78e3cd6acdc443d8bbc4a2f88da537e6e91cf9e27e4539d",
+  "dataset/dataset_manifest.json": "d05543d6ca99d862554c8d7d8314108fa3d64c98be06fc59b35100ef3bd09546",
+  "dataset/mem-000000.jsonl": "0d3ec015eb644470c7bf62c27df0a64fc4e38775a174e6a83333e0382255e438",
+  "dataset/split_audit.json": "5b298f0f516df847f1c5f130cb176d441e4927fe460ef1ef092df0685c0f4a33",
+  "dataset/tasks.jsonl": "198b8848d3a0a32468ceeb21ff7914f36eb4fa0d0caf56e1f290e3d1ae38f412",
+  "dataset/truth.jsonl": "73bdda1e18b8c94cd968b057c5ec11f70faa2e265bf602ec386a649327724184",
+  "generator.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "generator.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "parameters.json": "2ed170f53a0343117775711c6ad7d0ff9cf9fa3c4901a945f67f263b720db5c0"
+}

@@ -18,7 +18,7 @@ class ExposureGate:
         self._writer_lock=threading.RLock();self._writer_pid=os.getpid();self._bound_path=None;self._byte_count=0
         self.stage_start=time.monotonic();self.deadline=self.stage_start+120
 
-    def event(self,kind,**data):
+    def event(self,kind,/,**data):
         if not hasattr(self,'_writer_lock'):
             self._writer_lock=threading.RLock();self._writer_pid=os.getpid();self._bound_path=None;self._byte_count=0
         if os.getpid()!=self._writer_pid:raise OSError('SINGLE_WRITER_PROCESS_REQUIRED')

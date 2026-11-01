@@ -1,0 +1,2768 @@
+{
+  "scope": "DEVELOPMENT_SYNTHETIC_NOT_HELDOUT",
+  "status": "DIAGNOSTIC_NOT_FORMAL_CALIBRATION_APPROVAL",
+  "DGP": "independent symmetric cluster effects plus bounded individual noise; each task superpopulation mean=0; fixed family-size design",
+  "limitations": [
+    "finite-frozen-task descriptive mean is known; simulated inference target is a repeated-family superpopulation with zero mean",
+    "100 datasets gives wide Monte Carlo error",
+    "1000 bootstrap used for bounded development simulation, formal candidate remains 10000",
+    "no new acceptance threshold, no guarantee for actual unknown data DGP",
+    "few families expected unreliable"
+  ],
+  "scenarios": [
+    {
+      "scenario": "balanced",
+      "covered": 91,
+      "datasets": 100,
+      "bootstrap_per_dataset": 1000,
+      "coverage": 0.91,
+      "coverage_binomial_wilson95": [
+        0.837737871472837,
+        0.9519274599974348
+      ],
+      "replicates": [
+        {
+          "dataset": 0,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.018941332507173135,
+          "lower": -0.09964594834300469,
+          "upper": 0.053298333294823134,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 1,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.016714775524973913,
+          "lower": -0.08217629763597487,
+          "upper": 0.11636059718330007,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 2,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.05214275316724137,
+          "lower": -0.02508597782100838,
+          "upper": 0.1245842898082657,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 3,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.11460491806037074,
+          "lower": -0.1947913275053808,
+          "upper": -0.028727849900005258,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 4,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.06972556193823845,
+          "lower": -0.0016950129186956938,
+          "upper": 0.13778562365615396,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 5,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.018689118724633354,
+          "lower": -0.11039116813535388,
+          "upper": 0.06784991099150693,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 6,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.03865222491197774,
+          "lower": -0.12026000772358844,
+          "upper": 0.043267217876546166,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 7,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.02467215887628117,
+          "lower": -0.05321245008541211,
+          "upper": 0.0997005948435513,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 8,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.053977407270756755,
+          "lower": -0.02465133585898417,
+          "upper": 0.12510194119541382,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 9,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.03321663685226682,
+          "lower": -0.0818742686338073,
+          "upper": 0.017814761051066188,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 10,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.030655874251790192,
+          "lower": -0.09847103377516292,
+          "upper": 0.04234804883523439,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 11,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.034356003773459515,
+          "lower": -0.11778019979068789,
+          "upper": 0.0687976587297012,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 12,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.010455917757878675,
+          "lower": -0.09204493204430736,
+          "upper": 0.07358163106038926,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 13,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.05414514275115812,
+          "lower": -0.13559412607556118,
+          "upper": 0.02704126691225585,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 14,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.01645222731741568,
+          "lower": -0.062259577939911825,
+          "upper": 0.10143722047450328,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 15,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.013202173395625775,
+          "lower": -0.07562931353755832,
+          "upper": 0.10306292565362826,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 16,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.015228830989631324,
+          "lower": -0.10212292275834232,
+          "upper": 0.07278782099390073,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 17,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.03991235922941338,
+          "lower": -0.12492055770410478,
+          "upper": 0.04636572725421747,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 18,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.037759280521084536,
+          "lower": -0.12258384302601347,
+          "upper": 0.04516508963686268,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 19,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.04639349876434386,
+          "lower": -0.02305148698009943,
+          "upper": 0.11983520325702773,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 20,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.048840623759584714,
+          "lower": -0.12807429434888326,
+          "upper": 0.043845192588432114,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 21,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.0515190804743918,
+          "lower": -0.12163709409858471,
+          "upper": 0.03126544199048589,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 22,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.09760560761441056,
+          "lower": -0.17658620376553488,
+          "upper": -0.02034502473389358,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 23,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.07355074993968014,
+          "lower": 0.006279667486270747,
+          "upper": 0.13937087839071113,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 24,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.016730203896314362,
+          "lower": -0.08930242558646236,
+          "upper": 0.062098240132144066,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 25,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.009022817793416422,
+          "lower": -0.06788545664721736,
+          "upper": 0.05011953401828521,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 26,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.047461079436924965,
+          "lower": -0.14683550552208152,
+          "upper": 0.05732187560966074,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 27,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.001630066985345676,
+          "lower": -0.07150797426603024,
+          "upper": 0.07963525706187131,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 28,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.004988404115333106,
+          "lower": -0.07430178327468707,
+          "upper": 0.062463490835092124,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 29,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.04385526046752724,
+          "lower": -0.05934876530132008,
+          "upper": 0.13847617437795312,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 30,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.016159316365794717,
+          "lower": -0.08405868463878084,
+          "upper": 0.10820602384382201,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 31,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.039856151749501224,
+          "lower": -0.03494400344326654,
+          "upper": 0.11074573417295036,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 32,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.0067538678665504115,
+          "lower": -0.09078791503170112,
+          "upper": 0.07608157974845615,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 33,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.09368968792450619,
+          "lower": -0.1925397369707624,
+          "upper": -0.0026884873309957623,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 34,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.0017970097210457878,
+          "lower": -0.08442948138388115,
+          "upper": 0.09177854613946498,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 35,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.04068464581314347,
+          "lower": -0.045757744872778706,
+          "upper": 0.12342855405820335,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 36,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.01381760301014744,
+          "lower": -0.10151001309317817,
+          "upper": 0.07068393598310618,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 37,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.037998406871350504,
+          "lower": -0.13936520772104363,
+          "upper": 0.060717662608354685,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 38,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.014765669771705302,
+          "lower": -0.09155375992691105,
+          "upper": 0.06139783856965914,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 39,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.08456777805842786,
+          "lower": -0.17243724502071786,
+          "upper": 0.007125467788562405,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 40,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.0009984479816094773,
+          "lower": -0.0939857250918942,
+          "upper": 0.09571268381983886,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 41,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.016839129808239976,
+          "lower": -0.09314875096201315,
+          "upper": 0.057072610718390704,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 42,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.046284718835676156,
+          "lower": -0.04013059733497693,
+          "upper": 0.12461411749971002,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 43,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.07608334175443907,
+          "lower": -0.021623828997678115,
+          "upper": 0.17099406422985525,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 44,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.008342253821564505,
+          "lower": -0.08679752572046145,
+          "upper": 0.07481740926572182,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 45,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.0035579205309568523,
+          "lower": -0.08942738002870149,
+          "upper": 0.08948479568510401,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 46,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.07551641758981896,
+          "lower": -0.15832059637001034,
+          "upper": 0.004122030085046722,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 47,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.029726018748801195,
+          "lower": -0.060921686313883484,
+          "upper": 0.11676760949135769,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 48,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.016277112198954766,
+          "lower": -0.08699492972356071,
+          "upper": 0.10701819012795474,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 49,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.053737652121251256,
+          "lower": -0.026046556525057406,
+          "upper": 0.12629241441211642,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 50,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.10184108358299916,
+          "lower": 0.028979319855395914,
+          "upper": 0.17431672513342658,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 51,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.050398201912140755,
+          "lower": -0.14129190440279107,
+          "upper": 0.059316880711531926,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 52,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.027539010755157918,
+          "lower": -0.0802523355601155,
+          "upper": 0.025227802110396127,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 53,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.012196062244054989,
+          "lower": -0.10389513357851668,
+          "upper": 0.072999387153523,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 54,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.06707284130416054,
+          "lower": -0.1363701205239715,
+          "upper": 0.006901837971176682,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 55,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.11574720746771663,
+          "lower": 0.029981181674490685,
+          "upper": 0.1905178194986239,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 56,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.022598910230970874,
+          "lower": -0.12254814337667434,
+          "upper": 0.07082594374430447,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 57,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.05216196809046406,
+          "lower": -0.14593836587909403,
+          "upper": 0.05607963773858002,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 58,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.0005247298707106371,
+          "lower": -0.08048926282660418,
+          "upper": 0.08557820435286395,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 59,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.08130565355502728,
+          "lower": -0.1600949260442731,
+          "upper": -0.0018503125842763066,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 60,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.017995189938444574,
+          "lower": -0.10574762204019991,
+          "upper": 0.08150074846551997,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 61,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.057745717168143806,
+          "lower": -0.02355259866741441,
+          "upper": 0.1443359363507835,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 62,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.07361054315852968,
+          "lower": -0.15171809969228453,
+          "upper": 0.014740691332226653,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 63,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.040270306459289626,
+          "lower": -0.04063232917590297,
+          "upper": 0.11635903239555165,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 64,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.019626897449600347,
+          "lower": -0.09417503143741242,
+          "upper": 0.0653133328923429,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 65,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.03589655886417423,
+          "lower": -0.11878552226773176,
+          "upper": 0.04563384668258956,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 66,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.03264501576094127,
+          "lower": -0.12674736587647145,
+          "upper": 0.05884770620999483,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 67,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.006133854273303568,
+          "lower": -0.11149927284607745,
+          "upper": 0.1020436059069781,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 68,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.05569919120731823,
+          "lower": -0.15626290479518282,
+          "upper": 0.05110705322752496,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 69,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.032747020086677334,
+          "lower": -0.04543423264249727,
+          "upper": 0.10841412274066442,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 70,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.013844031979463127,
+          "lower": -0.07370347136787946,
+          "upper": 0.09122991356741923,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 71,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.003097943641389725,
+          "lower": -0.08649795195278126,
+          "upper": 0.09265997181314178,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 72,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.043913027692550434,
+          "lower": -0.040989580966701765,
+          "upper": 0.12993235021130783,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 73,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.002845089748518601,
+          "lower": -0.08042012008019793,
+          "upper": 0.07777000938682493,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 74,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.03381173414646231,
+          "lower": -0.054609485510173084,
+          "upper": 0.11756852747848022,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 75,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.0028062229743737593,
+          "lower": -0.06102948504435889,
+          "upper": 0.06860739059692623,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 76,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.0024592438835362015,
+          "lower": -0.07960206008712947,
+          "upper": 0.0686947646028251,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 77,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.08432085294111843,
+          "lower": -0.006418161299565769,
+          "upper": 0.1695669236768755,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 78,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.018347911113690857,
+          "lower": -0.06139068044259887,
+          "upper": 0.09894367916434675,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 79,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.05880279787423256,
+          "lower": -0.0293297236437161,
+          "upper": 0.14685369717209606,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 80,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.07603594501387248,
+          "lower": 0.0017841501826634197,
+          "upper": 0.14581446025253092,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 81,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.05997329809054043,
+          "lower": -0.015456425084528819,
+          "upper": 0.13916296979795614,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 82,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.037374150295748754,
+          "lower": -0.05260810063861543,
+          "upper": 0.117098851573321,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 83,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.013624259381839067,
+          "lower": -0.06445711757083253,
+          "upper": 0.09194912939341311,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 84,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.09450982945830902,
+          "lower": 0.022612163251610466,
+          "upper": 0.1577704740700984,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 85,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.06425593932282465,
+          "lower": -0.14756039590877992,
+          "upper": 0.026604465731177983,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 86,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.01294734952006445,
+          "lower": -0.07072046820395243,
+          "upper": 0.10175598287362986,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 87,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.00815660170628814,
+          "lower": -0.07695085813349486,
+          "upper": 0.06352879836179852,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 88,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.02871655003995435,
+          "lower": -0.09259872562629166,
+          "upper": 0.0473095359656031,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 89,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.042317374128921795,
+          "lower": -0.12293381479980105,
+          "upper": 0.043108479344062096,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 90,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.01538095374731439,
+          "lower": -0.09665303217819986,
+          "upper": 0.06444753787173546,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 91,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.011900586594931767,
+          "lower": -0.1006699077338976,
+          "upper": 0.07876690936367899,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 92,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.07117855876083258,
+          "lower": -0.1457195770791157,
+          "upper": 0.009345548522568024,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 93,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.011932940035908531,
+          "lower": -0.08322588411097809,
+          "upper": 0.059317827237144294,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 94,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.06041738746761434,
+          "lower": -0.023662821411448962,
+          "upper": 0.1363665604080753,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 95,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.012309483800720205,
+          "lower": -0.09676846936815496,
+          "upper": 0.10990250359866818,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 96,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.008166781232637546,
+          "lower": -0.07921358462990907,
+          "upper": 0.08190905232502974,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 97,
+          "n": 40,
+          "families": 20,
+          "estimate": 0.01605838716037625,
+          "lower": -0.07226847105946435,
+          "upper": 0.11269524114631749,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 98,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.008826885681673,
+          "lower": -0.09485218235049385,
+          "upper": 0.07362339070001785,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 99,
+          "n": 40,
+          "families": 20,
+          "estimate": -0.04209492675155034,
+          "lower": -0.11310096554268963,
+          "upper": 0.02781303542370638,
+          "covers_known_superpopulation_zero": true
+        }
+      ]
+    },
+    {
+      "scenario": "unequal_families",
+      "covered": 93,
+      "datasets": 100,
+      "bootstrap_per_dataset": 1000,
+      "coverage": 0.93,
+      "coverage_binomial_wilson95": [
+        0.8625048526092651,
+        0.9656807389327273
+      ],
+      "replicates": [
+        {
+          "dataset": 0,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.0380435163436383,
+          "lower": -0.13523668363909364,
+          "upper": 0.16046130022984786,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 1,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.125822711270853,
+          "lower": -0.2214016236479428,
+          "upper": -0.03374320341116977,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 2,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.03160313220571655,
+          "lower": -0.06563961021607721,
+          "upper": 0.14455708372495432,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 3,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.0424563952276678,
+          "lower": -0.18855540948661004,
+          "upper": 0.0867245598057118,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 4,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.07435178874542472,
+          "lower": -0.04769067588252153,
+          "upper": 0.14801815285092676,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 5,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.06009417091997838,
+          "lower": -0.10057110196293108,
+          "upper": 0.1587441577582078,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 6,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.08410235650071485,
+          "lower": -0.01821825957247564,
+          "upper": 0.18252793166521214,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 7,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.00570071651561883,
+          "lower": -0.16740408348433097,
+          "upper": 0.126267419963252,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 8,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.008132838892066306,
+          "lower": -0.16925193955352355,
+          "upper": 0.11532798950156302,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 9,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.09752525027568337,
+          "lower": -0.011434017107192317,
+          "upper": 0.21946194920990011,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 10,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.001777006602783435,
+          "lower": -0.17789149779558008,
+          "upper": 0.14561705291948332,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 11,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.048866141688581596,
+          "lower": -0.12314315804966904,
+          "upper": 0.19019461915489147,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 12,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.029104797215215285,
+          "lower": -0.07226027028773624,
+          "upper": 0.12079703405479382,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 13,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.04273141633326066,
+          "lower": -0.18349981913164506,
+          "upper": 0.07102620020392164,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 14,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.09380378167761945,
+          "lower": -0.1719046040535523,
+          "upper": 0.04524785158818066,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 15,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.06475625228017984,
+          "lower": -0.1703901034062658,
+          "upper": 0.06286954506539244,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 16,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.02157971113038452,
+          "lower": -0.07558737857118554,
+          "upper": 0.07073602528563734,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 17,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.03407535284220584,
+          "lower": -0.11943082912595007,
+          "upper": 0.16406684233177818,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 18,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.02717164162894982,
+          "lower": -0.09399210519061765,
+          "upper": 0.107682773199598,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 19,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.051991356177935634,
+          "lower": -0.08704084162455461,
+          "upper": 0.17800575030989055,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 20,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.05927377616373315,
+          "lower": -0.17291103602069333,
+          "upper": 0.08045706011065022,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 21,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.02044942258993275,
+          "lower": -0.1512567819243186,
+          "upper": 0.1836485968020579,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 22,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.09553273015191728,
+          "lower": -0.22855900772131607,
+          "upper": 0.013665924089796628,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 23,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.02249563385542402,
+          "lower": -0.08467578552310058,
+          "upper": 0.1955239972344967,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 24,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.012970850486502344,
+          "lower": -0.12648537377745636,
+          "upper": 0.16055963306394683,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 25,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.08366592191561847,
+          "lower": -0.0353827657107656,
+          "upper": 0.2120200524591508,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 26,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.08862832491330755,
+          "lower": -0.20411797814950267,
+          "upper": 0.02406199269977473,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 27,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.030347406687981925,
+          "lower": -0.07469937865953345,
+          "upper": 0.12745252205494226,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 28,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.04720090941535217,
+          "lower": -0.13841202924195664,
+          "upper": 0.08096760919621572,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 29,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.03979731533080658,
+          "lower": -0.22147587627206983,
+          "upper": 0.1290402672456314,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 30,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.10021251788419762,
+          "lower": -0.01083157712956706,
+          "upper": 0.16706243340733265,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 31,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.04863458208988427,
+          "lower": -0.19278738291324984,
+          "upper": 0.10653941459946924,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 32,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.019884688032805194,
+          "lower": -0.09017116751504081,
+          "upper": 0.1355226828331617,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 33,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.007943779625238838,
+          "lower": -0.11467564760845896,
+          "upper": 0.1341527373317976,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 34,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.015686091313422613,
+          "lower": -0.06335331360931662,
+          "upper": 0.11104896524968265,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 35,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.07588546800302273,
+          "lower": -0.029289384769536304,
+          "upper": 0.15496292230845274,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 36,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.0989371754317161,
+          "lower": -0.2205508896455109,
+          "upper": 0.09401804789025082,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 37,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.09892102801163058,
+          "lower": -0.09030192804451635,
+          "upper": 0.20301852218356123,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 38,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.031402332931893456,
+          "lower": -0.1534225122794255,
+          "upper": 0.10942170106636334,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 39,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.06767797436613807,
+          "lower": -0.18957992531389345,
+          "upper": 0.06552732849784977,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 40,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.03493340005710596,
+          "lower": -0.13726712725559523,
+          "upper": 0.07130810774703121,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 41,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.07142090606566644,
+          "lower": -0.07071658277842958,
+          "upper": 0.15198353039791698,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 42,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.07357366212394063,
+          "lower": -0.09630597785574194,
+          "upper": 0.2029886707869143,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 43,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.053698994417484214,
+          "lower": -0.12854713843199597,
+          "upper": 0.05357008653776041,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 44,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.06913000518819419,
+          "lower": -0.15743379077601277,
+          "upper": 0.024857733943266857,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 45,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.118864059041319,
+          "lower": -0.225351343358043,
+          "upper": 0.021119718352587906,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 46,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.17462544221376766,
+          "lower": -0.2313497283835367,
+          "upper": -0.0874641034818681,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 47,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.012353996484879275,
+          "lower": -0.04230742296897289,
+          "upper": 0.09017506930852365,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 48,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.019072482593602516,
+          "lower": -0.1973312619284359,
+          "upper": 0.1402825447965103,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 49,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.019199764603814454,
+          "lower": -0.10625248149906436,
+          "upper": 0.07488003622440628,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 50,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.01394863275284236,
+          "lower": -0.11804442964243522,
+          "upper": 0.08352029964104449,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 51,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.1056811174232668,
+          "lower": -0.05146542021241027,
+          "upper": 0.21266573061620375,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 52,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.04654984402904201,
+          "lower": -0.11557272444585912,
+          "upper": 0.18954977055087893,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 53,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.0160042149263284,
+          "lower": -0.15640026973260776,
+          "upper": 0.16122050029025176,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 54,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.005684271994688909,
+          "lower": -0.08981097787173614,
+          "upper": 0.0784463593142242,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 55,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.03168271671726117,
+          "lower": -0.1505442207397839,
+          "upper": 0.18689724497288854,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 56,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.02742930136831179,
+          "lower": -0.10296321129884504,
+          "upper": 0.13033471900584115,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 57,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.0758740843712912,
+          "lower": -0.2563177994436116,
+          "upper": 0.08676737960823364,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 58,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.09843759598992005,
+          "lower": -0.14792482907573024,
+          "upper": -0.016362165917120874,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 59,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.07938727965179154,
+          "lower": -0.1693567431424287,
+          "upper": 0.038068591805192536,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 60,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.09952843846885703,
+          "lower": -0.2020174243183959,
+          "upper": 0.017887308114869802,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 61,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.1044250219943372,
+          "lower": -0.2245685263144487,
+          "upper": 0.05232992249021132,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 62,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.04850232764660679,
+          "lower": -0.031329718167087135,
+          "upper": 0.1382745687241615,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 63,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.026385189872497463,
+          "lower": -0.04741823817408247,
+          "upper": 0.14962223009607079,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 64,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.05509895780149292,
+          "lower": -0.2029604218708872,
+          "upper": 0.10091672685563745,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 65,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.02161569513114532,
+          "lower": -0.13504297250808814,
+          "upper": 0.08692408330935157,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 66,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.009624646567618321,
+          "lower": -0.12144866132074646,
+          "upper": 0.1583970631388243,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 67,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.06967443755584063,
+          "lower": -0.16143597514971597,
+          "upper": 0.03789480324637811,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 68,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.0663441604020147,
+          "lower": -0.1389615926563699,
+          "upper": -0.007109540105252209,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 69,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.08420044723631888,
+          "lower": -0.04746617938755264,
+          "upper": 0.20431970979086772,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 70,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.05780703044247677,
+          "lower": -0.012576661215379224,
+          "upper": 0.14041298702802843,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 71,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.09711734183485851,
+          "lower": -0.010672136487264833,
+          "upper": 0.18393312932877653,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 72,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.07113725000865417,
+          "lower": -0.16044216987871865,
+          "upper": 0.046480694197729384,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 73,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.001679605489882257,
+          "lower": -0.16497826306260668,
+          "upper": 0.15112544989319485,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 74,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.11224973629737926,
+          "lower": -0.20635842462348025,
+          "upper": 0.05160849643184399,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 75,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.11844621001425729,
+          "lower": -0.20558163746590224,
+          "upper": -0.06513497005946674,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 76,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.00937836893518842,
+          "lower": -0.13736124651771758,
+          "upper": 0.1504276450755752,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 77,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.011216129861356653,
+          "lower": -0.08071580673250714,
+          "upper": 0.12127409999645523,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 78,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.04177099428958261,
+          "lower": -0.1586025938708091,
+          "upper": 0.21104716274000349,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 79,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.09711398422134374,
+          "lower": -0.20364842927548651,
+          "upper": 0.02774185018206262,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 80,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.09349124619231103,
+          "lower": -0.2312021336657352,
+          "upper": 0.050146843048383585,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 81,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.11619932146568715,
+          "lower": -0.22992716781002842,
+          "upper": 0.050825455905021986,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 82,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.00392730631699338,
+          "lower": -0.15801542133158125,
+          "upper": 0.15780309009654744,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 83,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.11352079413585682,
+          "lower": -0.19073555387766056,
+          "upper": -0.02610263788778629,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 84,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.012634216189612515,
+          "lower": -0.1514145660348243,
+          "upper": 0.11846004198133586,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 85,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.0124986103154564,
+          "lower": -0.1744124413669271,
+          "upper": 0.15278818846112088,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 86,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.012164828033873667,
+          "lower": -0.07572642874611543,
+          "upper": 0.06510929156767052,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 87,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.10287380000077131,
+          "lower": -0.21046838461434234,
+          "upper": 0.039644514732012893,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 88,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.08203366341058621,
+          "lower": -0.03781327125115918,
+          "upper": 0.21348395578257154,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 89,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.0011631102367937632,
+          "lower": -0.08737305399406257,
+          "upper": 0.11472084616853478,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 90,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.033746309824150035,
+          "lower": -0.1410038451423728,
+          "upper": 0.10562433284682544,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 91,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.021489999256213456,
+          "lower": -0.12615387743594725,
+          "upper": 0.09069880334035266,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 92,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.14516771488249297,
+          "lower": 0.025618566374974807,
+          "upper": 0.2192501612212658,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 93,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.06038002216806536,
+          "lower": -0.07785144906247272,
+          "upper": 0.15302404378229595,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 94,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.046446024157924815,
+          "lower": -0.13041815250588434,
+          "upper": 0.1033960494199227,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 95,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.028736304055739532,
+          "lower": -0.05880800899654146,
+          "upper": 0.14742361687526992,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 96,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.04199596122204063,
+          "lower": -0.027088227570977345,
+          "upper": 0.12465971728711664,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 97,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.0414041853164199,
+          "lower": -0.13747714364547586,
+          "upper": 0.2128262609726772,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 98,
+          "n": 36,
+          "families": 12,
+          "estimate": -0.11422719363187651,
+          "lower": -0.21999152610581044,
+          "upper": 0.039588409042711346,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 99,
+          "n": 36,
+          "families": 12,
+          "estimate": 0.024615150908334403,
+          "lower": -0.09489069935416793,
+          "upper": 0.1585811098719714,
+          "covers_known_superpopulation_zero": true
+        }
+      ]
+    },
+    {
+      "scenario": "few_families",
+      "covered": 76,
+      "datasets": 100,
+      "bootstrap_per_dataset": 1000,
+      "coverage": 0.76,
+      "coverage_binomial_wilson95": [
+        0.6676766365018553,
+        0.8330867444305122
+      ],
+      "replicates": [
+        {
+          "dataset": 0,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.10262060086701398,
+          "lower": -0.01627860205334557,
+          "upper": 0.2207923153494372,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 1,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.07887566383363513,
+          "lower": 0.055397525006353684,
+          "upper": 0.14055873780314912,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 2,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.1787335426825936,
+          "lower": -0.30388644334715986,
+          "upper": -0.14438922254418585,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 3,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.06845709233876131,
+          "lower": -0.1226444533783856,
+          "upper": 0.09474455137042789,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 4,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.1610585837993214,
+          "lower": -0.2837242820454735,
+          "upper": -0.08067100329895413,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 5,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.07723235636986468,
+          "lower": -0.07090242215037985,
+          "upper": 0.1805631501438827,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 6,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.07566734742932717,
+          "lower": -0.06251365726424087,
+          "upper": 0.12587301212058663,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 7,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.09495998961012178,
+          "lower": -0.07398146640720932,
+          "upper": 0.22001567636082334,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 8,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.12030850433274706,
+          "lower": -0.18306507517199813,
+          "upper": 0.19364382636707167,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 9,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.03263139044609932,
+          "lower": -0.16556766025218173,
+          "upper": 0.059358196923133794,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 10,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.18137859420929336,
+          "lower": -0.22899000969222538,
+          "upper": -0.023959324025217485,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 11,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.034792442884008914,
+          "lower": -0.08348668227159466,
+          "upper": -0.02008236146019963,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 12,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.043105690018836545,
+          "lower": -0.2172942468257491,
+          "upper": 0.34500695955507354,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 13,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.07804434234056809,
+          "lower": -0.1661226158546015,
+          "upper": 0.02622026897631016,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 14,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.18116990860501236,
+          "lower": -0.21565983738114924,
+          "upper": -0.11843244507484278,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 15,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.02914409903536175,
+          "lower": -0.24859246484489145,
+          "upper": 0.1501181318226959,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 16,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.12010571500907004,
+          "lower": 0.0983957676541222,
+          "upper": 0.218757302947389,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 17,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.09321160590216591,
+          "lower": -0.24576739641896772,
+          "upper": 0.07786847735336083,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 18,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.034866521952478205,
+          "lower": -0.08190004364601143,
+          "upper": 0.14974817584930808,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 19,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.0591315891604287,
+          "lower": -0.08762144033391378,
+          "upper": 0.04668649043934138,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 20,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.12033639153151457,
+          "lower": -0.0066546052306858255,
+          "upper": 0.1624419151608151,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 21,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.02396234338989104,
+          "lower": -0.008267951032488924,
+          "upper": 0.1478481927235459,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 22,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.02777657670966492,
+          "lower": -0.05322023472550111,
+          "upper": 0.09412477892715597,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 23,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.12880324790814318,
+          "lower": -0.21958189830226263,
+          "upper": -0.06574920333360504,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 24,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.13596948401452766,
+          "lower": -0.06506827771976881,
+          "upper": 0.21137103978169514,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 25,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.03209882035416698,
+          "lower": 0.024506165301430547,
+          "upper": 0.04522214991927749,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 26,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.16302148120576296,
+          "lower": -0.2678219533509825,
+          "upper": -0.10126271528650269,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 27,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.1324501435034101,
+          "lower": -0.1668409405831014,
+          "upper": 0.007948661753818934,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 28,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.08596736068929382,
+          "lower": -0.17756693691110167,
+          "upper": 0.19342695666343904,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 29,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.05912733498322114,
+          "lower": -0.1881761426116204,
+          "upper": 0.02570727129779528,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 30,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.030423406586395127,
+          "lower": -0.10147359862118027,
+          "upper": 0.07425690899782013,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 31,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.14260496106769605,
+          "lower": -0.2244588798768396,
+          "upper": 0.163023021702639,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 32,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.04231312480750632,
+          "lower": -0.15612333138052964,
+          "upper": 0.049578140496049146,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 33,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.09180190876926334,
+          "lower": -0.024515807944904683,
+          "upper": 0.3273315121027004,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 34,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.025428220242631534,
+          "lower": -0.1117902631279604,
+          "upper": 0.07136632054572631,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 35,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.13383538415525875,
+          "lower": 0.037388912196429175,
+          "upper": 0.16053495729018943,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 36,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.06022114603218998,
+          "lower": 5.244866925652181e-05,
+          "upper": 0.1953284953071036,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 37,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.06429693553050761,
+          "lower": -0.15142674466412565,
+          "upper": 0.12455053041726431,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 38,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.06541336633017265,
+          "lower": -0.11721876646261524,
+          "upper": 0.1254444948714705,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 39,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.022990340889518276,
+          "lower": -0.160724445684053,
+          "upper": 0.10603020054618004,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 40,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.20791292167565548,
+          "lower": -0.325396813920662,
+          "upper": 0.22165742462591376,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 41,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.017776406201052253,
+          "lower": -0.12194030315429949,
+          "upper": 0.16632324374454302,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 42,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.005402253765621666,
+          "lower": -0.0636682075550639,
+          "upper": 0.2396412169493713,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 43,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.09557658539378863,
+          "lower": -0.13373592685895322,
+          "upper": 0.17634206989600706,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 44,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.05854276258921946,
+          "lower": -0.16225436244164101,
+          "upper": 0.07704047816582132,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 45,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.08468197153483795,
+          "lower": -0.18639304538552479,
+          "upper": -0.05782869476345954,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 46,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.13416663609303126,
+          "lower": -0.17690737352077657,
+          "upper": 0.03326909635094326,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 47,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.13434420132028949,
+          "lower": -0.1661845447542653,
+          "upper": 0.21422986565539875,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 48,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.0019279916864173505,
+          "lower": -0.20013628474938114,
+          "upper": 0.20880331842371516,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 49,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.01968086839208582,
+          "lower": -0.2055376607581037,
+          "upper": 0.032346589971600725,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 50,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.017697054631265974,
+          "lower": -0.20893716483223412,
+          "upper": 0.1550873882865599,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 51,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.08762618462677518,
+          "lower": 0.06915719182541438,
+          "upper": 0.09377973039515125,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 52,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.2016037274560296,
+          "lower": -0.17139584420654758,
+          "upper": 0.3072877120602455,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 53,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.004196590920019665,
+          "lower": -0.2647177106582598,
+          "upper": 0.0824938608893133,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 54,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.010778869445883466,
+          "lower": -0.18394901987282553,
+          "upper": 0.22840345366499332,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 55,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.06387805132892996,
+          "lower": 0.0537159508977767,
+          "upper": 0.07626867929111877,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 56,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.10391587223441875,
+          "lower": -0.15558606114650628,
+          "upper": 0.0952364990932504,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 57,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.20119554217435853,
+          "lower": -0.054904598862539816,
+          "upper": 0.28390709088315647,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 58,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.0339809165004449,
+          "lower": -0.2798908257198073,
+          "upper": 0.2217521390669308,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 59,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.07125229029921328,
+          "lower": -0.1344968124365611,
+          "upper": 0.1569924485203721,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 60,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.021287092129355853,
+          "lower": -0.0038524032561590227,
+          "upper": 0.14011213027452277,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 61,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.057528652240262275,
+          "lower": -0.13001984571088238,
+          "upper": 0.12692327535320638,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 62,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.0988534645174067,
+          "lower": -0.03786565182763696,
+          "upper": 0.1713161607363517,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 63,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.1176545994084878,
+          "lower": 0.03253768072455001,
+          "upper": 0.1689679552165974,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 64,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.18552396669880472,
+          "lower": -0.32613601480868254,
+          "upper": 0.01789176926924508,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 65,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.17898589845748825,
+          "lower": -0.16659049027581746,
+          "upper": 0.2644269433421283,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 66,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.015211234576470403,
+          "lower": -0.017053943089523432,
+          "upper": 0.14159196648131045,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 67,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.08997243568661349,
+          "lower": -0.1775415877983283,
+          "upper": 0.10737694060445771,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 68,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.14541876817124222,
+          "lower": -0.17160122395450625,
+          "upper": -0.05449546405997105,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 69,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.22459479836916793,
+          "lower": -0.2526871247662998,
+          "upper": -0.21187020425276218,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 70,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.008939376594445582,
+          "lower": -0.16229302593898332,
+          "upper": 0.03570377646001243,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 71,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.11851666879769937,
+          "lower": -0.2707979722573295,
+          "upper": 0.055359678798869466,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 72,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.08789239155865422,
+          "lower": 0.062320112966809935,
+          "upper": 0.1487128485345527,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 73,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.0661875860473145,
+          "lower": -0.1233406798981955,
+          "upper": 0.13709261244801466,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 74,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.02423589986136744,
+          "lower": -0.13954135144721508,
+          "upper": 0.08495764444829326,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 75,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.06774833383848815,
+          "lower": -0.14499095535107318,
+          "upper": -0.003459263400238829,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 76,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.194326651911568,
+          "lower": -0.27011370705050697,
+          "upper": -0.1281531170207774,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 77,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.0291642580941026,
+          "lower": -0.2882927558963926,
+          "upper": 0.16368478104655995,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 78,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.0028233163931293825,
+          "lower": -0.03201524716428458,
+          "upper": 0.16194083763012032,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 79,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.14633424822890276,
+          "lower": 0.06741551975371882,
+          "upper": 0.2897381711973765,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 80,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.024193984909431268,
+          "lower": -0.14369119147416007,
+          "upper": 0.07780416980592236,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 81,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.057244468303933066,
+          "lower": -0.11741135797263279,
+          "upper": -0.02125040725100044,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 82,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.11731928569069651,
+          "lower": -0.15320243626328836,
+          "upper": 0.04572630090818454,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 83,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.02609767967195907,
+          "lower": -0.15577702617705758,
+          "upper": 0.043834373864583887,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 84,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.10850398772713268,
+          "lower": -0.1718805286121481,
+          "upper": 0.18118031745513494,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 85,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.023940196327871123,
+          "lower": -0.20265513378134825,
+          "upper": 0.01673867016295754,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 86,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.2209088524834767,
+          "lower": -0.17989271821949465,
+          "upper": 0.3251278794305609,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 87,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.05723746229114239,
+          "lower": -0.025097881724017085,
+          "upper": 0.1145349246870121,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 88,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.045891540873295104,
+          "lower": -0.08149169899904761,
+          "upper": 0.005653405889668152,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 89,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.13481858054732943,
+          "lower": -0.21873520042797726,
+          "upper": 0.15740270666083905,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 90,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.001716572302401579,
+          "lower": -0.053399101339757726,
+          "upper": 0.19581682939837902,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 91,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.25072207817808034,
+          "lower": 0.17589303920273855,
+          "upper": 0.26739288169244424,
+          "covers_known_superpopulation_zero": false
+        },
+        {
+          "dataset": 92,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.06782297666216397,
+          "lower": -0.022106404925816274,
+          "upper": 0.17931328401456054,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 93,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.03233443288300646,
+          "lower": -0.1763583601801783,
+          "upper": 0.24938665478661126,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 94,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.1056785455832365,
+          "lower": -0.1509980650304262,
+          "upper": 0.1577891451996361,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 95,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.14107812430965794,
+          "lower": -0.22376126082475026,
+          "upper": 0.1819188451334657,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 96,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.056023481881682116,
+          "lower": -0.3174731565500588,
+          "upper": 0.07879495336789566,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 97,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.14891138114830618,
+          "lower": -0.1937004312272103,
+          "upper": 0.06453386551279078,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 98,
+          "n": 14,
+          "families": 4,
+          "estimate": 0.10186938929813497,
+          "lower": -0.16412601240123115,
+          "upper": 0.18919859319470617,
+          "covers_known_superpopulation_zero": true
+        },
+        {
+          "dataset": 99,
+          "n": 14,
+          "families": 4,
+          "estimate": -0.11087407289376808,
+          "lower": -0.2049608367172918,
+          "upper": 0.1862023661992548,
+          "covers_known_superpopulation_zero": true
+        }
+      ]
+    }
+  ],
+  "exact_hand_check": {
+    "p": 0.5,
+    "extreme": 2,
+    "count": 4,
+    "mode": "exact",
+    "tie_tolerance_development_only": 1e-12
+  },
+  "mc_formula_check": {
+    "p": 0.5114885114885115,
+    "extreme": 511,
+    "count": 1000,
+    "mode": "monte_carlo",
+    "tie_tolerance_development_only": 1e-12
+  },
+  "elapsed_seconds": 6.350830864000272
+}

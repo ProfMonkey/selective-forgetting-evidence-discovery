@@ -1,0 +1,22 @@
+{
+  "errors": {},
+  "interpretation": "A passing check establishes consistency of archived proof trees with the frozen synthetic task truth under the explicitly checked SOURCE/R03/R04/R05 rules only. It does not validate omitted inference rules or real-world truth.",
+  "rule_node_counts": {
+    "nodes": 152634,
+    "rule_R03": 50124,
+    "rule_R04": 8784,
+    "rule_R05": 6923,
+    "rule_SOURCE": 86803
+  },
+  "scope": "All archived submitted proof trees in 240 confirmation family archives; semantic checks against frozen experiment/dataset/TRUTH.json and TASKS.json.",
+  "stats": {
+    "distinct_tasks_with_proofs": 718,
+    "missing_task_truth": 0,
+    "proof_count": 29756,
+    "proof_structures_with_rule_errors": 0,
+    "proofs_with_invalid_goal_cardinality": 0,
+    "root_count": 29756,
+    "root_declared_goal_mismatches": 0,
+    "run_count": 21540
+  }
+}

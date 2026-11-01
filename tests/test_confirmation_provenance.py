@@ -1,3 +1,11 @@
+import json
+from evidence_platform.protocol_r3.core import digest
+
+def valid_event_bytes():
+    event={"seq":1,"phase":"acquisition","kind":"event","previous":"GENESIS"}
+    event["hash"]=digest(event)
+    return (json.dumps(event,sort_keys=True)+"\n").encode(),event["hash"]
+
 import json,zipfile,hashlib
 import pytest
 from scripts.confirmation_provenance import canonical,verify_inventory,restore_zip,validate_family_binding
@@ -50,8 +58,8 @@ def test_resume_requires_complete_byte_bound_family(tmp_path):
 def test_sealed_packaging_restores_exact_committed_bytes_and_keeps_truncation(tmp_path):
     from scripts.confirmation_provenance import sealed_delivery_entries
     from evidence_platform.protocol_r3.durable_delivery import commit_delivery,package_verified,verify_delivery
-    stage=tmp_path/'stage';stage.mkdir();raw=b'{"hash":"terminal"}\n';log=stage/'report.jsonl';log.write_bytes(raw);rp=stage/'report.json'
-    report={'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'terminal'}}}
+    stage=tmp_path/'stage';stage.mkdir();raw,terminal_hash=valid_event_bytes();log=stage/'report.jsonl';log.write_bytes(raw);rp=stage/'report.json'
+    report={'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':terminal_hash}}}
     commit_delivery(log,rp,report);log.write_bytes(raw[:7])
     entries=sealed_delivery_entries(stage)
     assert log.read_bytes()==raw[:7] and entries['report.jsonl'].read_bytes()==raw
@@ -63,7 +71,7 @@ def test_sealed_packaging_restores_exact_committed_bytes_and_keeps_truncation(tm
 def test_sealed_object_corruption_is_never_repaired_by_inventing_data(tmp_path):
     from scripts.confirmation_provenance import sealed_delivery_entries
     from evidence_platform.protocol_r3.durable_delivery import commit_delivery
-    stage=tmp_path/'stage';stage.mkdir();raw=b'{"hash":"terminal"}\n';log=stage/'report.jsonl';log.write_bytes(raw);rp=stage/'report.json';commit_delivery(log,rp,{'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':'terminal'}}})
+    stage=tmp_path/'stage';stage.mkdir();raw,terminal_hash=valid_event_bytes();log=stage/'report.jsonl';log.write_bytes(raw);rp=stage/'report.json';commit_delivery(log,rp,{'log_sha256':hashlib.sha256(raw).hexdigest(),'checkpoints':{'terminal':{'count':1,'hash':terminal_hash}}})
     mf=rp.with_name(rp.name+'.delivery')/'manifest.json';m=json.loads(mf.read_text());obj=mf.parent/m['artifacts']['events.jsonl']['object'];obj.chmod(0o600);obj.write_bytes(b'corrupt')
     with pytest.raises(ValueError,match='SEALED_OBJECT_CHANGED'):sealed_delivery_entries(stage)
 

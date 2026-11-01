@@ -1,0 +1,68 @@
+{
+  "source_base": "2dc47917acfd7da780d7a8d85e85882d66462986",
+  "base_tree": "5d4ff79da57950347a5c582d5fc0fb0faedcc7e7",
+  "full_pytest": {
+    "passed": 628,
+    "failed": 0,
+    "exit_code": 0,
+    "seconds": 60.85,
+    "log": "full-final-tree.log"
+  },
+  "expanded_regression": {
+    "passed": 308,
+    "failed": 0,
+    "exit_code": 0,
+    "log": "regression-final-tree.log"
+  },
+  "oracle_certificate_recheck": {
+    "passed": 36,
+    "failed": 0,
+    "exit_code": 0,
+    "count_overlap_with_full_suite": true
+  },
+  "contract_lint": {
+    "exit_code": 0
+  },
+  "production": {
+    "tasks": 36,
+    "memories": 1000,
+    "subsets": 462,
+    "differences": 0,
+    "scope": "explicit structured link/alias/inverse_link"
+  },
+  "history": {
+    "families": 240,
+    "streams": 21540,
+    "events": 2188460,
+    "checkpoints": 43080,
+    "NA": 60
+  },
+  "main_before": "986e310f2d0f47377143345dc457e5f29160ad97",
+  "actions_requested": false,
+  "PR_created": false,
+  "formal_gates_modified": false,
+  "completed_steps": [
+    1,
+    2,
+    3
+  ],
+  "partial_steps": [
+    4,
+    5,
+    6
+  ],
+  "code_sha256": {
+    "tests/r3/test_delivery_io_current.py": "551916cc28fe75bcf523224a12bbfbc5b9c6ac997fa989786da4e4a0b60a399e",
+    "tests/r3/test_contracts.py": "5cf28bb556d1c85f33a92068e2220005b0b2c8c497f5439135a4afeb5345ad9a",
+    "tests/test_performance_log_modes.py": "4e6cc5146f5ab975715a46255f8753b9d30346e51dde70372c487f57dfc56b93",
+    "tests/test_confirmation_provenance.py": "d8bb1d0b74a48523d7b6c0d58d304be632107d77a8d60a604dadb48bd7239e0a",
+    "tests/r3/test_delivery_recovery_current.py": "f3a2296c3ccd74a073977a4ba7499d20ffb55b78c944c72aba0fab81deab05a9",
+    "src/evidence_platform/protocol_r3/access.py": "b620f6adbfc465de72aae4880081c9fb003c23924cb61028a99fdfea68dfe57f",
+    "scripts/task023_history_audit.py": "7ad5fa90602b7f8fa26bbfd55fa9727216239fedb0c8a81c5426c24b550dcd4f",
+    "research/task-019/run_production_truth_audit.py": "6707bb839869e4114e67a0992dfad89572df420e4b9ee17a6c35fe6029623b09",
+    "tests/test_boundary_v3_runtime_harness.py": "6de8ed30fcc96fc3a8c090541e67a542fadbf8cecc4d887595da1cb1e90294b9",
+    "tests/test_runtime_modes_profile.py": "7d1e6db1de5980b69c0291807bd83170b5f9e3f0c349031be8ee8d1640b068a1",
+    "src/evidence_platform/protocol_r3/pipeline.py": "33210056afff82653325d3a465031ec5d1a4cbde470c30bfbd12b36630aaf4f4",
+    "src/evidence_platform/protocol_r3/performance_log.py": "0018330227bf8ef62566f6bdca5fafc17233b948b7c7f6bef40acab4afa3f923"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED_NOT_REPRODUCED",
+  "official_IRCoT_source_commit": "3c1820f698eea5eeddb4fba3c56b64c961e063e4",
+  "candidate_model": "google/flan-t5-base",
+  "weights_expected_bytes": 990345061,
+  "weights_found_in_workspaces": false,
+  "new_model_downloads": 0,
+  "external_model_calls": 0,
+  "official_native_run": false,
+  "formal_admission": false,
+  "scope": "Existing source/adapter and historical traces do not establish official reproduction. No paid service or model credential probed.",
+  "missing_runtime_modules": [
+    "torch",
+    "transformers",
+    "ftfy",
+    "rapidfuzz",
+    "sentencepiece"
+  ]
+}

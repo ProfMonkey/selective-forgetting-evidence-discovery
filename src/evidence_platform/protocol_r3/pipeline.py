@@ -100,8 +100,11 @@ def _execute(db,public,goals,rules,method,K,seed,identity,reference,log_path,*,f
     try:
         result=method.run(public,port,K,seed);stop=result['stop'];gate.seal(result['candidates'])
         seal=w.capture(gate,'acquisition')
+        if not gate.verify_log():raise ValueError('UNTRUSTED_ACQUISITION_LOG')
         search_view=copy.copy(gate)
         for attr in ('opened','candidates','facts','sources','events','contents'):setattr(search_view,attr,copy.deepcopy(getattr(gate,attr)))
+        # This validated, signed prefix is immutable; the live file grows in phase 2.
+        search_view.log_path=None
     except (AccessViolation,TimeoutError,MemoryError,RuntimeError,ValueError) as e:
         code='ACCESS_VIOLATION' if isinstance(e,AccessViolation) else 'TECH_ERROR_OOM' if isinstance(e,MemoryError) else 'TIME_LIMIT' if isinstance(e,TimeoutError) else 'TECH_ERROR'
         phase1=Phase(code,True,'method');gate.event('acquisition_failure',error=repr(e))
